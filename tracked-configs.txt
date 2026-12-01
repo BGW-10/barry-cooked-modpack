@@ -1,0 +1,13 @@
+# Customized gameplay configs & datapacks synced from minecraft/ into pack/.
+# Paths are relative to minecraft/ (files or folders).
+# To track a newly edited config, add its path here and run Publish-Pack.bat.
+
+config/naturalist-server.toml
+config/amc.json
+config/primal-common.toml
+config/wildernature-common.toml
+config/everycomp-entries.toml
+config/crittersandcompanions-common.json5
+config/clutter/clutterbestiary_config.json
+config/yosbr
+moonlight-global-datapacks/animal_deduplication

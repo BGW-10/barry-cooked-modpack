@@ -1,0 +1,13 @@
+name = "Barry Cooked"
+author = "Barry"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "f858b10aeb45dec8a854d0938cd1d6b3587a5a4f637ebcf1a8557c1cc098d98c"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.268"

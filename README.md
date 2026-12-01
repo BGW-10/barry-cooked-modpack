@@ -1,86 +1,55 @@
 # Barry Cooked Modpack
 
-**Minecraft:** `1.21.1`  
-**Mod Loader:** NeoForge `21.1.268`  
-**Contents:** `234` mods, `11` resource packs, `3` shader packs  
-**Management:** 100% **PrismLauncher GUI** + whitelist Git tracking (no `.jar` or `.zip` binaries stored in Git) + **YOSBR** default client overlay + **`.mrpack`** export for easy sharing.
+A curated **Minecraft 1.21.1 (NeoForge 21.1.268)** vanilla+ & adventure modpack managed directly inside **PrismLauncher** and synced via [`pack/`](pack/) so clients auto-update from GitHub without committing `.jar` or `.zip` binaries.
+
+- **Mods:** 234 (Modrinth + CurseForge manifests)
+- **Resource Packs:** 11 (ordered & configured via YOSBR defaults)
+- **Shader Packs:** 3 (`ComplementaryReimagined_r5.10.zip` enabled by default)
+- **Animal Deduplication:** Balanced spawn & recipe/bounty bridges documented in [`ANIMAL_DEDUPLICATION_REPORT.md`](ANIMAL_DEDUPLICATION_REPORT.md)
 
 ---
 
-## 1. Pack Pillars
+## For Friends / Playing (1-Time Install & Automatic Updates)
 
-- **Tech, Logistics & Magic:** Create `6.0.10` (+ Crafts & Additions, Connected, Deco, Hypertube, Enchantment Industry, Dragons Plus, Central Kitchen, Slice & Dice, Steam 'n' Rails / Railways, Pipe Organs, Bits 'n' Bobs, Ornithopter Glider), Immersive Engineering, Refined Storage 2 (+ ExtraStorage, Cable Tiers, Quartz Arsenal, Curios Integration, Refined Delight), Ars Nouveau (+ Ars Elemental, Ars Creo, Ars Technica, Ars Delight), Silent Gear + Silent's Gems.
-- **Farming, Cooking & Cozy Building:** Farmer's Delight (+ Ocean's Delight, End's Delight, Cultural Delights, Display Delight, Alex's Mobs Continued Delight, Naturalist Delight), the full `[Let's Do]` suite (Bakery, Beachparty, Brewery, Camping, Candlelight, Farm & Charm, HerbalBrews, Meadow, Vinery, WilderNature, Hands On!), Handcrafted, Another Furniture (trimmed via Every Compat), Macaw's structural mods (Bridges, Doors, Fences, Lights, Paintings, Paths, Roofs, Stairs, Trapdoors, Windows), Chimes, Fairy Lights, Comforts, Ribbits, Adorable Hamster Pets, Doggy Talents Next.
-- **Worldgen, Dimensions & Adventure:** Terralith, Tectonic, StreamsReflowing, NeoReef Redux, Incendium (Nether), Nullscape (End), Deeper and Darker (The Otherside), ChoiceTheorem's Overhauled Village, Towns & Towers, Structory, all YUNG's Better structures, Mowzie's Mobs, L_Ender's Cataclysm (+ Mowzie's Cataclysm compat), Corpse (+ Curios Compat), Carry On, Waystones, Xaero's Minimap & World Map.
-- **Deduplicated Wildlife & Fishing:** Naturalist baseline + Primal + Alex's Mobs + Critters & Companions + Friends&Foes + Clutter: Bestiary + WilderNature + Ben's Sharks + Tide, with overlapping spawns cleanly deduplicated and bridged (see [`ANIMAL_DEDUPLICATION_REPORT.md`](ANIMAL_DEDUPLICATION_REPORT.md)).
-- **Visuals & Performance:** Sodium + Iris (`ComplementaryReimagined_r5.10.zip` default), Distant Horizons `3.3.3`, Colorwheel, Continuity, Entity Model/Texture Features (Fresh Animations), AmbientSounds 6, Sound Physics Remastered, Eating Animation, Beautiful Enchanted Books, Lithium, ModernFix, FerriteCore, ImmediatelyFast, BadOptimizations, EntityCulling, MoreCulling, ScalableLux, C2ME.
+1. Download **`Barry-Cooked-Prism-Import.zip`**.
+2. Open **PrismLauncher** → **Add Instance** → **Import** → select `Barry-Cooked-Prism-Import.zip` → **OK**.
+3. Open **Edit Instance → Settings → Java**, check **Memory**, and allocate **~8 GB (`8192 MB`)** RAM recommended.
+4. Click **Play**.
+   - On first launch, PrismLauncher automatically downloads all mods, resource packs, shaders, configs, and datapacks.
+   - **YOSBR** applies the pack's default resource pack priority order, shader selection (`ComplementaryReimagined_r5.10.zip`), and Distant Horizons defaults on first boot without overwriting your future personal keybinds or graphics tweaks.
+   - Every future **Play** automatically updates mods/configs/datapacks **in-place** while preserving your `xaero/` map data, `options.txt`, shader settings, and `saves/`.
 
----
-
-## 2. Customization Overlay Index (What This Pack Customizes)
-
-Thanks to the whitelist [`.gitignore`](.gitignore), **only** PrismLauncher's `.pw.toml` download manifests, documentation, and your intentional customizations are tracked in Git—every untouched mod generates its default config cleanly on first launch.
-
-### Tracked Gameplay Configs (`minecraft/config/`)
-| File | What Was Customized |
-| :--- | :--- |
-| `minecraft/config/naturalist-server.toml` | Disabled 12 overlapping baseline spawns (`bear`, `blobfish`, `butterfly`, `catfish`, `crab`, `deer`, `dragonfly`, `elephant`, `great_white_shark`, `komodo_dragon`, `lion`, `snake`); kept `black_bear` and 35+ unique/best mobs. |
-| `minecraft/config/amc.json` | Zeroed `grizzlyBearSpawnWeight`, `crocodileSpawnWeight`, `rhinocerosSpawnWeight`, and `tigerSpawnWeight`. |
-| `minecraft/config/primal-common.toml` | Disabled `enableSingleSharkSpawn` and `enableSharkGroupSpawn` in favor of Ben's Sharks + Alex's Mobs Hammerhead/Frilled Sharks. |
-| `minecraft/config/wildernature-common.toml` | Zeroed 12 overlapping spawn weights (`scorpion`, `giraffe`, `deer`, `raccoon`, `boar`, `bison`, `turkey`, `cassowary`, `hedgehog`, `hippo`, `elephant`, `lion`); kept Beaver, Dog, Minisheep, Squirrel, Swift Fox, and Termite mounds. |
-| `minecraft/config/clutter/clutterbestiary_config.json` | Disabled 9 overlapping spawns (`beaver`, `capybara`, `crocodile`, `dragonfly`, `emperor_penguin`, `jellyfish`, `koi`, `manta_ray`, `red_panda`); kept Butterfly (for Butterfly Elytras), Kiwi Bird, and unique creatures. |
-| `minecraft/config/crittersandcompanions-common.json5` | Emptied `snail` spawns (`snail: []`) in favor of Naturalist Snail (`snail_shell` / Shellstone); kept Dragonfly, Red Panda, Koi Fish, etc. |
-| `minecraft/config/everycomp-entries.toml` | Under `[entries.wood_type.another_furniture]`, disabled modded-wood `bench`, `chair`, `table`, `drawer`, `shelf` (covered by Handcrafted) and `shutter` (covered by Macaw's Windows), while keeping `flower_box = true` and all base Another Furniture items intact. |
-
-### YOSBR Default Client Overlay (`minecraft/config/yosbr/`)
-`yosbr-neo` applies these defaults **only on first launch** if a file is missing, so updates never overwrite personal keybinds, volume, FOV, or shader choices:
-- `minecraft/config/yosbr/options.txt` — Pre-orders `resourcePacks` and `incompatibleResourcePacks` (including `vinery:bushy_leaves`, Meadow's `betterleaves` & `connectedtexturesupport`, `eatinganimations_compat`, and all 11 resource packs) without locking personal settings.
-- `minecraft/config/yosbr/config/iris.properties` — Enables shaders by default with `shaderPack=ComplementaryReimagined_r5.10.zip`.
-- `minecraft/config/yosbr/config/DistantHorizons.toml` — Ships tuned Distant Horizons defaults.
-
-### Moonlight Global Datapack (`minecraft/moonlight-global-datapacks/animal_deduplication/`)
-Contains `22` files total (detailed in [`ANIMAL_DEDUPLICATION_REPORT.md`](ANIMAL_DEDUPLICATION_REPORT.md)):
-- `8` Tide ambient-spawn disables (`neoforge:none`, keeping all fish catchable by Tide fishing rods).
-- `2` surgical biome-tag overrides (`naturalist:has_bluejay` emptied for Alex's Mobs Blue Jay; `primal:has_mob/eagle` removes `minecraft:frozen_peaks` Bald Eagle for Alex's Mobs Falconry while keeping Golden, Harpy, and Philippine Eagles).
-- `3` WilderNature Guild Commission repoints (`big_game_hunter` → `alexsmobs:elephant`, `boar_beneath_the_oaks` → `naturalist:boar`, `horn_of_the_plains` → `alexsmobs:bison`).
-- `8` non-breaking crafting/cutting recipe bridges (`alexsmobs:bear_fur`, `alexsmobs:crocodile_scute`, `primal:shark_tooth` ×2, Naturalist Froglass ×3, and `primal:venison` → `farmerd_naturalist_compat:venison_strips`).
-
-### Resource Pack Load Order (Bottom → Top Priority in `yosbr/options.txt`)
-1. `vanilla`, `mod_resources`, `eatinganimations_compat`, `moonlight:merged_pack`, `vinery:bushy_leaves`, `mod/meadow:resourcepacks/betterleaves`, `mod/meadow:resourcepacks/connectedtexturesupport`
-2. `Stay True 1.21.5.zip` → `GEO - ST - v1.4.0.zip` → `Stay True x §7Better§bOres§93D§0.zip`
-3. `crops-3d(2).zip`
-4. `Low Fire.zip` → `Low Shield.zip`
-5. `MandalasGUI+Dakmode_1.21.6_v2.1.zip` → `mandala_utopia_1.21-1.21.1-0.12.zip`
-6. `FreshAnimations_v1.11.2_1.20+.zip` → `FA+All_Extensions-v1.10.1.zip` → `FA+Player-v1.1.zip`
-
-### Veinminer Enchantment Mode
-- Confirmed active via `veinminer-enchant-2.14.0+1.21.1.jar` and `minecraft/config/Veinminer/settings.json` (`"minEnchantLevel": 1`, `"needCorrectTool": true`).
+### Good to Know
+- **GitHub CDN cache:** Wait ~1–5 minutes after an update is pushed before launching so GitHub's `raw.githubusercontent.com` cache refreshes.
+- **CurseForge prompt:** If a CurseForge mod author disables third-party downloads, PrismLauncher's pre-launch updater will pop up a small window with a direct link to click-download just that file into the right folder.
+- **NeoForge updates:** If NeoForge or the Minecraft version itself is ever upgraded, update it in **Edit Instance → Version** (or re-import the updated `Barry-Cooked-Prism-Import.zip`).
 
 ---
 
-## 3. Managing & Version-Controlling the Pack in PrismLauncher
+## For Barry (Managing the Pack in PrismLauncher)
 
-1. **Add, remove, or update mods/packs normally inside PrismLauncher.** PrismLauncher automatically updates `mmc-pack.json` and the `.pw.toml` files inside `.index/` / `shaderpacks/`.
-2. **If you customize a new mod config file:** Add `!minecraft/config/<filename>` to [`.gitignore`](.gitignore) so Git tracks it (only customized configs appear in your Git history).
-3. **If you change resource pack order or shader defaults:** Update `minecraft/config/yosbr/options.txt` or `minecraft/config/yosbr/config/iris.properties` to match.
-4. **Commit & push changes:**
-   ```powershell
-   git add .
-   git commit -m "Describe your pack change"
-   git push
-   ```
-   *(Or use GitHub Desktop pointed at this instance folder.)*
+Everything lives in this single Prism instance folder—manage mods, resource packs, shaders, and configs directly inside PrismLauncher's GUI:
+
+1. Add, remove, disable, or update mods, resource packs, or shaders in PrismLauncher's GUI, or edit configs/datapacks in `minecraft/`.
+2. *(Only if you customized a brand-new config file)* Add its relative path under `minecraft/` to [`tracked-configs.txt`](tracked-configs.txt).
+3. Double-click **`Publish-Pack.bat`** in this folder.
+   - Syncs `.pw.toml` manifests, tracked configs, and datapacks from `minecraft/` into `pack/` (normalizing `side` and preserving UTF-8), updates `pack/pack.toml` versions, refreshes `pack/index.toml`, rebuilds `dist/Barry-Cooked-Prism-Import.zip`, commits, and pushes to GitHub.
 
 ---
 
-## 4. Exporting a `.mrpack` to Share (1-Click PrismLauncher Import)
+## Rebuilding from Scratch on a New PC
 
-1. In PrismLauncher, right-click **Barry Cooked → Export → Modrinth Pack (`.mrpack`)**.
-2. **Make sure these are included (checked):**
-   - `minecraft/config/` (especially the 7 customized configs and `minecraft/config/yosbr/`)
-   - `minecraft/moonlight-global-datapacks/`
-   - `minecraft/icon.png`
-3. **Uncheck personal/runtime folders before exporting:**
-   - `saves/`, `logs/`, `crash-reports/`, `xaero/`, `.cache/`, `.mixin.out/`, `dynamic-resource-pack-cache/`, `Distant_Horizons_server_data/`
-   - **`minecraft/options.txt`** *(unchecking `options.txt` lets YOSBR apply the clean pack defaults on first launch without copying your personal keybinds or volume!)*
-4. **On the recipient's PC:** Drag and drop the `.mrpack` file into PrismLauncher → click **OK** → set **Maximum memory allocation** to `8192 MiB` (Java settings) → click **Play**.
+- **To play:** Import `Barry-Cooked-Prism-Import.zip` into PrismLauncher and click **Play**.
+- **Or manually in PrismLauncher:** Create a **Minecraft 1.21.1 / NeoForge 21.1.268** instance, place `packwiz-installer-bootstrap.jar` in `minecraft/`, enable **Custom Commands** in **Settings**, and set the Pre-launch command to:
+  ```text
+  "$INST_JAVA" -jar packwiz-installer-bootstrap.jar https://raw.githubusercontent.com/BGW-10/barry-cooked-modpack/main/pack/pack.toml
+  ```
+- **To continue maintaining the pack:** `git clone` this repository, grab `packwiz.exe` & `packwiz-installer-bootstrap.jar` into `.tools/`, import/launch once or copy `minecraft/`, and run `Publish-Pack.bat`.
+
+---
+
+## What's Customized
+
+- **7 Tracked Gameplay Configs:** `naturalist-server.toml`, `amc.json`, `primal-common.toml`, `wildernature-common.toml`, `everycomp-entries.toml` (trimmed `another_furniture` wood variants), `crittersandcompanions-common.json5`, and `clutter/clutterbestiary_config.json`.
+- **YOSBR Client Overlay (`pack/config/yosbr/`):** Default resource pack order & `incompatibleResourcePacks` in `options.txt`, `config/iris.properties`, and `config/DistantHorizons.toml`.
+- **Moonlight Global Datapack (`pack/moonlight-global-datapacks/animal_deduplication/`):** 22-file datapack handling biome spawns, Tide ambient modifiers, WilderNature guild commissions, and cross-mod crafting/cutting recipes.
