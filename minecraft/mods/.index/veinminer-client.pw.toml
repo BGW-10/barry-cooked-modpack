@@ -1,0 +1,25 @@
+filename = 'veinminer-client-neoforge-2.14.0+1.21.1.jar'
+name = 'VeinMiner Hotkey'
+side = 'client'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '2.14.0'
+
+[download]
+hash = 'a7269d5a1fd3d66249afff51f44c245c93ef903032e73c8e6503a441e524a3b32b8c765d2b2bb1710885dde2cbc8942fd3e596242142e7a23159ca27b0470de0'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/dxa0Bm8m/versions/eyiRGy7h/veinminer-client-neoforge-2.14.0%2B1.21.1.jar'
+
+[update.modrinth]
+mod-id = 'dxa0Bm8m'
+version = 'eyiRGy7h'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'OhduvhIc'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '1vrSzlao'
+type = 'REQUIRED'

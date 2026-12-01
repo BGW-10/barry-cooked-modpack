@@ -1,0 +1,21 @@
+filename = 'bl_accessories_layer-1.2.3-neoforge+1.21.1.jar'
+name = 'Beltborne Lanterns: Accessories Layer'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'beta'
+x-prismlauncher-version-number = '1.2.3-neoforge'
+
+[download]
+hash = 'c8eb5ed46cecea52526512410df532e33c742ad4c946dc2570674036e98579fc32c05387755c84c05f51c82cfdcb4415b5797f0b402acac696658629a065dbb6'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/geZ7ilkE/versions/9V3pBWLv/bl_accessories_layer-1.2.3-neoforge%2B1.21.1.jar'
+
+[update.modrinth]
+mod-id = 'geZ7ilkE'
+version = '9V3pBWLv'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'NUFDZAKS'
+type = 'REQUIRED'

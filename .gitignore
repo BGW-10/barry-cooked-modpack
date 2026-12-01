@@ -1,0 +1,54 @@
+# Ignore everything by default — only track intentional customizations, Prism .pw.toml metadata, and docs
+*
+
+# Root docs, NeoForge/Minecraft manifest, and pack icon
+!.gitignore
+!README.md
+!ANIMAL_DEDUPLICATION_REPORT.md
+!mmc-pack.json
+!barry_cooked.png
+
+# Traverse minecraft/
+!minecraft/
+minecraft/*
+
+# In-game pack icon
+!minecraft/icon.png
+
+# PrismLauncher download manifests (.pw.toml only — NO .jar or .zip binaries)
+!minecraft/mods/
+minecraft/mods/*
+!minecraft/mods/.index/
+minecraft/mods/.index/*
+!minecraft/mods/.index/*.pw.toml
+
+!minecraft/resourcepacks/
+minecraft/resourcepacks/*
+!minecraft/resourcepacks/.index/
+minecraft/resourcepacks/.index/*
+!minecraft/resourcepacks/.index/*.pw.toml
+
+!minecraft/shaderpacks/
+minecraft/shaderpacks/*
+!minecraft/shaderpacks/*.pw.toml
+
+# Moonlight Global Datapacks (animal deduplication & compatibility bridges)
+!minecraft/moonlight-global-datapacks/
+!minecraft/moonlight-global-datapacks/**
+
+# Customized gameplay configs ONLY (everything else auto-generates defaults on launch)
+!minecraft/config/
+minecraft/config/*
+!minecraft/config/naturalist-server.toml
+!minecraft/config/amc.json
+!minecraft/config/primal-common.toml
+!minecraft/config/wildernature-common.toml
+!minecraft/config/everycomp-entries.toml
+!minecraft/config/crittersandcompanions-common.json5
+!minecraft/config/clutter/
+minecraft/config/clutter/*
+!minecraft/config/clutter/clutterbestiary_config.json
+
+# YOSBR default client overlay (applied on first launch without overwriting personal settings)
+!minecraft/config/yosbr/
+!minecraft/config/yosbr/**

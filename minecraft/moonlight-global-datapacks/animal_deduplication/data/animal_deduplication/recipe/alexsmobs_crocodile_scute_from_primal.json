@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    { "item": "primal:crocodile_scute" }
+  ],
+  "result": {
+    "id": "alexsmobs:crocodile_scute",
+    "count": 1
+  }
+}

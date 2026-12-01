@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    { "item": "naturalist:fur" },
+    { "item": "minecraft:honeycomb" }
+  ],
+  "result": {
+    "id": "alexsmobs:bear_fur",
+    "count": 2
+  }
+}

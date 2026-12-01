@@ -1,0 +1,18 @@
+filename = 'fairylights-neoforge-1.21.1-1.2.3.jar'
+name = 'Fairy Lights'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.2.3+1.21.1_neoforge'
+
+[download]
+hash = '53d293170595cb45c0742aa6388a790799e760c88e704b55fcc3d729153d923aff0963675a35b670b22b5a2028424cce7aedbaa2531a22bda62bcae81444871e'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/OuLVx5LM/versions/LQ4yv2U3/fairylights-neoforge-1.21.1-1.2.3.jar'
+
+[update.modrinth]
+mod-id = 'OuLVx5LM'
+version = 'LQ4yv2U3'

@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    { "item": "benssharks:shark_tooth" }
+  ],
+  "result": {
+    "id": "primal:shark_tooth",
+    "count": 1
+  }
+}

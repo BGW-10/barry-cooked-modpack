@@ -1,0 +1,18 @@
+filename = 'KotlinLangForge-2.20.1-k2.4.21-3.0+neoforge.jar'
+name = 'KotlinLangForge'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.20.5', '1.20.6', '1.21', '1.21.1', '1.21.2', '1.21.3', '1.21.4', '1.21.5', '1.21.6', '1.21.7', '1.21.8' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '2.20.1-k2.4.21-3.0+neoforge'
+
+[download]
+hash = '8b3a7c8667ea55dbe738ca8c0e34118da4ba9267e69b3dc4156aa0744500adf44440150436c7c4d7c7bcf585b7320fc6ceac804b3901f53874a94ada9244d085'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/1vrSzlao/versions/vSEW1q8r/KotlinLangForge-2.20.1-k2.4.21-3.0%2Bneoforge.jar'
+
+[update.modrinth]
+mod-id = '1vrSzlao'
+version = 'vSEW1q8r'

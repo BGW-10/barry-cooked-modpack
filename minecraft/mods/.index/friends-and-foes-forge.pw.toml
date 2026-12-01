@@ -1,0 +1,25 @@
+filename = 'friendsandfoes-neoforge-5.0.6+mc1.21.1.jar'
+name = 'Friends&Foes (Forge/NeoForge)'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21', '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'neoforge-5.0.6+mc1.21.1'
+
+[download]
+hash = '6e46b8cf3681af67ce6390c74c9a8ddb6ae5f168b2a0bd398e158e990c60b294bd2895137b9fc77d8818bad313e4ddb0f04a643dd7f3d9e67309ca7a062c96cc'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/BOCJKD49/versions/lMRlqSX3/friendsandfoes-neoforge-5.0.6%2Bmc1.21.1.jar'
+
+[update.modrinth]
+mod-id = 'BOCJKD49'
+version = 'lMRlqSX3'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'G1hIVOrD'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '1eAoo2KR'
+type = 'OPTIONAL'

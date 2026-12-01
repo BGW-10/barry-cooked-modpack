@@ -1,0 +1,21 @@
+filename = 'ContinuityNeoForge-3.0.12+1.21.1.jar'
+name = 'Continuity: NeoForged'
+side = 'client'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '3.0.12+1.21.1'
+
+[download]
+hash = '069e024292e4fb3f69f5d63418acaf487c6997cc8286470e80af5a825f97cdd45c84c5c6c01f161e66b10acbe9d7f7e7010d19051fbcf73e1abb60e129103fcc'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/AOAMhINn/versions/E2mMwvYG/ContinuityNeoForge-3.0.12%2B1.21.1.jar'
+
+[update.modrinth]
+mod-id = 'AOAMhINn'
+version = 'E2mMwvYG'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'AANobbMI'
+type = 'OPTIONAL'

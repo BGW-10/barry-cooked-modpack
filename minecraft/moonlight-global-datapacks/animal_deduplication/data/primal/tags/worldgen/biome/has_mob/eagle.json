@@ -1,0 +1,8 @@
+{
+  "replace": true,
+  "values": [
+    "#primal:has_mob/has_variant/eagle/golden",
+    "#primal:has_mob/has_variant/eagle/harpy",
+    "#primal:has_mob/has_variant/eagle/philippine"
+  ]
+}

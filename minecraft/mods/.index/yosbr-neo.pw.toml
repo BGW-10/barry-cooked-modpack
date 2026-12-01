@@ -1,0 +1,33 @@
+filename = 'yosbr-neo-0.1.2.1.jar'
+name = 'Your Options Shall Be Neoforged (YOSBR)'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [
+    '1.21',
+    '1.21.1',
+    '1.21.2',
+    '1.21.3',
+    '1.21.4',
+    '1.21.5',
+    '1.21.6',
+    '1.21.7',
+    '1.21.8',
+    '1.21.9',
+    '1.21.10',
+    '1.21.11',
+    '26.1',
+    '26.1.1'
+]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '0.1.2.1'
+
+[download]
+hash = '9774831294581300041ead49c92e368753bbfb52a0cdcc373f53e8c80a019daca441a0d8fc1e8da83d52d5a2f70da72992f83727c8be257d51049b92427e934d'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/1Q1Lbl0G/versions/PsfpGPE3/yosbr-neo-0.1.2.1.jar'
+
+[update.modrinth]
+mod-id = '1Q1Lbl0G'
+version = 'PsfpGPE3'

@@ -1,0 +1,21 @@
+filename = 'animal_armor_trims-neoforge-1.21.1-2.3.1.jar'
+name = 'Animal Armor Trims - Horse & Wolf'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21', '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '2.3.1'
+
+[download]
+hash = '14e1cec2459497e12e1d1ae609ad225c2c1ef09edb9ba8c257e66300c821ca52073d667ed211d1a24965e59ac3eeecf4ec2f3311473da74f5bf3213ae98971a9'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/YmFaSpcI/versions/6xMuW50v/animal_armor_trims-neoforge-1.21.1-2.3.1.jar'
+
+[update.modrinth]
+mod-id = 'YmFaSpcI'
+version = '6xMuW50v'
+
+[[x-prismlauncher-dependencies]]
+addonId = '9leXt4A5'
+type = 'REQUIRED'
