@@ -1,5 +1,5 @@
 @echo off
 setlocal
-powershell -NoProfile -ExecutionPolicy Bypass -File "%~dp0scripts\sync-from-prism.ps1"
+python "%~dp0scripts\sync_from_prism.py"
 echo.
 pause

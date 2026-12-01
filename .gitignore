@@ -5,7 +5,7 @@
 !.gitignore
 !.gitattributes
 !README.md
-!ANIMAL_DEDUPLICATION_REPORT.md
+!docs/
 !mmc-pack.json
 !barry_cooked.png
 !tracked-configs.txt
