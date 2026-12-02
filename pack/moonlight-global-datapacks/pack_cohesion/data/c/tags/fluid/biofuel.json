@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "createdieselgenerators:ethanol",
+    "createdieselgenerators:flowing_ethanol",
+    "createdieselgenerators:biodiesel",
+    "createdieselgenerators:flowing_biodiesel"
+  ]
+}

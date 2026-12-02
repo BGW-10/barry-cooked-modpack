@@ -1,0 +1,26 @@
+{
+  "replace": false,
+  "values": [
+    "farm_and_charm:barley_crop",
+    "farm_and_charm:corn_crop",
+    "farm_and_charm:tomato_crop",
+    "culturaldelights:corn",
+    "culturaldelights:cucumbers",
+    "culturaldelights:eggplants",
+    "culturaldelights:beans",
+    "culturaldelights:budding_beans",
+    "culturaldelights:rope_beans",
+    "culturaldelights:stick_beans",
+    "vinery:red_grape_bush",
+    "vinery:white_grape_bush",
+    "vinery:savanna_grape_bush_red",
+    "vinery:savanna_grape_bush_white",
+    "vinery:jungle_grape_bush_red",
+    "vinery:jungle_grape_bush_white",
+    "herbalbrews:coffee_plant",
+    "herbalbrews:rooibos_plant",
+    "herbalbrews:tea_plant",
+    "brewery:hops_crop",
+    "brewery:hops_crop_body"
+  ]
+}

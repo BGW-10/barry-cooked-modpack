@@ -41,10 +41,12 @@ Your earlier Gemini session recommended **Naturalist (`naturalist-2.0.7-neoforge
 8. `benssharks-1.2.6-neoforge-1.21.1.jar` — **Shark Specialist** (kept all sharks, Krill, Barracuda, Pilot Fish, Remora, Axodile)
 9. `tide-neoforge-1.21.1-2.1.1.jar` — **Fishing Overhaul** (disabled 8 overlapping *ambient world-spawn* biome modifiers; all fish remain catchable via Tide fishing rods)
 
-### Non-Overlapping Animal Mods (3 — Left Untouched)
-- `adorablehamsterpets-3.7.0-1.21.1+neoforge.jar` (Hamster)
+### Non-Overlapping Animal Mods (3 — Left Tuned / Untouched)
+- `adorablehamsterpets-3.7.0-1.21.1+neoforge.jar` (Hamster — `spawnWeight` tuned from `30 → 10` and `minecraft:deep_dark` removed in `config/adorablehamsterpets/worldgen.toml` so Deep Dark ambience stays intact)
 - `letsdo-meadow-neoforge-1.4.11.jar` (Wooly Cows & Water Buffalo)
 - `Ribbits-1.21.1-NeoForge-4.1.6.jar` (Ribbit swamp villagers)
+
+> **Final Modpack Audit (280 Mods):** Additions after the initial pass (`The Aether`, `Supplementaries`, `YUNG's Cave Biomes`, `Artifacts`, `Exposure + Polaroid + Space`, `Create: New Age / Diesel Generators / Addons`) introduced **zero** duplicate real-world wildlife spawns (fantasy Aether creatures, Supplementaries Red Merchant/Plunderers, and YUNG's Sand Snapper/Ice Cube remain distinct).
 
 ### Removed Mods (Cleaned from Datapack)
 - `Luminous Butterflies V1.2.1 - NeoForge 1.21.1.jar` (removed by user; all 23 datapack overrides deleted)
@@ -129,13 +131,14 @@ These share a broad category but are distinct species with different biomes, rol
 
 ## 6. Files Modified & Created
 
-### Native Config Files Edited (6)
+### Native Config Files Edited (7)
 - `minecraft/config/naturalist-server.toml`
 - `minecraft/config/amc.json`
 - `minecraft/config/primal-common.toml`
 - `minecraft/config/wildernature-common.toml`
 - `minecraft/config/clutter/clutterbestiary_config.json`
 - `minecraft/config/crittersandcompanions-common.json5`
+- `minecraft/config/adorablehamsterpets/worldgen.toml` (`spawnWeight = 10`, removed `minecraft:deep_dark`)
 
 ### Moonlight Global Datapack (`22` Files Total)
 - Root: `minecraft/moonlight-global-datapacks/animal_deduplication/`

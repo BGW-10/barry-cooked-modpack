@@ -1,0 +1,16 @@
+{
+  "replace": false,
+  "values": [
+    "farm_and_charm:onion",
+    "farm_and_charm:lettuce_seeds",
+    "culturaldelights:corn_kernels",
+    "culturaldelights:eggplant_seeds",
+    "vinery:red_grape_seeds",
+    "vinery:white_grape_seeds",
+    "vinery:taiga_grape_seeds_red",
+    "vinery:taiga_grape_seeds_white",
+    "herbalbrews:rooibos_leaf",
+    "herbalbrews:yerba_mate_leaf",
+    "brewery:hops"
+  ]
+}

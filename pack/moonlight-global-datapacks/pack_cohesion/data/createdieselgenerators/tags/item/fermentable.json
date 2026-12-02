@@ -1,0 +1,37 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "#c:vegetables/corn",
+      "required": false
+    },
+    {
+      "id": "#c:grains/corn",
+      "required": false
+    },
+    {
+      "id": "#c:crops/barley",
+      "required": false
+    },
+    {
+      "id": "#c:crops/oat",
+      "required": false
+    },
+    {
+      "id": "#c:crops/rice",
+      "required": false
+    },
+    {
+      "id": "#c:foods/tomato",
+      "required": false
+    },
+    {
+      "id": "#c:foods/onion",
+      "required": false
+    },
+    {
+      "id": "#c:foods/cabbage",
+      "required": false
+    }
+  ]
+}

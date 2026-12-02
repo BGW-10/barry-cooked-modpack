@@ -1,0 +1,28 @@
+// ### THE MOD REQUIRES A RESTART OF THE GAME TO APPLY CHANGES ###
+{
+  // Gentle global spacing increase for Terralith + Tectonic + CTOV + Towns & Towers + Structory + YUNG's + Distant Horizons
+  "spreadFactor": 1.4,
+  "idBasedSalt": true,
+  "customSpreadFactors": [
+    {
+      "structure": "minecraft:villages",
+      "factor": 1.25
+    },
+    {
+      "structure": "minecraft:strongholds",
+      "factor": 1.0
+    },
+    {
+      "structure": "minecraft:end_cities",
+      "factor": 1.0
+    },
+    {
+      "structure": "minecraft:nether_complexes",
+      "factor": 1.15
+    },
+    {
+      "structure": "minecraft:woodland_mansions",
+      "factor": 1.5
+    }
+  ]
+}

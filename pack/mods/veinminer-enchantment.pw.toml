@@ -1,20 +1,20 @@
-filename = 'veinminer-enchant-2.14.0+1.21.1.jar'
-name = 'VeinMiner Enchantment'
+filename = 'veinminer-enchant-2.14.1+1.21.1.jar'
+name = 'Veinminer Enchantment'
 side = 'both'
 x-prismlauncher-loaders = [ 'neoforge', 'quilt', 'fabric' ]
 x-prismlauncher-mc-versions = [ '1.21.1' ]
 x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = '2.14.0'
+x-prismlauncher-version-number = '2.14.1'
 
 [download]
-hash = '2e813ce8b9fe4969a2c6f458ca5d0746bab21774739609f96f4b4c677d851b314bf92160e2a07ca58dde973b64882d035d208d97194962dc0af7a4b1cf6135fd'
+hash = '586d318e712a70339cd95618b4fd4ad1941dcfee15b28adbcc9fd8e9fc78758e590c886e07a60b6f97c892b5e3645fb9ff8d03f4d799042db95c28b15e8958e1'
 hash-format = 'sha512'
 mode = 'url'
-url = 'https://cdn.modrinth.com/data/4sP0LXxp/versions/3stW2eyO/veinminer-enchant-2.14.0%2B1.21.1.jar'
+url = 'https://cdn.modrinth.com/data/4sP0LXxp/versions/NuOf2gZd/veinminer-enchant-2.14.1%2B1.21.1.jar'
 
 [update.modrinth]
 mod-id = '4sP0LXxp'
-version = '3stW2eyO'
+version = 'NuOf2gZd'
 
 [[x-prismlauncher-dependencies]]
 addonId = 'OhduvhIc'

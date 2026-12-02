@@ -1,9 +1,10 @@
 # Barry Cooked Modpack
 
-A curated **Minecraft 1.21.1 (NeoForge 21.1.268)** vanilla+ & adventure modpack managed directly inside **PrismLauncher** and published via Packwiz (`pack/`) so friends receive automatic updates from GitHub without storing `.jar` or `.zip` binaries in Git.
+A curated **Minecraft 1.21.1 (NeoForge 21.1.268)** vanilla+, adventure, and Create 6 modpack managed directly inside **PrismLauncher** and published via Packwiz (`pack/`) so friends receive automatic updates from GitHub without storing `.jar` or `.zip` binaries in Git.
 
-- **234 Mods** · **11 Resource Packs** · **3 Shader Packs** (`ComplementaryReimagined_r5.10.zip` default)
-- **Balanced Wildlife & Recipes:** Cross-mod animal deduplication, resource pack priority defaults (YOSBR), and global datapack bridges documented in [`docs/`](docs/).
+- **280 Mods** · **11 Resource Packs** · **3 Shader Packs** (`ComplementaryReimagined_r5.10.zip` defaulting to **LOW** preset)
+- **Out-of-the-Box Performance Defaults:** Generational ZGC (`-XX:+UseZGC -XX:+ZGenerational`), VSync OFF, Unlimited FPS (`260`), Distant Horizons tuned defaults, and ordered resource packs applied via **YOSBR** on first launch.
+- **Cohesive World & Progression:** Cross-mod animal, particle, metal, food, biofuel, and seasonal crop unification, discovery-only Waystones, and full documentation in [`docs/`](docs/README.md).
 
 ---
 
@@ -11,10 +12,11 @@ A curated **Minecraft 1.21.1 (NeoForge 21.1.268)** vanilla+ & adventure modpack 
 
 1. Download **`Barry-Cooked-Prism-Import.zip`** (from Barry or Releases).
 2. Open **PrismLauncher** → **Add Instance** → **Import** → select `Barry-Cooked-Prism-Import.zip` → **OK**.
-3. Open **Edit Instance → Settings → Java**, check **Memory**, and allocate **~8 GB (`8192 MB`)** RAM recommended.
+   - The import template pre-configures Java **Generational ZGC** (`-XX:+UseZGC -XX:+ZGenerational`).
+3. Open **Edit Instance → Settings → Java**, check **Memory**, and allocate **8–10 GB (`8192–10240 MB`)** RAM recommended for Distant Horizons + ZGC.
 4. Click **Play**.
-   - **First launch:** PrismLauncher automatically downloads all mods, resource packs, shaders, configs, and datapacks, and **YOSBR** applies the pack's default resource pack order, shaders, and Distant Horizons defaults.
-   - **Every future launch:** Updates mods, configs, and datapacks **in-place** before Minecraft starts while keeping your `xaero/` map data, `options.txt`, shader settings, and `saves/` intact.
+   - **First launch:** PrismLauncher automatically downloads all mods, resource packs, shaders, configs, and datapacks, and **YOSBR** applies the pack's resource pack load order, `Complementary Reimagined` (`LOW` preset), `VSync: OFF`, `Max Framerate: Unlimited`, and Distant Horizons defaults.
+   - **Every future launch:** Updates mods, configs, and datapacks **in-place** before Minecraft starts while keeping your `xaero/` map data, personal `options.txt`, shader tweaks, and `saves/` intact.
 
 ### Good to Know
 - **GitHub CDN cache:** Wait ~1–5 minutes after an update is pushed before launching so GitHub's `raw.githubusercontent.com` cache refreshes.
@@ -36,7 +38,7 @@ Everything lives in this single PrismLauncher instance folder:
 
 ## Rebuilding from Scratch on a New PC
 
-- **To play:** Import `Barry-Cooked-Prism-Import.zip` in PrismLauncher and click **Play** — or create a **Minecraft 1.21.1 / NeoForge 21.1.268** instance, place `packwiz-installer-bootstrap.jar` in `minecraft/`, enable **Custom Commands**, and set the Pre-launch command to:
+- **To play:** Import `Barry-Cooked-Prism-Import.zip` in PrismLauncher and click **Play** — or create a **Minecraft 1.21.1 / NeoForge 21.1.268** instance (with `-XX:+UseZGC -XX:+ZGenerational` in Java arguments), place `packwiz-installer-bootstrap.jar` in `minecraft/`, enable **Custom Commands**, and set the Pre-launch command to:
   ```text
   "$INST_JAVA" -jar packwiz-installer-bootstrap.jar https://raw.githubusercontent.com/BGW-10/barry-cooked-modpack/main/pack/pack.toml
   ```
@@ -44,10 +46,13 @@ Everything lives in this single PrismLauncher instance folder:
 
 ---
 
-## Repository Structure & Docs
+## Repository Structure & Documentation
 
-- [`pack/`](pack/) — Packwiz pack manifest (`pack.toml`, `index.toml`), `.pw.toml` mod/resourcepack/shader manifests, tracked configs, YOSBR defaults, and global datapack.
-- [`docs/CUSTOMIZATIONS.md`](docs/CUSTOMIZATIONS.md) — Consolidated overview of all tracked config tweaks, YOSBR defaults, and datapack overrides.
-- [`docs/ANIMAL_DEDUPLICATION_REPORT.md`](docs/ANIMAL_DEDUPLICATION_REPORT.md) — Species-by-species animal deduplication audit and compatibility bridges.
+- [`docs/README.md`](docs/README.md) — **Documentation Hub** & overview of gameplay pillars.
+- [`docs/CUSTOMIZATIONS.md`](docs/CUSTOMIZATIONS.md) — Complete registry of all tracked configs, YOSBR defaults, JVM args, and Moonlight global datapacks.
+- [`docs/BALANCE_AND_UNIFICATION.md`](docs/BALANCE_AND_UNIFICATION.md) — Progression tuning (Waystones, health scaling, RS2, Create 6, Artifacts, tree felling) and item/fluid/crop unification.
+- [`docs/WORLDGEN_AND_CLIENT_DEFAULTS.md`](docs/WORLDGEN_AND_CLIENT_DEFAULTS.md) — Worldgen/dimensions pacing, client/shader/ZGC defaults, and particle deduplication.
+- [`docs/ANIMAL_DEDUPLICATION_REPORT.md`](docs/ANIMAL_DEDUPLICATION_REPORT.md) — Species-by-species wildlife deduplication matrix and compatibility bridges.
+- [`pack/`](pack/) — Packwiz manifest (`pack.toml`, `index.toml`), `.pw.toml` manifests, tracked configs, YOSBR defaults, and global datapacks.
 - [`scripts/sync_from_prism.py`](scripts/sync_from_prism.py) & [`Publish-Pack.bat`](Publish-Pack.bat) — 1-click sync, packaging, and Git publish helper.
 - **Local-only (gitignored):** `minecraft/`, `.tools/`, `dist/`, and `instance.cfg`.

@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    "farm_and_charm:onion_crop",
+    "farm_and_charm:strawberry_crop",
+    "farm_and_charm:oat_crop",
+    "culturaldelights:cucumbers",
+    "culturaldelights:beans",
+    "culturaldelights:budding_beans",
+    "culturaldelights:rope_beans",
+    "culturaldelights:stick_beans",
+    "herbalbrews:tea_plant",
+    "herbalbrews:yerba_mate_plant",
+    "brewery:hops_crop",
+    "brewery:hops_crop_body"
+  ]
+}

@@ -1,54 +1,3 @@
-		[types.metal_type.create]
-			zinc = true
-			brass = true
-
-		[types.metal_type.createaddition]
-			electrum = true
-
-		[types.metal_type.silentgear]
-			crimson_iron = true
-			crimson_steel = true
-			blaze_gold = true
-			azure_silver = true
-			azure_electrum = true
-			tyrian_steel = true
-
-		[types.metal_type.silentgems]
-			silver = true
-
-		[types.metal_type.cataclysm]
-			witherite = true
-			enderite = true
-			ignitium = true
-			ancient_metal = true
-			cursium = true
-			black_steel = true
-
-		[types.gem_type.silentgear]
-			bort = true
-
-		[types.gem_type.silentgems]
-			ruby = true
-			carnelian = true
-			topaz = true
-			citrine = true
-			heliodor = true
-			moldavite = true
-			peridot = true
-			turquoise = true
-			kyanite = true
-			sapphire = true
-			iolite = true
-			alexandrite = true
-			ammolite = true
-			black_diamond = true
-			white_diamond = true
-			garnet = true
-			aquamarine = true
-			tanzanite = true
-			opal = true
-			pearl = true
-
 		[types.stone_type.ars_nouveau]
 			sourcestone = true
 
@@ -61,45 +10,21 @@
 			scoria = true
 			scorchia = true
 
-		[types.stone_type.immersiveengineering]
-			hempcrete = true
-			concrete = true
-
 		[types.stone_type.meadow]
 			limestone = true
 
 		[types.stone_type.naturalist]
 			shellstone = true
 
-		[types.stone_type.silentgems]
-			ruby = true
-			carnelian = true
-			topaz = true
-			citrine = true
-			heliodor = true
-			moldavite = true
-			peridot = true
-			turquoise = true
-			kyanite = true
-			sapphire = true
-			iolite = true
-			alexandrite = true
-			ammolite = true
-			garnet = true
-			aquamarine = true
-			tanzanite = true
-			opal = true
-			pearl = true
-
 		[types.stone_type.deeperdarker]
 			sculk_stone = true
 			gloomslate = true
 
+		[types.stone_type.aether]
+			holystone = true
+
 		[types.wood_type.ars_nouveau]
 			archwood = true
-
-		[types.wood_type.beachparty]
-			palm = true
 
 		[types.wood_type.culturaldelights]
 			beanstalk = true
@@ -120,14 +45,17 @@
 			bloom = true
 			echo = true
 
+		[types.wood_type.createdieselgenerators]
+			chip_wood = true
+
+		[types.wood_type.aether]
+			skyroot = true
+
 		[types.leaves_type.ars_nouveau]
 			blue_archwood = true
 			red_archwood = true
 			purple_archwood = true
 			green_archwood = true
-
-		[types.leaves_type.beachparty]
-			palm = true
 
 		[types.leaves_type.culturaldelights]
 			avocado = true
@@ -157,64 +85,16 @@
 		[types.leaves_type.deeperdarker]
 			echo = true
 
+		[types.leaves_type.aether]
+			skyroot = true
+			golden_oak = true
+			crystal = true
+			crystal_fruit = true
+			holiday = true
+			decorated_holiday = true
+
 		[types.mud_type.deeperdarker]
 			sculk_grime = true
-
-		[entries.metal_type.create]
-			table_cloth = true
-			tile_slab = true
-			ornate_window = true
-			ladder = true
-			ornate_window_pane = true
-			scaffolding = true
-			encased_shaft = true
-			belt_funnel = true
-			tiles = true
-			shingles = true
-			tile_stairs = true
-			encased_large_cogwheel = true
-			door = true
-			sheet = true
-			valve_handle = true
-			shingle_slab = true
-			shingle_stairs = true
-			encased_cogwheel = true
-			funnel = true
-			casing = true
-
-		[entries.metal_type.createdeco]
-			catwalk = true
-			mesh_fence = true
-			blue_lamp = true
-			ladder = true
-			green_lamp = true
-			yellow_lamp = true
-			catwalk_stairs = true
-			sheet_metal = true
-			window_pane = true
-			hull = true
-			bars_overlay = true
-			support = true
-			bars = true
-			support_wedge = true
-			window = true
-			red_lamp = true
-			catwalk_railing = true
-
-		[entries.metal_type.mcwbridges]
-			bridge_pier = true
-			bridge = true
-			bridge_stair = true
-
-		[entries.metal_type.mcwfences]
-			cheval_de_frise = true
-
-		[entries.metal_type.mcwwindows]
-			shutter = true
-
-		[entries.metal_type.minecraft]
-			nugget = true
-			bars = true
 
 		[entries.stone_type.bits_n_bobs]
 			tile_stairs = true
@@ -278,10 +158,10 @@
 			modern_brick_wall = true
 			railing_gate = true
 			grass_topped_wall = true
-			railing_wall = true
+			railing_wall = false
 			railing_brick_wall = true
 			pillar_wall = true
-			modern_wall = true
+			modern_wall = false
 			brick_railing_gate = true
 
 		[entries.stone_type.mcwpaths]
@@ -355,7 +235,7 @@
 			window = true
 
 		[entries.stone_type.waystones]
-			waystone = true
+			waystone = false
 
 		[entries.wood_type.another_furniture]
 			bench = false
@@ -365,10 +245,6 @@
 			shelf = false
 			table = false
 			chair = false
-
-		[entries.wood_type.beachparty]
-			bar_stool = true
-			bar = true
 
 		[entries.wood_type.candlelight]
 			cabinet = true
@@ -521,7 +397,7 @@
 		[entries.wood_type.meadow]
 			cheese_rack = true
 			wall_cabinet = true
-			bench = true
+			bench = false
 
 		[entries.wood_type.vinery]
 			wine_rack_small = true
