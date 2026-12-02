@@ -1,60 +1,41 @@
 # Barry Cooked — Worldgen, Performance & Client Defaults
 
-This document covers world generation pacing, dimension setup, shader/video/JVM defaults, and visual particle deduplication in **Barry Cooked** (`Minecraft 1.21.1` / `NeoForge 21.1.268`).
+World generation pacing, client/YOSBR defaults, JVM flags, and visual/UI polish for **Barry Cooked** (`Minecraft 1.21.1` / `NeoForge 21.1.268`).
 
 ---
 
 ## 1. World Generation & Dimensions
 
-### Terrain, Caves & Climate
-- **Surface Overworld:** `Terralith` + `Tectonic` + `Geophilic` + `Terraphilic` + `Streams Reflowing` (`TerraBlender` active for modded biome regions).
-- **Underground:** `YUNG's Cave Biomes` (Lost Caves with sandstorms + Frosted Caves) layered alongside Terralith caves.
-- **Seasons (`sereneseasons/seasons.toml` & `fertility.toml`):** Overworld-only 8-day sub-seasons starting in Early Spring (`starting_sub_season = 1`), with gentle out-of-season slow growth (`out_of_season_crop_behavior = 0`) and full cross-mod crop tags in [`pack_cohesion/`](../pack/moonlight-global-datapacks/pack_cohesion/).
-
-### Structure Spacing (`sparsestructures.json5` & `aether-common.toml`)
-With vanilla structures plus **YUNG's Better** overhauls, **CTOV**, **Towns & Towers**, **Structory (+ Towers)**, **Hopo Better Ruined Portals & Underwater Ruins**, and **Cataclysm / Mowzie's / Ars Nouveau / Aether** sites, stock spacing feels overcrowded at Distant Horizons view distances.
-- **Sparse Structures (`sparsestructures.json5`):**
-  - Global `spreadFactor = 1.4`, `idBasedSalt = true`
-  - `minecraft:villages`: `1.25`
-  - `minecraft:nether_complexes`: `1.15`
-  - `minecraft:woodland_mansions`: `1.5`
-  - `minecraft:strongholds` & `minecraft:end_cities`: `1.0` *(kept at vanilla spacing)*
-- **The Aether (`aether-common.toml`):** Enabled `"Add Ruined Portals automatically" = true` so players naturally discover broken Aether portals while exploring the Overworld alongside vanilla Nether Ruined Portals (`HopoBetterRuinedPortals`).
+- **Surface & Caves:** `Terralith` + `Tectonic` + `Geophilic` + `Terraphilic` + `Streams Reflowing` (`TerraBlender`), plus `YUNG's Cave Biomes` underground.
+- **Terralith Toast Silenced (`pack_cohesion/`):** Overrode `data/terralith/function/toast.mcfunction` with a no-op comment to remove the first-join uninstall chat warning.
+- **Seasons (`sereneseasons/`):** Overworld-only 8-day sub-seasons starting in Early Spring (`starting_sub_season = 1`, `out_of_season_crop_behavior = 0`), with cross-mod crop tags in `pack_cohesion/`.
+- **Structure Spacing (`sparsestructures.json5` & `aether-common.toml`):** Global `spreadFactor = 1.4` (`idBasedSalt = true`), `villages = 1.25`, `nether_complexes = 1.15`, `woodland_mansions = 1.5`, `strongholds`/`end_cities = 1.0`. Enabled Aether Ruined Portals (`"Add Ruined Portals automatically" = true`).
 
 ---
 
-## 2. Client, Shader & JVM Performance Defaults
+## 2. Client, Shader, Map & JVM Defaults
 
 ### First-Launch YOSBR Defaults (`pack/config/yosbr/`)
-YOSBR applies these once on a friend's first launch and never overwrites personal edits on future pack updates:
+Applied once on first launch without overwriting personal player tweaks on later updates:
+- **Shaders (`iris.properties` + `ComplementaryReimagined_r5.10.zip.txt`):** `ComplementaryReimagined_r5.10.zip` (`SRGB`, `maxShadowRenderDistance=16`) pre-set to its **`LOW` preset** (`SHADOW_QUALITY=0`, `shadowDistance=96.0`, `COLORED_LIGHTING=0`, `RAIN_PUDDLES=0`, `ENTITY_SHADOW=-1`, `LIGHTSHAFT_QUALI_DEFINE=0`).
+- **Video & Resource Packs (`options.txt`):** `enableVsync:false`, `maxFps:260` (Unlimited), bottom-to-top priority order for all **17 resource packs**, `5` format-warning suppressions, and conflict-free keybinds (`R` Combat Roll, `F7–F9` Iris, `` ` `` Veinminer, `B`/`Alt+C` Backpacks, `I` Accessories, `M/N/U/Z` Xaero Map/Waypoints, `G/H` Jetpack, `O` Stock Ticker, `P` Lantern, `K` Death History, `Alt+Q` Quiver).
+- **Distant Horizons (`DistantHorizons.toml`):** `lodChunkRenderDistanceRadius = 160`, `maxHorizontalResolution = "TWO_BLOCKS"`, `horizontalQuality = "MEDIUM"`.
+- **Inventory Profiles Next (`inventoryprofiles.json`):** Hides the purple Auto-Refill slot arrows (`auto_refill_enable_indicator_icons: false`, `auto_refill_enable_horbar_indicator_icons: false`) while keeping Auto-Refill enabled.
+- **Xaero's Maps (`xaero/lib/common.cfg` + `yosbr/config/xaero/`):** Tracked `everyone_tracks_everyone = true` enables global player tracking without requiring parties; YOSBR enables player head icons (`"icons": 2.0` on minimap radar, `display_player_as_arrow = false` on World Map).
 
-- **Shaders (`yosbr/config/iris.properties` + `yosbr/shaderpacks/ComplementaryReimagined_r5.10.zip.txt`):**
-  - Default pack: `ComplementaryReimagined_r5.10.zip` (`enableShaders=true`, `colorSpace=SRGB`, `maxShadowRenderDistance=16`).
-  - Default shader preset: **`LOW`** (`SHADOW_QUALITY=0`, `shadowDistance=96.0`, `WATER_REFLECT_QUALITY=2`, `BLOCK_REFLECT_QUALITY=1`, `LIGHTSHAFT_QUALI_DEFINE=0`, `SSAO_QUALI_DEFINE=2`, `FXAA_DEFINE=-1`, `DETAIL_QUALITY=2`, `CLOUD_QUALITY=2`, `ANISOTROPIC_FILTER=0`, `COLORED_LIGHTING=0`, `WORLD_SPACE_REFLECTIONS=-1`, `ENTITY_SHADOW=-1`, `RAIN_PUDDLES=0`).
-  - Also copied to `minecraft/shaderpacks/ComplementaryReimagined_r5.10.zip.txt` for the local instance.
-- **Video Settings (`yosbr/options.txt`):**
-  - `enableVsync:false` (VSync **OFF**)
-  - `maxFps:260` (Max Framerate **Unlimited**)
-  - Locks exact resource pack load order (bottom-to-top) and suppresses incompatible-pack prompts for 4 packs verified safe on `1.21.1`.
-- **Distant Horizons (`yosbr/config/DistantHorizons.toml`):**
-  - `lodChunkRenderDistanceRadius = 160` *(default `256`)*
-  - `maxHorizontalResolution = "TWO_BLOCKS"` *(default `"BLOCK"`)*
-  - `horizontalQuality = "MEDIUM"`
+### PrismLauncher JVM Flags (`scripts/sync_from_prism.py` & `instance.cfg`)
+- `OverrideJavaArgs=true`, `JvmArgs=-XX:+UseZGC -XX:+ZGenerational` (Java 21 Generational ZGC prevents Distant Horizons + shader GC hitches).
 
-### PrismLauncher Java 21 Generational ZGC (`instance.cfg` & `scripts/sync_from_prism.py`)
-- Sets `OverrideJavaArgs=true` and `JvmArgs=-XX:+UseZGC -XX:+ZGenerational` in both the local `instance.cfg` and `dist/Barry-Cooked-Prism-Import.zip`.
-- Eliminates G1GC stop-the-world micro-stutters caused by Distant Horizons LOD generation + shaders on Java 21 (and silences the Distant Horizons G1GC chat warning).
+### Optimization Defaults
+- **ServerCore (`servercore/config.yml`):** `xp`/`item-merge-radius: 1.5`, `lobotomize-villagers: true`, `activation-range: true` (excluding Create contraptions & Robo-Bees), and `CREATURE` `mobcap: 15` (`spawn-interval: 300`).
+- **MoreCulling (`moreculling.toml`):** `leavesCullingMode = "DEPTH"` (depth `2`), `includeMangroveRoots = true`.
+- **ModernFix (`modernfix-mixins.properties`):** `mixin.perf.dynamic_resources`, `deduplicate_location`, and `faster_item_rendering` enabled.
 
 ---
 
-## 3. Particle & Model Deduplication
+## 3. Visual, Tooltip & Compat Cleanup
 
-### Particular Reforged vs. Subtle Effects (`particular-common.toml` & `subtle_effects/`)
-Both ambient particle mods were kept, with each owning its strongest effects and no duplicate spawning:
-- **Owned by Subtle Effects** *(disabled in `particular-common.toml`)*: Fireflies, chest/barrel/popping bubbles, cake eating crumbs, emissive lava drips, cold breath, footstep dust, and campfire embers.
-- **Owned by Particular Reforged** *(disabled/zeroed in `subtle_effects/`)*: Waterfall mist/cascades (`waterfallsEnabled = false`), rain ripples (`rainWaterRipples = false`), water splashes/droplet ripples (`splashEffects = false`, `dropLandInFluidRipples = false`), and cave/forest spore & pollen motes (`mushroomSporeDensity = 0.0`, `pollenDensity = 0.0`), plus Particular's falling leaves, rainbows, and tumbleweeds.
-
-### Every Compat / Stone Zone Cleanup (`everycomp-entries.toml`)
-- Disabled `another_furniture` compat spam except `flower_box = true`.
-- Disabled broken compat blocks with missing source textures/models in mod updates: `stone_type.candlelight` (`kitchen_sink`, `stove`, `counter`), `stone_type.mcwfences` (`railing_wall`, `modern_wall`), and `wood_type.meadow` (`bench`).
-- Disabled `stone_type.waystones` (`waystone = false`) to preserve discovery-only Waystone progression.
+- **Particles (`particular-common.toml` ↔ `subtle_effects/`):** Kept both mods deduplicated — **Subtle Effects** owns fireflies, bubbles, cake crumbs, lava drips, cold breath, footstep dust, and embers; **Particular** owns waterfalls, rain ripples, splashes, cave/forest spores & pollen, falling leaves, rainbows, and tumbleweeds.
+- **Rare-Only Item Sparkles (`subtle_effects/items.toml`):** `[itemRarity]` set to `NOT_COMMON` (`particleDensity = 0.35`, `particleMaxHeight = 0.6`, `particleMaxSpeed = 0.7`) so only uncommon/rare+ drops shimmer subtly.
+- **Tooltips (`legendarytooltips.toml`):** `render_item_model = "NONE"` prevents blank 3D previews on Silent Gear tools and Accessories while keeping rarity borders, shine effects, and centered titles.
+- **Every Compat Cleanup (`everycomp-entries.toml`):** Disabled `another_furniture` compat clutter (kept `flower_box`), broken `candlelight`/`mcwfences`/`meadow` texture blocks, and `stone_type.waystones` (`waystone = false`).

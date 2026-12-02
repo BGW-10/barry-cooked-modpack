@@ -1,6 +1,7 @@
 {
-    "replace":  false,
-    "values":  [
-                   "farmersdelight:milk_bottle"
-               ]
+  "replace": false,
+  "values": [
+    "farmersdelight:milk_bottle",
+    "aether:skyroot_milk_bucket"
+  ]
 }

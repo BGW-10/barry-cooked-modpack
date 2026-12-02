@@ -6,6 +6,10 @@
     "hybrid_birds:puffin",
     "hybrid_birds:cooked_puffin",
     "hybrid_birds:turducken",
-    "hybrid_birds:cooked_turducken"
+    "hybrid_birds:cooked_turducken",
+    "primal:venison",
+    "primal:cooked_venison",
+    "clutterbestiary:raw_venison",
+    "clutterbestiary:cooked_venison"
   ]
 }

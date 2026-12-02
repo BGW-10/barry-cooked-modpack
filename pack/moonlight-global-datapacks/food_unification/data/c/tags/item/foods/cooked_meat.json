@@ -3,6 +3,8 @@
   "values": [
     "hybrid_birds:cooked_goose",
     "hybrid_birds:cooked_puffin",
-    "hybrid_birds:cooked_turducken"
+    "hybrid_birds:cooked_turducken",
+    "primal:cooked_venison",
+    "clutterbestiary:cooked_venison"
   ]
 }

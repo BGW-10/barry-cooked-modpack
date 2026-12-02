@@ -1,6 +1,7 @@
 {
-    "replace":  false,
-    "values":  [
-                   "meadow:wooden_milk_bucket"
-               ]
+  "replace": false,
+  "values": [
+    "meadow:wooden_milk_bucket",
+    "aether:skyroot_milk_bucket"
+  ]
 }

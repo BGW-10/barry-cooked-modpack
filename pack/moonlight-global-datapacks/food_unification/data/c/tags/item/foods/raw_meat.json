@@ -3,6 +3,8 @@
   "values": [
     "hybrid_birds:goose",
     "hybrid_birds:puffin",
-    "hybrid_birds:turducken"
+    "hybrid_birds:turducken",
+    "primal:venison",
+    "clutterbestiary:raw_venison"
   ]
 }

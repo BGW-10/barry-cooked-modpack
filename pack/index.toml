@@ -5,6 +5,10 @@ file = "config/Veinminer/settings.json"
 hash = "c76e2a47fbb8ceb29e9560c47ec913dd5e853f40e832751ad95e1db8154ad83f"
 
 [[files]]
+file = "config/adorablehamsterpets/ui.toml"
+hash = "cf1cdadd62162c0f92bde26d01d10ebb6356bf4adb770dbacc0834cf21ad6abf"
+
+[[files]]
 file = "config/adorablehamsterpets/worldgen.toml"
 hash = "73c8ac036c4fb8ffc7442a51315aafbea567c2f115f7dabee3c7e8d65f366719"
 
@@ -33,6 +37,10 @@ file = "config/clutter/clutterbestiary_config.json"
 hash = "146b237db64c5969cd4c8f1fb020f7258b0490511f622e089ac26c517a171a34"
 
 [[files]]
+file = "config/create_connected-common.toml"
+hash = "83f8f71eb2131617faffa7d0211703b97814010815ed60e6f356b25e971d0d34"
+
+[[files]]
 file = "config/create_mobile_packages-server.toml"
 hash = "fa892cd03ecd1e15fc935be145e05987ec31762a4549f0aedf63e39d4b1233fd"
 
@@ -57,8 +65,20 @@ file = "config/fowlplay.json5"
 hash = "d13022251052de8f7d9723ee76a57078dd9f75155907f1e3a6ccdfc4e0a08e9f"
 
 [[files]]
+file = "config/legendarytooltips.toml"
+hash = "126c5a41ee47d06af5811c31fe7f75d286d076cd05ea9340bf4337235f8d40b6"
+
+[[files]]
 file = "config/lootr-common.toml"
 hash = "3058623967460e269b41c85f64b38ff491e6301f73e0d7176ae1ddc66017d916"
+
+[[files]]
+file = "config/modernfix-mixins.properties"
+hash = "35b85998b093ae4e60b4c89e6998bba74e80ed5f1b936cf866264bf2f1654364"
+
+[[files]]
+file = "config/moreculling.toml"
+hash = "5b9e8399b9388f317f81b36d67d4fa8d9622cfffa85045330caa7f0edf5c6fc4"
 
 [[files]]
 file = "config/naturalist-server.toml"
@@ -78,7 +98,7 @@ hash = "d492a090e91316423a99122ac501162ab5f7e5cdbcc5ddcadfb50d5982a23ffe"
 
 [[files]]
 file = "config/servercore/config.yml"
-hash = "b08befc54781b80fa45d43ee3cc4e47411a6e4949237ef36a5404238e29c6f7f"
+hash = "b4b854cb8cbe1770362c915376b981bfcb979d6169dd00007dab4d24fd22058f"
 
 [[files]]
 file = "config/solcc-common.toml"
@@ -106,7 +126,7 @@ hash = "a14a9008591912b721838b84a54d535ea826bc402fec349814d3cd0430740348"
 
 [[files]]
 file = "config/subtle_effects/items.toml"
-hash = "20fb36eebeb21c9c94746da542234dda7af5d438dcecd1957b32d925d02b622e"
+hash = "bc8f25f3e4bbd2c57b6de94c9b1750b5882900f6d1a8f406f7764e8a7fe79bce"
 
 [[files]]
 file = "config/treechop-common.toml"
@@ -121,16 +141,32 @@ file = "config/wildernature-common.toml"
 hash = "e48a443b75aba4f34dbf92e572a3da7b90a09e5136c5dc56aa97ecbc7c520c8a"
 
 [[files]]
+file = "config/xaero/lib/common.cfg"
+hash = "d46dfe4bfd416bfcdd2b757d33744b4e4595f489b6507eae3c62f5389b11a7c1"
+
+[[files]]
 file = "config/yosbr/config/DistantHorizons.toml"
 hash = "89f98aecf4f07568ba06289395b223231bc26c477c75afe94e34eff442b43b96"
+
+[[files]]
+file = "config/yosbr/config/inventoryprofilesnext/inventoryprofiles.json"
+hash = "9ea323749f2345e9eb56b56578dda856e76aa4c2003b225ecdf280d220b599d3"
 
 [[files]]
 file = "config/yosbr/config/iris.properties"
 hash = "9d465e463e783f4fa276ad4794680a0ce4c3b158eeb0bfffaac5593ec7600cac"
 
 [[files]]
+file = "config/yosbr/config/xaero/minimap/default_radar_categories_client.json"
+hash = "a3d05de31bef25f6e8959938bf2bd380f7569b40985f1999c71b38cd5ef7747f"
+
+[[files]]
+file = "config/yosbr/config/xaero/world-map/profiles/default.cfg"
+hash = "97695c87c436b2497cc784d12e2d9e91d9a9932783a62f57bb6afad377ea8d99"
+
+[[files]]
 file = "config/yosbr/options.txt"
-hash = "563be2a444142387351031d41337281a04ac8186b09290ef225aa4a6d75ddd04"
+hash = "1a1a048afa812c857fcaaee744d92d20ef62d0969a280a7fcf6c7097aaed2772"
 
 [[files]]
 file = "config/yosbr/shaderpacks/ComplementaryReimagined_r5.10.zip.txt"
@@ -413,6 +449,11 @@ metafile = true
 [[files]]
 file = "mods/copycats.pw.toml"
 hash = "cb05946f63e90eb9b3641e9b04b3f17e286fc1cf6d646ecf11a16b9d4b409116"
+metafile = true
+
+[[files]]
+file = "mods/coroutil.pw.toml"
+hash = "2e70f18fb3d6d7cb3a66b1ddd2912291d1789dfa1c3cd8d9921aa29184e2ea41"
 metafile = true
 
 [[files]]
@@ -1481,6 +1522,11 @@ hash = "08d4848f2b32f6ff0045b128f84086d9b3e75da74750e927c2d8967b7594d826"
 metafile = true
 
 [[files]]
+file = "mods/what-are-they-up-to.pw.toml"
+hash = "f1a4759a60784d52311362bbc904eb099917a04716885ad20a65caf778837b70"
+metafile = true
+
+[[files]]
 file = "mods/xaeros-minimap-world-map-waystones-compatibility-forge.pw.toml"
 hash = "b45532efcf5c14e8844a8e5da707ed2557c5cb14387b597b7fd3d9d2127cd1a9"
 metafile = true
@@ -1689,6 +1735,26 @@ file = "moonlight-global-datapacks/animal_deduplication/data/naturalist/tags/wor
 hash = "bef4d172fc1bfb34d342e79090726c4a0c272dd404783c3ea022b992e0e0415e"
 
 [[files]]
+file = "moonlight-global-datapacks/animal_deduplication/data/primal/loot_table/entities/bear.json"
+hash = "be059780330cd3be7e4ded84f4049f507f059968dcfa7a251fa8e41ebd6a6dd2"
+
+[[files]]
+file = "moonlight-global-datapacks/animal_deduplication/data/primal/loot_table/entities/crocodile.json"
+hash = "3f6ac11cd248491809c60c578f1b9658011f54f0b05408fe65b5160194d0bfd7"
+
+[[files]]
+file = "moonlight-global-datapacks/animal_deduplication/data/primal/loot_table/entities/lion.json"
+hash = "e9f64763a8c4b064a9e7d0a3312a22e1ebd327987014c6022211d20dd2290701"
+
+[[files]]
+file = "moonlight-global-datapacks/animal_deduplication/data/primal/loot_table/entities/snake.json"
+hash = "97613af4de60f77dd7e0f96ad81cbda2ee56cf7b1722611a7033672ec42aef6e"
+
+[[files]]
+file = "moonlight-global-datapacks/animal_deduplication/data/primal/loot_table/entities/walrus.json"
+hash = "4ecca4fecd8a0974c89928ad55358c4b3881aa49bb80fec100cf88458082210e"
+
+[[files]]
 file = "moonlight-global-datapacks/animal_deduplication/data/primal/tags/worldgen/biome/has_mob/eagle.json"
 hash = "a38d3b7a06f81a1788a7d3f65162d0949ae2f043dc13f6edd53fd952939b342a"
 
@@ -1749,6 +1815,14 @@ file = "moonlight-global-datapacks/animal_deduplication/pack.mcmeta"
 hash = "a906070c94c64688e171b11ebefd659bb9421c890b7dcdd012ccdcbb7e7bee4d"
 
 [[files]]
+file = "moonlight-global-datapacks/food_unification/data/aether/recipe/skyroot_milk_bucket_cake.json"
+hash = "33fc8284ede6a56ed1bf87b15a346d22ed32bf1e35c00ce83832c3af8fab2120"
+
+[[files]]
+file = "moonlight-global-datapacks/food_unification/data/aether/recipe/skyroot_milk_bucket_moa_egg_cake.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
+
+[[files]]
 file = "moonlight-global-datapacks/food_unification/data/bakery/tags/item/flour.json"
 hash = "84fdd1e9dc24dc7eb4f0e78d6ad8f69b6db0edd1a00b4a8f78f0ce158811a717"
 
@@ -1774,7 +1848,7 @@ hash = "69e573d7f524b511d8ef8c29087f2ac6046e29e65365e20c00facb1331e110e6"
 
 [[files]]
 file = "moonlight-global-datapacks/food_unification/data/c/tags/item/drinks/milk.json"
-hash = "24c847f999513181891850e34f67461169645a2b4600c316d6b181f4d61f4d0f"
+hash = "66d8d9094427274cbbcbba6c0cf949402603336f4d2eeb91908386396fa95874"
 
 [[files]]
 file = "moonlight-global-datapacks/food_unification/data/c/tags/item/dusts/salt.json"
@@ -1793,6 +1867,10 @@ file = "moonlight-global-datapacks/food_unification/data/c/tags/item/flours/whea
 hash = "32a3f591c7dc93248e8abf7849dec51a9b1b98bb867d0873eb9cec60a215689f"
 
 [[files]]
+file = "moonlight-global-datapacks/food_unification/data/c/tags/item/foods/butter.json"
+hash = "9bc220559b6f61005f1859f056e8716c727f2a3d941aff364d216159ade781b6"
+
+[[files]]
 file = "moonlight-global-datapacks/food_unification/data/c/tags/item/foods/cabbage.json"
 hash = "ef3d86cfc359847825e40a95d47952b39fff7341e2d86b113f8f0f1f3b401726"
 
@@ -1802,7 +1880,11 @@ hash = "7fa3aece49bcf662ba1c965bfade66bfc468d4b6c08d12b8bb397d4d5687fb86"
 
 [[files]]
 file = "moonlight-global-datapacks/food_unification/data/c/tags/item/foods/cooked_meat.json"
-hash = "dd92f30287bcfb1d7fc5ac90b5294624221bbc9d841645416219799c020a525a"
+hash = "8ac28c0ee4f0e697499550e7741a95f1241177d576fdeb467bc77cb295dc5eeb"
+
+[[files]]
+file = "moonlight-global-datapacks/food_unification/data/c/tags/item/foods/cooked_venison.json"
+hash = "6d4449367c60b731c8d7c05f2c5148059501772502e27067ea0651fa82b558a4"
 
 [[files]]
 file = "moonlight-global-datapacks/food_unification/data/c/tags/item/foods/dough.json"
@@ -1826,7 +1908,11 @@ hash = "edc287035b5859602004657020943118152e950a2739a588b85b08e3bae05eb7"
 
 [[files]]
 file = "moonlight-global-datapacks/food_unification/data/c/tags/item/foods/raw_meat.json"
-hash = "b2b9a7ce724e8a29a17803c6c4cd640d86010d540f08ead68ca045278b12900e"
+hash = "f98607ac6aa088584ae5a1a680341439a4d8ff558902555ad09889c2e5cc80d0"
+
+[[files]]
+file = "moonlight-global-datapacks/food_unification/data/c/tags/item/foods/raw_venison.json"
+hash = "7a25cc2afe4f7609dbc7ea5e5884a6698670a07c478ff0af7e56d90b47f7114c"
 
 [[files]]
 file = "moonlight-global-datapacks/food_unification/data/c/tags/item/foods/tomato.json"
@@ -1838,11 +1924,11 @@ hash = "2e64934682556839da20ca427ae39471eafc4b03315b2586fe6a6cb50b6cbffa"
 
 [[files]]
 file = "moonlight-global-datapacks/food_unification/data/c/tags/item/milk.json"
-hash = "b89b8d0c8bbd0e796299958fdec0dccd255d069851b3b3aa4147988f240cc087"
+hash = "4283b2615ea4147ec34d3c2b1a689f5d297d4295305dda49d9412325b50eadb9"
 
 [[files]]
 file = "moonlight-global-datapacks/food_unification/data/c/tags/item/milks.json"
-hash = "b89b8d0c8bbd0e796299958fdec0dccd255d069851b3b3aa4147988f240cc087"
+hash = "4283b2615ea4147ec34d3c2b1a689f5d297d4295305dda49d9412325b50eadb9"
 
 [[files]]
 file = "moonlight-global-datapacks/food_unification/data/c/tags/item/salt.json"
@@ -1865,8 +1951,12 @@ file = "moonlight-global-datapacks/food_unification/data/culturaldelights/tags/i
 hash = "ee55b6a22273f91b1a165e612e1224bec631d44ace52ca45469513a4cb40977c"
 
 [[files]]
+file = "moonlight-global-datapacks/food_unification/data/farm_and_charm/tags/item/butter.json"
+hash = "adf810906d62834314c53a16df471b3484a5566a94f7f765b675e66849381e8d"
+
+[[files]]
 file = "moonlight-global-datapacks/food_unification/data/minecraft/tags/item/meat.json"
-hash = "9ea3fc9a24505f9dcbfc85556181bbd6fa3f6ece6fa6b9ecd6b6674e083912ec"
+hash = "665de398450d3a6cf1d7de67f20c14814e68dc7187185f73e92d9334e275a251"
 
 [[files]]
 file = "moonlight-global-datapacks/food_unification/pack.mcmeta"
@@ -1887,6 +1977,26 @@ hash = "da3d9a85019fc6ef63282f73e5867f42e00676195757895cf25ad743bbcfafd5"
 [[files]]
 file = "moonlight-global-datapacks/pack_cohesion/data/createdieselgenerators/tags/item/fermentable.json"
 hash = "62a6ec2be4b192af5ef5dce5bb6f4d6d52edbc6b090687b98d0235d5bc6f4e32"
+
+[[files]]
+file = "moonlight-global-datapacks/pack_cohesion/data/minecraft/loot_table/entities/drowned.json"
+hash = "2419cd6bd1bb122bbfcb2156166c6fffe9f80ba292763f69d37ad93a8a89f24b"
+
+[[files]]
+file = "moonlight-global-datapacks/pack_cohesion/data/minecraft/loot_table/entities/goat.json"
+hash = "7f6756aece7be77a56deb0e4cdda6488fc13ea5d77d3c531b5bb3a3c588ce5f8"
+
+[[files]]
+file = "moonlight-global-datapacks/pack_cohesion/data/minecraft/loot_table/entities/husk.json"
+hash = "bc33efd96d49fa6202b4df382f5c8e2eb3a205bf671c8b6cf0f1e4c789fe5fb8"
+
+[[files]]
+file = "moonlight-global-datapacks/pack_cohesion/data/minecraft/loot_table/entities/shulker.json"
+hash = "df38e681ba0cea4c62b879cb9fd40493238af8e92d768b7f5ad28f49121d45bc"
+
+[[files]]
+file = "moonlight-global-datapacks/pack_cohesion/data/minecraft/loot_table/entities/wither_skeleton.json"
+hash = "c6ad6c09b91241c1002d854540af00e64cf411ffbaecba4e74c7737b695a936e"
 
 [[files]]
 file = "moonlight-global-datapacks/pack_cohesion/data/sereneseasons/tags/block/autumn_crops.json"
@@ -1923,6 +2033,10 @@ hash = "00ef3f0fefe8ccd5d3be2aa92b1808a2217d80a8833ac3273a9ce7a1a10c10d5"
 [[files]]
 file = "moonlight-global-datapacks/pack_cohesion/data/sereneseasons/tags/item/winter_crops.json"
 hash = "23204396dae85876c30a201ec7cb5ffad32fca0324b7ee54726f964ce8acc3a4"
+
+[[files]]
+file = "moonlight-global-datapacks/pack_cohesion/data/terralith/function/toast.mcfunction"
+hash = "a929945b286aeca972a7c72d453d749e6238d08a69306fe686b3f3595820e1fe"
 
 [[files]]
 file = "moonlight-global-datapacks/pack_cohesion/pack.mcmeta"

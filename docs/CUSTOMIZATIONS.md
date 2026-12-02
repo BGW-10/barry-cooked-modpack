@@ -1,78 +1,69 @@
 # Barry Cooked — Pack Customizations
 
-This document is the master registry of everything customized on top of the stock mods, resource packs, and shaders in **Barry Cooked** (`Minecraft 1.21.1` / `NeoForge 21.1.268`).
-
-Only the **31 paths** listed in [`tracked-configs.txt`](../tracked-configs.txt) are synced into `pack/` and tracked by Git; all other mod configs generate defaults automatically on launch. For deeper rationale, see [`BALANCE_AND_UNIFICATION.md`](BALANCE_AND_UNIFICATION.md), [`WORLDGEN_AND_CLIENT_DEFAULTS.md`](WORLDGEN_AND_CLIENT_DEFAULTS.md), and [`ANIMAL_DEDUPLICATION_REPORT.md`](ANIMAL_DEDUPLICATION_REPORT.md).
+Master registry for **Barry Cooked** (`Minecraft 1.21.1` / `NeoForge 21.1.268`). Only the **37 paths** in [`tracked-configs.txt`](../tracked-configs.txt) are synced into `pack/` and tracked in Git.
 
 ---
 
-## 1. Tracked Gameplay Configs (`pack/config/`)
+## 1. Tracked Configs (`pack/config/`)
 
-| Tracked Path | Category | Summary of Changes |
+| Tracked Path | Purpose | Summary |
 | :--- | :--- | :--- |
-| `naturalist-server.toml` | Animal deduplication | Disabled 12 overlapping entities (`bear`, `blobfish`, `butterfly`, `catfish`, `crab`, `deer`, `dragonfly`, `elephant`, `great_white_shark`, `komodo_dragon`, `lion`, `snake`; kept `black_bear`). |
-| `amc.json` | Animal deduplication | Zeroed Alex's Mobs `grizzlyBearSpawnWeight`, `crocodileSpawnWeight`, `rhinocerosSpawnWeight`, and `tigerSpawnWeight`. |
-| `primal-common.toml` | Animal deduplication | Disabled Primal shark spawning (`enableSingleSharkSpawn = false`, `enableSharkGroupSpawn = false`) in favor of Ben's Sharks. |
-| `wildernature-common.toml` | Animal deduplication | Zeroed 12 overlapping animal spawn weights (kept Beaver, Dog, Minisheep, Squirrel, Swift Fox, Termite). |
-| `clutter/clutterbestiary_config.json` | Animal deduplication | Disabled 9 overlapping `*_spawn_enabled` flags (kept Butterfly for Butterfly Elytras and Kiwi Bird). |
-| `crittersandcompanions-common.json5` | Animal deduplication | Emptied `snail` biome spawn list (`snail: []`) in favor of Naturalist Snail. |
-| `fowlplay.json5` | Bird deduplication & caps | Disabled `customChickenModel` (keeps Fresh Animations), zeroed 5 overlapping birds (`blueJay`, `crow`, `duck`, `gull`, `penguin`), tuned caps (`ambientBirdsSpawnCap: 12`, `birdsSpawnCap: 14`), and reduced Sparrow weight (`20 → 10`). |
-| `servercore/config.yml` | Wildlife respawn mobcap | Bumped `CREATURE` category `mobcap` from `10` to `15` and lowered `spawn-interval` from `400` to `300` so farm animals and Respawning Animals have headroom alongside modded wildlife. |
-| `adorablehamsterpets/worldgen.toml` | Spawn polish | Reduced wild hamster `spawnWeight` from `30` to `10` and removed `"minecraft:deep_dark"` from `includeBiomes`. |
-| `everycomp-entries.toml` | Cleanup & Waystones loophole fix | Disabled `another_furniture` wood variants except `flower_box`, disabled broken `stone_type.candlelight`, `stone_type.mcwfences` (`railing_wall`, `modern_wall`), and `wood_type.meadow` (`bench`), and disabled `stone_type.waystones` (`waystone = false`). |
-| `almostunified/unification/materials.json` | Material & loot unification | Set `mod_priorities` to `["minecraft", "create", "create_new_age", "createdieselgenerators", "createaddition", "silentgear"]` and enabled `"loot_unification": true`. |
-| `waystones-common.toml` | Transport balance | Increased `chunksBetweenWildWaystones` to `40`, tuned `warpRequirements` (`0.025` distance scaling, `30` max/interdimensional XP cost, `0.5x` global multiplier), and enabled `transportPets = "ENABLED"`. |
-| `sparsestructures.json5` | Worldgen pacing | Set global `spreadFactor = 1.4` (`idBasedSalt = true`) with custom factors for `villages` (`1.25`), `nether_complexes` (`1.15`), `woodland_mansions` (`1.5`), and `strongholds` / `end_cities` (`1.0`). |
-| `aether-common.toml` | Integration & QoL | Unified Aether into the global Accessories menu (`"Use default Accessories' menu" = true`), enabled Aether Ruined Portals (`"Add Ruined Portals automatically" = true`), and hid the Patreon popup (`"Show Patreon message" = false`). |
-| `aether-server.toml` | Health & consistency | Enabled `"Berry Bush consistency"` and `"Crystal Fruit Leaves consistency"`, and capped `"Maximum consumable Life Shards"` at `5` (`10` default). |
-| `solcc-common.toml` | Health scaling balance | Raised `saturationThreshold` to `2.5` (from `2.0`) and tuned `maxBonusHearts` to `6` (from `10`), yielding up to `+11` total bonus hearts alongside Aether's `5` Life Shards. |
-| `lootr-common.toml` | Loot protection | Enabled `blast_resistant = true` so creeper/TNT blasts don't destroy unlooted Lootr chests for other players. |
-| `rsinfinitybooster-server.toml` | Progression balance | Raised `infinityCard.energyUsage` (`50 → 512` FE/t) and `dimensionCard.energyUsage` (`100 → 2048` FE/t) so cross-dimensional wireless storage justifies late-game power generation. |
-| `create_mobile_packages-server.toml` | Logistics balance | Set `beeMaxDistance = 256` (from `-1` unlimited) so Robo-Bee delivery drones complement rather than replace trains/hypertubes. |
-| `artifacts/general.toml` | Loot pacing | Adjusted `artifactRarity` to `1.35` (from `1.0`) and underground `campsiteCount` to `24` (from `40`). |
-| `Veinminer/settings.json` | QoL | Enabled `"mergeItemDrops": true` and suppressed the update-checker nag (`"dontDisplayUpdatesAndIWillNotAskForSupportBeforeUpdatingISwear": true`). |
-| `eccentrictome-common.toml` | Guidebook unification | Whitelisted 8 additional pack manuals (`adorablehamsterpets`, `aether`, `create_enchantment_industry`, `modularrouters`, `refineddelight`, `silentgear`, `tide`, `wildernature`) and mapped Ars Nouveau addon aliases. |
-| `treechop-common.toml` | Tree felling balance | Disabled `printDebugInfo` spam and enabled `choppingRequiresFastBreakingTool = true` so bare hands don't chop whole trees (axes & Silent Gear Saw chop normally). |
-| `fallingtrees/common.json` | Tree physics compatibility | Enabled `requireTool = true` on `genericTree` and whitelisted `silentgear:saw` + `silentgear:paxel` alongside `#minecraft:axes` so Silent Gear saws trigger Falling Trees topple physics. |
-| `particular-common.toml` | Particle deduplication | Disabled 9 overlapping effects (`fireflies`, `chestBubbles`, `barrelBubbles`, `poppingBubbles`, `cakeEatingParticles`, `emissiveLavaDrips`, `coldBreath`, `footstepDust`, `embers`) in favor of Subtle Effects. |
-| `subtle_effects/` | Particle deduplication | Disabled overlapping `waterfallsEnabled`, `rainWaterRipples`, `splashEffects`, `dropLandInFluidRipples`, and zeroed `mushroomSporeDensity` / `pollenDensity` in favor of Particular. |
+| `naturalist-server.toml` | Animal dedup | Disabled 12 overlapping mobs (kept `black_bear`). |
+| `amc.json` | Animal dedup | Zeroed `grizzlyBear`, `crocodile`, `rhinoceros`, `tiger` spawn weights. |
+| `primal-common.toml` | Animal dedup | Disabled Primal sharks (`enableSingle/GroupSharkSpawn = false`). |
+| `wildernature-common.toml` | Animal dedup | Zeroed 12 overlapping weights (kept Beaver, Dog, Minisheep, Squirrel, Swift Fox, Termite). |
+| `clutter/clutterbestiary_config.json` | Animal dedup | Disabled 9 overlapping spawns (kept Butterfly, Kiwi, Coati, Stoat, etc.). |
+| `crittersandcompanions-common.json5` | Animal dedup | Emptied `snail` spawn list (`[]`). |
+| `fowlplay.json5` | Bird dedup & caps | Disabled `customChickenModel`, zeroed 5 overlaps, set `BIRDS: 14` / `AMBIENT_BIRDS: 12`, tuned Sparrow (`10`). |
+| `servercore/config.yml` | TPS & mobcaps | `CREATURE` `mobcap: 15` (`spawn-interval: 300`), `xp`/`item-merge-radius: 1.5`, `lobotomize-villagers: true`, `activation-range: true` (Create contraptions + Robo-Bees excluded). |
+| `moreculling.toml` | Rendering FPS | `leavesCullingMode = "DEPTH"` (depth `2`), `includeMangroveRoots = true`. |
+| `modernfix-mixins.properties` | RAM & load perf | Enabled `dynamic_resources`, `deduplicate_location`, and `faster_item_rendering`. |
+| `adorablehamsterpets/worldgen.toml` | Spawn polish | Reduced `spawnWeight` (`30 → 10`) and removed `minecraft:deep_dark`. |
+| `adorablehamsterpets/ui.toml` | UI cleanup | Disabled announcement bell across HUD/menus/server while keeping Hamster Tips guidebook. |
+| `everycomp-entries.toml` | Compat cleanup | Disabled broken `candlelight`/`mcwfences`/`meadow`/`another_furniture` clutter and `stone_type.waystones`. |
+| `almostunified/unification/materials.json` | Material unif. | `mod_priorities` set for Vanilla/Create 6/New Age/Diesel/C&A/Silent Gear + `loot_unification: true`. |
+| `create_connected-common.toml` | Copycat unif. | Disabled `[feature_categories] copycats = false` so Create: Copycats+ owns all copycats. |
+| `waystones-common.toml` | Transport balance | Wild distance `40` chunks, `0.025` XP scaling, cap `30`, `0.5x` global discount, `transportPets = "ENABLED"`. |
+| `sparsestructures.json5` | Worldgen pacing | `spreadFactor: 1.4`, `villages: 1.25`, `nether_complexes: 1.15`, `woodland_mansions: 1.5`, `strongholds`/`end_cities: 1.0`. |
+| `aether-common.toml` | Integration & QoL | Unified Accessories menu, auto Ruined Portals enabled, Patreon popup hidden. |
+| `aether-server.toml` | Health & parity | Berry Bush/Crystal Fruit parity enabled; max Life Shards capped at `5`. |
+| `solcc-common.toml` | Health balance | `saturationThreshold = 2.5`, `maxBonusHearts = 6` (`21` max hearts total with Aether). |
+| `lootr-common.toml` | Loot protection | `blast_resistant = true` against Creeper/TNT blasts. |
+| `rsinfinitybooster-server.toml` | Progression balance | Raised `infinityCard` (`512 FE/t`) and `dimensionCard` (`2048 FE/t`). |
+| `create_mobile_packages-server.toml` | Logistics balance | Capped `beeMaxDistance = 256` to keep trains/hypertubes relevant. |
+| `artifacts/general.toml` | Loot pacing | `artifactRarity = 1.35`, underground `campsiteCount = 24`. |
+| `Veinminer/settings.json` | QoL | `mergeItemDrops: true`; update checker suppressed. |
+| `eccentrictome-common.toml` | Guidebook unif. | Whitelisted 8 extra pack manuals + Ars Nouveau addon aliases. |
+| `treechop-common.toml` | Tree felling | `choppingRequiresFastBreakingTool = true`; debug spam off. |
+| `fallingtrees/common.json` | Tree physics | `requireTool = true`; whitelisted `silentgear:saw` and `paxel` alongside `#minecraft:axes`. |
+| `particular-common.toml` | Particle dedup | Disabled 9 overlapping effects owned by Subtle Effects. |
+| `subtle_effects/` | Particles & sparkles | Disabled 6 water/spore overlaps (owned by Particular); `[itemRarity]` set to `NOT_COMMON` (`density: 0.35`, `height: 0.6`, `speed: 0.7`). |
+| `legendarytooltips.toml` | Tooltip fix | `render_item_model = "NONE"` (avoids blank 3D previews on Silent Gear & Accessories; keeps borders/shine). |
+| `xaero/lib/common.cfg` | Map tracking | `everyone_tracks_everyone = true` for global player visibility without requiring parties. |
 
 ---
 
-## 2. First-Launch Client & Launcher Defaults
+## 2. First-Launch Defaults (`pack/config/yosbr/` & JVM)
 
-### YOSBR (`pack/config/yosbr/`)
-Applied once on first launch via **YOSBR** so personal player edits are never overwritten on updates:
-
-- **`options.txt`:**
-  - Locks the bottom-to-top resource pack priority order (`vanilla`, mod packs → `Stay True 1.21.5.zip` → `GEO - ST - v1.4.0.zip` → `Stay True x §7Better§bOres§93D§0.zip` → `crops-3d(2).zip` → `Better+Lanterns+v1.2(mc-1.21).zip` → `§l3D§f+Ladders+v1.2(mc-1.21).zip` → `Refined Storage - ReCreated v0.7.zip` → `RS Addons - ReCreated Style 1.21.1 v1.0.zip` → `CreateSophBackpacks.zip` → `Low Fire.zip` → `Low Shield.zip` → `MandalasGUI+Dakmode_1.21.6_v2.1.zip` → `MandalasGUI_AddOn+DarkModded_V5.0.zip` → `mandala_utopia_1.21-1.21.1-0.12.zip` → `FreshAnimations_v1.11.2_1.20+.zip` → `FA+All_Extensions-v1.10.1.zip` → `FA+Player-v1.1.zip`) and `incompatibleResourcePacks` suppressions (`5` packs).
-  - Defaults **`enableVsync:false`** and **`maxFps:260`** *(Minecraft's Unlimited FPS value in `options.txt`)*.
-- **`config/iris.properties`:** Enables shaders by default (`enableShaders=true`, `shaderPack=ComplementaryReimagined_r5.10.zip`, `colorSpace=SRGB`, `maxShadowRenderDistance=16`).
-- **`shaderpacks/ComplementaryReimagined_r5.10.zip.txt`:** Pre-applies Complementary Reimagined's **`LOW` preset** (`SHADOW_QUALITY=0`, `shadowDistance=96.0`, `COLORED_LIGHTING=0`, `RAIN_PUDDLES=0`, `ENTITY_SHADOW=-1`, `LIGHTSHAFT_QUALI_DEFINE=0`) on first launch. *(Also written locally to `minecraft/shaderpacks/ComplementaryReimagined_r5.10.zip.txt`.)*
-- **`config/DistantHorizons.toml`:** Ships friend-friendly Distant Horizons defaults (`lodChunkRenderDistanceRadius = 160`, `maxHorizontalResolution = "TWO_BLOCKS"`, `horizontalQuality = "MEDIUM"`).
-
-### PrismLauncher Import JVM Flags (`scripts/sync_from_prism.py` & `instance.cfg`)
-- `OverrideJavaArgs=true`
-- `JvmArgs=-XX:+UseZGC -XX:+ZGenerational`
-- Uses **Generational ZGC** (requires Java 21, configured in Prism) to eliminate Distant Horizons + shader GC stutter spikes.
+Applied once on first launch via **YOSBR** so personal player tweaks persist across pack updates:
+- **`options.txt`:** Locks bottom-to-top priority order for all **17 resource packs** (Stay True + 3D/Emissive Ores + 3D Crops/Lanterns/Ladders → Create-styled RS2/Backpacks → Low Fire/Shield → Mandala's Darkmode/Add-Ons/Utopia → Fresh Animations/Extensions/Player), suppresses `5` format prompts, defaults `enableVsync:false` and `maxFps:260` (Unlimited), and ships curated conflict-free keybinds (`R` Combat Roll, `F7–F9` Iris Shaders, `` ` `` Veinminer, `B`/`Alt+C` Backpacks, `I` Accessories, `M/N/U/Z` Xaero Map/Waypoints, `G/H` Jetpack, `O` Stock Ticker, `P` Lantern, `K` Death History, `Alt+Q` Quiver).
+- **`config/iris.properties` + `shaderpacks/ComplementaryReimagined_r5.10.zip.txt`:** Enables `ComplementaryReimagined_r5.10.zip` at its **`LOW` preset** (`SHADOW_QUALITY=0`, `shadowDistance=96.0`, `COLORED_LIGHTING=0`, `RAIN_PUDDLES=0`, `ENTITY_SHADOW=-1`, `LIGHTSHAFT_QUALI_DEFINE=0`).
+- **`config/DistantHorizons.toml`:** `lodChunkRenderDistanceRadius = 160`, `maxHorizontalResolution = "TWO_BLOCKS"`, `horizontalQuality = "MEDIUM"`.
+- **`config/inventoryprofilesnext/inventoryprofiles.json`:** Hides the purple Auto-Refill slot arrows (`auto_refill_enable_indicator_icons: false`, `auto_refill_enable_horbar_indicator_icons: false`) while keeping Auto-Refill active.
+- **`config/xaero/`:** Sets player radar `"icons": 2.0` (`minimap/default_radar_categories_client.json`) and `display_player_as_arrow = false` (`world-map/profiles/default.cfg`) so player head icons show on both maps.
+- **PrismLauncher JVM (`scripts/sync_from_prism.py` & `instance.cfg`):** Sets `OverrideJavaArgs=true` and `JvmArgs=-XX:+UseZGC -XX:+ZGenerational` (Java 21 Generational ZGC).
 
 ---
 
-## 3. Moonlight Global Datapacks (`pack/moonlight-global-datapacks/`)
+## 3. Moonlight Global Datapacks (`pack/moonlight-global-datapacks/`, `pack_format: 48`)
 
-All 4 datapacks use `pack_format: 48` and load automatically in every world without altering mod `.jar` files:
-
-1. **`animal_deduplication/` (47 files):** Disables 8 Tide ambient world spawns (while keeping rod catches intact), removes 4 duplicate Naturalist bird tags (`has_bluejay`, `has_cardinal`, `has_robin`, `has_sparrow`) & Primal Bald Eagle `frozen_peaks` spawns, disables 4 overlapping Hybrid Birds + lowers weights/group sizes on 5 surviving Hybrid Birds to protect the `CREATURE` cap, repoints 3 WilderNature Guild Commissions, adds 9 crafting/cutting drop bridges (including Hybrid Birds Turducken), and upgrades 12 wildlife loot tables (`fowlplay:goose`, Hybrid Birds `swan`/`peacock`/`puffin`/`guinea_fowl`, Clutter Bestiary `coati`/`stoat`/`river_turtle`/`seahorse`, WilderNature `beaver`/`swift_fox`, Naturalist `hippo`).
-2. **`food_unification/` (31 files):** Cross-tags tomato, onion, cabbage/lettuce, corn, dough, flour, cheese/mozzarella/cheese wedges, milk, salt (`culturaldelights:salt` / `meadow:alpine_salt`), and Hybrid Birds eggs + poultry meats (`c:eggs`, `c:foods/{raw,cooked}_meat`, `c:foods/{raw,cooked}_chicken`, `minecraft:meat`) across Farmer's Delight, Cultural Delights, Create, Hybrid Birds, and `[Let's Do]` Farm & Charm / Bakery / Candlelight / Meadow.
-3. **`waystones_balance/` (26 files):** Disables from-scratch crafting (`neoforge:false`) for all 10 Waystone variants and all 15 Sharestones while keeping Scrolls, Warp Stones, Warp Plates, Portstones, and cosmetic mossy conversions craftable.
-4. **`pack_cohesion/` (14 files):**
-   - Bridges **`Create: Diesel Generators`** ↔ **`Create Crafts & Additions`** fluid tags (`c:ethanol`, `c:biofuel`, `c:fuel`) and expands `#createdieselgenerators:fermentable` with tagged modded crops.
-   - Fixes `[Let's Do] Farm & Charm`'s misplaced `data/sereneseasons/block/` folder path and registers seasonal fertility tags (`spring_crops`, `summer_crops`, `autumn_crops`, `winter_crops`) across **Farm & Charm**, **Cultural Delights**, **Vinery**, **HerbalBrews**, and **Brewery**.
+1. **`animal_deduplication/` (52 files):** Disables 8 Tide ambient spawns, 4 Naturalist bird tags, Primal Frozen Peaks eagle, and 4 Hybrid Birds overlaps (throttling 5 survivors); repoints 3 WilderNature commissions; adds 9 crafting/cutting bridges; upgrades 17 wildlife loot tables. See [`ANIMAL_DEDUPLICATION_REPORT.md`](ANIMAL_DEDUPLICATION_REPORT.md).
+2. **`food_unification/` (37 files):** Cross-tags tomato, onion, cabbage/lettuce, corn, dough, flour, butter, cheese, milk (`farmersdelight:milk_bottle`, `meadow:wooden_milk_bucket`, `aether:skyroot_milk_bucket`), salt, Hybrid Birds eggs/poultry, and Primal/Clutter Venison, plus unifies `aether:skyroot_milk_bucket_cake` to `#c:eggs`.
+3. **`waystones_balance/` (26 files):** Disables from-scratch crafting (`neoforge:false`) for all 10 Waystones and 15 Sharestones while keeping Scrolls, Warp Stones, Warp Plates, and Portstones craftable.
+4. **`pack_cohesion/` (20 files):** Bridges `Create: Diesel Generators` ↔ `C&A` biofuels (`c:ethanol`, `c:biofuel`, `c:fuel`) and expands `#createdieselgenerators:fermentable`; fixes Farm & Charm's `sereneseasons` path and adds seasonal crop tags for Cultural Delights, Vinery, HerbalBrews, and Brewery; adds 5 vanilla anti-grind mob loot tables (`shulker`, `husk`, `wither_skeleton`, `goat`, `drowned`); and silences `terralith:toast`.
 
 ---
 
-## 4. Launcher Icon & Maintenance
-
-- **Pack Icon:** [`barry_cooked.png`](../barry_cooked.png) (launcher) and `pack/icon.png` (in-game).
-- **Orphan Config Cleanup:** Removed 14 stale config/backup files left over from removed mods (`MouseTweaks.cfg`, `beachparty-common.toml`, `camping-common.toml`, `immersiveengineering-*.toml`, `immersivepetroleum-*.toml`, `silentgems-common.toml`, `uwrad.properties`, `everycomp-entries-*.toml.bak`).
-- **Tracking another config:** Add its path relative to `minecraft/` on a new line in [`tracked-configs.txt`](../tracked-configs.txt), then run [`Publish-Pack.bat`](../Publish-Pack.bat).
+## 4. Maintenance
+- **Pack Icon:** [`barry_cooked.png`](../barry_cooked.png) and `pack/icon.png`.
+- **Adding a config:** Append its relative `minecraft/` path to [`tracked-configs.txt`](../tracked-configs.txt) and run [`Publish-Pack.bat`](../Publish-Pack.bat).
