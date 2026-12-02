@@ -2,7 +2,7 @@
 
 This document is the master registry of everything customized on top of the stock mods, resource packs, and shaders in **Barry Cooked** (`Minecraft 1.21.1` / `NeoForge 21.1.268`).
 
-Only the **29 paths** listed in [`tracked-configs.txt`](../tracked-configs.txt) are synced into `pack/` and tracked by Git; all other mod configs generate defaults automatically on launch. For deeper rationale, see [`BALANCE_AND_UNIFICATION.md`](BALANCE_AND_UNIFICATION.md), [`WORLDGEN_AND_CLIENT_DEFAULTS.md`](WORLDGEN_AND_CLIENT_DEFAULTS.md), and [`ANIMAL_DEDUPLICATION_REPORT.md`](ANIMAL_DEDUPLICATION_REPORT.md).
+Only the **31 paths** listed in [`tracked-configs.txt`](../tracked-configs.txt) are synced into `pack/` and tracked by Git; all other mod configs generate defaults automatically on launch. For deeper rationale, see [`BALANCE_AND_UNIFICATION.md`](BALANCE_AND_UNIFICATION.md), [`WORLDGEN_AND_CLIENT_DEFAULTS.md`](WORLDGEN_AND_CLIENT_DEFAULTS.md), and [`ANIMAL_DEDUPLICATION_REPORT.md`](ANIMAL_DEDUPLICATION_REPORT.md).
 
 ---
 
@@ -16,6 +16,8 @@ Only the **29 paths** listed in [`tracked-configs.txt`](../tracked-configs.txt) 
 | `wildernature-common.toml` | Animal deduplication | Zeroed 12 overlapping animal spawn weights (kept Beaver, Dog, Minisheep, Squirrel, Swift Fox, Termite). |
 | `clutter/clutterbestiary_config.json` | Animal deduplication | Disabled 9 overlapping `*_spawn_enabled` flags (kept Butterfly for Butterfly Elytras and Kiwi Bird). |
 | `crittersandcompanions-common.json5` | Animal deduplication | Emptied `snail` biome spawn list (`snail: []`) in favor of Naturalist Snail. |
+| `fowlplay.json5` | Bird deduplication & caps | Disabled `customChickenModel` (keeps Fresh Animations), zeroed 5 overlapping birds (`blueJay`, `crow`, `duck`, `gull`, `penguin`), tuned caps (`ambientBirdsSpawnCap: 12`, `birdsSpawnCap: 14`), and reduced Sparrow weight (`20 → 10`). |
+| `servercore/config.yml` | Wildlife respawn mobcap | Bumped `CREATURE` category `mobcap` from `10` to `15` and lowered `spawn-interval` from `400` to `300` so farm animals and Respawning Animals have headroom alongside modded wildlife. |
 | `adorablehamsterpets/worldgen.toml` | Spawn polish | Reduced wild hamster `spawnWeight` from `30` to `10` and removed `"minecraft:deep_dark"` from `includeBiomes`. |
 | `everycomp-entries.toml` | Cleanup & Waystones loophole fix | Disabled `another_furniture` wood variants except `flower_box`, disabled broken `stone_type.candlelight`, `stone_type.mcwfences` (`railing_wall`, `modern_wall`), and `wood_type.meadow` (`bench`), and disabled `stone_type.waystones` (`waystone = false`). |
 | `almostunified/unification/materials.json` | Material & loot unification | Set `mod_priorities` to `["minecraft", "create", "create_new_age", "createdieselgenerators", "createaddition", "silentgear"]` and enabled `"loot_unification": true`. |
@@ -60,8 +62,8 @@ Applied once on first launch via **YOSBR** so personal player edits are never ov
 
 All 4 datapacks use `pack_format: 48` and load automatically in every world without altering mod `.jar` files:
 
-1. **`animal_deduplication/` (22 files):** Disables 8 Tide ambient world spawns (while keeping rod catches intact), removes duplicate Naturalist Bluejay & Primal Bald Eagle biome spawns, repoints 3 WilderNature Guild Commissions, and adds 8 crafting/cutting drop bridges.
-2. **`food_unification/` (25 files):** Cross-tags tomato, onion, cabbage/lettuce, corn, dough, flour, cheese/mozzarella/cheese wedges, milk, and salt (`culturaldelights:salt` / `meadow:alpine_salt`) across Farmer's Delight, Cultural Delights, Create, and `[Let's Do]` Farm & Charm / Bakery / Candlelight / Meadow.
+1. **`animal_deduplication/` (47 files):** Disables 8 Tide ambient world spawns (while keeping rod catches intact), removes 4 duplicate Naturalist bird tags (`has_bluejay`, `has_cardinal`, `has_robin`, `has_sparrow`) & Primal Bald Eagle `frozen_peaks` spawns, disables 4 overlapping Hybrid Birds + lowers weights/group sizes on 5 surviving Hybrid Birds to protect the `CREATURE` cap, repoints 3 WilderNature Guild Commissions, adds 9 crafting/cutting drop bridges (including Hybrid Birds Turducken), and upgrades 12 wildlife loot tables (`fowlplay:goose`, Hybrid Birds `swan`/`peacock`/`puffin`/`guinea_fowl`, Clutter Bestiary `coati`/`stoat`/`river_turtle`/`seahorse`, WilderNature `beaver`/`swift_fox`, Naturalist `hippo`).
+2. **`food_unification/` (31 files):** Cross-tags tomato, onion, cabbage/lettuce, corn, dough, flour, cheese/mozzarella/cheese wedges, milk, salt (`culturaldelights:salt` / `meadow:alpine_salt`), and Hybrid Birds eggs + poultry meats (`c:eggs`, `c:foods/{raw,cooked}_meat`, `c:foods/{raw,cooked}_chicken`, `minecraft:meat`) across Farmer's Delight, Cultural Delights, Create, Hybrid Birds, and `[Let's Do]` Farm & Charm / Bakery / Candlelight / Meadow.
 3. **`waystones_balance/` (26 files):** Disables from-scratch crafting (`neoforge:false`) for all 10 Waystone variants and all 15 Sharestones while keeping Scrolls, Warp Stones, Warp Plates, Portstones, and cosmetic mossy conversions craftable.
 4. **`pack_cohesion/` (14 files):**
    - Bridges **`Create: Diesel Generators`** ↔ **`Create Crafts & Additions`** fluid tags (`c:ethanol`, `c:biofuel`, `c:fuel`) and expands `#createdieselgenerators:fermentable` with tagged modded crops.

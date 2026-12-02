@@ -27,6 +27,8 @@ config/Veinminer/settings.json
 config/eccentrictome-common.toml
 config/treechop-common.toml
 config/fallingtrees/common.json
+config/fowlplay.json5
+config/servercore/config.yml
 moonlight-global-datapacks/animal_deduplication
 moonlight-global-datapacks/food_unification
 moonlight-global-datapacks/waystones_balance

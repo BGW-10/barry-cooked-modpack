@@ -53,6 +53,10 @@ file = "config/fallingtrees/common.json"
 hash = "c1ba5fb67ab8dbdb1c2e88d7f54707418d262950bf4f6886b0096f61768c3882"
 
 [[files]]
+file = "config/fowlplay.json5"
+hash = "d13022251052de8f7d9723ee76a57078dd9f75155907f1e3a6ccdfc4e0a08e9f"
+
+[[files]]
 file = "config/lootr-common.toml"
 hash = "3058623967460e269b41c85f64b38ff491e6301f73e0d7176ae1ddc66017d916"
 
@@ -71,6 +75,10 @@ hash = "3b651fba10847328206692d0b166c44397d09f1d3834e640813658b2945529fb"
 [[files]]
 file = "config/rsinfinitybooster-server.toml"
 hash = "d492a090e91316423a99122ac501162ab5f7e5cdbcc5ddcadfb50d5982a23ffe"
+
+[[files]]
+file = "config/servercore/config.yml"
+hash = "b08befc54781b80fa45d43ee3cc4e47411a6e4949237ef36a5404238e29c6f7f"
 
 [[files]]
 file = "config/solcc-common.toml"
@@ -743,6 +751,11 @@ hash = "36f48fcf3565488130a3fb2417688cce6b77461c9beec468be43c9deea5519d3"
 metafile = true
 
 [[files]]
+file = "mods/fowlplay.pw.toml"
+hash = "832372005669a9541034045e8f2d6f5abb9d45a52f61dec13f21f3e5e58a98f1"
+metafile = true
+
+[[files]]
 file = "mods/friends-and-foes-forge.pw.toml"
 hash = "f3137214468db22a7f2f09bcb9a479a34ad912cc69affcc1d08d0b7bc2e8ac43"
 metafile = true
@@ -805,6 +818,16 @@ metafile = true
 [[files]]
 file = "mods/horseman.pw.toml"
 hash = "6d17de2b4184ff74fcfca29175e1adce84929d2c6603956153fc2799d4f0a5a9"
+metafile = true
+
+[[files]]
+file = "mods/hybrid-api.pw.toml"
+hash = "3e41204ba90643d812f9675ea26d5dd1b55ab1a7b7f52a047c9eba691ead4b08"
+metafile = true
+
+[[files]]
+file = "mods/hybrid-birds.pw.toml"
+hash = "978af928fba6f90ac3dc37d7d5fd933badaa1722f2bb6987110a801b60475c34"
 metafile = true
 
 [[files]]
@@ -1288,6 +1311,11 @@ hash = "1e288dafa83631a168f26a1c3fac3ef99e1333927bbeecf6f95a333c1f5081f2"
 metafile = true
 
 [[files]]
+file = "mods/smartbrainlib.pw.toml"
+hash = "eab977f2779ca2842d527bd97a653895289c2e83b6e1224f021bc7c570eea394"
+metafile = true
+
+[[files]]
 file = "mods/sodium-extra.pw.toml"
 hash = "4e0e115c724804219fa8ab951444de18021d83a9f376306413d94b226fc987a7"
 metafile = true
@@ -1541,6 +1569,10 @@ file = "moonlight-global-datapacks/animal_deduplication/data/animal_deduplicatio
 hash = "4c78107dfde6f1bf402e4b556709fbd1cf6273392afd83aaf19d891881d05672"
 
 [[files]]
+file = "moonlight-global-datapacks/animal_deduplication/data/animal_deduplication/recipe/hybrid_birds_turducken_from_naturalist.json"
+hash = "3be949eb9bc11b9bfa4ddbd6e07dfe341e0cc0b4c2d91e528c0a4a2626f55ab9"
+
+[[files]]
 file = "moonlight-global-datapacks/animal_deduplication/data/animal_deduplication/recipe/naturalist_azure_froglass.json"
 hash = "a4da61f8664401a32a433d9eac090b5c044adcb9022c55ed3e97e75e6bd630ba"
 
@@ -1565,7 +1597,95 @@ file = "moonlight-global-datapacks/animal_deduplication/data/animal_deduplicatio
 hash = "1a156125f896f94a6f6be1d1120417d6d26528b77681fb71e1e6af13c00b918d"
 
 [[files]]
+file = "moonlight-global-datapacks/animal_deduplication/data/clutterbestiary/loot_table/entities/coati.json"
+hash = "e58cd4467f67b1e46ed47d765e17534a0390cd4d5632a8db445ffc4aeb610d6a"
+
+[[files]]
+file = "moonlight-global-datapacks/animal_deduplication/data/clutterbestiary/loot_table/entities/river_turtle.json"
+hash = "bd7ccc2c2f9727cf9d327e88fc0d7c572bb442cb698248e964e9b07d762401dc"
+
+[[files]]
+file = "moonlight-global-datapacks/animal_deduplication/data/clutterbestiary/loot_table/entities/seahorse.json"
+hash = "4001d0dec2be55e7a861eab0401e7ed5ca0687ccc55e5a84647bc57f4814ea69"
+
+[[files]]
+file = "moonlight-global-datapacks/animal_deduplication/data/clutterbestiary/loot_table/entities/stoat.json"
+hash = "045c5e0cde38265978e137c010c603fb72b557adaf90ec64606eb556cb168c39"
+
+[[files]]
+file = "moonlight-global-datapacks/animal_deduplication/data/fowlplay/loot_table/entities/goose.json"
+hash = "9ac42daf3267748aac66762f108e6d98a3842b13e857601d002a143f1796e819"
+
+[[files]]
+file = "moonlight-global-datapacks/animal_deduplication/data/hybrid_birds/loot_table/entities/guinea_fowl.json"
+hash = "e51187c95879a20fe18a96b28a38a42f14265c6ac21efdd7708b79611855ee57"
+
+[[files]]
+file = "moonlight-global-datapacks/animal_deduplication/data/hybrid_birds/loot_table/entities/peacock.json"
+hash = "29ce7e82db040e400d7a5c2de0ef7efde760ded5303f0520d48e87d99def5e24"
+
+[[files]]
+file = "moonlight-global-datapacks/animal_deduplication/data/hybrid_birds/loot_table/entities/puffin.json"
+hash = "047a7683c86da5bb29d430909516b2a65ac738f60991c7793b3eab2ec53dc1b0"
+
+[[files]]
+file = "moonlight-global-datapacks/animal_deduplication/data/hybrid_birds/loot_table/entities/swan.json"
+hash = "fb47fc6d5152d62851c61ec0707d0e16a9fc25a7466ee351755e58ea372dbaa6"
+
+[[files]]
+file = "moonlight-global-datapacks/animal_deduplication/data/hybrid_birds/neoforge/biome_modifier/albatross_albatross_spawn_biomes.json"
+hash = "bdfb2fbb6520fb14c25f24637017d5b605bc4aa5e1a74d71da6d1c9596075cc6"
+
+[[files]]
+file = "moonlight-global-datapacks/animal_deduplication/data/hybrid_birds/neoforge/biome_modifier/duck_duck_spawn_biomes.json"
+hash = "99b969132018e9da1071065a8593ba9564928b1ed0aa5ae3ab45f9dac071f7d5"
+
+[[files]]
+file = "moonlight-global-datapacks/animal_deduplication/data/hybrid_birds/neoforge/biome_modifier/goose_goose_spawn_biomes.json"
+hash = "99b969132018e9da1071065a8593ba9564928b1ed0aa5ae3ab45f9dac071f7d5"
+
+[[files]]
+file = "moonlight-global-datapacks/animal_deduplication/data/hybrid_birds/neoforge/biome_modifier/guinea_fowl_is_savanna.json"
+hash = "e7b8ac732527b15a7b822e5bc4fb086c8f8bb942e3cca8d5ce55839effacef62"
+
+[[files]]
+file = "moonlight-global-datapacks/animal_deduplication/data/hybrid_birds/neoforge/biome_modifier/pelican_pelican_spawn_biomes.json"
+hash = "e16073747ada2c5dba0731fe30b9a4d97eee110c42501ceea0ba8e648a248825"
+
+[[files]]
+file = "moonlight-global-datapacks/animal_deduplication/data/hybrid_birds/neoforge/biome_modifier/puffin_puffin_spawn_biomes.json"
+hash = "31286edd5e575dd17dc3e5ae444e8d8e1d573b92873cda10c2a449833ad519d0"
+
+[[files]]
+file = "moonlight-global-datapacks/animal_deduplication/data/hybrid_birds/neoforge/biome_modifier/rooster_rooster_spawn_biomes.json"
+hash = "b01788bbe1c1d85bdf345f6f521040346c1c3403558598de8aa420df4e3ba233"
+
+[[files]]
+file = "moonlight-global-datapacks/animal_deduplication/data/hybrid_birds/neoforge/biome_modifier/seagull_seagull_spawn_biomes.json"
+hash = "99b969132018e9da1071065a8593ba9564928b1ed0aa5ae3ab45f9dac071f7d5"
+
+[[files]]
+file = "moonlight-global-datapacks/animal_deduplication/data/hybrid_birds/neoforge/biome_modifier/turkey_turkey_spawn_biomes.json"
+hash = "99b969132018e9da1071065a8593ba9564928b1ed0aa5ae3ab45f9dac071f7d5"
+
+[[files]]
+file = "moonlight-global-datapacks/animal_deduplication/data/naturalist/loot_table/entities/hippo.json"
+hash = "5d486005c7bfa68db1f7f530b0aab07898ef522f1a440f52ccef24d16066f1e5"
+
+[[files]]
 file = "moonlight-global-datapacks/animal_deduplication/data/naturalist/tags/worldgen/biome/has_bluejay.json"
+hash = "bef4d172fc1bfb34d342e79090726c4a0c272dd404783c3ea022b992e0e0415e"
+
+[[files]]
+file = "moonlight-global-datapacks/animal_deduplication/data/naturalist/tags/worldgen/biome/has_cardinal.json"
+hash = "bef4d172fc1bfb34d342e79090726c4a0c272dd404783c3ea022b992e0e0415e"
+
+[[files]]
+file = "moonlight-global-datapacks/animal_deduplication/data/naturalist/tags/worldgen/biome/has_robin.json"
+hash = "bef4d172fc1bfb34d342e79090726c4a0c272dd404783c3ea022b992e0e0415e"
+
+[[files]]
+file = "moonlight-global-datapacks/animal_deduplication/data/naturalist/tags/worldgen/biome/has_sparrow.json"
 hash = "bef4d172fc1bfb34d342e79090726c4a0c272dd404783c3ea022b992e0e0415e"
 
 [[files]]
@@ -1617,6 +1737,14 @@ file = "moonlight-global-datapacks/animal_deduplication/data/wildernature/guild_
 hash = "8029c9284379ee7722121d4312f10e26ddaf80f2aa6067ce95cf78c1362177c9"
 
 [[files]]
+file = "moonlight-global-datapacks/animal_deduplication/data/wildernature/loot_table/entities/beaver.json"
+hash = "2135bad2d86c804659e9b596c2f4d2726fc325f2c795b9eeed51e96bbb4917f9"
+
+[[files]]
+file = "moonlight-global-datapacks/animal_deduplication/data/wildernature/loot_table/entities/swift_fox.json"
+hash = "27dc5f1c3aca6dd04d19e6346f26d8ccf7e8dfc8d74f0faacd9521e4e0e53a3f"
+
+[[files]]
 file = "moonlight-global-datapacks/animal_deduplication/pack.mcmeta"
 hash = "a906070c94c64688e171b11ebefd659bb9421c890b7dcdd012ccdcbb7e7bee4d"
 
@@ -1653,6 +1781,10 @@ file = "moonlight-global-datapacks/food_unification/data/c/tags/item/dusts/salt.
 hash = "3a369c7c072b63b932d5119f58ceeabf20a43a9449cc8184cee1cbaf5dcf21f8"
 
 [[files]]
+file = "moonlight-global-datapacks/food_unification/data/c/tags/item/eggs.json"
+hash = "3d455b61701e9f69c21b121cf488a0b60dcedba12e10213c151e1db9cd0f6c15"
+
+[[files]]
 file = "moonlight-global-datapacks/food_unification/data/c/tags/item/flour.json"
 hash = "84fdd1e9dc24dc7eb4f0e78d6ad8f69b6db0edd1a00b4a8f78f0ce158811a717"
 
@@ -1663,6 +1795,14 @@ hash = "32a3f591c7dc93248e8abf7849dec51a9b1b98bb867d0873eb9cec60a215689f"
 [[files]]
 file = "moonlight-global-datapacks/food_unification/data/c/tags/item/foods/cabbage.json"
 hash = "ef3d86cfc359847825e40a95d47952b39fff7341e2d86b113f8f0f1f3b401726"
+
+[[files]]
+file = "moonlight-global-datapacks/food_unification/data/c/tags/item/foods/cooked_chicken.json"
+hash = "7fa3aece49bcf662ba1c965bfade66bfc468d4b6c08d12b8bb397d4d5687fb86"
+
+[[files]]
+file = "moonlight-global-datapacks/food_unification/data/c/tags/item/foods/cooked_meat.json"
+hash = "dd92f30287bcfb1d7fc5ac90b5294624221bbc9d841645416219799c020a525a"
 
 [[files]]
 file = "moonlight-global-datapacks/food_unification/data/c/tags/item/foods/dough.json"
@@ -1679,6 +1819,14 @@ hash = "ef3d86cfc359847825e40a95d47952b39fff7341e2d86b113f8f0f1f3b401726"
 [[files]]
 file = "moonlight-global-datapacks/food_unification/data/c/tags/item/foods/onion.json"
 hash = "ccc837ed8eb5d8b832f38830ca2bef9f28c372bc146fad1fc1e0d3526383a041"
+
+[[files]]
+file = "moonlight-global-datapacks/food_unification/data/c/tags/item/foods/raw_chicken.json"
+hash = "edc287035b5859602004657020943118152e950a2739a588b85b08e3bae05eb7"
+
+[[files]]
+file = "moonlight-global-datapacks/food_unification/data/c/tags/item/foods/raw_meat.json"
+hash = "b2b9a7ce724e8a29a17803c6c4cd640d86010d540f08ead68ca045278b12900e"
 
 [[files]]
 file = "moonlight-global-datapacks/food_unification/data/c/tags/item/foods/tomato.json"
@@ -1715,6 +1863,10 @@ hash = "062183c5d573523a869237ac9cfa6c50c061713d3654039b96196bedb3ecd95c"
 [[files]]
 file = "moonlight-global-datapacks/food_unification/data/culturaldelights/tags/item/cheese_wedges.json"
 hash = "ee55b6a22273f91b1a165e612e1224bec631d44ace52ca45469513a4cb40977c"
+
+[[files]]
+file = "moonlight-global-datapacks/food_unification/data/minecraft/tags/item/meat.json"
+hash = "9ea3fc9a24505f9dcbfc85556181bbd6fa3f6ece6fa6b9ecd6b6674e083912ec"
 
 [[files]]
 file = "moonlight-global-datapacks/food_unification/pack.mcmeta"

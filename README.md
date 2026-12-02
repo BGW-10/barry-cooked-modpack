@@ -2,7 +2,7 @@
 
 A curated **Minecraft 1.21.1 (NeoForge 21.1.268)** vanilla+, adventure, and Create 6 modpack managed directly inside **PrismLauncher** and published via Packwiz (`pack/`) so friends receive automatic updates from GitHub without storing `.jar` or `.zip` binaries in Git.
 
-- **280 Mods** · **11 Resource Packs** · **3 Shader Packs** (`ComplementaryReimagined_r5.10.zip` defaulting to **LOW** preset)
+- **284 Mods** · **11 Resource Packs** · **3 Shader Packs** (`ComplementaryReimagined_r5.10.zip` defaulting to **LOW** preset)
 - **Out-of-the-Box Performance Defaults:** Generational ZGC (`-XX:+UseZGC -XX:+ZGenerational`), VSync OFF, Unlimited FPS (`260`), Distant Horizons tuned defaults, and ordered resource packs applied via **YOSBR** on first launch.
 - **Cohesive World & Progression:** Cross-mod animal, particle, metal, food, biofuel, and seasonal crop unification, discovery-only Waystones, and full documentation in [`docs/`](docs/README.md).
 
@@ -56,3 +56,7 @@ Everything lives in this single PrismLauncher instance folder:
 - [`pack/`](pack/) — Packwiz manifest (`pack.toml`, `index.toml`), `.pw.toml` manifests, tracked configs, YOSBR defaults, and global datapacks.
 - [`scripts/sync_from_prism.py`](scripts/sync_from_prism.py) & [`Publish-Pack.bat`](Publish-Pack.bat) — 1-click sync, packaging, and Git publish helper.
 - **Local-only (gitignored):** `minecraft/`, `.tools/`, `dist/`, and `instance.cfg`.
+
+---
+
+*Built with assistance from **Google Antigravity** for configuration auditing, cross-mod unification datapacks, Packwiz automation scripts, and documentation.*

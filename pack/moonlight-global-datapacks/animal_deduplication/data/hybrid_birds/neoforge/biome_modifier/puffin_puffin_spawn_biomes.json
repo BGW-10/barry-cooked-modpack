@@ -1,0 +1,10 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": "#hybrid_birds:puffin_spawn_biomes",
+  "spawners": {
+    "type": "hybrid_birds:puffin",
+    "maxCount": 3,
+    "minCount": 1,
+    "weight": 2
+  }
+}

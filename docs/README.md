@@ -1,6 +1,6 @@
 # Barry Cooked — Documentation Hub
 
-**Pack Version Baseline:** Minecraft `1.21.1` · NeoForge `21.1.268` · **280 Mods** · **11 Resource Packs** · **3 Shader Packs**
+**Pack Version Baseline:** Minecraft `1.21.1` · NeoForge `21.1.268` · **284 Mods** · **11 Resource Packs** · **3 Shader Packs**
 
 Barry Cooked is a cohesive multiplayer **Vanilla+ Exploration, Create 6 Engineering, Cozy Agriculture, and Fantasy Adventure** modpack designed to look dramatic with Distant Horizons + shaders while keeping caves, inventories, mobs, and progression clean and unbloated.
 
@@ -26,7 +26,7 @@ Barry Cooked is a cohesive multiplayer **Vanilla+ Exploration, Create 6 Engineer
 
 | Document | What It Covers |
 | :--- | :--- |
-| [**`CUSTOMIZATIONS.md`**](CUSTOMIZATIONS.md) | Master inventory of all **29 tracked config/datapack paths**, YOSBR first-launch defaults, Prism JVM defaults, and all 4 Moonlight global datapacks. |
-| [**`BALANCE_AND_UNIFICATION.md`**](BALANCE_AND_UNIFICATION.md) | Progression tuning (Waystones discovery-only, RSInfinityBooster FE costs, SoL + Aether max health, Artifacts pacing, Lootr, TreeChop/FallingTrees/Veinminer) and cross-mod unification (AlmostUnified, food tags, Create Diesel/C&A fuels, Serene Seasons crop tags). |
+| [**`CUSTOMIZATIONS.md`**](CUSTOMIZATIONS.md) | Master inventory of all **31 tracked config/datapack paths**, YOSBR first-launch defaults, Prism JVM defaults, and all 4 Moonlight global datapacks. |
+| [**`BALANCE_AND_UNIFICATION.md`**](BALANCE_AND_UNIFICATION.md) | Progression tuning (Waystones discovery-only, RSInfinityBooster FE costs, SoL + Aether max health, Artifacts pacing, Lootr, TreeChop/FallingTrees/Veinminer) and cross-mod unification (AlmostUnified, food/egg/poultry tags, Create Diesel/C&A fuels, Serene Seasons crop tags). |
 | [**`WORLDGEN_AND_CLIENT_DEFAULTS.md`**](WORLDGEN_AND_CLIENT_DEFAULTS.md) | Worldgen/structure spacing, dimension configs, Complementary Reimagined `LOW` preset, VSync OFF / Unlimited FPS, Distant Horizons defaults, Generational ZGC, and Particular ↔ Subtle Effects particle deduplication. |
-| [**`ANIMAL_DEDUPLICATION_REPORT.md`**](ANIMAL_DEDUPLICATION_REPORT.md) | Species-by-species wildlife deduplication matrix, spawn weight tuning (including Adorable Hamster Pets), Tide biome modifiers, and loot/commission compatibility bridges. |
+| [**`ANIMAL_DEDUPLICATION_REPORT.md`**](ANIMAL_DEDUPLICATION_REPORT.md) | Species-by-species wildlife deduplication matrix, spawn weight & ServerCore `CREATURE` cap tuning, Tide biome modifiers, wildlife loot table upgrades, and crafting/commission bridges. |
