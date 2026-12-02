@@ -1,0 +1,77 @@
+filename = 'RS Addons - ReCreated Style 1.21.1 v1.0.zip'
+name = 'Refined Storage Addons - ReCreated Style (Unofficial)'
+side = 'client'
+x-prismlauncher-loaders = []
+x-prismlauncher-mc-versions = [ '1.21', '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.0'
+
+[download]
+hash = '71d25be969d82bd6e41c8ccebdd08c7d9530af71b78f5794114e3e2570d86aba53430526125da946e524532d638d377dd3967f573d5655747dcf4bd35757a424'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/t4L6G75h/versions/dPGUrvmt/RS Addons - ReCreated Style 1.21.1 v1.0.zip'
+
+[update.modrinth]
+mod-id = 't4L6G75h'
+version = 'dPGUrvmt'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'KDvYkUg3'
+type = 'REQUIRED'
+version = 'PMoDGaFz'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'AOuwe9He'
+type = 'OPTIONAL'
+version = 'kJ2mywyR'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'gnwGOmBf'
+type = 'OPTIONAL'
+version = 'toDdIhGu'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'Tlo2tahX'
+type = 'OPTIONAL'
+version = 'otODJ5cv'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'Qsuykqni'
+type = 'REQUIRED'
+version = 'rLnHYXwj'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'T34cBZKl'
+type = 'OPTIONAL'
+version = 'jkXVShko'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'Sjzdj2cy'
+type = 'OPTIONAL'
+version = '1OFYdaiQ'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'DI2geZT1'
+type = 'OPTIONAL'
+version = 'rrr29e0j'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'QHMDf0Sd'
+type = 'OPTIONAL'
+version = 'm5pFB06e'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'kpMfA312'
+type = 'OPTIONAL'
+version = 'BLW9G3T4'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'WvQIise1'
+type = 'OPTIONAL'
+version = '9afxScxr'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'UsLNxQgK'
+type = 'OPTIONAL'
+version = 'wsiUWA1a'

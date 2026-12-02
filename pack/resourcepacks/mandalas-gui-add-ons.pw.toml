@@ -1,0 +1,31 @@
+filename = 'MandalasGUI_AddOn+DarkModded_V5.0.zip'
+name = "Mandala's GUI - Add-Ons"
+side = 'client'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = []
+x-prismlauncher-mc-versions = [
+    '1.20.1',
+    '1.20.2',
+    '1.20.3',
+    '1.20.4',
+    '1.20.5',
+    '1.20.6',
+    '1.21',
+    '1.21.1',
+    '1.21.2',
+    '1.21.3',
+    '1.21.4',
+    '1.21.5'
+]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '5.0'
+
+[download]
+hash = '340097547dd798e74ad3234a73109a5e251f65a81bff85643ba9f01f300392010887391f880ec59adb0d04b9cbda8de2370d481ae69ef53d2c6f49d1bd388878'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/9pOcPPyd/versions/JDVEpE0I/MandalasGUI_AddOn%2BDarkModded_V5.0.zip'
+
+[update.modrinth]
+mod-id = '9pOcPPyd'
+version = 'JDVEpE0I'

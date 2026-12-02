@@ -1,0 +1,18 @@
+filename = 'Better+Lanterns+v1.2(mc-1.21).zip'
+name = 'Better Lanterns'
+side = 'client'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = []
+x-prismlauncher-mc-versions = [ '1.21', '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.2+1.21'
+
+[download]
+hash = 'e2bbb4555928f418ec5953228fe0200ae62baffa7fc3a189cf3595843061ea76f61465d591ebdb07b05d9d2f281f6b64944f55e99343d8700f2c5f475f40f745'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/PGGrfcvL/versions/jRAsb6KQ/Better%2BLanterns%2Bv1.2%28mc-1.21%29.zip'
+
+[update.modrinth]
+mod-id = 'PGGrfcvL'
+version = 'jRAsb6KQ'

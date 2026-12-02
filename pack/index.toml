@@ -130,7 +130,7 @@ hash = "9d465e463e783f4fa276ad4794680a0ce4c3b158eeb0bfffaac5593ec7600cac"
 
 [[files]]
 file = "config/yosbr/options.txt"
-hash = "602ca791eb8e929fa70d9a27250d1b2271cdeb615f03afb6b29a306cf460784b"
+hash = "563be2a444142387351031d41337281a04ac8186b09290ef225aa4a6d75ddd04"
 
 [[files]]
 file = "config/yosbr/shaderpacks/ComplementaryReimagined_r5.10.zip.txt"
@@ -2038,6 +2038,21 @@ hash = "54c01a09a2400746f8c421820d6d86cafbd975b14272f0654db2b72f64466041"
 metafile = true
 
 [[files]]
+file = "resourcepacks/3d-ladders.pw.toml"
+hash = "04fbbc9ee41dc046b5e66f88dd4bbcc12e2adaca3b03d24d7f5c47f03592983f"
+metafile = true
+
+[[files]]
+file = "resourcepacks/better-lanterns.pw.toml"
+hash = "c15d3e5fd16e22317ce6a37c65de09c7e3ddb0dbf873842b289de2281244f409"
+metafile = true
+
+[[files]]
+file = "resourcepacks/create-sophisticated-backpacks.pw.toml"
+hash = "b488d27a3eb637b027c9d836dd6f45b1b309124522a505d515787e829157108a"
+metafile = true
+
+[[files]]
 file = "resourcepacks/fa-player-extension.pw.toml"
 hash = "cef0f9c74504312267f352270d84a7287396d699e78b8861485a0a658c2d6984"
 metafile = true
@@ -2068,6 +2083,11 @@ hash = "dbfa678edb36f74b1cbd9053c41aaf096ddd528ab5272a36b8d557f63ca938d9"
 metafile = true
 
 [[files]]
+file = "resourcepacks/mandalas-gui-add-ons.pw.toml"
+hash = "3ed0b15b8627ab514dcb6f2a8c46a9f39fdfaf7b4109813b6803bf53b36337f4"
+metafile = true
+
+[[files]]
 file = "resourcepacks/mandalas-gui-dark-mode-utopia-extension.pw.toml"
 hash = "88028b07a4eb33387542dc420758e9267fc47f0cf98f89784b3b7724425e886c"
 metafile = true
@@ -2075,6 +2095,16 @@ metafile = true
 [[files]]
 file = "resourcepacks/mandalas-gui-dark-mode.pw.toml"
 hash = "b1d690796d7eb7b8f12969891519c355776194194c8ce716f03947d31cf5e688"
+metafile = true
+
+[[files]]
+file = "resourcepacks/refined-storage-recreated.pw.toml"
+hash = "dbfc0059fdf5ad46860e6faa6daa44340e2d8702378f6ecb6c19f644db7a3ff0"
+metafile = true
+
+[[files]]
+file = "resourcepacks/rs-addons-recreated.pw.toml"
+hash = "14ef8995f7106dd0b708b729bbbb611ef8ce4d0efc9eb8178d3afbf53fdd2f93"
 metafile = true
 
 [[files]]

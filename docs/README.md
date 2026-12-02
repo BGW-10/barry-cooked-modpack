@@ -1,6 +1,6 @@
 # Barry Cooked — Documentation Hub
 
-**Pack Version Baseline:** Minecraft `1.21.1` · NeoForge `21.1.268` · **284 Mods** · **11 Resource Packs** · **3 Shader Packs**
+**Pack Version Baseline:** Minecraft `1.21.1` · NeoForge `21.1.268` · **284 Mods** · **17 Resource Packs** · **3 Shader Packs**
 
 Barry Cooked is a cohesive multiplayer **Vanilla+ Exploration, Create 6 Engineering, Cozy Agriculture, and Fantasy Adventure** modpack designed to look dramatic with Distant Horizons + shaders while keeping caves, inventories, mobs, and progression clean and unbloated.
 
