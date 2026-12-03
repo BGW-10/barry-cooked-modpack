@@ -73,6 +73,18 @@ file = "config/fowlplay.json5"
 hash = "d13022251052de8f7d9723ee76a57078dd9f75155907f1e3a6ccdfc4e0a08e9f"
 
 [[files]]
+file = "config/geo_mod/geo_mod.json"
+hash = "640411fe8e239be5c12a67db6f0a5a583eb1a1422b8647ba7ee8f63868710c57"
+
+[[files]]
+file = "config/inventoryprofilesnext/integrationHints/accessories.json"
+hash = "03fac527be0ec3f440afe443887ae42dfeea81a2cf8e2284322d17b007dd7a0b"
+
+[[files]]
+file = "config/inventoryprofilesnext/integrationHints/sophisticated.json"
+hash = "b6ffdbba061b3ec2c5672961104f23cc88ab75ec59bd66bb1049bed622f1ad8e"
+
+[[files]]
 file = "config/legendarytooltips.toml"
 hash = "126c5a41ee47d06af5811c31fe7f75d286d076cd05ea9340bf4337235f8d40b6"
 
@@ -170,11 +182,15 @@ hash = "89f98aecf4f07568ba06289395b223231bc26c477c75afe94e34eff442b43b96"
 
 [[files]]
 file = "config/yosbr/config/inventoryprofilesnext/inventoryprofiles.json"
-hash = "9ea323749f2345e9eb56b56578dda856e76aa4c2003b225ecdf280d220b599d3"
+hash = "a0d69cb70311db52573d7eb9966938146a1f6d8533fd931b24105593cc39035d"
 
 [[files]]
 file = "config/yosbr/config/iris.properties"
 hash = "9d465e463e783f4fa276ad4794680a0ce4c3b158eeb0bfffaac5593ec7600cac"
+
+[[files]]
+file = "config/yosbr/config/jade/jade.json"
+hash = "2fbe3a250a605a61f2590be7ad40e6997543fa367a818a56e4555cbf2fe35ec5"
 
 [[files]]
 file = "config/yosbr/config/xaero/minimap/default_radar_categories_client.json"
@@ -186,7 +202,7 @@ hash = "97695c87c436b2497cc784d12e2d9e91d9a9932783a62f57bb6afad377ea8d99"
 
 [[files]]
 file = "config/yosbr/options.txt"
-hash = "1a1a048afa812c857fcaaee744d92d20ef62d0969a280a7fcf6c7097aaed2772"
+hash = "7239d87aa793eff0bfc4e0a17cd8744b3a34b4e89e9515f42230d69f6c6018a2"
 
 [[files]]
 file = "config/yosbr/shaderpacks/ComplementaryReimagined_r5.10.zip.txt"
@@ -732,11 +748,6 @@ hash = "7d2bc5cacef2c7a813fae819b827fc2e42580177cd72d26ff5e784e9822fd301"
 metafile = true
 
 [[files]]
-file = "mods/emixx.pw.toml"
-hash = "e102d33c54d29813c140e586935e9160f17b8f235f44e5e74d3a294530f06bb4"
-metafile = true
-
-[[files]]
 file = "mods/enchantment-descriptions.pw.toml"
 hash = "77ea6a26595f32ff1c90690c484ae646a2691f233bc1d4094c7888f0921e68bc"
 metafile = true
@@ -1144,6 +1155,16 @@ metafile = true
 [[files]]
 file = "mods/macaws-windows.pw.toml"
 hash = "27364bc2a88e88d8c67f889cb1a8898e68c6a2ec1210ded63d7e41a48d9fb984"
+metafile = true
+
+[[files]]
+file = "mods/mavapi.pw.toml"
+hash = "77b5da69a91787fc853866630489cba690d83abe53e4d529049b3bf29a1c204b"
+metafile = true
+
+[[files]]
+file = "mods/mavm.pw.toml"
+hash = "532e862864b73bed9e505af0f13bb42624ba2bfd16e693e6d3e893b26aa5c692"
 metafile = true
 
 [[files]]
@@ -2333,8 +2354,16 @@ file = "moonlight-global-datapacks/pack_cohesion/data/c/tags/fluid/fuel.json"
 hash = "da3d9a85019fc6ef63282f73e5867f42e00676195757895cf25ad743bbcfafd5"
 
 [[files]]
+file = "moonlight-global-datapacks/pack_cohesion/data/c/tags/item/hidden_from_recipe_viewers.json"
+hash = "b6f5a13413a2eb923813e2afe5eb6c792bb315fbd6c016cd3d96d34ef48b619b"
+
+[[files]]
 file = "moonlight-global-datapacks/pack_cohesion/data/createdieselgenerators/tags/item/fermentable.json"
 hash = "1a067da27e444dd8622a2f111a73a6345433c3afb60759fb99dafc49eaea7ad8"
+
+[[files]]
+file = "moonlight-global-datapacks/pack_cohesion/data/hapi/tags/entity_type/net_catchable.json"
+hash = "a770d2c67a20c16efbcd2f1a322436e1fa60b61fad91f2e028b57bca3817beda"
 
 [[files]]
 file = "moonlight-global-datapacks/pack_cohesion/data/minecraft/loot_table/entities/drowned.json"
@@ -2365,8 +2394,16 @@ file = "moonlight-global-datapacks/pack_cohesion/data/minecraft/loot_table/entit
 hash = "c6ad6c09b91241c1002d854540af00e64cf411ffbaecba4e74c7737b695a936e"
 
 [[files]]
+file = "moonlight-global-datapacks/pack_cohesion/data/minecraft/tags/function/load.json"
+hash = "c6e2a9139aff3b225118b7972a95efdb0392582983a613f2431634dbcb4b468f"
+
+[[files]]
 file = "moonlight-global-datapacks/pack_cohesion/data/pack_cohesion/advancement/starter_eccentric_tome.json"
 hash = "7f227c7aa484a33d8735011cb754fffcf64bfb03cd6d305cd4fa7517dfee36a7"
+
+[[files]]
+file = "moonlight-global-datapacks/pack_cohesion/data/pack_cohesion/function/init_gamerules.mcfunction"
+hash = "5be954b33a31edac512b9033fda66c621b84b9cfdf225e049f2dc9478f85abf1"
 
 [[files]]
 file = "moonlight-global-datapacks/pack_cohesion/data/pack_cohesion/loot_table/starter_eccentric_tome.json"
@@ -2414,7 +2451,7 @@ hash = "a929945b286aeca972a7c72d453d749e6238d08a69306fe686b3f3595820e1fe"
 
 [[files]]
 file = "moonlight-global-datapacks/pack_cohesion/pack.mcmeta"
-hash = "8e1c0188617a04ba3875f1e885b89c367f0d0f6369c24c254541c5df2c1d745b"
+hash = "ceea699d0cf5c7e925cc637498173bdbba99d90d89400823b08ae69f7e5d232e"
 
 [[files]]
 file = "moonlight-global-datapacks/waystones_balance/data/waystones/recipe/black_sharestone.json"
@@ -2556,11 +2593,6 @@ hash = "228a814e89dbbfed14c368a4d085b53abed75fbd1086ce47dcdaf02f83587ede"
 metafile = true
 
 [[files]]
-file = "resourcepacks/glowing-emissive-ores-stay-true.pw.toml"
-hash = "3c7005b633ab31fe5a3adb5527ec4d8df82620eb30b1f68b3b699f294628337b"
-metafile = true
-
-[[files]]
 file = "resourcepacks/low-fire-pack.pw.toml"
 hash = "d3bac9e1a69a125ece3583e6bb5166d9eb70dc26aca07b80eb235e3399f977a5"
 metafile = true
@@ -2593,11 +2625,6 @@ metafile = true
 [[files]]
 file = "resourcepacks/rs-addons-recreated.pw.toml"
 hash = "14ef8995f7106dd0b708b729bbbb611ef8ce4d0efc9eb8178d3afbf53fdd2f93"
-metafile = true
-
-[[files]]
-file = "resourcepacks/stay-true-x-better-ores-3d.pw.toml"
-hash = "609ce5828eb2e7ce87ca4d9f09241f1c0c5dfb85c9ff2b6428e31c1a4116b913"
 metafile = true
 
 [[files]]

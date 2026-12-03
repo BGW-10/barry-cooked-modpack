@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 4,
+  "defaultEmissiveLightLevel": 7,
+  "disabledEntries": [
+    "deeperdarker:gloomslate_coal_ore",
+    "deeperdarker:sculk_stone_coal_ore",
+    "meadow:alpine_coal_ore",
+    "minecraft:coal_ore",
+    "minecraft:deepslate_coal_ore"
+  ],
+  "namespaceModOverrides": {},
+  "emissiveLightLevels": {
+    "aether:ambrosium_ore": 11,
+    "aether:gravitite_ore": 11,
+    "aether:zanite_ore": 11,
+    "create_new_age:thorium_ore": 12,
+    "deeperdarker:gloomslate_diamond_ore": 11,
+    "deeperdarker:gloomslate_emerald_ore": 11,
+    "deeperdarker:gloomslate_redstone_ore": 11,
+    "deeperdarker:sculk_stone_diamond_ore": 11,
+    "deeperdarker:sculk_stone_emerald_ore": 11,
+    "deeperdarker:sculk_stone_redstone_ore": 11,
+    "meadow:alpine_diamond_ore": 11,
+    "meadow:alpine_emerald_ore": 11,
+    "meadow:alpine_redstone_ore": 11,
+    "minecraft:amethyst_cluster": 10,
+    "minecraft:deepslate_diamond_ore": 11,
+    "minecraft:deepslate_emerald_ore": 11,
+    "minecraft:deepslate_redstone_ore": 11,
+    "minecraft:diamond_ore": 11,
+    "minecraft:emerald_ore": 11,
+    "minecraft:redstone_ore": 11,
+    "silentgear:azure_silver_ore": 10,
+    "silentgear:blackstone_crimson_iron_ore": 10,
+    "silentgear:bort_ore": 10,
+    "silentgear:crimson_iron_ore": 10,
+    "silentgear:deepslate_bort_ore": 10
+  }
+}

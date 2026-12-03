@@ -1,0 +1,26 @@
+{
+  "replace": false,
+  "values": [
+    { "id": "smallships:aether_skyroot_cog", "required": false },
+    { "id": "smallships:aether_skyroot_brigg", "required": false },
+    { "id": "smallships:aether_skyroot_galley", "required": false },
+    { "id": "smallships:aether_skyroot_dhow", "required": false },
+    { "id": "smallships:aether_skyroot_drakkar", "required": false },
+    { "id": "smallships:aether_skyroot_galleon", "required": false },
+    { "id": "smallships:aether_skyroot_caravel", "required": false },
+    { "id": "smallships:culturaldelights_beanstalk_cog", "required": false },
+    { "id": "smallships:culturaldelights_beanstalk_brigg", "required": false },
+    { "id": "smallships:culturaldelights_beanstalk_galley", "required": false },
+    { "id": "smallships:culturaldelights_beanstalk_dhow", "required": false },
+    { "id": "smallships:culturaldelights_beanstalk_drakkar", "required": false },
+    { "id": "smallships:culturaldelights_beanstalk_galleon", "required": false },
+    { "id": "smallships:culturaldelights_beanstalk_caravel", "required": false },
+    { "id": "smallships:fishofthieves_coconut_cog", "required": false },
+    { "id": "smallships:fishofthieves_coconut_brigg", "required": false },
+    { "id": "smallships:fishofthieves_coconut_galley", "required": false },
+    { "id": "smallships:fishofthieves_coconut_dhow", "required": false },
+    { "id": "smallships:fishofthieves_coconut_drakkar", "required": false },
+    { "id": "smallships:fishofthieves_coconut_galleon", "required": false },
+    { "id": "smallships:fishofthieves_coconut_caravel", "required": false }
+  ]
+}

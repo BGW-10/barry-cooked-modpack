@@ -1,9 +1,71 @@
 {
+  "Features": {
+    "enable_profiles": {
+      "value": false
+    },
+    "highlight_foused_items": {
+      "value": false
+    }
+  },
   "ModSettings": {
-    "first_run": false
+    "first_run": false,
+    "enable_profiles": {
+      "value": false
+    },
+    "highlight_foused_items": {
+      "value": false
+    },
+    "highlight_clicking_slot": false
+  },
+  "GuiSettings": {
+    "enable_profiles_ui": {
+      "value": false
+    },
+    "enable_inventory_editor_button": {
+      "value": false
+    },
+    "enable_inventory_settings_button": {
+      "value": false
+    }
   },
   "AutoRefillSettings": {
-    "auto_refill_enable_indicator_icons": false,
-    "auto_refill_enable_horbar_indicator_icons": false
+    "refill_armor": {
+      "value": false
+    },
+    "refill_before_tool_break": {
+      "value": false
+    },
+    "allow_alerts_without_tool_protection": {
+      "value": false
+    },
+    "visual_durability_notification": {
+      "value": false
+    },
+    "audio_durability_notification": {
+      "value": false
+    },
+    "visual_replace_success_notification": {
+      "value": false
+    },
+    "audio_replace_success_notification": {
+      "value": false
+    },
+    "visual_replace_failed_notification": {
+      "value": false
+    },
+    "audio_replace_failed_notification": {
+      "value": false
+    },
+    "auto_refill_enable_indicator_icons": {
+      "value": false
+    },
+    "auto_refill_enable_horbar_indicator_icons": {
+      "value": false
+    }
+  },
+  "EditProfiles": {
+    "enable_profiles": {
+      "value": false
+    }
   }
 }

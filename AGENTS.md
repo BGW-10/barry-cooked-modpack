@@ -62,7 +62,7 @@ Check every new entity against all active animal/aquatic mods and enforce the pa
 ### E. Progression, Tools & Client Polish
 - **Progression invariants:** Keep Waystones discovery-only (`waystones_balance/` + `everycomp-entries.toml`), total max health capped at **21 hearts** (`10` base + `6` Spice of Life + `5` Aether), RSInfinityBooster power-gated (`512` / `2048` FE/t), and Mobile Packages Robo-Bees capped (`256` blocks).
 - **Tree felling:** Add any new modded saw/paxel/special axe tools to `config/fallingtrees/common.json`.
-- **Particles & UI hygiene:** `Particular` owns water/splash/spore overlaps; `Subtle Effects` owns other ambient particles. Disable debug overlays, update checker nags, and intrusive HUD notification bells in new mod configs. Keep keybinds and the 17-pack resource priority order synced between `minecraft/options.txt` and `minecraft/config/yosbr/options.txt`.
+- **Particles & UI hygiene:** `Particular` owns water/splash/spore overlaps; `Subtle Effects` owns other ambient particles. Disable debug overlays, update checker nags, and intrusive HUD notification bells in new mod configs. Keep keybinds and the 15-pack resource priority order synced between `minecraft/options.txt` and `minecraft/config/yosbr/options.txt`.
 
 ---
 

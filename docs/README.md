@@ -1,6 +1,6 @@
 # Barry Cooked — Documentation Hub
 
-**Baseline:** Minecraft `1.21.1` · NeoForge `21.1.268` · **296 Mods** · **17 Resource Packs** · **3 Shader Packs**
+**Baseline:** Minecraft `1.21.1` · NeoForge `21.1.268` · **297 Mods** · **15 Resource Packs** · **3 Shader Packs**
 
 A cohesive multiplayer **Vanilla+ Exploration, Create 6 Engineering, Cozy Agriculture, and Fantasy Adventure** modpack tuned for Distant Horizons + shaders without mod bloat or duplicate clutter.
 
@@ -21,7 +21,7 @@ A cohesive multiplayer **Vanilla+ Exploration, Create 6 Engineering, Cozy Agricu
 | Document | Covers |
 | :--- | :--- |
 | [**`AGENTS.md`**](../AGENTS.md) | Pack conventions, datapack rules, Eccentric Tome/dedup/AlmostUnified checklists, and validation workflow for AI agents. |
-| [**`CUSTOMIZATIONS.md`**](CUSTOMIZATIONS.md) | Master registry of all **42 tracked config/datapack paths**, YOSBR/JVM defaults, and all 4 Moonlight global datapacks. |
+| [**`CUSTOMIZATIONS.md`**](CUSTOMIZATIONS.md) | Master registry of all **44 tracked config/datapack paths**, YOSBR/JVM defaults, and all 4 Moonlight global datapacks. |
 | [**`BALANCE_AND_UNIFICATION.md`**](BALANCE_AND_UNIFICATION.md) | Waystones, 21-heart cap, RS2/drone balance, tool/tome QoL, vanilla anti-grind loot, AlmostUnified/Copycats+, food/fuel/season bridges. |
 | [**`WORLDGEN_AND_CLIENT_DEFAULTS.md`**](WORLDGEN_AND_CLIENT_DEFAULTS.md) | Terrain/structure spacing, Terralith toast fix, Complementary `LOW`, keybinds, ZGC, Xaero/IPN/Tooltips defaults, and particle deduplication. |
 | [**`ANIMAL_DEDUPLICATION_REPORT.md`**](ANIMAL_DEDUPLICATION_REPORT.md) | Species deduplication matrix (17 animal/aquatic mods), ServerCore caps, Tide/Hybrid/Upgrade Aquatic overrides, bridges, and 17 loot upgrades. |
