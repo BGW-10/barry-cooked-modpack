@@ -48,6 +48,7 @@ Everything lives in this single PrismLauncher instance folder:
 
 ## Repository Structure & Documentation
 
+- [`AGENTS.md`](AGENTS.md) — **Agent & Maintenance Rules** (conventions, sync workflow, starter Tome, deduplication & unification checklists).
 - [`docs/README.md`](docs/README.md) — **Documentation Hub** & overview of gameplay pillars.
 - [`docs/CUSTOMIZATIONS.md`](docs/CUSTOMIZATIONS.md) — Complete registry of all tracked configs, YOSBR defaults, JVM args, and Moonlight global datapacks.
 - [`docs/BALANCE_AND_UNIFICATION.md`](docs/BALANCE_AND_UNIFICATION.md) — Progression tuning (Waystones, health scaling, RS2, Create 6, Artifacts, tree felling) and item/fluid/crop unification.

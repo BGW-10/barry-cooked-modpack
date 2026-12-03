@@ -1,0 +1,59 @@
+{
+  "type": "minecraft:advancement_reward",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "eccentrictome:tome",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "eccentrictome:tome_data": {
+                  "tome_id": "5d2c8e1a-7b4f-4c92-a31e-0f6d2c8b4e91",
+                  "books": {
+                    "adorablehamsterpets": [
+                      {
+                        "id": "adorablehamsterpets:hamster_guide_book",
+                        "count": 1,
+                        "components": {
+                          "patchouli:book": "adorablehamsterpets:hamster_tips_guide_book"
+                        }
+                      }
+                    ],
+                    "alexsmobs": [
+                      {
+                        "id": "alexsmobs:animal_dictionary",
+                        "count": 1
+                      }
+                    ],
+                    "ars_nouveau": [
+                      {
+                        "id": "ars_nouveau:worn_notebook",
+                        "count": 1
+                      }
+                    ],
+                    "silentgear": [
+                      {
+                        "id": "silentgear:material_book",
+                        "count": 1
+                      }
+                    ],
+                    "tide": [
+                      {
+                        "id": "tide:fishing_journal",
+                        "count": 1
+                      }
+                    ]
+                  }
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

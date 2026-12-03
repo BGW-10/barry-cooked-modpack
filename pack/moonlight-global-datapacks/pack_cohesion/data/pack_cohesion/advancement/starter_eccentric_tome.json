@@ -1,0 +1,12 @@
+{
+  "criteria": {
+    "joined_world": {
+      "trigger": "minecraft:tick"
+    }
+  },
+  "rewards": {
+    "loot": [
+      "pack_cohesion:starter_eccentric_tome"
+    ]
+  }
+}

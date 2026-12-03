@@ -20,7 +20,7 @@ Balance tuning and cross-mod unification rules keeping **Barry Cooked** (`Minecr
   - **Artifacts (`artifacts/general.toml`):** `artifactRarity = 1.35`, `campsiteCount = 24`.
   - **Lootr (`lootr-common.toml`):** `blast_resistant = true` protects unlooted chests from explosions.
   - **Aether (`aether-common/server.toml`):** Berry Bush & Crystal Fruit harvest parity enabled, unified Accessories menu enabled, Patreon popup hidden.
-  - **Veinminer, Tree Felling & Guidebooks:** Veinminer `mergeItemDrops = true` (update nag off); `TreeChop` (`choppingRequiresFastBreakingTool = true`) + `Falling Trees` (`requireTool = true`, `silentgear:saw` + `paxel` whitelisted); **Eccentric Tome** bundles 9 extra pack manuals (incl. `silentgear:material_book`) + Ars addon aliases.
+  - **Veinminer, Tree Felling & Guidebooks:** Veinminer `mergeItemDrops = true` (update nag off); `TreeChop` (`choppingRequiresFastBreakingTool = true`) + `Falling Trees` (`requireTool = true`, `silentgear:saw` + `paxel` whitelisted); **Eccentric Tome** bundles 9 extra pack manuals + Ars addon aliases, and new players spawn once with a **pre-loaded Eccentric Tome** (`Hamster Tips`, `Animal Dictionary`, `Worn Notebook`, `Book of Materials`, `Fishing Journal`) instead of 5 loose books.
 - **Vanilla Anti-Grind Loot (`pack_cohesion/`):**
   - `shulker`: guaranteed `1–2x shulker_shell` (+ Looting) · `phantom`: guaranteed `1–2x phantom_membrane` (+ Looting) · `husk`: `1–2x sand` (+ Looting) · `wither_skeleton`: `5%` base skull chance (+ Looting) · `goat`: `1–2x mutton` (smelts on fire + Looting) · `polar_bear`: `1–2x naturalist:fur` (+ Looting) · `drowned`: `25%` base copper ingot chance (+ Looting).
 

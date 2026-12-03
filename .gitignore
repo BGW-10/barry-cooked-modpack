@@ -5,6 +5,7 @@
 !.gitignore
 !.gitattributes
 !README.md
+!AGENTS.md
 !docs/
 !mmc-pack.json
 !barry_cooked.png

@@ -6,7 +6,7 @@ hash = "c76e2a47fbb8ceb29e9560c47ec913dd5e853f40e832751ad95e1db8154ad83f"
 
 [[files]]
 file = "config/adorablehamsterpets/ui.toml"
-hash = "cf1cdadd62162c0f92bde26d01d10ebb6356bf4adb770dbacc0834cf21ad6abf"
+hash = "43209cdd70a96320cb7f47c536f64a57e4e3a111ce107d109e785d3a50243169"
 
 [[files]]
 file = "config/adorablehamsterpets/worldgen.toml"
@@ -26,7 +26,11 @@ hash = "cf4d01d1f046cede95e64de9d79c01c6715ef0fbb88aac1a7ccc68592bfcd129"
 
 [[files]]
 file = "config/amc.json"
-hash = "d09755257fbe6e8762b448dac3d41ae3ec47cdad78634cf2b06b7b9a77c9f57c"
+hash = "c985a40333eda218ea9a7df5e3879631efe731b9ec834a05fb860c64ada4955d"
+
+[[files]]
+file = "config/ars_nouveau-common.toml"
+hash = "97b9b2314b196f3bf665622d7f28c506594038ac0b3944d3f96441eeadf46089"
 
 [[files]]
 file = "config/artifacts/general.toml"
@@ -105,6 +109,10 @@ file = "config/servercore/config.yml"
 hash = "d1441028bf6f73856e70cdd169663fb2d04272ec56171dca319441bb6b68f174"
 
 [[files]]
+file = "config/silentgear-common.toml"
+hash = "361e3495c489b859ff340e576d939edf9da327e4d3258afab59c54d2627bdb37"
+
+[[files]]
 file = "config/solcc-common.toml"
 hash = "23f8ed474d4cbe32f71531ae4fc61137bf24df6701610674f1270529fe38fd13"
 
@@ -131,6 +139,10 @@ hash = "a14a9008591912b721838b84a54d535ea826bc402fec349814d3cd0430740348"
 [[files]]
 file = "config/subtle_effects/items.toml"
 hash = "bc8f25f3e4bbd2c57b6de94c9b1750b5882900f6d1a8f406f7764e8a7fe79bce"
+
+[[files]]
+file = "config/tide/tide_server.json"
+hash = "21637d8c2986c8e786ef18c1cf974f1406127cdf0860122174b2d12dccdee1bf"
 
 [[files]]
 file = "config/treechop-common.toml"
@@ -1986,7 +1998,7 @@ hash = "a38d3b7a06f81a1788a7d3f65162d0949ae2f043dc13f6edd53fd952939b342a"
 
 [[files]]
 file = "moonlight-global-datapacks/animal_deduplication/data/tide/neoforge/biome_modifier/add_anglerfish_spawns.json"
-hash = "90254843825ebe8e092beda33f017eae9356b832a7f45a3bd6b58daccfeb74fe"
+hash = "99b969132018e9da1071065a8593ba9564928b1ed0aa5ae3ab45f9dac071f7d5"
 
 [[files]]
 file = "moonlight-global-datapacks/animal_deduplication/data/tide/neoforge/biome_modifier/add_brook_trout_spawns.json"
@@ -1994,7 +2006,7 @@ hash = "99b969132018e9da1071065a8593ba9564928b1ed0aa5ae3ab45f9dac071f7d5"
 
 [[files]]
 file = "moonlight-global-datapacks/animal_deduplication/data/tide/neoforge/biome_modifier/add_bull_shark_spawns.json"
-hash = "90254843825ebe8e092beda33f017eae9356b832a7f45a3bd6b58daccfeb74fe"
+hash = "99b969132018e9da1071065a8593ba9564928b1ed0aa5ae3ab45f9dac071f7d5"
 
 [[files]]
 file = "moonlight-global-datapacks/animal_deduplication/data/tide/neoforge/biome_modifier/add_carp_spawns.json"
@@ -2002,19 +2014,19 @@ hash = "99b969132018e9da1071065a8593ba9564928b1ed0aa5ae3ab45f9dac071f7d5"
 
 [[files]]
 file = "moonlight-global-datapacks/animal_deduplication/data/tide/neoforge/biome_modifier/add_catfish_spawns.json"
-hash = "90254843825ebe8e092beda33f017eae9356b832a7f45a3bd6b58daccfeb74fe"
+hash = "99b969132018e9da1071065a8593ba9564928b1ed0aa5ae3ab45f9dac071f7d5"
 
 [[files]]
 file = "moonlight-global-datapacks/animal_deduplication/data/tide/neoforge/biome_modifier/add_great_white_shark_spawns.json"
-hash = "90254843825ebe8e092beda33f017eae9356b832a7f45a3bd6b58daccfeb74fe"
+hash = "99b969132018e9da1071065a8593ba9564928b1ed0aa5ae3ab45f9dac071f7d5"
 
 [[files]]
 file = "moonlight-global-datapacks/animal_deduplication/data/tide/neoforge/biome_modifier/add_largemouth_bass_spawns.json"
-hash = "90254843825ebe8e092beda33f017eae9356b832a7f45a3bd6b58daccfeb74fe"
+hash = "99b969132018e9da1071065a8593ba9564928b1ed0aa5ae3ab45f9dac071f7d5"
 
 [[files]]
 file = "moonlight-global-datapacks/animal_deduplication/data/tide/neoforge/biome_modifier/add_luminescent_jellyfish_spawns.json"
-hash = "90254843825ebe8e092beda33f017eae9356b832a7f45a3bd6b58daccfeb74fe"
+hash = "99b969132018e9da1071065a8593ba9564928b1ed0aa5ae3ab45f9dac071f7d5"
 
 [[files]]
 file = "moonlight-global-datapacks/animal_deduplication/data/tide/neoforge/biome_modifier/add_mackerel_spawns.json"
@@ -2026,7 +2038,7 @@ hash = "99b969132018e9da1071065a8593ba9564928b1ed0aa5ae3ab45f9dac071f7d5"
 
 [[files]]
 file = "moonlight-global-datapacks/animal_deduplication/data/tide/neoforge/biome_modifier/add_manta_ray_spawns.json"
-hash = "90254843825ebe8e092beda33f017eae9356b832a7f45a3bd6b58daccfeb74fe"
+hash = "99b969132018e9da1071065a8593ba9564928b1ed0aa5ae3ab45f9dac071f7d5"
 
 [[files]]
 file = "moonlight-global-datapacks/animal_deduplication/data/tide/neoforge/biome_modifier/add_pike_spawns.json"
@@ -2042,7 +2054,7 @@ hash = "99b969132018e9da1071065a8593ba9564928b1ed0aa5ae3ab45f9dac071f7d5"
 
 [[files]]
 file = "moonlight-global-datapacks/animal_deduplication/data/tide/neoforge/biome_modifier/add_smallmouth_bass_spawns.json"
-hash = "90254843825ebe8e092beda33f017eae9356b832a7f45a3bd6b58daccfeb74fe"
+hash = "99b969132018e9da1071065a8593ba9564928b1ed0aa5ae3ab45f9dac071f7d5"
 
 [[files]]
 file = "moonlight-global-datapacks/animal_deduplication/data/tide/neoforge/biome_modifier/add_tuna_spawns.json"
@@ -2090,7 +2102,7 @@ hash = "27dc5f1c3aca6dd04d19e6346f26d8ccf7e8dfc8d74f0faacd9521e4e0e53a3f"
 
 [[files]]
 file = "moonlight-global-datapacks/animal_deduplication/pack.mcmeta"
-hash = "a906070c94c64688e171b11ebefd659bb9421c890b7dcdd012ccdcbb7e7bee4d"
+hash = "dfe3ab609e0dbf90cad19468d1afba63879dfaa0fcd718a65555e40bf1880c64"
 
 [[files]]
 file = "moonlight-global-datapacks/food_unification/data/aether/recipe/skyroot_milk_bucket_cake.json"
@@ -2306,7 +2318,7 @@ hash = "665de398450d3a6cf1d7de67f20c14814e68dc7187185f73e92d9334e275a251"
 
 [[files]]
 file = "moonlight-global-datapacks/food_unification/pack.mcmeta"
-hash = "4140ab199b084a1d5c761785bf6da04201e1f44e1ef57904f470ed9c1cde8d33"
+hash = "c451d8cfe8b7abea5ee6ad7b68e107b41cf56d459edbf56c2f0240e43e662305"
 
 [[files]]
 file = "moonlight-global-datapacks/pack_cohesion/data/c/tags/fluid/biofuel.json"
@@ -2353,6 +2365,14 @@ file = "moonlight-global-datapacks/pack_cohesion/data/minecraft/loot_table/entit
 hash = "c6ad6c09b91241c1002d854540af00e64cf411ffbaecba4e74c7737b695a936e"
 
 [[files]]
+file = "moonlight-global-datapacks/pack_cohesion/data/pack_cohesion/advancement/starter_eccentric_tome.json"
+hash = "7f227c7aa484a33d8735011cb754fffcf64bfb03cd6d305cd4fa7517dfee36a7"
+
+[[files]]
+file = "moonlight-global-datapacks/pack_cohesion/data/pack_cohesion/loot_table/starter_eccentric_tome.json"
+hash = "d6a8654f1a12b3e193dfe8ce370be685b709870e37332ed1078cba7806d90c0a"
+
+[[files]]
 file = "moonlight-global-datapacks/pack_cohesion/data/sereneseasons/tags/block/autumn_crops.json"
 hash = "248f03db3f039e4b6a61c815738eea50adad2d3683b40d4f64182a56327241a8"
 
@@ -2378,11 +2398,11 @@ hash = "3b23a8b93a43ad4616d44c0817e70c2b6db5d556b54fe4488b6e58dbaab69cf6"
 
 [[files]]
 file = "moonlight-global-datapacks/pack_cohesion/data/sereneseasons/tags/item/spring_crops.json"
-hash = "f30c50e459ee61cfe0777f2e72327e5d6713714e930dcf31377962fe94c51e1d"
+hash = "a56d336b84c6f4bbed9522ae40a26e5758ecff3c2ea16642e092f9c0307ceb71"
 
 [[files]]
 file = "moonlight-global-datapacks/pack_cohesion/data/sereneseasons/tags/item/summer_crops.json"
-hash = "22f6506451adeb1bd26e9bcddb1cc02e4704a7e66f32a30bf339945ce9410187"
+hash = "f61fe81a9b7022bcaadfdba08c4a8a8bed8a38d7b1f46a9e92e4d011e608983d"
 
 [[files]]
 file = "moonlight-global-datapacks/pack_cohesion/data/sereneseasons/tags/item/winter_crops.json"
@@ -2394,7 +2414,7 @@ hash = "a929945b286aeca972a7c72d453d749e6238d08a69306fe686b3f3595820e1fe"
 
 [[files]]
 file = "moonlight-global-datapacks/pack_cohesion/pack.mcmeta"
-hash = "7289842649be4187aa5c3f0b58c974aa3c50a0eb7324c31dbc27789cfd21d26d"
+hash = "8e1c0188617a04ba3875f1e885b89c367f0d0f6369c24c254541c5df2c1d745b"
 
 [[files]]
 file = "moonlight-global-datapacks/waystones_balance/data/waystones/recipe/black_sharestone.json"

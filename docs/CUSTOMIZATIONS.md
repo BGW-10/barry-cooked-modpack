@@ -1,6 +1,6 @@
 # Barry Cooked — Pack Customizations
 
-Master registry for **Barry Cooked** (`Minecraft 1.21.1` / `NeoForge 21.1.268`). Only the **39 paths** in [`tracked-configs.txt`](../tracked-configs.txt) are synced into `pack/` and tracked in Git.
+Master registry for **Barry Cooked** (`Minecraft 1.21.1` / `NeoForge 21.1.268`). Only the **42 paths** in [`tracked-configs.txt`](../tracked-configs.txt) are synced into `pack/` and tracked in Git.
 
 ---
 
@@ -9,7 +9,7 @@ Master registry for **Barry Cooked** (`Minecraft 1.21.1` / `NeoForge 21.1.268`).
 | Tracked Path | Purpose | Summary |
 | :--- | :--- | :--- |
 | `naturalist-server.toml` | Animal dedup | Disabled 20 overlapping mobs (kept `black_bear`, `bass`, `alligator`, etc.). |
-| `amc.json` | Animal dedup | Zeroed `grizzlyBear` & `crocodile` weights (restored `tiger: 30`, `rhinoceros: 24`). |
+| `amc.json` | Animal dedup & starter book | Zeroed `grizzlyBear` & `crocodile` weights (restored `tiger: 30`, `rhinoceros: 24`); `giveBookOnStartup = false` *(pre-loaded in starter Tome)*. |
 | `primal-common.toml` | Animal dedup | Disabled Primal sharks (`enableSingle/GroupSharkSpawn = false`). |
 | `wildernature-common.toml` | Animal dedup | Zeroed 12 overlapping weights (kept Beaver, Dog, Minisheep, Squirrel, Swift Fox, Termite). |
 | `clutter/clutterbestiary_config.json` | Animal dedup | Disabled 10 overlapping spawns incl. Seahorse (kept Butterfly, Kiwi, Coati, Stoat, etc.). |
@@ -20,7 +20,7 @@ Master registry for **Barry Cooked** (`Minecraft 1.21.1` / `NeoForge 21.1.268`).
 | `moreculling.toml` | Rendering FPS | `leavesCullingMode = "DEPTH"` (depth `2`), `includeMangroveRoots = true`. |
 | `modernfix-mixins.properties` | RAM & load perf | Enabled `dynamic_resources`, `deduplicate_location`, and `faster_item_rendering`. |
 | `adorablehamsterpets/worldgen.toml` | Spawn polish | Reduced `spawnWeight` (`30 → 10`) and removed `minecraft:deep_dark`. |
-| `adorablehamsterpets/ui.toml` | UI cleanup | Disabled announcement bell across HUD/menus/server while keeping Hamster Tips guidebook. |
+| `adorablehamsterpets/ui.toml` | UI & starter book cleanup | Disabled announcement bell across HUD/menus/server and disabled loose `enableAutoGuidebookDelivery*` spawns *(pre-loaded in starter Tome)*. |
 | `everycomp-entries.toml` | Compat cleanup | Disabled broken `candlelight`/`mcwfences`/`meadow`/`another_furniture` clutter and `stone_type.waystones`. |
 | `almostunified/unification/materials.json` | Material unif. | `mod_priorities` incl. `createdeco` > `createcasing` + `ignored_tags` protecting `c:rods/wooden` and crop crates/bags (`loot_unification: true`). |
 | `create_connected-common.toml` | Copycat unif. | Disabled `[feature_categories] copycats = false` so Create: Copycats+ owns all copycats. |
@@ -36,6 +36,9 @@ Master registry for **Barry Cooked** (`Minecraft 1.21.1` / `NeoForge 21.1.268`).
 | `artifacts/general.toml` | Loot pacing | `artifactRarity = 1.35`, underground `campsiteCount = 24`. |
 | `Veinminer/settings.json` | QoL | `mergeItemDrops: true`; update checker suppressed. |
 | `eccentrictome-common.toml` | Guidebook unif. | Whitelisted 9 extra pack manuals (incl. `silentgear:material_book`) + Ars Nouveau addon aliases. |
+| `ars_nouveau-common.toml` | Starter book cleanup | Disabled loose login `spawnBook = false` *(pre-loaded in starter Tome)*. |
+| `silentgear-common.toml` | Starter book cleanup | Disabled loose `spawn_with_material_book = false` *(pre-loaded in starter Tome; `spawn_with_starter_blueprints = true` kept)*. |
+| `tide/tide_server.json` | Starter book cleanup | Disabled loose `journal.giveJournal = false` *(pre-loaded in starter Tome)*. |
 | `treechop-common.toml` | Tree felling | `choppingRequiresFastBreakingTool = true`; debug spam off. |
 | `fallingtrees/common.json` | Tree physics | `requireTool = true`; whitelisted `silentgear:saw` and `paxel` alongside `#minecraft:axes`. |
 | `particular-common.toml` | Particle dedup | Disabled 9 overlapping effects owned by Subtle Effects. |
@@ -62,7 +65,7 @@ Applied once on first launch via **YOSBR** so personal player tweaks persist acr
 1. **`animal_deduplication/` (107 files):** Disables 17 Tide ambient spawns, 4 Naturalist bird tags, Primal Frozen Peaks eagle, 4 Hybrid Birds overlaps (throttling 5), 39 Hybrid Aquatic modifiers (13 overlaps incl. Orca), and Upgrade Aquatic Lionfish (throttling Nautilus/Pike); repoints 3 WilderNature commissions; adds 13 crafting/cutting bridges; upgrades 17 wildlife loot tables. See [`ANIMAL_DEDUPLICATION_REPORT.md`](ANIMAL_DEDUPLICATION_REPORT.md).
 2. **`food_unification/` (54 files):** Cross-tags tomato, onion, cabbage/lettuce, corn, dough, flour, butter, cheese, milk (`farmersdelight:milk_bottle`, `meadow:wooden_milk_bucket`, `aether:skyroot_milk_bucket`), salt (`culturaldelights:salt`, `meadow:alpine_salt`, `hybrid_delights:salt` + 11 Hybrid Delights `#c:salts` recipe overrides), seafood/calamari/fish slices, Hybrid Birds eggs/poultry, and Primal/Clutter Venison, plus unifies `aether:skyroot_milk_bucket_cake` to `#c:eggs`.
 3. **`waystones_balance/` (26 files):** Disables from-scratch crafting (`neoforge:false`) for all 10 Waystones and 15 Sharestones while keeping Scrolls, Warp Stones, Warp Plates, and Portstones craftable.
-4. **`pack_cohesion/` (22 files):** Bridges `Create: Diesel Generators` ↔ `C&A` biofuels (`c:ethanol`, `c:biofuel`, `c:fuel`) and expands `#createdieselgenerators:fermentable` (incl. Fish of Thieves fruits); fixes Farm & Charm's `sereneseasons` path and adds seasonal crop tags for Cultural Delights, Vinery, HerbalBrews, Brewery, and Fish of Thieves; adds 7 vanilla anti-grind mob loot tables (`shulker`, `phantom`, `husk`, `wither_skeleton`, `goat`, `polar_bear`, `drowned`); and silences `terralith:toast`.
+4. **`pack_cohesion/` (24 files):** Bridges `Create: Diesel Generators` ↔ `C&A` biofuels (`c:ethanol`, `c:biofuel`, `c:fuel`) and expands `#createdieselgenerators:fermentable` (incl. Fish of Thieves fruits); fixes Farm & Charm's `sereneseasons` path and adds seasonal crop tags for Cultural Delights, Vinery, HerbalBrews, Brewery, and Fish of Thieves; adds 7 vanilla anti-grind mob loot tables (`shulker`, `phantom`, `husk`, `wither_skeleton`, `goat`, `polar_bear`, `drowned`); grants each new player a one-time pre-loaded starter Eccentric Tome (`5` starting books); and silences `terralith:toast`.
 
 ---
 

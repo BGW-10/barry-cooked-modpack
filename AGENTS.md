@@ -1,0 +1,73 @@
+# Barry Cooked — Agent Maintenance & Modpack Rules
+
+Baseline: **Minecraft `1.21.1` / NeoForge `21.1.268`** managed in **PrismLauncher** (`minecraft/`) and synced to Packwiz (`pack/`). Follow these rules whenever adding, updating, removing, or configuring mods, configs, resource packs, shaders, or datapacks.
+
+---
+
+## 1. Source of Truth, Sync & Git Rules
+
+- **Edit `minecraft/` only:** Never hand-edit `pack/` (`pack.toml`, `index.toml`, `pack/config/`, or `pack/moonlight-global-datapacks/`); `scripts/sync_from_prism.py` mirrors `minecraft/` into `pack/`.
+- **Track every edited config/folder:** Any new config path customized under `minecraft/` must be added to `tracked-configs.txt` (relative to `minecraft/`).
+- **Personal player configs stay untouched:** Never overwrite `minecraft/config/DistantHorizons.toml` or `minecraft/config/iris.properties`. First-launch defaults for new players (`options.txt`, keybinds, resource pack order, Xaero/IPN/DH/Iris defaults) go in `minecraft/config/yosbr/`.
+- **Gitignore allowlist:** `.gitignore` uses `/*`. Any new root-level file tracked in Git must be explicitly allowlisted (`!filename`) in `.gitignore`.
+- **Windows Python & PowerShell rules:** Always run `C:\Users\barry\AppData\Local\Python\bin\python.exe` (bare `python` hits a broken WindowsApps stub). Pipe multi-line Python checks via `@' ... '@ | & 'C:\Users\barry\AppData\Local\Python\bin\python.exe' -`.
+- **Never commit or push unless asked:** Sync with `--no-git`:
+  ```powershell
+  C:\Users\barry\AppData\Local\Python\bin\python.exe scripts\sync_from_prism.py --no-git
+  ```
+  Barry commits and pushes via `Publish-Pack.bat`; provide a concise one-line commit message when requested.
+
+---
+
+## 2. Moonlight Global Datapacks (`minecraft/moonlight-global-datapacks/`, `pack_format: 48`)
+
+All cross-mod data fixes go into these 4 tracked datapacks (avoid `kubejs` or redundant extra packs):
+1. **`animal_deduplication/`:** Biome modifiers (`neoforge:none`), spawn biome tags, WilderNature guild commissions, drop-bridge crafting/cutting recipes, and wildlife loot upgrades.
+2. **`food_unification/`:** Additive (`"replace": false`) `c:` / mod item tags and recipe overrides for crops, dairy, salt, eggs, meat, and seafood.
+3. **`waystones_balance/`:** `neoforge:false` recipe overrides keeping Waystones & Sharestones discovery-only.
+4. **`pack_cohesion/`:** Biofuel/fermentable tags, Serene Seasons crop tags, vanilla anti-grind loot tables, one-time pre-loaded starter Eccentric Tome advancement + loot table, and Terralith toast suppression (`terralith:toast`).
+
+---
+
+## 3. Checklist When Adding or Updating Mods
+
+### A. Guidebooks & Pre-Loaded Starter Eccentric Tome
+- **Whitelist manuals:** Add read-only guidebooks/manuals from new mods to `items` in `minecraft/config/eccentrictome-common.toml` (and add mod ID mappings under `aliases` for addons of existing tome mods, like Ars Nouveau). Never whitelist functional item-holding books (e.g., `silentgear:blueprint_book`).
+- **Centralize first-join overworld books:** If a new mod gives players a loose book on first world join:
+  1. Disable its loose starter-book flag in the mod's config and track that config in `tracked-configs.txt`.
+  2. Add that book (preserving required data components like `"patchouli:book"`) to `pack_cohesion/data/pack_cohesion/loot_table/starter_eccentric_tome.json`.
+- **Keep dimension-entry / functional kits separate:** Leave dimension-entry welcome loot (e.g., Aether's Book of Lore + Golden Parachute) and non-manual starter kits (e.g., `silentgear` starter blueprints) in their native triggers.
+
+### B. Animal & Aquatic Deduplication Priorities
+Check every new entity against all active animal/aquatic mods and enforce the pack priority hierarchy:
+1. **Primal:** `bear` (except Black Bear), `lion`, `deer`, `crocodile`, `snake`, `cassowary`, Golden/Harpy/Philippine Eagles.
+2. **Alex's Mobs:** `bald_eagle`, `bison`, `blobfish`, `blue_jay`, `catfish`, `crow`, `elephant`, `flying_fish`, `frilled_shark`, `hammerhead_shark`, `giant_squid`, `komodo_dragon`, `lobster`, `orca`, `raccoon`, `rhinoceros`, `seagull`, `tiger`.
+3. **Hybrid Aquatic:** Reef/coastal/river/trench ecosystem — owns `anglerfish`, `giant_isopod`, `jellyfish`, `lionfish`, `manta_ray`, `stingray`, `piranha`, `seahorse`, `starfish`, + unique reef/deep fish & 7 unique sharks (`goblin`, `hound`, `lantern`, `sand_tiger`, `sixgill`, `sleeper`, `thresher`). Disable overlapping biome modifiers for species owned above.
+4. **Ben's Sharks:** Classic sharks (`greatwhiteshark`, `bull_shark`, `basking_shark`, `whale_shark`, `tiger_shark`, `megalodon`, etc.) & `barracuda`.
+5. **Specialists:** `Friends&Foes` (`crab`, `penguin`), `Critters & Companions` (`otter`, `red_panda`, `koi_fish`, `dragonfly`), `Fowl Play` (`cardinal`, `robin`, `sparrow`, `goose` via dedicated `AMBIENT_BIRDS` / `BIRDS` caps), `WilderNature` (`beaver`), `Clutter: Bestiary` (`butterfly` for Elytra Shards).
+6. **Naturalist:** Vanilla+ land baseline (`black_bear`, `alligator`, `boar`, `capybara`, `duck`, `giraffe`, `hedgehog`, `hippo`, `desert_scorpion`, `jungle_scorpion`, `snail`, `turkey`, `whale`, etc.).
+7. **Tide:** Rod-first progression — disable ambient world spawns for any species present in the world via another mod, while keeping Tide's fishing catches intact.
+- **Bridge & Balance:** Bridge any stranded drops/recipes (`animal_deduplication/data/animal_deduplication/recipe/`), repoint affected `wildernature:guild_commission` targets, upgrade larger empty-drop wildlife loot tables (with Fire Aspect smelting + Looting), and verify weights against `config/servercore/config.yml` (`CREATURE: 15`, `WATER_AMBIENT: 28`, `WATER_CREATURE: 8`).
+
+### C. Materials, Copycats & AlmostUnified
+- **Explicit priorities only:** Keep `mod_priorities` in `minecraft/config/almostunified/unification/materials.json` ordered (`minecraft > create > createmetallurgy > create_new_age > createdieselgenerators > createaddition > createdeco > createcasing > silentgear`). Never rely on alphabetical fallback for overlapping ingots, plates, rods, wires, or dusts.
+- **Preserve intentional variants:** Keep `c:rods/wooden` (`aether:skyroot_stick`, `silentgear:netherwood_stick`) and crop crates vs burlap bags (`c:storage_blocks/{beetroot,carrot,onion,potato,tomato}`) in `ignored_tags`.
+- **Single copycat owner:** **Create: Copycats+** owns copycats; disable competing copycat feature flags in other Create addons (like `create_connected-common.toml`).
+
+### D. Food, Salt, Seafood, Biofuels & Seasons
+- **Additive tags only:** Put cross-mod bridges (`"replace": false`) in `food_unification/` (`c:salt`, `c:salts`, `c:dusts/salt`, dairy, dough/flour, crops, eggs, meats, `c:foods/raw_*` & `cooked_*`).
+- **Fix hardcoded recipes:** If a new food mod hardcodes its own salt, milk, cheese, or egg instead of a tag, override those recipes to accept `#c:*` tags.
+- **Fuel & seasons:** Register new fermentable crops/fruits in `pack_cohesion/` under `#createdieselgenerators:fermentable` and Serene Seasons `spring/summer/autumn/winter_crops` tags (`out_of_season_crop_behavior = 0`).
+
+### E. Progression, Tools & Client Polish
+- **Progression invariants:** Keep Waystones discovery-only (`waystones_balance/` + `everycomp-entries.toml`), total max health capped at **21 hearts** (`10` base + `6` Spice of Life + `5` Aether), RSInfinityBooster power-gated (`512` / `2048` FE/t), and Mobile Packages Robo-Bees capped (`256` blocks).
+- **Tree felling:** Add any new modded saw/paxel/special axe tools to `config/fallingtrees/common.json`.
+- **Particles & UI hygiene:** `Particular` owns water/splash/spore overlaps; `Subtle Effects` owns other ambient particles. Disable debug overlays, update checker nags, and intrusive HUD notification bells in new mod configs. Keep keybinds and the 17-pack resource priority order synced between `minecraft/options.txt` and `minecraft/config/yosbr/options.txt`.
+
+---
+
+## 4. Validation & Documentation Before Finishing
+
+1. **Validate all edits:** Parse modified TOML (`tomllib`) and JSON (`json.load`) files, verify non-tag/non-vanilla datapack override paths match exact paths inside `minecraft/mods/*.jar`, and confirm referenced item/block IDs exist.
+2. **Keep docs concise & accurate:** Update `README.md` and relevant files under `docs/` (`CUSTOMIZATIONS.md`, `BALANCE_AND_UNIFICATION.md`, `WORLDGEN_AND_CLIENT_DEFAULTS.md`, `ANIMAL_DEDUPLICATION_REPORT.md`, `docs/README.md`) with verified counts only.
+3. **Sync:** Run `C:\Users\barry\AppData\Local\Python\bin\python.exe scripts\sync_from_prism.py --no-git` and confirm `0` skipped mods, resource packs, shader packs, or tracked config entries.
