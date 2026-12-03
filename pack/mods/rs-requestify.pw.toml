@@ -1,0 +1,25 @@
+filename = 'rsrequestify-1.21.1-3.0.0.jar'
+name = 'Refined Storage: Requestify'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'beta'
+x-prismlauncher-version-number = 'rsrequestify-1.21.1-3.0.0.jar'
+
+[download]
+hash = 'a482e2f7a535adde55ea6125a3f53f385d3a75ea'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 7156196
+project-id = 307788
+
+[[x-prismlauncher-dependencies]]
+addonId = '287342'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '243076'
+type = 'REQUIRED'

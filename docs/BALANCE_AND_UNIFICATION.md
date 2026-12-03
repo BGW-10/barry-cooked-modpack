@@ -1,6 +1,6 @@
 # Barry Cooked — Balance & Unification
 
-Balance tuning and cross-mod unification rules keeping **Barry Cooked** (`Minecraft 1.21.1` / `NeoForge 21.1.268`) cohesive across all 286 mods.
+Balance tuning and cross-mod unification rules keeping **Barry Cooked** (`Minecraft 1.21.1` / `NeoForge 21.1.268`) cohesive across all 296 mods.
 
 ---
 
@@ -20,22 +20,22 @@ Balance tuning and cross-mod unification rules keeping **Barry Cooked** (`Minecr
   - **Artifacts (`artifacts/general.toml`):** `artifactRarity = 1.35`, `campsiteCount = 24`.
   - **Lootr (`lootr-common.toml`):** `blast_resistant = true` protects unlooted chests from explosions.
   - **Aether (`aether-common/server.toml`):** Berry Bush & Crystal Fruit harvest parity enabled, unified Accessories menu enabled, Patreon popup hidden.
-  - **Veinminer, Tree Felling & Guidebooks:** Veinminer `mergeItemDrops = true` (update nag off); `TreeChop` (`choppingRequiresFastBreakingTool = true`) + `Falling Trees` (`requireTool = true`, `silentgear:saw` + `paxel` whitelisted); **Eccentric Tome** bundles 8 extra pack manuals + Ars addon aliases.
+  - **Veinminer, Tree Felling & Guidebooks:** Veinminer `mergeItemDrops = true` (update nag off); `TreeChop` (`choppingRequiresFastBreakingTool = true`) + `Falling Trees` (`requireTool = true`, `silentgear:saw` + `paxel` whitelisted); **Eccentric Tome** bundles 9 extra pack manuals (incl. `silentgear:material_book`) + Ars addon aliases.
 - **Vanilla Anti-Grind Loot (`pack_cohesion/`):**
-  - `shulker`: guaranteed `1–2x shulker_shell` (+ Looting) · `husk`: `1–2x sand` (+ Looting) · `wither_skeleton`: `5%` base skull chance (+ Looting) · `goat`: `1–2x mutton` (smelts on fire + Looting) · `drowned`: `25%` base copper ingot chance (+ Looting).
+  - `shulker`: guaranteed `1–2x shulker_shell` (+ Looting) · `phantom`: guaranteed `1–2x phantom_membrane` (+ Looting) · `husk`: `1–2x sand` (+ Looting) · `wither_skeleton`: `5%` base skull chance (+ Looting) · `goat`: `1–2x mutton` (smelts on fire + Looting) · `polar_bear`: `1–2x naturalist:fur` (+ Looting) · `drowned`: `25%` base copper ingot chance (+ Looting).
 
 ---
 
 ## 2. Cross-Mod Unification
 
 - **Materials & Copycats (`almostunified/unification/materials.json`, `create_connected-common.toml`):**
-  - `mod_priorities`: `["minecraft", "create", "create_new_age", "createdieselgenerators", "createaddition", "silentgear"]` with `loot_unification: true`.
+  - `mod_priorities`: `["minecraft", "create", "createmetallurgy", "create_new_age", "createdieselgenerators", "createaddition", "createdeco", "createcasing", "silentgear"]` with `loot_unification: true` and `ignored_tags` preserving `c:rods/wooden` and Farm & Charm crop bags (`c:storage_blocks/beetroot`, `carrot`, `onion`, `potato`, `tomato`).
   - Disabled `create_connected` copycats (`copycats = false`) so **Create: Copycats+** owns all copycats cleanly.
-- **Food, Dairy & Animal Meat Tags (`food_unification/`):**
-  - Additive (`replace: false`) bridges across Farmer's Delight, Cultural Delights, Create, The Aether, Hybrid Birds, Primal, Clutter: Bestiary, and `[Let's Do]` (`Farm & Charm`, `Bakery`, `Candlelight`, `Meadow`):
+- **Food, Dairy, Salt & Seafood Tags (`food_unification/`):**
+  - Additive (`replace: false`) bridges across Farmer's Delight, Cultural Delights, Ocean's Delight, Alex's Mobs Delight, Hybrid Delights, Create, The Aether, Hybrid Birds, Primal, Clutter: Bestiary, and `[Let's Do]` (`Farm & Charm`, `Bakery`, `Candlelight`, `Meadow`):
   - **Crops/Baking:** `tomato`, `onion`, `cabbage`, `leafy_green`, `lettuce`, `corn`, `dough`, `flour`.
-  - **Dairy & Salt:** `candlelight:mozzarella` ↔ `culturaldelights:cheese_wedge` · `culturaldelights:butter` ↔ `farm_and_charm:butter` · `culturaldelights:salt` ↔ `meadow:alpine_salt` · `meadow:wooden_milk_bucket`, `farmersdelight:milk_bottle`, and `aether:skyroot_milk_bucket` (`+` unified `#c:eggs` `skyroot_milk_bucket_cake` recipe, disabling duplicate `skyroot_milk_bucket_moa_egg_cake`).
-  - **Eggs & Meat:** Hybrid Birds eggs (`c:eggs`), Goose/Puffin/Turducken poultry, and Primal/Clutter Venison across `c:foods/*_meat`, `c:foods/*_chicken`, `c:foods/*_venison`, and `minecraft:meat`.
+  - **Dairy & Salt:** `candlelight:mozzarella` ↔ `culturaldelights:cheese_wedge` · `culturaldelights:butter` ↔ `farm_and_charm:butter` · `culturaldelights:salt` ↔ `meadow:alpine_salt` ↔ `hybrid_delights:salt` (+ 11 Hybrid Delights roe/salted fish recipes switched to `#c:salts`) · `meadow:wooden_milk_bucket`, `farmersdelight:milk_bottle`, and `aether:skyroot_milk_bucket` (`+` unified `#c:eggs` `skyroot_milk_bucket_cake` recipe, disabling duplicate `skyroot_milk_bucket_moa_egg_cake`).
+  - **Seafood, Eggs & Meat:** Calamari/tentacles/fish fillets bridged across Ocean's Delight, Cultural Delights, Hybrid Aquatic/Delights, and Alex's Mobs Delight (`c:foods/raw_squid`, `cooked_squid`, `raw_calamari`, `cooked_calamari`, `raw_fish`, `cooked_fish`); Hybrid Birds eggs (`c:eggs`), Goose/Puffin/Turducken poultry, and Primal/Clutter Venison across `c:foods/*_meat`, `c:foods/*_chicken`, `c:foods/*_venison`, and `minecraft:meat`.
 - **Biofuels & Seasons (`pack_cohesion/`):**
-  - Bridges `Create: Diesel Generators` ↔ `Create Crafts & Additions` (`c:ethanol`, `c:biofuel`, `c:fuel`) and adds modded crops to `#createdieselgenerators:fermentable`.
-  - Fixes `[Let's Do] Farm & Charm`'s misplaced `data/sereneseasons/block/` tag path and registers seasonal crop tags (`spring/summer/autumn/winter_crops`) for **Cultural Delights**, **Vinery**, **HerbalBrews**, and **Brewery** (`out_of_season_crop_behavior = 0`).
+  - Bridges `Create: Diesel Generators` ↔ `Create Crafts & Additions` (`c:ethanol`, `c:biofuel`, `c:fuel`) and adds modded crops + **Fish of Thieves** tropical fruits (`banana`, `coconut`, `mango`, `pineapple`, `pomegranate`) to `#createdieselgenerators:fermentable`.
+  - Fixes `[Let's Do] Farm & Charm`'s misplaced `data/sereneseasons/block/` tag path and registers seasonal crop tags (`spring/summer/autumn/winter_crops`) for **Cultural Delights**, **Vinery**, **HerbalBrews**, **Brewery**, and **Fish of Thieves** (`out_of_season_crop_behavior = 0`).

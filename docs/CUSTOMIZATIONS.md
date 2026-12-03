@@ -1,6 +1,6 @@
 # Barry Cooked — Pack Customizations
 
-Master registry for **Barry Cooked** (`Minecraft 1.21.1` / `NeoForge 21.1.268`). Only the **37 paths** in [`tracked-configs.txt`](../tracked-configs.txt) are synced into `pack/` and tracked in Git.
+Master registry for **Barry Cooked** (`Minecraft 1.21.1` / `NeoForge 21.1.268`). Only the **39 paths** in [`tracked-configs.txt`](../tracked-configs.txt) are synced into `pack/` and tracked in Git.
 
 ---
 
@@ -8,20 +8,21 @@ Master registry for **Barry Cooked** (`Minecraft 1.21.1` / `NeoForge 21.1.268`).
 
 | Tracked Path | Purpose | Summary |
 | :--- | :--- | :--- |
-| `naturalist-server.toml` | Animal dedup | Disabled 12 overlapping mobs (kept `black_bear`). |
-| `amc.json` | Animal dedup | Zeroed `grizzlyBear`, `crocodile`, `rhinoceros`, `tiger` spawn weights. |
+| `naturalist-server.toml` | Animal dedup | Disabled 20 overlapping mobs (kept `black_bear`, `bass`, `alligator`, etc.). |
+| `amc.json` | Animal dedup | Zeroed `grizzlyBear` & `crocodile` weights (restored `tiger: 30`, `rhinoceros: 24`). |
 | `primal-common.toml` | Animal dedup | Disabled Primal sharks (`enableSingle/GroupSharkSpawn = false`). |
 | `wildernature-common.toml` | Animal dedup | Zeroed 12 overlapping weights (kept Beaver, Dog, Minisheep, Squirrel, Swift Fox, Termite). |
-| `clutter/clutterbestiary_config.json` | Animal dedup | Disabled 9 overlapping spawns (kept Butterfly, Kiwi, Coati, Stoat, etc.). |
+| `clutter/clutterbestiary_config.json` | Animal dedup | Disabled 10 overlapping spawns incl. Seahorse (kept Butterfly, Kiwi, Coati, Stoat, etc.). |
 | `crittersandcompanions-common.json5` | Animal dedup | Emptied `snail` spawn list (`[]`). |
 | `fowlplay.json5` | Bird dedup & caps | Disabled `customChickenModel`, zeroed 5 overlaps, set `BIRDS: 14` / `AMBIENT_BIRDS: 12`, tuned Sparrow (`10`). |
-| `servercore/config.yml` | TPS & mobcaps | `CREATURE` `mobcap: 15` (`spawn-interval: 300`), `xp`/`item-merge-radius: 1.5`, `lobotomize-villagers: true`, `activation-range: true` (Create contraptions + Robo-Bees excluded). |
+| `servercore/config.yml` | TPS & mobcaps | `CREATURE: 15` (`spawn-interval: 300`), `WATER_AMBIENT: 28`, `WATER_CREATURE: 8`, `xp`/`item-merge-radius: 1.5`, `lobotomize-villagers: true`, `activation-range: true` (Create contraptions + Robo-Bees excluded). |
+| `fishofthieves.json` | Aquatic balance | Debug structure overlay off; rebalanced `splashtail`/`pondie` (`10`) and `wrecker` (`20`) fish weights. |
 | `moreculling.toml` | Rendering FPS | `leavesCullingMode = "DEPTH"` (depth `2`), `includeMangroveRoots = true`. |
 | `modernfix-mixins.properties` | RAM & load perf | Enabled `dynamic_resources`, `deduplicate_location`, and `faster_item_rendering`. |
 | `adorablehamsterpets/worldgen.toml` | Spawn polish | Reduced `spawnWeight` (`30 → 10`) and removed `minecraft:deep_dark`. |
 | `adorablehamsterpets/ui.toml` | UI cleanup | Disabled announcement bell across HUD/menus/server while keeping Hamster Tips guidebook. |
 | `everycomp-entries.toml` | Compat cleanup | Disabled broken `candlelight`/`mcwfences`/`meadow`/`another_furniture` clutter and `stone_type.waystones`. |
-| `almostunified/unification/materials.json` | Material unif. | `mod_priorities` set for Vanilla/Create 6/New Age/Diesel/C&A/Silent Gear + `loot_unification: true`. |
+| `almostunified/unification/materials.json` | Material unif. | `mod_priorities` incl. `createdeco` > `createcasing` + `ignored_tags` protecting `c:rods/wooden` and crop crates/bags (`loot_unification: true`). |
 | `create_connected-common.toml` | Copycat unif. | Disabled `[feature_categories] copycats = false` so Create: Copycats+ owns all copycats. |
 | `waystones-common.toml` | Transport balance | Wild distance `40` chunks, `0.025` XP scaling, cap `30`, `0.5x` global discount, `transportPets = "ENABLED"`. |
 | `sparsestructures.json5` | Worldgen pacing | `spreadFactor: 1.4`, `villages: 1.25`, `nether_complexes: 1.15`, `woodland_mansions: 1.5`, `strongholds`/`end_cities: 1.0`. |
@@ -30,10 +31,11 @@ Master registry for **Barry Cooked** (`Minecraft 1.21.1` / `NeoForge 21.1.268`).
 | `solcc-common.toml` | Health balance | `saturationThreshold = 2.5`, `maxBonusHearts = 6` (`21` max hearts total with Aether). |
 | `lootr-common.toml` | Loot protection | `blast_resistant = true` against Creeper/TNT blasts. |
 | `rsinfinitybooster-server.toml` | Progression balance | Raised `infinityCard` (`512 FE/t`) and `dimensionCard` (`2048 FE/t`). |
+| `universalgrid-common.toml` | RS2 parity | Raised Universal Grid `energyCapacity` (`1000 → 3200` FE) to match RS2 Wireless Grids. |
 | `create_mobile_packages-server.toml` | Logistics balance | Capped `beeMaxDistance = 256` to keep trains/hypertubes relevant. |
 | `artifacts/general.toml` | Loot pacing | `artifactRarity = 1.35`, underground `campsiteCount = 24`. |
 | `Veinminer/settings.json` | QoL | `mergeItemDrops: true`; update checker suppressed. |
-| `eccentrictome-common.toml` | Guidebook unif. | Whitelisted 8 extra pack manuals + Ars Nouveau addon aliases. |
+| `eccentrictome-common.toml` | Guidebook unif. | Whitelisted 9 extra pack manuals (incl. `silentgear:material_book`) + Ars Nouveau addon aliases. |
 | `treechop-common.toml` | Tree felling | `choppingRequiresFastBreakingTool = true`; debug spam off. |
 | `fallingtrees/common.json` | Tree physics | `requireTool = true`; whitelisted `silentgear:saw` and `paxel` alongside `#minecraft:axes`. |
 | `particular-common.toml` | Particle dedup | Disabled 9 overlapping effects owned by Subtle Effects. |
@@ -57,10 +59,10 @@ Applied once on first launch via **YOSBR** so personal player tweaks persist acr
 
 ## 3. Moonlight Global Datapacks (`pack/moonlight-global-datapacks/`, `pack_format: 48`)
 
-1. **`animal_deduplication/` (52 files):** Disables 8 Tide ambient spawns, 4 Naturalist bird tags, Primal Frozen Peaks eagle, and 4 Hybrid Birds overlaps (throttling 5 survivors); repoints 3 WilderNature commissions; adds 9 crafting/cutting bridges; upgrades 17 wildlife loot tables. See [`ANIMAL_DEDUPLICATION_REPORT.md`](ANIMAL_DEDUPLICATION_REPORT.md).
-2. **`food_unification/` (37 files):** Cross-tags tomato, onion, cabbage/lettuce, corn, dough, flour, butter, cheese, milk (`farmersdelight:milk_bottle`, `meadow:wooden_milk_bucket`, `aether:skyroot_milk_bucket`), salt, Hybrid Birds eggs/poultry, and Primal/Clutter Venison, plus unifies `aether:skyroot_milk_bucket_cake` to `#c:eggs`.
+1. **`animal_deduplication/` (107 files):** Disables 17 Tide ambient spawns, 4 Naturalist bird tags, Primal Frozen Peaks eagle, 4 Hybrid Birds overlaps (throttling 5), 39 Hybrid Aquatic modifiers (13 overlaps incl. Orca), and Upgrade Aquatic Lionfish (throttling Nautilus/Pike); repoints 3 WilderNature commissions; adds 13 crafting/cutting bridges; upgrades 17 wildlife loot tables. See [`ANIMAL_DEDUPLICATION_REPORT.md`](ANIMAL_DEDUPLICATION_REPORT.md).
+2. **`food_unification/` (54 files):** Cross-tags tomato, onion, cabbage/lettuce, corn, dough, flour, butter, cheese, milk (`farmersdelight:milk_bottle`, `meadow:wooden_milk_bucket`, `aether:skyroot_milk_bucket`), salt (`culturaldelights:salt`, `meadow:alpine_salt`, `hybrid_delights:salt` + 11 Hybrid Delights `#c:salts` recipe overrides), seafood/calamari/fish slices, Hybrid Birds eggs/poultry, and Primal/Clutter Venison, plus unifies `aether:skyroot_milk_bucket_cake` to `#c:eggs`.
 3. **`waystones_balance/` (26 files):** Disables from-scratch crafting (`neoforge:false`) for all 10 Waystones and 15 Sharestones while keeping Scrolls, Warp Stones, Warp Plates, and Portstones craftable.
-4. **`pack_cohesion/` (20 files):** Bridges `Create: Diesel Generators` ↔ `C&A` biofuels (`c:ethanol`, `c:biofuel`, `c:fuel`) and expands `#createdieselgenerators:fermentable`; fixes Farm & Charm's `sereneseasons` path and adds seasonal crop tags for Cultural Delights, Vinery, HerbalBrews, and Brewery; adds 5 vanilla anti-grind mob loot tables (`shulker`, `husk`, `wither_skeleton`, `goat`, `drowned`); and silences `terralith:toast`.
+4. **`pack_cohesion/` (22 files):** Bridges `Create: Diesel Generators` ↔ `C&A` biofuels (`c:ethanol`, `c:biofuel`, `c:fuel`) and expands `#createdieselgenerators:fermentable` (incl. Fish of Thieves fruits); fixes Farm & Charm's `sereneseasons` path and adds seasonal crop tags for Cultural Delights, Vinery, HerbalBrews, Brewery, and Fish of Thieves; adds 7 vanilla anti-grind mob loot tables (`shulker`, `phantom`, `husk`, `wither_skeleton`, `goat`, `polar_bear`, `drowned`); and silences `terralith:toast`.
 
 ---
 

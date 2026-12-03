@@ -2,17 +2,17 @@
 	remove_all_bugs = false
 
 	[disable_mobs.aquatic_mobs]
-		anglerfish_removed = false
+		anglerfish_removed = true
 		bass_removed = false
 		blobfish_removed = true
 		catfish_removed = true
 		clam_removed = false
-		giant_isopod_removed = false
+		giant_isopod_removed = true
 		great_white_shark_removed = true
-		jellyfish_removed = false
-		piranha_removed = false
-		ray_removed = false
-		starfish_removed = false
+		jellyfish_removed = true
+		piranha_removed = true
+		ray_removed = true
+		starfish_removed = true
 		whale_removed = false
 
 	[disable_mobs.land_mobs]
@@ -38,9 +38,9 @@
 		mole_removed = false
 		ostrich_removed = false
 		rat_removed = false
-		rhino_removed = false
+		rhino_removed = true
 		snake_removed = true
-		tiger_removed = false
+		tiger_removed = true
 		tortoise_removed = false
 		turkey_removed = false
 		vulture_removed = false

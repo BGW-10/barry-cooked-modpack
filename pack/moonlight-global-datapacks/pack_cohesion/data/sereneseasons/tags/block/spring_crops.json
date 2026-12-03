@@ -12,6 +12,30 @@
     "herbalbrews:tea_plant",
     "herbalbrews:yerba_mate_plant",
     "brewery:hops_crop",
-    "brewery:hops_crop_body"
+    "brewery:hops_crop_body",
+    {
+      "id": "fishofthieves:pineapple_crop",
+      "required": false
+    },
+    {
+      "id": "fishofthieves:pomegranate_plant",
+      "required": false
+    },
+    {
+      "id": "fishofthieves:tall_pomegranate_plant",
+      "required": false
+    },
+    {
+      "id": "fishofthieves:mango_sapling",
+      "required": false
+    },
+    {
+      "id": "fishofthieves:pomegranate_sapling",
+      "required": false
+    },
+    {
+      "id": "fishofthieves:banana_shoots",
+      "required": false
+    }
   ]
 }

@@ -1,6 +1,7 @@
 {
   "replace": false,
   "values": [
-    "meadow:alpine_salt"
+    "meadow:alpine_salt",
+    "hybrid_delights:salt"
   ]
 }

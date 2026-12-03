@@ -17,6 +17,30 @@
     "herbalbrews:coffee_beans",
     "herbalbrews:rooibos_leaf",
     "herbalbrews:tea_blossom",
-    "brewery:hops"
+    "brewery:hops",
+    {
+      "id": "fishofthieves:pineapple_seeds",
+      "required": false
+    },
+    {
+      "id": "fishofthieves:pomegranate_seeds",
+      "required": false
+    },
+    {
+      "id": "fishofthieves:mango_pit",
+      "required": false
+    },
+    {
+      "id": "fishofthieves:mango_sapling",
+      "required": false
+    },
+    {
+      "id": "fishofthieves:pomegranate_sapling",
+      "required": false
+    },
+    {
+      "id": "fishofthieves:banana_shoots",
+      "required": false
+    }
   ]
 }

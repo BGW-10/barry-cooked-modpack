@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "alexsmobs:lobster_tail"
+    },
+    {
+      "item": "alexsmobs:lobster_tail"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "hybrid_aquatic:raw_lobster"
+  }
+}

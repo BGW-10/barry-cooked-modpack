@@ -1,6 +1,7 @@
 {
   "replace": false,
   "values": [
-    "culturaldelights:salt"
+    "culturaldelights:salt",
+    "hybrid_delights:salt"
   ]
 }

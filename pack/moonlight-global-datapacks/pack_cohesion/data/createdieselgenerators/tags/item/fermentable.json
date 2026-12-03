@@ -32,6 +32,26 @@
     {
       "id": "#c:foods/cabbage",
       "required": false
+    },
+    {
+      "id": "fishofthieves:banana",
+      "required": false
+    },
+    {
+      "id": "fishofthieves:coconut",
+      "required": false
+    },
+    {
+      "id": "fishofthieves:mango",
+      "required": false
+    },
+    {
+      "id": "fishofthieves:pineapple",
+      "required": false
+    },
+    {
+      "id": "fishofthieves:pomegranate",
+      "required": false
     }
   ]
 }

@@ -23,6 +23,13 @@
 		[types.stone_type.aether]
 			holystone = true
 
+		[types.stone_type.hybrid_aquatic]
+			schist = true
+			chimneystone = true
+
+		[types.stone_type.upgrade_aquatic]
+			tooth = true
+
 		[types.wood_type.ars_nouveau]
 			archwood = true
 
@@ -50,6 +57,16 @@
 
 		[types.wood_type.aether]
 			skyroot = true
+
+		[types.wood_type.fishofthieves]
+			coconut = true
+
+		[types.wood_type.hybrid_aquatic]
+			driftwood = true
+
+		[types.wood_type.upgrade_aquatic]
+			driftwood = true
+			river = true
 
 		[types.leaves_type.ars_nouveau]
 			blue_archwood = true
@@ -92,6 +109,12 @@
 			crystal_fruit = true
 			holiday = true
 			decorated_holiday = true
+
+		[types.leaves_type.fishofthieves]
+			mango = true
+
+		[types.leaves_type.upgrade_aquatic]
+			river = true
 
 		[types.mud_type.deeperdarker]
 			sculk_grime = true

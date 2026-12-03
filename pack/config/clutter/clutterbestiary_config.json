@@ -125,7 +125,7 @@
   },
   "seahorse_spawn_enabled": {
     "comment": "Enable seahorse spawning?",
-    "value": true
+    "value": false
   },
   "woodpecker_spawn_weight": {
     "comment": "Spawn weight for woodpecker.",

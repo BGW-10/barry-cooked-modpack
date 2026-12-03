@@ -2,9 +2,12 @@
   "mod_priorities": [
     "minecraft",
     "create",
+    "createmetallurgy",
     "create_new_age",
     "createdieselgenerators",
     "createaddition",
+    "createdeco",
+    "createcasing",
     "silentgear"
   ],
   "priority_overrides": {},
@@ -31,7 +34,14 @@
     "c:storage_blocks/{material}",
     "c:wires/{material}"
   ],
-  "ignored_tags": [],
+  "ignored_tags": [
+    "c:rods/wooden",
+    "c:storage_blocks/beetroot",
+    "c:storage_blocks/carrot",
+    "c:storage_blocks/onion",
+    "c:storage_blocks/potato",
+    "c:storage_blocks/tomato"
+  ],
   "ignored_items": [],
   "ignored_recipe_types": [
     "cucumber:shaped_tag"

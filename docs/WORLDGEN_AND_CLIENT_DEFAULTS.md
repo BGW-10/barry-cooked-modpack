@@ -27,7 +27,7 @@ Applied once on first launch without overwriting personal player tweaks on later
 - `OverrideJavaArgs=true`, `JvmArgs=-XX:+UseZGC -XX:+ZGenerational` (Java 21 Generational ZGC prevents Distant Horizons + shader GC hitches).
 
 ### Optimization Defaults
-- **ServerCore (`servercore/config.yml`):** `xp`/`item-merge-radius: 1.5`, `lobotomize-villagers: true`, `activation-range: true` (excluding Create contraptions & Robo-Bees), and `CREATURE` `mobcap: 15` (`spawn-interval: 300`).
+- **ServerCore (`servercore/config.yml`):** `xp`/`item-merge-radius: 1.5`, `lobotomize-villagers: true`, `activation-range: true` (excluding Create contraptions & Robo-Bees), and `CREATURE: 15` (`spawn-interval: 300`), `WATER_AMBIENT: 28`, `WATER_CREATURE: 8`.
 - **MoreCulling (`moreculling.toml`):** `leavesCullingMode = "DEPTH"` (depth `2`), `includeMangroveRoots = true`.
 - **ModernFix (`modernfix-mixins.properties`):** `mixin.perf.dynamic_resources`, `deduplicate_location`, and `faster_item_rendering` enabled.
 

@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "amcdelight:fish_fillet",
+    "amcdelight:catfish_slice",
+    "hybrid_delights:pufferfish_slice",
+    "hybrid_delights:ray_wing",
+    "oceansdelight:fugu_slice"
+  ]
+}

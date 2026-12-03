@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "amcdelight:cooked_fish_fillet",
+    "amcdelight:cooked_catfish_slice",
+    "hybrid_delights:cooked_pufferfish_slice",
+    "hybrid_delights:cooked_ray_wing"
+  ]
+}

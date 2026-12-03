@@ -35,6 +35,8 @@ config/xaero/lib/common.cfg
 config/create_connected-common.toml
 config/moreculling.toml
 config/modernfix-mixins.properties
+config/universalgrid-common.toml
+config/fishofthieves.json
 moonlight-global-datapacks/animal_deduplication
 moonlight-global-datapacks/food_unification
 moonlight-global-datapacks/waystones_balance

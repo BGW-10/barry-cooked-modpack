@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "hybrid_delights:pufferfish_slice"
+    },
+    {
+      "tag": "c:salts"
+    },
+    {
+      "tag": "c:salts"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "hybrid_delights:salted_pufferfish_slice"
+  }
+}
