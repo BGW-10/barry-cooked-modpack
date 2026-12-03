@@ -1,0 +1,34 @@
+{
+  "type": "create:mechanical_crafting",
+  "pattern": [
+    "  PS ",
+    "S  S ",
+    "HG_EP",
+    "S  S ",
+    "  PS "
+  ],
+  "key": {
+    "H": {
+      "item": "immersive_aircraft:hull"
+    },
+    "G": {
+      "item": "immersive_aircraft:industrial_gears"
+    },
+    "E": {
+      "item": "immersive_aircraft:engine"
+    },
+    "P": {
+      "item": "immersive_aircraft:propeller"
+    },
+    "S": {
+      "item": "immersive_aircraft:sail"
+    },
+    "_": {
+      "tag": "create:seats"
+    }
+  },
+  "result": {
+    "id": "man_of_many_planes:economy_plane"
+  },
+  "accept_mirrored": true
+}

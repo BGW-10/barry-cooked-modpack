@@ -1,6 +1,6 @@
 # Barry Cooked — Balance & Unification
 
-Balance tuning and cross-mod unification rules keeping **Barry Cooked** (`Minecraft 1.21.1` / `NeoForge 21.1.268`) cohesive across all 297 mods.
+Balance tuning and cross-mod unification rules keeping **Barry Cooked** (`Minecraft 1.21.1` / `NeoForge 21.1.268`) cohesive across all 299 mods.
 
 ---
 
@@ -23,6 +23,7 @@ Balance tuning and cross-mod unification rules keeping **Barry Cooked** (`Minecr
   - **Veinminer, Tree Felling & Guidebooks:** Veinminer `mergeItemDrops = true` (update nag off); `TreeChop` (`choppingRequiresFastBreakingTool = true`) + `Falling Trees` (`requireTool = true`, `silentgear:saw` + `paxel` whitelisted); **Eccentric Tome** bundles 9 extra pack manuals + Ars addon aliases, and new players spawn once with a **pre-loaded Eccentric Tome** (`Hamster Tips`, `Animal Dictionary`, `Worn Notebook`, `Book of Materials`, `Fishing Journal`) instead of 5 loose books.
   - **Multiplayer Sleep (`pack_cohesion/`):** Initializes vanilla `playersSleepingPercentage` to `50` once per world (respected automatically by **Seamless Sleep**) without overriding future manual `/gamerule` changes.
   - **Universal Creature Net (`pack_cohesion/`):** Expands `#hapi:net_catchable` (`hapi:creature_net`) across Tide, Fish of Thieves, Upgrade Aquatic, Naturalist, Critters & Companions, Ben's Sharks, Friends&Foes, Clutter: Bestiary, Fowl Play, and Alex's Mobs.
+  - **Aircraft & Fuel Integration (`immersive_aircraft.json` + `pack_cohesion/`):** `fuelConsumption = 1.25` with non-destructive crashes/weapons (`enableCrashBlockDestruction = false`, `weaponsAreDestructive = false`), Create fluid fuel support (`plant_oil`/`seed_oil`, `ethanol`/`bioethanol`, `biodiesel`, `diesel`, `gasoline`), and `22` Create 6 aircraft recipes in `pack_cohesion/` (`20` adapted from `nicky__21`'s *Create Immersive Aircrafts* datapack with `bamboo_hopper` balanced to Hulls, plus `2` Mechanical Crafting recipes for `man_of_many_planes`).
 - **Vanilla Anti-Grind Loot (`pack_cohesion/`):**
   - `shulker`: guaranteed `1–2x shulker_shell` (+ Looting) · `phantom`: guaranteed `1–2x phantom_membrane` (+ Looting) · `husk`: `1–2x sand` (+ Looting) · `wither_skeleton`: `5%` base skull chance (+ Looting) · `goat`: `1–2x mutton` (smelts on fire + Looting) · `polar_bear`: `1–2x naturalist:fur` (+ Looting) · `drowned`: `25%` base copper ingot chance (+ Looting).
 

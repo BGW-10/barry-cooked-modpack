@@ -1,6 +1,6 @@
 # Barry Cooked — Documentation Hub
 
-**Baseline:** Minecraft `1.21.1` · NeoForge `21.1.268` · **297 Mods** · **15 Resource Packs** · **3 Shader Packs**
+**Baseline:** Minecraft `1.21.1` · NeoForge `21.1.268` · **299 Mods** · **16 Resource Packs** · **3 Shader Packs**
 
 A cohesive multiplayer **Vanilla+ Exploration, Create 6 Engineering, Cozy Agriculture, and Fantasy Adventure** modpack tuned for Distant Horizons + shaders without mod bloat or duplicate clutter.
 

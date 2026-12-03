@@ -1,0 +1,37 @@
+{
+  "type": "create:mechanical_crafting",
+  "pattern": [
+    "  DR ",
+    " BHB ",
+    "RHXMP",
+    " BHB ",
+    "  DR "
+  ],
+  "key": {
+    "X": {
+      "item": "immersive_aircraft:biplane"
+    },
+    "H": {
+      "item": "immersive_aircraft:hull_reinforcement"
+    },
+    "B": {
+      "item": "create:brass_sheet"
+    },
+    "M": {
+      "item": "create:precision_mechanism"
+    },
+    "P": {
+      "item": "immersive_aircraft:enhanced_propeller"
+    },
+    "R": {
+      "item": "immersive_aircraft:sail"
+    },
+    "D": {
+      "item": "minecraft:red_dye"
+    }
+  },
+  "result": {
+    "id": "man_of_many_planes:scarlet_biplane"
+  },
+  "accept_mirrored": true
+}

@@ -77,6 +77,10 @@ file = "config/geo_mod/geo_mod.json"
 hash = "640411fe8e239be5c12a67db6f0a5a583eb1a1422b8647ba7ee8f63868710c57"
 
 [[files]]
+file = "config/immersive_aircraft.json"
+hash = "cd2af4b882d2037ac406ff380caca3fc585fe8ed2d5e0c1a2dd4320859ed820d"
+
+[[files]]
 file = "config/inventoryprofilesnext/integrationHints/accessories.json"
 hash = "03fac527be0ec3f440afe443887ae42dfeea81a2cf8e2284322d17b007dd7a0b"
 
@@ -202,7 +206,7 @@ hash = "97695c87c436b2497cc784d12e2d9e91d9a9932783a62f57bb6afad377ea8d99"
 
 [[files]]
 file = "config/yosbr/options.txt"
-hash = "7239d87aa793eff0bfc4e0a17cd8744b3a34b4e89e9515f42230d69f6c6018a2"
+hash = "c7c165f16b711a741cd7209c97ad12996ee239f21dc2171102e745a00fc8c21b"
 
 [[files]]
 file = "config/yosbr/shaderpacks/ComplementaryReimagined_r5.10.zip.txt"
@@ -948,6 +952,11 @@ hash = "875e5f3578f789d54d000e50f2b9a82e0cafa126da7912fc7fd0ee4cdfac3bf4"
 metafile = true
 
 [[files]]
+file = "mods/immersive-aircraft.pw.toml"
+hash = "6eeb4fa4ffd462b2afbec441af24042a6f2475c7fb10ad73afddf51f3f9e7cfe"
+metafile = true
+
+[[files]]
 file = "mods/incendium.pw.toml"
 hash = "e443a1a9c9ce94cab4fa341011234f2bd4d8439ca420192cd80a95aeace026f0"
 metafile = true
@@ -1155,6 +1164,11 @@ metafile = true
 [[files]]
 file = "mods/macaws-windows.pw.toml"
 hash = "27364bc2a88e88d8c67f889cb1a8898e68c6a2ec1210ded63d7e41a48d9fb984"
+metafile = true
+
+[[files]]
+file = "mods/man-of-many-planes.pw.toml"
+hash = "217bebf646f981e405540f8e6706eb7886ec8d2d5ce72758c4ea5fbc72b56740"
 metafile = true
 
 [[files]]
@@ -2366,6 +2380,94 @@ file = "moonlight-global-datapacks/pack_cohesion/data/hapi/tags/entity_type/net_
 hash = "a770d2c67a20c16efbcd2f1a322436e1fa60b61fad91f2e028b57bca3817beda"
 
 [[files]]
+file = "moonlight-global-datapacks/pack_cohesion/data/immersive_aircraft/recipe/airship.json"
+hash = "fb179376c3718fbbdd1883d6a3682a6e24e24215028c63f5691e0623f4e6ff9d"
+
+[[files]]
+file = "moonlight-global-datapacks/pack_cohesion/data/immersive_aircraft/recipe/bamboo_hopper.json"
+hash = "708550763f51d909a5cec2c3fbccd341ce4a176e8940e529b645bca9b46af459"
+
+[[files]]
+file = "moonlight-global-datapacks/pack_cohesion/data/immersive_aircraft/recipe/biplane.json"
+hash = "41caa319a060c389b0fc5209bfa4923e296222a92553c19ac234fb6a0b4fd09f"
+
+[[files]]
+file = "moonlight-global-datapacks/pack_cohesion/data/immersive_aircraft/recipe/boiler.json"
+hash = "04c835baf653c1103dea05e7f4a8b4acc77efa327dabe9bf171c585b316673c1"
+
+[[files]]
+file = "moonlight-global-datapacks/pack_cohesion/data/immersive_aircraft/recipe/eco_engine.json"
+hash = "0b3150bc2cd2aeafec2b2ac6e628ef99fef0b63998ab382a23a28cd8f2fa88c5"
+
+[[files]]
+file = "moonlight-global-datapacks/pack_cohesion/data/immersive_aircraft/recipe/engine.json"
+hash = "7218e4873114d62c7b51a843bcb9c1ca5ff850bff55755c9ec4e0863f98438b1"
+
+[[files]]
+file = "moonlight-global-datapacks/pack_cohesion/data/immersive_aircraft/recipe/enhanced_propeller.json"
+hash = "91ee738a8f55c2999dea717fa1dc91ae27da334bd922800abe9c8a2638f17b94"
+
+[[files]]
+file = "moonlight-global-datapacks/pack_cohesion/data/immersive_aircraft/recipe/gyrodyne.json"
+hash = "dd142c023cae3853c9d7a959019b230391b028785f8a872f73e970cbd5263281"
+
+[[files]]
+file = "moonlight-global-datapacks/pack_cohesion/data/immersive_aircraft/recipe/gyroscope.json"
+hash = "0d2e5b8b5a99b7c74c2a0744d438c001cc4cdab9a17c913865a7192538d09238"
+
+[[files]]
+file = "moonlight-global-datapacks/pack_cohesion/data/immersive_aircraft/recipe/hull.json"
+hash = "b28e76855e4d53c8ffd7d793cabe978c3ec3b0dd40763e8743d9366708fec474"
+
+[[files]]
+file = "moonlight-global-datapacks/pack_cohesion/data/immersive_aircraft/recipe/hull_reinforcement.json"
+hash = "10310ecd52d56947666c1d79526095481abfe609fcf80d68f6a700c286d28787"
+
+[[files]]
+file = "moonlight-global-datapacks/pack_cohesion/data/immersive_aircraft/recipe/improved_landing_gear.json"
+hash = "1e252534ce3ef7e251170a5fee25a5b8d5cf1f5631ad1d6e9826064a21de5f8a"
+
+[[files]]
+file = "moonlight-global-datapacks/pack_cohesion/data/immersive_aircraft/recipe/industrial_gears.json"
+hash = "c347b5e9ee918ad4bfd90f324d0f43f812f766b54531c0e08047b839e61fcb30"
+
+[[files]]
+file = "moonlight-global-datapacks/pack_cohesion/data/immersive_aircraft/recipe/nether_engine.json"
+hash = "b19af3363e65f4d956e71683623934a96b2afaea5f3f47c6af3ff2dda992e7bf"
+
+[[files]]
+file = "moonlight-global-datapacks/pack_cohesion/data/immersive_aircraft/recipe/propeller.json"
+hash = "7ea6c090b25f7ce0e6e8cba5e65f9b2336fea22fad748bdcd879998400a9c55a"
+
+[[files]]
+file = "moonlight-global-datapacks/pack_cohesion/data/immersive_aircraft/recipe/quadrocopter.json"
+hash = "8b60d50de375f296e9c72118525bdc41a3be6ebce05fa83e108013043ef3b189"
+
+[[files]]
+file = "moonlight-global-datapacks/pack_cohesion/data/immersive_aircraft/recipe/sail.json"
+hash = "4a89ee0258e83eec8367d931e8fafabdd8d09db06c69f9e21af00b9a7257cfcd"
+
+[[files]]
+file = "moonlight-global-datapacks/pack_cohesion/data/immersive_aircraft/recipe/steel_boiler.json"
+hash = "aaef5bd8be89fea81f0f48c9068b13d5e9f92a9a0254c6583871a5f9a7a198fd"
+
+[[files]]
+file = "moonlight-global-datapacks/pack_cohesion/data/immersive_aircraft/recipe/sturdy_pipes.json"
+hash = "7eaab5ab8a24fd9693cec6f3f4c2f11f5e3349c46f6ec1a0b690a7a43c45b79d"
+
+[[files]]
+file = "moonlight-global-datapacks/pack_cohesion/data/immersive_aircraft/recipe/warship.json"
+hash = "46b7475e79d74e0d05de66599cdaf3a5c2e10c560f0487ff84522433f54d07a3"
+
+[[files]]
+file = "moonlight-global-datapacks/pack_cohesion/data/man_of_many_planes/recipe/economy_plane.json"
+hash = "95950f12ae7fcf63a93012293ef91cf13a0834e3c1b6cfa56d5bc16b1a2bfe08"
+
+[[files]]
+file = "moonlight-global-datapacks/pack_cohesion/data/man_of_many_planes/recipe/scarlet_biplane.json"
+hash = "6e20de775492a3cd228dffa956da8348c932718eacc6cc0f6c72639b5b936881"
+
+[[files]]
 file = "moonlight-global-datapacks/pack_cohesion/data/minecraft/loot_table/entities/drowned.json"
 hash = "2419cd6bd1bb122bbfcb2156166c6fffe9f80ba292763f69d37ad93a8a89f24b"
 
@@ -2451,7 +2553,7 @@ hash = "a929945b286aeca972a7c72d453d749e6238d08a69306fe686b3f3595820e1fe"
 
 [[files]]
 file = "moonlight-global-datapacks/pack_cohesion/pack.mcmeta"
-hash = "ceea699d0cf5c7e925cc637498173bdbba99d90d89400823b08ae69f7e5d232e"
+hash = "6146e66f259bb9ab4385fc70fcafdec360abd5a92f7cad938ac0c550f47fa008"
 
 [[files]]
 file = "moonlight-global-datapacks/waystones_balance/data/waystones/recipe/black_sharestone.json"
@@ -2570,6 +2672,11 @@ metafile = true
 [[files]]
 file = "resourcepacks/better-lanterns.pw.toml"
 hash = "c15d3e5fd16e22317ce6a37c65de09c7e3ddb0dbf873842b289de2281244f409"
+metafile = true
+
+[[files]]
+file = "resourcepacks/create-immersive-aircrafts.pw.toml"
+hash = "b12e089e395caff4102a2b270ad70c38a6d89bd6ea32867c635f393acb8cb7e3"
 metafile = true
 
 [[files]]

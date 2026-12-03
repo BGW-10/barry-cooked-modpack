@@ -2,7 +2,7 @@
 
 A curated **Minecraft 1.21.1 (NeoForge 21.1.268)** vanilla+, adventure, and Create 6 modpack managed directly inside **PrismLauncher** and published via Packwiz (`pack/`) so friends receive automatic updates from GitHub without storing `.jar` or `.zip` binaries in Git.
 
-- **297 Mods** · **15 Resource Packs** · **3 Shader Packs** (`ComplementaryReimagined_r5.10.zip` defaulting to **LOW** preset)
+- **299 Mods** · **16 Resource Packs** · **3 Shader Packs** (`ComplementaryReimagined_r5.10.zip` defaulting to **LOW** preset)
 - **Out-of-the-Box Performance Defaults:** Generational ZGC (`-XX:+UseZGC -XX:+ZGenerational`), VSync OFF, Unlimited FPS (`260`), Distant Horizons tuned defaults, and ordered resource packs applied via **YOSBR** on first launch.
 - **Cohesive World & Progression:** Cross-mod animal, particle, metal, food, biofuel, and seasonal crop unification, discovery-only Waystones, and full documentation in [`docs/`](docs/README.md).
 
