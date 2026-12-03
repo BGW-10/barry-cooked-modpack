@@ -11,7 +11,6 @@ x-prismlauncher-version-number = 'Stay True 1.21.5'
 hash = 'b752181fa17cf99a67bc46a2c1569be621021493'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
-url = ''
 
 [update.curseforge]
 file-id = 6534716

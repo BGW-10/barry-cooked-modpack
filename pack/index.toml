@@ -243,7 +243,7 @@ metafile = true
 
 [[files]]
 file = "mods/alltheleaks.pw.toml"
-hash = "ea2c1e30ca9856bf8672ad11016cc6fe8e9f2434febf3d340b605c81af99a51a"
+hash = "19b0c0e2324bfcd9739cc116c8da3eac147f04262c1c5e33a84e0bc282786067"
 metafile = true
 
 [[files]]
@@ -303,12 +303,12 @@ metafile = true
 
 [[files]]
 file = "mods/ars-creo.pw.toml"
-hash = "81d480efb04abf0d25d98098f86869c899a012376acb72c857b1ca7f93339187"
+hash = "1ec21b64c6841469e34436f767b1018fc674d3c6e3bc6c8fe8a8728fe511a0cb"
 metafile = true
 
 [[files]]
 file = "mods/ars-elemental.pw.toml"
-hash = "49649c251660b1b47150f446ab46b57d3e6a7b7d5a1ff07fbd432fbac7a9803a"
+hash = "d37b68cb45a8bea4d4af849d9d1d46f099180c2a67b0c8db5b003a21c67b66c9"
 metafile = true
 
 [[files]]
@@ -318,7 +318,7 @@ metafile = true
 
 [[files]]
 file = "mods/ars-technica.pw.toml"
-hash = "a791f899b15cd9df85bffe3a07a18d2ea91ec7bf1b1831c2a09c79dade8daa1f"
+hash = "e65f794f3714ed7dcf38b2e6929a91766533bbe8840a68a8ab8dc831ffa1b15b"
 metafile = true
 
 [[files]]
@@ -688,12 +688,12 @@ metafile = true
 
 [[files]]
 file = "mods/eating-animation-forge.pw.toml"
-hash = "b43af48b74431179b6ce25e8bf8ab344e4ad1558f37d9c7f11d1ec88a1af6271"
+hash = "b44ae61fe8a1bb5683d10ad5b5b3a6205c29017e58078c3084b6976b9aba8e93"
 metafile = true
 
 [[files]]
 file = "mods/eccentric-tome.pw.toml"
-hash = "41e5190fea8355b1472c4a38b1b6728f3437ac7d3019b9aa73122f2bd43c333c"
+hash = "02204900e7464d9104c38be677b9a3ec5efaffa5e2820a52410953b356661c7a"
 metafile = true
 
 [[files]]
@@ -873,7 +873,7 @@ metafile = true
 
 [[files]]
 file = "mods/gml.pw.toml"
-hash = "a9b31293968e64ae3d3e911dfd3a4159e5e4c7d8c2963bb2073450ed98b9382a"
+hash = "376a7c1470913b440aa4321900182cf78f4d153beef902ad1bfa8ea6108ad715"
 metafile = true
 
 [[files]]
@@ -1198,7 +1198,7 @@ metafile = true
 
 [[files]]
 file = "mods/naturalist-delight.pw.toml"
-hash = "8af24fe0485ce0d320be0c157f0e615cb57cf02ac49c2c3c325c096792fa056d"
+hash = "be5e0705012067a1bb532b533d5984773ee3bfad4e6af1592ff2675e4335175b"
 metafile = true
 
 [[files]]
@@ -1348,7 +1348,7 @@ metafile = true
 
 [[files]]
 file = "mods/rs-requestify.pw.toml"
-hash = "7ac7574875fb6e1204dfe6762b6be068dbeb00291fffc9356173d0008d850dec"
+hash = "bceb73e10e6f650734da664e4bc107129170090754b75fcb9b0a6b0ca19fe910"
 metafile = true
 
 [[files]]
@@ -1533,7 +1533,7 @@ metafile = true
 
 [[files]]
 file = "mods/titanium.pw.toml"
-hash = "124cd43a89a8f07b1d8f2d7b4b055edf5123ebde49e0f69801b48138511dd34b"
+hash = "d67d725e88737f9efe3fce059dc7f4a5b43cbe934fe2830f4f0a7ae5338958a3"
 metafile = true
 
 [[files]]
@@ -2602,7 +2602,7 @@ metafile = true
 
 [[files]]
 file = "resourcepacks/stay-true.pw.toml"
-hash = "0bde6879671f40ac2dfdfe8404334aabec18dbb63fd019e7a561f9de9e194ab0"
+hash = "8e0358aec3a7fe8d3756d18613891c885b6da633ae384258f884d97fbe8f4e13"
 metafile = true
 
 [[files]]

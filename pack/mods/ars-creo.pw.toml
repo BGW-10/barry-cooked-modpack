@@ -10,7 +10,6 @@ x-prismlauncher-version-number = 'ars_creo-1.21.1-5.4.0'
 hash = '22a6afd4fbe76354acc9c1ba076c89a94d120d94'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
-url = ''
 
 [update.curseforge]
 file-id = 8139067

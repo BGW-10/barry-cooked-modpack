@@ -30,6 +30,7 @@ INSTANCE_CFG_TEMPLATE = (
 
 FILENAME_RE = re.compile(r"""^filename\s*=\s*(?:'([^']+)'|"([^"]+)")""", re.MULTILINE)
 SIDE_RE = re.compile(r"""^side\s*=\s*['"](?:server|)['"]""", re.MULTILINE)
+EMPTY_URL_RE = re.compile(r"""^url\s*=\s*(?:''|"")\r?\n""", re.MULTILINE)
 
 
 def reset_dir(path: Path) -> Path:
@@ -81,6 +82,7 @@ def sync_pw_category(
             continue
 
         normalized = SIDE_RE.sub(f"side = '{target_side}'", raw).replace("\r\n", "\n")
+        normalized = EMPTY_URL_RE.sub("", normalized)
         (dest_dir / pw_path.name).write_text(normalized, encoding="utf-8", newline="\n")
         synced += 1
 

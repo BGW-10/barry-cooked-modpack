@@ -10,7 +10,6 @@ x-prismlauncher-version-number = 'Ars_Elemental-1.21.1-0.7.11.3.jar'
 hash = '7757f06e39eb976172e813ff4899411636b4943b'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
-url = ''
 
 [update.curseforge]
 file-id = 9716535

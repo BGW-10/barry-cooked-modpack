@@ -10,7 +10,6 @@ x-prismlauncher-version-number = 'eatinganimation-1.21.0-6.0.1.jar'
 hash = '68f276dc8cf57658b0afc2112c6ee63325989e02'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
-url = ''
 
 [update.curseforge]
 file-id = 5567664
