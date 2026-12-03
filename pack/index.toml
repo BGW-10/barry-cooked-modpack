@@ -6,7 +6,7 @@ hash = "c76e2a47fbb8ceb29e9560c47ec913dd5e853f40e832751ad95e1db8154ad83f"
 
 [[files]]
 file = "config/adorablehamsterpets/ui.toml"
-hash = "43209cdd70a96320cb7f47c536f64a57e4e3a111ce107d109e785d3a50243169"
+hash = "c5ac6af7055b851587ca791f09c61667add51b9d6fee07ddce40a041aa3a45c7"
 
 [[files]]
 file = "config/adorablehamsterpets/worldgen.toml"

@@ -23,7 +23,7 @@ INSTANCE_CFG_TEMPLATE = (
     "name=Barry Cooked\n"
     "iconKey=barry_cooked\n"
     "OverrideCommands=true\n"
-    f'PreLaunchCommand="$INST_JAVA" -jar packwiz-installer-bootstrap.jar {PACKWIZ_URL}\n'
+    f'PreLaunchCommand="\\"$INST_JAVA\\" -jar packwiz-installer-bootstrap.jar {PACKWIZ_URL}"\n'
     "OverrideJavaArgs=true\n"
     "JvmArgs=-XX:+UseZGC -XX:+ZGenerational\n"
 )
