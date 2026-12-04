@@ -84,7 +84,7 @@ defaultDensity = 3
 ignoredSeasons = "DEFAULT"
 fireflyType = "ORIGINAL"
 fireflySoundVolume = 1.0
-onlyAllowInHabitatBiomes = false
+onlyAllowInHabitatBiomes = true
 habitatBiomes = [
     "minecraft:swamp",
     "minecraft:mangrove_swamp"

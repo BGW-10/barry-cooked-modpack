@@ -42,13 +42,15 @@ Master registry for **Barry Cooked** (`Minecraft 1.21.1` / `NeoForge 21.1.268`).
 | `treechop-common.toml` | Tree felling | `choppingRequiresFastBreakingTool = true`; debug spam off. |
 | `fallingtrees/common.json` | Tree physics | `requireTool = true`; whitelisted `silentgear:saw` and `paxel` alongside `#minecraft:axes`. |
 | `particular-common.toml` | Particle dedup | Disabled 9 overlapping effects owned by Subtle Effects. |
-| `subtle_effects/` | Particles & sparkles | Disabled 6 water/spore overlaps (owned by Particular); `[itemRarity]` set to `NOT_COMMON` (`density: 0.35`, `height: 0.6`, `speed: 0.7`). |
+| `subtle_effects/` | Particles & sparkles | Disabled 6 water/spore overlaps (owned by Particular); `[itemRarity]` set to `NOT_COMMON` (`density: 0.35`, `height: 0.6`, `speed: 0.7`); `onlyAllowInHabitatBiomes = true` (fireflies); `particleRenderDistance = 4`. |
+| `entity_model_features.json` | Entity animation LOD | Sets `animationLODDistance = 12` and `retainDetailOnLowFps = false` so distant Fresh Animations models scale down cleanly under load. |
 | `legendarytooltips.toml` | Tooltip fix | `render_item_model = "NONE"` (avoids blank 3D previews on Silent Gear & Accessories; keeps borders/shine). |
 | `inventoryprofilesnext/integrationHints/accessories.json` | UI overlap fix | Hides IPN sort/crafting buttons on `AccessoriesExperimentalScreen`. |
 | `inventoryprofilesnext/integrationHints/sophisticated.json` | UI overlap fix | Hides redundant IPN sort/move buttons on Sophisticated Backpacks/Storage/Mounted Storage screens so Sophisticated's native buttons stay clear. |
 | `xaero/lib/common.cfg` | Map tracking | `everyone_tracks_everyone = true` for global player visibility without requiring parties. |
 | `geo_mod/geo_mod.json` | Emissive ore balance | Lowers `defaultEmissiveLightLevel` to `7` (preserving ore hues without shaders), disables coal ore glow across vanilla/Meadow/Deeper & Darker, and boosts gems/magic (`10–11`) and `create_new_age:thorium_ore` (`12`) for clear gold vs. thorium contrast. |
 | `immersive_aircraft.json` | Aircraft fuel & safety | Sets `fuelConsumption = 1.25`, keeps crashes/weapons non-destructive, and registers Create Diesel Generators & C&A liquid fuels (`plant_oil`/`seed_oil`, `ethanol`/`bioethanol`, `biodiesel`, `diesel`, `gasoline`) in `fluidFuelList`. |
+| `apotheosis/apothic_attributes.cfg` | UI overlap fix | Moves the Apothic Attributes inventory button to `top_left` (`x = 3, y = 3`) inside the player preview box so it doesn't overlap the Accessories button (`top_right`). |
 
 ---
 
@@ -56,12 +58,12 @@ Master registry for **Barry Cooked** (`Minecraft 1.21.1` / `NeoForge 21.1.268`).
 
 Applied once on first launch via **YOSBR** so personal player tweaks persist across pack updates:
 - **`options.txt`:** Locks bottom-to-top priority order for all **16 resource packs** (Stay True + 3D Crops/Lanterns/Ladders → Create-styled RS2/Backpacks/Aircrafts → Low Fire/Shield → Mandala's Darkmode/Add-Ons/Utopia → Fresh Animations/Extensions/Player), suppresses `5` format prompts, defaults `enableVsync:false` and `maxFps:260` (Unlimited), and ships curated conflict-free keybinds (`R` Combat Roll, `F7–F9` Iris Shaders, `` ` `` Veinminer, `B`/`Alt+C` Backpacks, `I` Accessories, `M/N/U/Z` Xaero Map/Waypoints, `G/H` Jetpack, `O` Stock Ticker, `P` Lantern, `K` Death History, `Alt+Q` Quiver).
-- **`config/iris.properties` + `shaderpacks/ComplementaryReimagined_r5.10.zip.txt`:** Enables `ComplementaryReimagined_r5.10.zip` at its **`LOW` preset** (`SHADOW_QUALITY=0`, `shadowDistance=96.0`, `COLORED_LIGHTING=0`, `RAIN_PUDDLES=0`, `ENTITY_SHADOW=-1`, `LIGHTSHAFT_QUALI_DEFINE=0`).
-- **`config/DistantHorizons.toml`:** `lodChunkRenderDistanceRadius = 160`, `maxHorizontalResolution = "TWO_BLOCKS"`, `horizontalQuality = "MEDIUM"`.
+- **`config/iris.properties` + `shaderpacks/ComplementaryReimagined_r5.10.zip.txt`:** Enables `ComplementaryReimagined_r5.10.zip` at a performance-tuned **`LOW` preset** (`SHADOW_QUALITY=-1` [shadows OFF], `shadowDistance=64.0`, `WATER_REFLECT_QUALITY=1`, `BLOCK_REFLECT_QUALITY=0`, `DETAIL_QUALITY=1`, `COLORED_LIGHTING=0`, `RAIN_PUDDLES=0`, `ENTITY_SHADOW=-1`, `LIGHTSHAFT_QUALI_DEFINE=0`).
+- **`config/DistantHorizons.toml`:** `lodChunkRenderDistanceRadius = 128`, `maxHorizontalResolution = "TWO_BLOCKS"`, `horizontalQuality = "LOW"`, `verticalQuality = "LOW"`, `vanillaFadeMode = "SINGLE_PASS"`, `lodBiomeBlending = 1`, `enableMultiLayerClouds = false`.
 - **`config/inventoryprofilesnext/inventoryprofiles.json`:** Disables IPN's Equipment Profiles & bottom Profile Selector (`enable_profiles: false`, `enable_profiles_ui: false`, avoiding TrashSlot overlap), hides top-left Settings & Overlay Editor corner buttons (`enable_inventory_settings_button: false`, `enable_inventory_editor_button: false`, avoiding EMI Bookmark overlap), disables the green hovered-item highlight (`highlight_foused_items: false`, `highlight_clicking_slot: false`), disables tool/armor replacement and durability/replace notifications (`refill_before_tool_break: false`, `refill_armor: false`, visual/audio alerts off), and hides the purple Auto-Refill slot arrows (`auto_refill_enable_indicator_icons: false`, `auto_refill_enable_horbar_indicator_icons: false`) while keeping stack auto-refill active.
 - **`config/jade/jade.json`:** Sets `"fluidMode": "FALLBACK"` so Jade looks through water to identify underwater blocks/mobs and only falls back to showing fluids when nothing else is targeted.
-- **`config/xaero/`:** Sets player radar `"icons": 2.0` (`minimap/default_radar_categories_client.json`) and `display_player_as_arrow = false` (`world-map/profiles/default.cfg`) so player head icons show on both maps.
-- **PrismLauncher JVM (`scripts/sync_from_prism.py` & `instance.cfg`):** Sets `OverrideJavaArgs=true` and `JvmArgs=-XX:+UseZGC -XX:+ZGenerational` (Java 21 Generational ZGC).
+- **`config/xaero/`:** Sets player radar `"icons": 2.0` (`minimap/default_radar_categories_client.json`), `display_player_as_arrow = false` (`world-map/profiles/default.cfg`), and performance map defaults (`block_colors = 1` / `minimap_block_colors = 1` Vanilla colors, `biome_blending = false`, `display_flowers = false`, `minimap_anti_aliasing = false`, keeping `force_fast_map_writing = false`).
+- **PrismLauncher JVM (`scripts/sync_from_prism.py` & `instance.cfg`):** Sets `OverrideJavaArgs=true`, `JvmArgs=-XX:+UseZGC -XX:+ZGenerational` (Java 21 Generational ZGC), and `OverrideMemory=true` (`MinMemAlloc=2048`, `MaxMemAlloc=8192` default in import zip / `MaxMemAlloc=10240` on 32 GB local host).
 
 ---
 

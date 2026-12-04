@@ -2,8 +2,8 @@
 
 A curated **Minecraft 1.21.1 (NeoForge 21.1.268)** vanilla+, adventure, and Create 6 modpack managed directly inside **PrismLauncher** and published via Packwiz (`pack/`) so friends receive automatic updates from GitHub without storing `.jar` or `.zip` binaries in Git.
 
-- **299 Mods** · **16 Resource Packs** · **3 Shader Packs** (`ComplementaryReimagined_r5.10.zip` defaulting to **LOW** preset)
-- **Out-of-the-Box Performance Defaults:** Generational ZGC (`-XX:+UseZGC -XX:+ZGenerational`), VSync OFF, Unlimited FPS (`260`), Distant Horizons tuned defaults, and ordered resource packs applied via **YOSBR** on first launch.
+- **298 Mods** · **16 Resource Packs** · **3 Shader Packs** (`ComplementaryReimagined_r5.10.zip` defaulting to a performance-tuned **LOW** preset with shadows `OFF`)
+- **Out-of-the-Box Performance Defaults:** Generational ZGC (`-XX:+UseZGC -XX:+ZGenerational`), `2–8 GB` Prism memory allocation (`10 GB` recommended on 32 GB hosts), VSync OFF, Unlimited FPS (`260`), Distant Horizons (`128` chunks / `LOW` quality), EMF animation LODs, Xaero Vanilla map colors, and ordered resource packs applied via **YOSBR** on first launch.
 - **Cohesive World & Progression:** Cross-mod animal, particle, metal, food, biofuel, and seasonal crop unification, discovery-only Waystones, and full documentation in [`docs/`](docs/README.md).
 
 ---
@@ -12,8 +12,8 @@ A curated **Minecraft 1.21.1 (NeoForge 21.1.268)** vanilla+, adventure, and Crea
 
 1. Download **`Barry-Cooked-Prism-Import.zip`** (from Barry or Releases).
 2. Open **PrismLauncher** → **Add Instance** → **Import** → select `Barry-Cooked-Prism-Import.zip` → **OK**.
-   - The import template pre-configures Java **Generational ZGC** (`-XX:+UseZGC -XX:+ZGenerational`).
-3. Open **Edit Instance → Settings → Java**, check **Memory**, and allocate **8–10 GB (`8192–10240 MB`)** RAM recommended for Distant Horizons + ZGC.
+   - The import template pre-configures Java **Generational ZGC** (`-XX:+UseZGC -XX:+ZGenerational`) and `2–8 GB` (`2048–8192 MB`) memory allocation.
+3. *(Optional on 32 GB+ PCs)* Open **Edit Instance → Settings → Java → Memory** and raise Maximum memory to **`10240 MB` (`10 GB`)** (`8192 MB` is the safe default for `16 GB` PCs running Distant Horizons + ZGC).
 4. Click **Play**.
    - **First launch:** PrismLauncher automatically downloads all mods, resource packs, shaders, configs, and datapacks, and **YOSBR** applies the pack's resource pack load order, `Complementary Reimagined` (`LOW` preset), `VSync: OFF`, `Max Framerate: Unlimited`, and Distant Horizons defaults.
    - **Every future launch:** Updates mods, configs, and datapacks **in-place** before Minecraft starts while keeping your `xaero/` map data, personal `options.txt`, shader tweaks, and `saves/` intact.

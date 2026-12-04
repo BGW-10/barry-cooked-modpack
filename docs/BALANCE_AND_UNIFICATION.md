@@ -1,6 +1,6 @@
 # Barry Cooked — Balance & Unification
 
-Balance tuning and cross-mod unification rules keeping **Barry Cooked** (`Minecraft 1.21.1` / `NeoForge 21.1.268`) cohesive across all 299 mods.
+Balance tuning and cross-mod unification rules keeping **Barry Cooked** (`Minecraft 1.21.1` / `NeoForge 21.1.268`) cohesive across all 298 mods.
 
 ---
 

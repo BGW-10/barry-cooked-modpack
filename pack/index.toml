@@ -29,6 +29,10 @@ file = "config/amc.json"
 hash = "c985a40333eda218ea9a7df5e3879631efe731b9ec834a05fb860c64ada4955d"
 
 [[files]]
+file = "config/apotheosis/apothic_attributes.cfg"
+hash = "3ba25fd3f901ea475a5f21beb3cdcdd55914630d523a8f55f650b9322bae318d"
+
+[[files]]
 file = "config/ars_nouveau-common.toml"
 hash = "97b9b2314b196f3bf665622d7f28c506594038ac0b3944d3f96441eeadf46089"
 
@@ -55,6 +59,10 @@ hash = "f259dadaae317ac06408860b43e618e281513ecd4b8a435a5589a3c34b9900d3"
 [[files]]
 file = "config/eccentrictome-common.toml"
 hash = "7d13f8d89a37af59fd35b729abfbe26f266a77bd96d0551a9078eda624271a38"
+
+[[files]]
+file = "config/entity_model_features.json"
+hash = "0a5da8362082e8b775e99020e8e68b0807bf03455eec174d4740c88c56c05eb0"
 
 [[files]]
 file = "config/everycomp-entries.toml"
@@ -146,11 +154,11 @@ hash = "1b670854d550c5659b707d5afeb9101fcf2a6adc52a559af209fadadddfbfa4d"
 
 [[files]]
 file = "config/subtle_effects/environment.toml"
-hash = "d92473a40f2ea58822a10fb748e9c68750534dc5efee4b2f41aba1988e5e8506"
+hash = "a34c44aad39bcb0b165a7910bf09a42c1ec95fc340e73be133fa264285ccfda5"
 
 [[files]]
 file = "config/subtle_effects/general.toml"
-hash = "a14a9008591912b721838b84a54d535ea826bc402fec349814d3cd0430740348"
+hash = "b92926092f76974633a11bd99c2a0134034412f60f0255dc6bc431ffcdb34f02"
 
 [[files]]
 file = "config/subtle_effects/items.toml"
@@ -182,7 +190,7 @@ hash = "d46dfe4bfd416bfcdd2b757d33744b4e4595f489b6507eae3c62f5389b11a7c1"
 
 [[files]]
 file = "config/yosbr/config/DistantHorizons.toml"
-hash = "89f98aecf4f07568ba06289395b223231bc26c477c75afe94e34eff442b43b96"
+hash = "e14749f76e8ebb29dd02b13a286c7765e67f50dcae5ced9e4460d7dd5b27207a"
 
 [[files]]
 file = "config/yosbr/config/inventoryprofilesnext/inventoryprofiles.json"
@@ -201,8 +209,12 @@ file = "config/yosbr/config/xaero/minimap/default_radar_categories_client.json"
 hash = "a3d05de31bef25f6e8959938bf2bd380f7569b40985f1999c71b38cd5ef7747f"
 
 [[files]]
+file = "config/yosbr/config/xaero/minimap/profiles/default.cfg"
+hash = "8ffe207bb0777a52c67e83f948bc52bc8d83ce6f1194c9841d55a019978491b7"
+
+[[files]]
 file = "config/yosbr/config/xaero/world-map/profiles/default.cfg"
-hash = "97695c87c436b2497cc784d12e2d9e91d9a9932783a62f57bb6afad377ea8d99"
+hash = "9b30b9e4e6941b5050ba4fdc4ee84c07c35bef2673213760ae37e4af6eb30ffd"
 
 [[files]]
 file = "config/yosbr/options.txt"
@@ -210,7 +222,7 @@ hash = "c7c165f16b711a741cd7209c97ad12996ee239f21dc2171102e745a00fc8c21b"
 
 [[files]]
 file = "config/yosbr/shaderpacks/ComplementaryReimagined_r5.10.zip.txt"
-hash = "2b1e1f016586347f15928439dbb39ae9deaaee6a1ad9abdb00432b5f76066e06"
+hash = "50393d898ec560c9a700bd12e31089b33f0920589e03cb865ae00000b7d168d0"
 
 [[files]]
 file = "icon.png"
@@ -1632,11 +1644,6 @@ hash = "f1a4759a60784d52311362bbc904eb099917a04716885ad20a65caf778837b70"
 metafile = true
 
 [[files]]
-file = "mods/xaeros-minimap-world-map-waystones-compatibility-forge.pw.toml"
-hash = "b45532efcf5c14e8844a8e5da707ed2557c5cb14387b597b7fd3d9d2127cd1a9"
-metafile = true
-
-[[files]]
 file = "mods/xaeros-minimap.pw.toml"
 hash = "ead6cee70172b78acfe6874b52e3adb6d80610fb36237681d90c2a0e089d534b"
 metafile = true
@@ -2377,7 +2384,7 @@ hash = "1a067da27e444dd8622a2f111a73a6345433c3afb60759fb99dafc49eaea7ad8"
 
 [[files]]
 file = "moonlight-global-datapacks/pack_cohesion/data/hapi/tags/entity_type/net_catchable.json"
-hash = "a770d2c67a20c16efbcd2f1a322436e1fa60b61fad91f2e028b57bca3817beda"
+hash = "cceb574031c638009823aff3db9765d374d26d038f298b73d3471fa771989beb"
 
 [[files]]
 file = "moonlight-global-datapacks/pack_cohesion/data/immersive_aircraft/recipe/airship.json"

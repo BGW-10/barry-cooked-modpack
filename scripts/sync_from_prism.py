@@ -26,6 +26,9 @@ INSTANCE_CFG_TEMPLATE = (
     f'PreLaunchCommand="\\"$INST_JAVA\\" -jar packwiz-installer-bootstrap.jar {PACKWIZ_URL}"\n'
     "OverrideJavaArgs=true\n"
     "JvmArgs=-XX:+UseZGC -XX:+ZGenerational\n"
+    "OverrideMemory=true\n"
+    "MinMemAlloc=2048\n"
+    "MaxMemAlloc=8192\n"
 )
 
 FILENAME_RE = re.compile(r"""^filename\s*=\s*(?:'([^']+)'|"([^"]+)")""", re.MULTILINE)

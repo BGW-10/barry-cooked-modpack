@@ -1,205 +1,801 @@
 {
   "replace": false,
   "values": [
-    "#fishofthieves:thieves_fish",
-    "tide:abyss_angler",
-    "tide:alpha_fish",
-    "tide:amber_rockfish",
-    "tide:anchovy",
-    "tide:angelfish",
-    "tide:anglerfish",
-    "tide:aquathorn",
-    "tide:arapaima",
-    "tide:ash_perch",
-    "tide:bedrock_bug",
-    "tide:bedrock_tetra",
-    "tide:black_crappie",
-    "tide:blazing_swordfish",
-    "tide:blossom_bass",
-    "tide:blue_neonfish",
-    "tide:bluegill",
-    "tide:brook_trout",
-    "tide:bull_shark",
-    "tide:carp",
-    "tide:catfish",
-    "tide:cave_crawler",
-    "tide:cave_eel",
-    "tide:chasm_eel",
-    "tide:chorus_cod",
-    "tide:coelacanth",
-    "tide:crimson_fangjaw",
-    "tide:crystal_shrimp",
-    "tide:crystalline_carp",
-    "tide:darkness_eater",
-    "tide:deep_blue",
-    "tide:deep_grouper",
-    "tide:devils_hole_pupfish",
-    "tide:dragon_fish",
-    "tide:dripstone_darter",
-    "tide:dutchman_sock",
-    "tide:echo_snapper",
-    "tide:elytrout",
-    "tide:ember_koi",
-    "tide:ender_glider",
-    "tide:enderfin",
-    "tide:endergazer",
-    "tide:flounder",
-    "tide:frostbite_flounder",
-    "tide:gilded_minnow",
-    "tide:glowfish",
-    "tide:great_white_shark",
-    "tide:guppy",
-    "tide:incandescent_larva",
-    "tide:inferno_guppy",
-    "tide:iron_tetra",
-    "tide:judgment_fish",
-    "tide:lapis_lanternfish",
-    "tide:largemouth_bass",
-    "tide:luminescent_jellyfish",
-    "tide:mackerel",
-    "tide:magma_mackerel",
-    "tide:mahi_mahi",
-    "tide:manta_ray",
-    "tide:mantyvern",
-    "tide:marstilus",
-    "tide:midas_fish",
-    "tide:mirage_catfish",
-    "tide:mooneye",
-    "tide:nephrosilu",
-    "tide:neptune_koi",
-    "tide:obsidian_pike",
-    "tide:ocean_perch",
-    "tide:pale_clubfish",
-    "tide:pentapus",
-    "tide:pike",
-    "tide:pluto_snail",
-    "tide:rainbow_trout",
-    "tide:red_40",
-    "tide:red_snapper",
-    "tide:sailfish",
-    "tide:sand_tiger_shark",
-    "tide:saturn_cuttlefish",
-    "tide:shadow_shark",
-    "tide:shadow_snapper",
-    "tide:shooting_starfish",
-    "tide:sleepy_carp",
-    "tide:slimy_salmon",
-    "tide:smallmouth_bass",
-    "tide:snatcher_squid",
-    "tide:snook",
-    "tide:soulscale",
-    "tide:spore_stalker",
-    "tide:sturgeon",
-    "tide:sun_emblem",
-    "tide:swordfish",
-    "tide:tuna",
-    "tide:uranias_pisces",
-    "tide:vengeance",
-    "tide:violet_carp",
-    "tide:voidseeker",
-    "tide:volcano_tuna",
-    "tide:walleye",
-    "tide:warped_guppy",
-    "tide:white_crappie",
-    "tide:windbass",
-    "tide:witherfin",
-    "tide:yellow_perch",
-    "upgrade_aquatic:nautilus",
-    "upgrade_aquatic:perch",
-    "upgrade_aquatic:pike",
-    "upgrade_aquatic:lionfish",
-    "upgrade_aquatic:jellyfish",
-    "upgrade_aquatic:box_jellyfish",
-    "upgrade_aquatic:cassiopea_jellyfish",
-    "upgrade_aquatic:immortal_jellyfish",
-    "upgrade_aquatic:thrasher",
-    "upgrade_aquatic:great_thrasher",
-    "crittersandcompanions:koi_fish",
-    "crittersandcompanions:dumbo_octopus",
-    "crittersandcompanions:sea_bunny",
-    "crittersandcompanions:otter",
-    "crittersandcompanions:dragonfly",
-    "crittersandcompanions:snail",
-    "crittersandcompanions:shima_enaga",
-    "crittersandcompanions:ladybug",
-    "crittersandcompanions:leaf_insect",
-    "crittersandcompanions:roly_poly",
-    "crittersandcompanions:stag_beetle",
-    "crittersandcompanions:stick_bug",
-    "crittersandcompanions:weevil",
-    "naturalist:bass",
-    "naturalist:catfish",
-    "naturalist:clam",
-    "naturalist:crab",
-    "naturalist:anglerfish",
-    "naturalist:blobfish",
-    "naturalist:giant_isopod",
-    "naturalist:jellyfish",
-    "naturalist:piranha",
-    "naturalist:ray",
-    "naturalist:starfish",
-    "naturalist:duck",
-    "naturalist:snail",
-    "naturalist:tortoise",
-    "naturalist:firefly",
-    "naturalist:dragonfly",
-    "naturalist:butterfly",
-    "naturalist:caterpillar",
-    "naturalist:lizard",
-    "naturalist:hedgehog",
-    "benssharks:barracuda",
-    "benssharks:krill",
-    "benssharks:pilot_fish",
-    "benssharks:remora",
-    "benssharks:blacktip_reef_shark",
-    "benssharks:bonnethead_shark",
-    "benssharks:cookiecutter_shark",
-    "benssharks:lemon_shark",
-    "benssharks:nurse_shark",
-    "benssharks:blue_shark",
-    "benssharks:bull_shark",
-    "benssharks:mako_shark",
-    "benssharks:tiger_shark",
-    "benssharks:whitetip_shark",
-    "benssharks:greenland_shark",
-    "benssharks:greatwhiteshark",
-    "benssharks:axodile",
-    "friendsandfoes:crab",
-    "friendsandfoes:penguin",
-    "clutterbestiary:arrowfish",
-    "clutterbestiary:butterfly",
-    "clutterbestiary:chameleon",
-    "clutterbestiary:crimson_newt",
-    "clutterbestiary:dragonfly",
-    "clutterbestiary:echofin",
-    "clutterbestiary:jellyfish",
-    "clutterbestiary:kiwi_bird",
-    "clutterbestiary:koi",
-    "clutterbestiary:manta_ray",
-    "clutterbestiary:river_turtle",
-    "clutterbestiary:seahorse",
-    "clutterbestiary:warped_newt",
-    "#fowlplay:passerines",
-    "#fowlplay:waterbirds",
-    "fowlplay:pigeon",
-    "fowlplay:hawk",
-    "alexsmobs:banana_slug",
-    "alexsmobs:blobfish",
-    "alexsmobs:catfish",
-    "alexsmobs:comb_jelly",
-    "alexsmobs:cosmic_cod",
-    "alexsmobs:devils_hole_pupfish",
-    "alexsmobs:flying_fish",
-    "alexsmobs:frilled_shark",
-    "alexsmobs:hummingbird",
-    "alexsmobs:lobster",
-    "alexsmobs:mantis_shrimp",
-    "alexsmobs:mimic_octopus",
-    "alexsmobs:mudskipper",
-    "alexsmobs:platypus",
-    "alexsmobs:rain_frog",
-    "alexsmobs:stradpole",
-    "alexsmobs:terrapin",
-    "alexsmobs:triops"
+    {
+      "id": "#fishofthieves:thieves_fish",
+      "required": false
+    },
+    {
+      "id": "tide:abyss_angler",
+      "required": false
+    },
+    {
+      "id": "tide:alpha_fish",
+      "required": false
+    },
+    {
+      "id": "tide:amber_rockfish",
+      "required": false
+    },
+    {
+      "id": "tide:anchovy",
+      "required": false
+    },
+    {
+      "id": "tide:angelfish",
+      "required": false
+    },
+    {
+      "id": "tide:anglerfish",
+      "required": false
+    },
+    {
+      "id": "tide:aquathorn",
+      "required": false
+    },
+    {
+      "id": "tide:arapaima",
+      "required": false
+    },
+    {
+      "id": "tide:ash_perch",
+      "required": false
+    },
+    {
+      "id": "tide:bedrock_bug",
+      "required": false
+    },
+    {
+      "id": "tide:bedrock_tetra",
+      "required": false
+    },
+    {
+      "id": "tide:black_crappie",
+      "required": false
+    },
+    {
+      "id": "tide:blazing_swordfish",
+      "required": false
+    },
+    {
+      "id": "tide:blossom_bass",
+      "required": false
+    },
+    {
+      "id": "tide:blue_neonfish",
+      "required": false
+    },
+    {
+      "id": "tide:bluegill",
+      "required": false
+    },
+    {
+      "id": "tide:brook_trout",
+      "required": false
+    },
+    {
+      "id": "tide:bull_shark",
+      "required": false
+    },
+    {
+      "id": "tide:carp",
+      "required": false
+    },
+    {
+      "id": "tide:catfish",
+      "required": false
+    },
+    {
+      "id": "tide:cave_crawler",
+      "required": false
+    },
+    {
+      "id": "tide:cave_eel",
+      "required": false
+    },
+    {
+      "id": "tide:chasm_eel",
+      "required": false
+    },
+    {
+      "id": "tide:chorus_cod",
+      "required": false
+    },
+    {
+      "id": "tide:coelacanth",
+      "required": false
+    },
+    {
+      "id": "tide:crimson_fangjaw",
+      "required": false
+    },
+    {
+      "id": "tide:crystal_shrimp",
+      "required": false
+    },
+    {
+      "id": "tide:crystalline_carp",
+      "required": false
+    },
+    {
+      "id": "tide:darkness_eater",
+      "required": false
+    },
+    {
+      "id": "tide:deep_blue",
+      "required": false
+    },
+    {
+      "id": "tide:deep_grouper",
+      "required": false
+    },
+    {
+      "id": "tide:devils_hole_pupfish",
+      "required": false
+    },
+    {
+      "id": "tide:dragon_fish",
+      "required": false
+    },
+    {
+      "id": "tide:dripstone_darter",
+      "required": false
+    },
+    {
+      "id": "tide:dutchman_sock",
+      "required": false
+    },
+    {
+      "id": "tide:echo_snapper",
+      "required": false
+    },
+    {
+      "id": "tide:elytrout",
+      "required": false
+    },
+    {
+      "id": "tide:ember_koi",
+      "required": false
+    },
+    {
+      "id": "tide:ender_glider",
+      "required": false
+    },
+    {
+      "id": "tide:enderfin",
+      "required": false
+    },
+    {
+      "id": "tide:endergazer",
+      "required": false
+    },
+    {
+      "id": "tide:flounder",
+      "required": false
+    },
+    {
+      "id": "tide:frostbite_flounder",
+      "required": false
+    },
+    {
+      "id": "tide:gilded_minnow",
+      "required": false
+    },
+    {
+      "id": "tide:glowfish",
+      "required": false
+    },
+    {
+      "id": "tide:great_white_shark",
+      "required": false
+    },
+    {
+      "id": "tide:guppy",
+      "required": false
+    },
+    {
+      "id": "tide:incandescent_larva",
+      "required": false
+    },
+    {
+      "id": "tide:inferno_guppy",
+      "required": false
+    },
+    {
+      "id": "tide:iron_tetra",
+      "required": false
+    },
+    {
+      "id": "tide:judgment_fish",
+      "required": false
+    },
+    {
+      "id": "tide:lapis_lanternfish",
+      "required": false
+    },
+    {
+      "id": "tide:largemouth_bass",
+      "required": false
+    },
+    {
+      "id": "tide:luminescent_jellyfish",
+      "required": false
+    },
+    {
+      "id": "tide:mackerel",
+      "required": false
+    },
+    {
+      "id": "tide:magma_mackerel",
+      "required": false
+    },
+    {
+      "id": "tide:mahi_mahi",
+      "required": false
+    },
+    {
+      "id": "tide:manta_ray",
+      "required": false
+    },
+    {
+      "id": "tide:mantyvern",
+      "required": false
+    },
+    {
+      "id": "tide:marstilus",
+      "required": false
+    },
+    {
+      "id": "tide:midas_fish",
+      "required": false
+    },
+    {
+      "id": "tide:mirage_catfish",
+      "required": false
+    },
+    {
+      "id": "tide:mooneye",
+      "required": false
+    },
+    {
+      "id": "tide:nephrosilu",
+      "required": false
+    },
+    {
+      "id": "tide:neptune_koi",
+      "required": false
+    },
+    {
+      "id": "tide:obsidian_pike",
+      "required": false
+    },
+    {
+      "id": "tide:ocean_perch",
+      "required": false
+    },
+    {
+      "id": "tide:pale_clubfish",
+      "required": false
+    },
+    {
+      "id": "tide:pentapus",
+      "required": false
+    },
+    {
+      "id": "tide:pike",
+      "required": false
+    },
+    {
+      "id": "tide:pluto_snail",
+      "required": false
+    },
+    {
+      "id": "tide:rainbow_trout",
+      "required": false
+    },
+    {
+      "id": "tide:red_40",
+      "required": false
+    },
+    {
+      "id": "tide:red_snapper",
+      "required": false
+    },
+    {
+      "id": "tide:sailfish",
+      "required": false
+    },
+    {
+      "id": "tide:sand_tiger_shark",
+      "required": false
+    },
+    {
+      "id": "tide:saturn_cuttlefish",
+      "required": false
+    },
+    {
+      "id": "tide:shadow_shark",
+      "required": false
+    },
+    {
+      "id": "tide:shadow_snapper",
+      "required": false
+    },
+    {
+      "id": "tide:shooting_starfish",
+      "required": false
+    },
+    {
+      "id": "tide:sleepy_carp",
+      "required": false
+    },
+    {
+      "id": "tide:slimy_salmon",
+      "required": false
+    },
+    {
+      "id": "tide:smallmouth_bass",
+      "required": false
+    },
+    {
+      "id": "tide:snatcher_squid",
+      "required": false
+    },
+    {
+      "id": "tide:snook",
+      "required": false
+    },
+    {
+      "id": "tide:soulscale",
+      "required": false
+    },
+    {
+      "id": "tide:spore_stalker",
+      "required": false
+    },
+    {
+      "id": "tide:sturgeon",
+      "required": false
+    },
+    {
+      "id": "tide:sun_emblem",
+      "required": false
+    },
+    {
+      "id": "tide:swordfish",
+      "required": false
+    },
+    {
+      "id": "tide:tuna",
+      "required": false
+    },
+    {
+      "id": "tide:uranias_pisces",
+      "required": false
+    },
+    {
+      "id": "tide:vengeance",
+      "required": false
+    },
+    {
+      "id": "tide:violet_carp",
+      "required": false
+    },
+    {
+      "id": "tide:voidseeker",
+      "required": false
+    },
+    {
+      "id": "tide:volcano_tuna",
+      "required": false
+    },
+    {
+      "id": "tide:walleye",
+      "required": false
+    },
+    {
+      "id": "tide:warped_guppy",
+      "required": false
+    },
+    {
+      "id": "tide:white_crappie",
+      "required": false
+    },
+    {
+      "id": "tide:windbass",
+      "required": false
+    },
+    {
+      "id": "tide:witherfin",
+      "required": false
+    },
+    {
+      "id": "tide:yellow_perch",
+      "required": false
+    },
+    {
+      "id": "upgrade_aquatic:nautilus",
+      "required": false
+    },
+    {
+      "id": "upgrade_aquatic:perch",
+      "required": false
+    },
+    {
+      "id": "upgrade_aquatic:pike",
+      "required": false
+    },
+    {
+      "id": "upgrade_aquatic:lionfish",
+      "required": false
+    },
+    {
+      "id": "upgrade_aquatic:box_jellyfish",
+      "required": false
+    },
+    {
+      "id": "upgrade_aquatic:cassiopea_jellyfish",
+      "required": false
+    },
+    {
+      "id": "upgrade_aquatic:immortal_jellyfish",
+      "required": false
+    },
+    {
+      "id": "upgrade_aquatic:thrasher",
+      "required": false
+    },
+    {
+      "id": "upgrade_aquatic:great_thrasher",
+      "required": false
+    },
+    {
+      "id": "crittersandcompanions:koi_fish",
+      "required": false
+    },
+    {
+      "id": "crittersandcompanions:dumbo_octopus",
+      "required": false
+    },
+    {
+      "id": "crittersandcompanions:sea_bunny",
+      "required": false
+    },
+    {
+      "id": "crittersandcompanions:otter",
+      "required": false
+    },
+    {
+      "id": "crittersandcompanions:dragonfly",
+      "required": false
+    },
+    {
+      "id": "crittersandcompanions:snail",
+      "required": false
+    },
+    {
+      "id": "crittersandcompanions:shima_enaga",
+      "required": false
+    },
+    {
+      "id": "crittersandcompanions:ladybug",
+      "required": false
+    },
+    {
+      "id": "crittersandcompanions:leaf_insect",
+      "required": false
+    },
+    {
+      "id": "crittersandcompanions:roly_poly",
+      "required": false
+    },
+    {
+      "id": "crittersandcompanions:stag_beetle",
+      "required": false
+    },
+    {
+      "id": "crittersandcompanions:stick_bug",
+      "required": false
+    },
+    {
+      "id": "crittersandcompanions:weevil",
+      "required": false
+    },
+    {
+      "id": "naturalist:bass",
+      "required": false
+    },
+    {
+      "id": "naturalist:catfish",
+      "required": false
+    },
+    {
+      "id": "naturalist:clam",
+      "required": false
+    },
+    {
+      "id": "naturalist:crab",
+      "required": false
+    },
+    {
+      "id": "naturalist:anglerfish",
+      "required": false
+    },
+    {
+      "id": "naturalist:blobfish",
+      "required": false
+    },
+    {
+      "id": "naturalist:giant_isopod",
+      "required": false
+    },
+    {
+      "id": "naturalist:jellyfish",
+      "required": false
+    },
+    {
+      "id": "naturalist:piranha",
+      "required": false
+    },
+    {
+      "id": "naturalist:ray",
+      "required": false
+    },
+    {
+      "id": "naturalist:starfish",
+      "required": false
+    },
+    {
+      "id": "naturalist:duck",
+      "required": false
+    },
+    {
+      "id": "naturalist:snail",
+      "required": false
+    },
+    {
+      "id": "naturalist:tortoise",
+      "required": false
+    },
+    {
+      "id": "naturalist:firefly",
+      "required": false
+    },
+    {
+      "id": "naturalist:dragonfly",
+      "required": false
+    },
+    {
+      "id": "naturalist:butterfly",
+      "required": false
+    },
+    {
+      "id": "naturalist:caterpillar",
+      "required": false
+    },
+    {
+      "id": "naturalist:lizard",
+      "required": false
+    },
+    {
+      "id": "naturalist:hedgehog",
+      "required": false
+    },
+    {
+      "id": "benssharks:barracuda",
+      "required": false
+    },
+    {
+      "id": "benssharks:krill",
+      "required": false
+    },
+    {
+      "id": "benssharks:pilot_fish",
+      "required": false
+    },
+    {
+      "id": "benssharks:remora",
+      "required": false
+    },
+    {
+      "id": "benssharks:blacktip_reef_shark",
+      "required": false
+    },
+    {
+      "id": "benssharks:bonnethead_shark",
+      "required": false
+    },
+    {
+      "id": "benssharks:cookiecutter_shark",
+      "required": false
+    },
+    {
+      "id": "benssharks:lemon_shark",
+      "required": false
+    },
+    {
+      "id": "benssharks:nurse_shark",
+      "required": false
+    },
+    {
+      "id": "benssharks:blue_shark",
+      "required": false
+    },
+    {
+      "id": "benssharks:bull_shark",
+      "required": false
+    },
+    {
+      "id": "benssharks:mako_shark",
+      "required": false
+    },
+    {
+      "id": "benssharks:tiger_shark",
+      "required": false
+    },
+    {
+      "id": "benssharks:whitetip_shark",
+      "required": false
+    },
+    {
+      "id": "benssharks:greenland_shark",
+      "required": false
+    },
+    {
+      "id": "benssharks:greatwhiteshark",
+      "required": false
+    },
+    {
+      "id": "benssharks:axodile",
+      "required": false
+    },
+    {
+      "id": "friendsandfoes:crab",
+      "required": false
+    },
+    {
+      "id": "friendsandfoes:penguin",
+      "required": false
+    },
+    {
+      "id": "clutterbestiary:arrowfish",
+      "required": false
+    },
+    {
+      "id": "clutterbestiary:butterfly",
+      "required": false
+    },
+    {
+      "id": "clutterbestiary:chameleon",
+      "required": false
+    },
+    {
+      "id": "clutterbestiary:crimson_newt",
+      "required": false
+    },
+    {
+      "id": "clutterbestiary:dragonfly",
+      "required": false
+    },
+    {
+      "id": "clutterbestiary:echofin",
+      "required": false
+    },
+    {
+      "id": "clutterbestiary:jellyfish",
+      "required": false
+    },
+    {
+      "id": "clutterbestiary:kiwi_bird",
+      "required": false
+    },
+    {
+      "id": "clutterbestiary:koi",
+      "required": false
+    },
+    {
+      "id": "clutterbestiary:manta_ray",
+      "required": false
+    },
+    {
+      "id": "clutterbestiary:river_turtle",
+      "required": false
+    },
+    {
+      "id": "clutterbestiary:seahorse",
+      "required": false
+    },
+    {
+      "id": "clutterbestiary:warped_newt",
+      "required": false
+    },
+    {
+      "id": "#fowlplay:passerines",
+      "required": false
+    },
+    {
+      "id": "#fowlplay:waterbirds",
+      "required": false
+    },
+    {
+      "id": "fowlplay:pigeon",
+      "required": false
+    },
+    {
+      "id": "fowlplay:hawk",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:banana_slug",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:blobfish",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:catfish",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:comb_jelly",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:cosmic_cod",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:devils_hole_pupfish",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:flying_fish",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:frilled_shark",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:hummingbird",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:lobster",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:mantis_shrimp",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:mimic_octopus",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:mudskipper",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:platypus",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:rain_frog",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:stradpole",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:terrapin",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:triops",
+      "required": false
+    }
   ]
 }

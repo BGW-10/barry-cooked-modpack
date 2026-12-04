@@ -17,14 +17,14 @@ World generation pacing, client/YOSBR defaults, JVM flags, and visual/UI polish 
 
 ### First-Launch YOSBR Defaults (`pack/config/yosbr/`)
 Applied once on first launch without overwriting personal player tweaks on later updates:
-- **Shaders (`iris.properties` + `ComplementaryReimagined_r5.10.zip.txt`):** `ComplementaryReimagined_r5.10.zip` (`SRGB`, `maxShadowRenderDistance=16`) pre-set to its **`LOW` preset** (`SHADOW_QUALITY=0`, `shadowDistance=96.0`, `COLORED_LIGHTING=0`, `RAIN_PUDDLES=0`, `ENTITY_SHADOW=-1`, `LIGHTSHAFT_QUALI_DEFINE=0`).
+- **Shaders (`iris.properties` + `ComplementaryReimagined_r5.10.zip.txt`):** `ComplementaryReimagined_r5.10.zip` (`SRGB`, `maxShadowRenderDistance=16`) pre-set to a performance-tuned **`LOW` preset** (`SHADOW_QUALITY=-1` [shadows OFF], `shadowDistance=64.0`, `WATER_REFLECT_QUALITY=1`, `BLOCK_REFLECT_QUALITY=0`, `DETAIL_QUALITY=1`, `COLORED_LIGHTING=0`, `RAIN_PUDDLES=0`, `ENTITY_SHADOW=-1`, `LIGHTSHAFT_QUALI_DEFINE=0`).
 - **Video & Resource Packs (`options.txt`):** `enableVsync:false`, `maxFps:260` (Unlimited), bottom-to-top priority order for all **16 resource packs**, `5` format-warning suppressions, and conflict-free keybinds (`R` Combat Roll, `F7–F9` Iris, `` ` `` Veinminer, `B`/`Alt+C` Backpacks, `I` Accessories, `M/N/U/Z` Xaero Map/Waypoints, `G/H` Jetpack, `O` Stock Ticker, `P` Lantern, `K` Death History, `Alt+Q` Quiver).
-- **Distant Horizons (`DistantHorizons.toml`):** `lodChunkRenderDistanceRadius = 160`, `maxHorizontalResolution = "TWO_BLOCKS"`, `horizontalQuality = "MEDIUM"`.
+- **Distant Horizons (`DistantHorizons.toml`):** `lodChunkRenderDistanceRadius = 128`, `maxHorizontalResolution = "TWO_BLOCKS"`, `horizontalQuality = "LOW"`, `verticalQuality = "LOW"`, `vanillaFadeMode = "SINGLE_PASS"`, `lodBiomeBlending = 1`, `enableMultiLayerClouds = false`.
 - **Inventory Profiles Next (`inventoryprofiles.json`):** Hides the purple Auto-Refill slot arrows (`auto_refill_enable_indicator_icons: false`, `auto_refill_enable_horbar_indicator_icons: false`) while keeping Auto-Refill enabled.
-- **Xaero's Maps (`xaero/lib/common.cfg` + `yosbr/config/xaero/`):** Tracked `everyone_tracks_everyone = true` enables global player tracking without requiring parties; YOSBR enables player head icons (`"icons": 2.0` on minimap radar, `display_player_as_arrow = false` on World Map).
+- **Xaero's Maps (`xaero/lib/common.cfg` + `yosbr/config/xaero/`):** Tracked `everyone_tracks_everyone = true` enables global player tracking without requiring parties; YOSBR enables player head icons (`"icons": 2.0` on minimap radar, `display_player_as_arrow = false` on World Map) and lighter map rendering (`Vanilla` block colors, `biome_blending = false`, `display_flowers = false`, `minimap_anti_aliasing = false`, `force_fast_map_writing = false`).
 
-### PrismLauncher JVM Flags (`scripts/sync_from_prism.py` & `instance.cfg`)
-- `OverrideJavaArgs=true`, `JvmArgs=-XX:+UseZGC -XX:+ZGenerational` (Java 21 Generational ZGC prevents Distant Horizons + shader GC hitches).
+### PrismLauncher JVM & Memory Flags (`scripts/sync_from_prism.py` & `instance.cfg`)
+- `OverrideJavaArgs=true`, `JvmArgs=-XX:+UseZGC -XX:+ZGenerational`, `OverrideMemory=true`, `MinMemAlloc=2048`, `MaxMemAlloc=8192` in the Prism import zip (`10240` on 32 GB local host) — prevents Windows swap saturation while keeping ZGC pauses sub-millisecond.
 
 ### Optimization Defaults
 - **ServerCore (`servercore/config.yml`):** `xp`/`item-merge-radius: 1.5`, `lobotomize-villagers: true`, `activation-range: true` (excluding Create contraptions & Robo-Bees), and `CREATURE: 15` (`spawn-interval: 300`), `WATER_AMBIENT: 28`, `WATER_CREATURE: 8`.

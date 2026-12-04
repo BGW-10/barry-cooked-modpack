@@ -44,6 +44,8 @@ config/inventoryprofilesnext/integrationHints/accessories.json
 config/inventoryprofilesnext/integrationHints/sophisticated.json
 config/geo_mod/geo_mod.json
 config/immersive_aircraft.json
+config/apotheosis/apothic_attributes.cfg
+config/entity_model_features.json
 moonlight-global-datapacks/animal_deduplication
 moonlight-global-datapacks/food_unification
 moonlight-global-datapacks/waystones_balance
