@@ -22,7 +22,7 @@ hash = "3432a2cb215993ed9027a7bc4b41ee2a5390d05caaf5267105290b2276320973"
 
 [[files]]
 file = "config/almostunified/unification/materials.json"
-hash = "cf4d01d1f046cede95e64de9d79c01c6715ef0fbb88aac1a7ccc68592bfcd129"
+hash = "5a0a34627bbf31bd4248bd3ad66c63d65af8ca674e05516c2514b8774256ef5f"
 
 [[files]]
 file = "config/amc.json"
@@ -61,6 +61,10 @@ file = "config/eccentrictome-common.toml"
 hash = "7d13f8d89a37af59fd35b729abfbe26f266a77bd96d0551a9078eda624271a38"
 
 [[files]]
+file = "config/emi_loot_config.toml"
+hash = "3354bf7fd53f2616c52e67282dbd3a880b6d30d75694640a48b1d560cdf34f11"
+
+[[files]]
 file = "config/entity_model_features.json"
 hash = "0a5da8362082e8b775e99020e8e68b0807bf03455eec174d4740c88c56c05eb0"
 
@@ -94,7 +98,11 @@ hash = "03fac527be0ec3f440afe443887ae42dfeea81a2cf8e2284322d17b007dd7a0b"
 
 [[files]]
 file = "config/inventoryprofilesnext/integrationHints/sophisticated.json"
-hash = "b6ffdbba061b3ec2c5672961104f23cc88ab75ec59bd66bb1049bed622f1ad8e"
+hash = "edb898f1fbc72ce54003d6dba6ecd80ef05153d0599b528744e5907781f63162"
+
+[[files]]
+file = "config/jei_biome/features.toml"
+hash = "6df0745a96c4918c4067a62776a0b304aace1cb65f7b2bd88334db217a03d01f"
 
 [[files]]
 file = "config/legendarytooltips.toml"
@@ -118,7 +126,7 @@ hash = "749b46a18c63424e20853746717834a1964fb7fa992ce47800ea113baf1ab028"
 
 [[files]]
 file = "config/particular-common.toml"
-hash = "7e0a661fddf3d6fa6bdd45734b222ee1360285922f472e1996dd8e6e15589495"
+hash = "8aad2d8bf755fee99bb7c5f4b67e0ee00d61dc55595ae74329dbeb64e3d889ac"
 
 [[files]]
 file = "config/primal-common.toml"
@@ -218,7 +226,7 @@ hash = "9b30b9e4e6941b5050ba4fdc4ee84c07c35bef2673213760ae37e4af6eb30ffd"
 
 [[files]]
 file = "config/yosbr/options.txt"
-hash = "c7c165f16b711a741cd7209c97ad12996ee239f21dc2171102e745a00fc8c21b"
+hash = "51312d2af028268db0b1248b442185406d46d58f28b9d05e3f3cd8ce837b0e7f"
 
 [[files]]
 file = "config/yosbr/shaderpacks/ComplementaryReimagined_r5.10.zip.txt"
@@ -495,7 +503,7 @@ metafile = true
 
 [[files]]
 file = "mods/continuity-neoforged.pw.toml"
-hash = "6e21e20c85c11f7b88ab5f6745a51b4fc9191a95a2f667c61aaf2a10c2923359"
+hash = "c62923af4d5a4dd686dcc766aea8baf2eabfa974df9d87be2849869e75727b25"
 metafile = true
 
 [[files]]
@@ -586,11 +594,6 @@ metafile = true
 [[files]]
 file = "mods/create-let-the-adventure-begin.pw.toml"
 hash = "22dccdaf5cce1a5a34af53129fc033ac2cc38034b982e692768093592aee2162"
-metafile = true
-
-[[files]]
-file = "mods/create-metallurgy.pw.toml"
-hash = "c65e26cba4a9b1ce8c4a5cb266fc541c52848a61f16ba3bee8c8edd06b52e532"
 metafile = true
 
 [[files]]
@@ -710,7 +713,7 @@ metafile = true
 
 [[files]]
 file = "mods/distanthorizons.pw.toml"
-hash = "f36fe8cc5fc9f59bac8028956596608bf7c7276f91991e9fce0486e399622723"
+hash = "5cffd456469924a6c36e14ac4116797ea47756469144e96e3d1a8d73f71b40c1"
 metafile = true
 
 [[files]]
@@ -795,7 +798,7 @@ metafile = true
 
 [[files]]
 file = "mods/every-compat.pw.toml"
-hash = "eea69ac2ce07bf82a43185c65db716f53ba2b9c4a8d85f482d780ff5c079b8a3"
+hash = "94630189e790a1a88571d72e7525ad623bd1e5f0733f25f166069723e8251374"
 metafile = true
 
 [[files]]
@@ -925,7 +928,7 @@ metafile = true
 
 [[files]]
 file = "mods/horseman.pw.toml"
-hash = "6d17de2b4184ff74fcfca29175e1adce84929d2c6603956153fc2799d4f0a5a9"
+hash = "43ac323cb5582b0e8df6b2fefc58146647dc3c8b360b9f7e31edfe0a29549f70"
 metafile = true
 
 [[files]]
@@ -1014,6 +1017,11 @@ hash = "8bb12baaeab86c2cbaf8f09455eeaa4b9b7bc608e55129e8a8d1742ae32c49a0"
 metafile = true
 
 [[files]]
+file = "mods/jei-biome.pw.toml"
+hash = "6f3a37dfc5db805a63324190a820ba5dca66e5fdfc907a69a1d82229dd193fff"
+metafile = true
+
+[[files]]
 file = "mods/jei.pw.toml"
 hash = "27d937bc4a3321355b57a8cc5629c82322ef2a1b14405b0bac49edc7b94e4425"
 metafile = true
@@ -1035,7 +1043,7 @@ metafile = true
 
 [[files]]
 file = "mods/kotlin-lang-forge.pw.toml"
-hash = "7045806e089a0bc27439bb4d5bbe6c63d290e82800811653ef7b2b7bf8ce6152"
+hash = "4715b95891c007f3d250729f8ce95cbaea9b8fadbf95e774aaed240b1a21f14e"
 metafile = true
 
 [[files]]
@@ -1295,7 +1303,7 @@ metafile = true
 
 [[files]]
 file = "mods/particular-reforged.pw.toml"
-hash = "4d6d6618e4b91b9bec3a343de5936df41b6f38949c8e0bcc0aaf4ab2aa9139a9"
+hash = "334f8e63eb11cacfc72db73c2a731a32309efaa0b76b7ef7589838e1259b326d"
 metafile = true
 
 [[files]]
@@ -1435,7 +1443,7 @@ metafile = true
 
 [[files]]
 file = "mods/silent-gear.pw.toml"
-hash = "2eaf299d68733b97c57a6a773ad6b8cf2f89766ff0174e3a18c2d69238885fb6"
+hash = "9e3037b7aee2f57e6d84d78abac69ea50b44ac7c9073225d9c832664fa9971c2"
 metafile = true
 
 [[files]]
@@ -2675,6 +2683,14 @@ metafile = true
 file = "resourcepacks/3d-ladders.pw.toml"
 hash = "04fbbc9ee41dc046b5e66f88dd4bbcc12e2adaca3b03d24d7f5c47f03592983f"
 metafile = true
+
+[[files]]
+file = "resourcepacks/barry_cooked_emi_filters/assets/emi/recipe/filters/barry_cooked_filters.json"
+hash = "4fcb7647f733164858698abb7d0e6b873b54140c5e0698d8aeaa547ea89a2c4e"
+
+[[files]]
+file = "resourcepacks/barry_cooked_emi_filters/pack.mcmeta"
+hash = "51a478cc28ef23025dcff0414095dedf66d959321ea0c49332842daa94a90060"
 
 [[files]]
 file = "resourcepacks/better-lanterns.pw.toml"

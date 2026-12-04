@@ -32,7 +32,7 @@ Balance tuning and cross-mod unification rules keeping **Barry Cooked** (`Minecr
 ## 2. Cross-Mod Unification
 
 - **Materials & Copycats (`almostunified/unification/materials.json`, `create_connected-common.toml`):**
-  - `mod_priorities`: `["minecraft", "create", "createmetallurgy", "create_new_age", "createdieselgenerators", "createaddition", "createdeco", "createcasing", "silentgear"]` with `loot_unification: true` and `ignored_tags` preserving `c:rods/wooden` and Farm & Charm crop bags (`c:storage_blocks/beetroot`, `carrot`, `onion`, `potato`, `tomato`).
+  - `mod_priorities`: `["minecraft", "create", "create_new_age", "createdieselgenerators", "createaddition", "createdeco", "createcasing", "silentgear"]` with `loot_unification: true` and `ignored_tags` preserving `c:rods/wooden` and Farm & Charm crop bags (`c:storage_blocks/beetroot`, `carrot`, `onion`, `potato`, `tomato`).
   - Disabled `create_connected` copycats (`copycats = false`) so **Create: Copycats+** owns all copycats cleanly.
 - **Food, Dairy, Salt & Seafood Tags (`food_unification/`):**
   - Additive (`replace: false`) bridges across Farmer's Delight, Cultural Delights, Ocean's Delight, Alex's Mobs Delight, Hybrid Delights, Create, The Aether, Hybrid Birds, Primal, Clutter: Bestiary, and `[Let's Do]` (`Farm & Charm`, `Bakery`, `Candlelight`, `Meadow`):

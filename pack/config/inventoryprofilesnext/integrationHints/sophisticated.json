@@ -1,26 +1,59 @@
 {
   "net.p3pp3rf1y.sophisticatedbackpacks.client.gui.BackpackScreen": {
-    "ignore": true,
-    "force": true
-  },
-  "net.p3pp3rf1y.sophisticatedbackpacks.common.gui.BackpackContainer": {
-    "ignore": true,
-    "force": true
+    "ignore": false,
+    "playerSideOnly": false,
+    "force": true,
+    "buttonHints": {
+      "SORT": { "hide": true },
+      "SORT_COLUMNS": { "hide": true },
+      "SORT_ROWS": { "hide": true },
+      "MOVE_TO_CONTAINER": { "hide": true },
+      "MOVE_TO_PLAYER": { "hide": true },
+      "CONTINUOUS_CRAFTING": { "hide": true },
+      "PROFILE_SELECTOR": { "hide": true },
+      "SHOW_EDITOR": { "hide": true },
+      "SETTINGS": { "hide": true },
+      "SORT_PLAYER": { "hide": true },
+      "SORT_COLUMNS_PLAYER": { "hide": true },
+      "SORT_ROWS_PLAYER": { "hide": true }
+    }
   },
   "net.p3pp3rf1y.sophisticatedstorage.client.gui.StorageScreen": {
-    "ignore": true,
-    "force": true
-  },
-  "net.p3pp3rf1y.sophisticatedstorage.common.gui.StorageContainerMenu": {
-    "ignore": true,
-    "force": true
+    "ignore": false,
+    "playerSideOnly": false,
+    "force": true,
+    "buttonHints": {
+      "SORT": { "hide": true },
+      "SORT_COLUMNS": { "hide": true },
+      "SORT_ROWS": { "hide": true },
+      "MOVE_TO_CONTAINER": { "hide": true },
+      "MOVE_TO_PLAYER": { "hide": true },
+      "CONTINUOUS_CRAFTING": { "hide": true },
+      "PROFILE_SELECTOR": { "hide": true },
+      "SHOW_EDITOR": { "hide": true },
+      "SETTINGS": { "hide": true },
+      "SORT_PLAYER": { "hide": true },
+      "SORT_COLUMNS_PLAYER": { "hide": true },
+      "SORT_ROWS_PLAYER": { "hide": true }
+    }
   },
   "net.p3pp3rf1y.sophisticatedstoragecreateintegration.client.MountedStorageScreen": {
-    "ignore": true,
-    "force": true
-  },
-  "net.p3pp3rf1y.sophisticatedstoragecreateintegration.common.MountedStorageContainerMenu": {
-    "ignore": true,
-    "force": true
+    "ignore": false,
+    "playerSideOnly": false,
+    "force": true,
+    "buttonHints": {
+      "SORT": { "hide": true },
+      "SORT_COLUMNS": { "hide": true },
+      "SORT_ROWS": { "hide": true },
+      "MOVE_TO_CONTAINER": { "hide": true },
+      "MOVE_TO_PLAYER": { "hide": true },
+      "CONTINUOUS_CRAFTING": { "hide": true },
+      "PROFILE_SELECTOR": { "hide": true },
+      "SHOW_EDITOR": { "hide": true },
+      "SETTINGS": { "hide": true },
+      "SORT_PLAYER": { "hide": true },
+      "SORT_COLUMNS_PLAYER": { "hide": true },
+      "SORT_ROWS_PLAYER": { "hide": true }
+    }
   }
 }

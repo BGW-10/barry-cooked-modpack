@@ -1,0 +1,17 @@
+# JEI Biome feature toggles
+# Restart the game after changing these options
+
+# Whether to display biome terrain/surface candidate blocks
+show_terrain_blocks=false
+
+# Whether to display surface feature blocks
+show_surface_feature_blocks=false
+
+# Whether to display underground feature blocks
+show_underground_feature_blocks=false
+
+# Whether to display ore blocks and ore distribution tooltips
+show_ore_blocks=false
+
+# Whether to display mob spawning, spawn eggs, and mob drops
+show_mob_spawns=true

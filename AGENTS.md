@@ -50,7 +50,7 @@ Check every new entity against all active animal/aquatic mods and enforce the pa
 - **Bridge & Balance:** Bridge any stranded drops/recipes (`animal_deduplication/data/animal_deduplication/recipe/`), repoint affected `wildernature:guild_commission` targets, upgrade larger empty-drop wildlife loot tables (with Fire Aspect smelting + Looting), and verify weights against `config/servercore/config.yml` (`CREATURE: 15`, `WATER_AMBIENT: 28`, `WATER_CREATURE: 8`).
 
 ### C. Materials, Copycats & AlmostUnified
-- **Explicit priorities only:** Keep `mod_priorities` in `minecraft/config/almostunified/unification/materials.json` ordered (`minecraft > create > createmetallurgy > create_new_age > createdieselgenerators > createaddition > createdeco > createcasing > silentgear`). Never rely on alphabetical fallback for overlapping ingots, plates, rods, wires, or dusts.
+- **Explicit priorities only:** Keep `mod_priorities` in `minecraft/config/almostunified/unification/materials.json` ordered (`minecraft > create > create_new_age > createdieselgenerators > createaddition > createdeco > createcasing > silentgear`). Never rely on alphabetical fallback for overlapping ingots, plates, rods, wires, or dusts.
 - **Preserve intentional variants:** Keep `c:rods/wooden` (`aether:skyroot_stick`, `silentgear:netherwood_stick`) and crop crates vs burlap bags (`c:storage_blocks/{beetroot,carrot,onion,potato,tomato}`) in `ignored_tags`.
 - **Single copycat owner:** **Create: Copycats+** owns copycats; disable competing copycat feature flags in other Create addons (like `create_connected-common.toml`).
 

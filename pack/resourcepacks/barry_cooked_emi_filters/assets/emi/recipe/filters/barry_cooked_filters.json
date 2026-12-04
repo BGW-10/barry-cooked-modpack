@@ -1,0 +1,38 @@
+{
+  "filters": [
+    {
+      "category": "emi:tag"
+    },
+    {
+      "category": "minecraft:tag_recipes/block"
+    },
+    {
+      "category": "minecraft:tag_recipes/item"
+    },
+    {
+      "category": "minecraft:tag_recipes/fluid"
+    },
+    {
+      "category": "emi:grinding"
+    },
+    {
+      "category": "emi:anvil_repairing"
+    },
+    {
+      "category": "emi:fuel"
+    },
+    {
+      "category": "emi:composting"
+    },
+    {
+      "category": "ars_nouveau:apparatus_enchanting"
+    },
+    {
+      "category": "emi_enchanting:enchantments",
+      "id": "/reactive/"
+    },
+    {
+      "category": "jei_biome:biome_blocks"
+    }
+  ]
+}

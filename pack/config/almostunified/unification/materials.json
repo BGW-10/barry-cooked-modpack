@@ -2,7 +2,6 @@
   "mod_priorities": [
     "minecraft",
     "create",
-    "createmetallurgy",
     "create_new_age",
     "createdieselgenerators",
     "createaddition",
