@@ -50,6 +50,8 @@ config/entity_model_features.json
 config/emi_loot_config.toml
 config/jei_biome/features.toml
 config/moblassos-server.toml
+config/streamsreflowing-client.properties
+config/dynamic_fps.json
 resourcepacks/barry_cooked_emi_filters
 moonlight-global-datapacks/animal_deduplication
 moonlight-global-datapacks/food_unification

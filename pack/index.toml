@@ -30,7 +30,7 @@ hash = "5a0a34627bbf31bd4248bd3ad66c63d65af8ca674e05516c2514b8774256ef5f"
 
 [[files]]
 file = "config/amc.json"
-hash = "ed9bc5a9b312a82a4bee482c591f0064d09f10f0268cbaf3aea5539060fcd8e1"
+hash = "89c2eb1f34753467f7dddfb18f923e21a99a0404cd717ece968d58da0e11e421"
 
 [[files]]
 file = "config/apotheosis/apothic_attributes.cfg"
@@ -59,6 +59,10 @@ hash = "fa892cd03ecd1e15fc935be145e05987ec31762a4549f0aedf63e39d4b1233fd"
 [[files]]
 file = "config/crittersandcompanions-common.json5"
 hash = "f259dadaae317ac06408860b43e618e281513ecd4b8a435a5589a3c34b9900d3"
+
+[[files]]
+file = "config/dynamic_fps.json"
+hash = "20285c43ec050ffa26edcbb7bb24caf8e066161562be36e030d53ee724b2fcf9"
 
 [[files]]
 file = "config/eccentrictome-common.toml"
@@ -134,7 +138,7 @@ hash = "6760114bf8d771ecc7ecb85d77c5bcb9558fb3826db931daa28f40a022c7d743"
 
 [[files]]
 file = "config/particular-common.toml"
-hash = "8aad2d8bf755fee99bb7c5f4b67e0ee00d61dc55595ae74329dbeb64e3d889ac"
+hash = "7139a09b72fc05b806b9992dda5f1b6f17604a69402e208f0d9cac1c6a0a05d8"
 
 [[files]]
 file = "config/primal-common.toml"
@@ -161,6 +165,10 @@ file = "config/sparsestructures.json5"
 hash = "17ef49be2ff9375e575ab71cfe560f96adb6c624874d78fd17b59990e3795a21"
 
 [[files]]
+file = "config/streamsreflowing-client.properties"
+hash = "4a270605bac83d0ff07f08f3a14bb5abbd15ca4162f2748eccb8912992afdb69"
+
+[[files]]
 file = "config/subtle_effects/blocks.toml"
 hash = "3592822072bc495dea9f8835a1e35e7f3dd4314ca3c3da65591cbf537ff9af9d"
 
@@ -170,11 +178,11 @@ hash = "1b670854d550c5659b707d5afeb9101fcf2a6adc52a559af209fadadddfbfa4d"
 
 [[files]]
 file = "config/subtle_effects/environment.toml"
-hash = "a34c44aad39bcb0b165a7910bf09a42c1ec95fc340e73be133fa264285ccfda5"
+hash = "0afa4524b00a0b1d2be89c9ef3ca901ed73db39d735a5d3e72d52d720fb6ca7d"
 
 [[files]]
 file = "config/subtle_effects/general.toml"
-hash = "b92926092f76974633a11bd99c2a0134034412f60f0255dc6bc431ffcdb34f02"
+hash = "0ccd3366adabf2028b65f13a24ccf6ffce1358ed833d649a1a05c933800ebb74"
 
 [[files]]
 file = "config/subtle_effects/items.toml"
@@ -206,7 +214,7 @@ hash = "d46dfe4bfd416bfcdd2b757d33744b4e4595f489b6507eae3c62f5389b11a7c1"
 
 [[files]]
 file = "config/yosbr/config/DistantHorizons.toml"
-hash = "e14749f76e8ebb29dd02b13a286c7765e67f50dcae5ced9e4460d7dd5b27207a"
+hash = "5967dc698d3505c95d28db0c99b7446b774900bb870f583c0da3e183f5cf9e0b"
 
 [[files]]
 file = "config/yosbr/config/inventoryprofilesnext/inventoryprofiles.json"
@@ -238,7 +246,7 @@ hash = "51312d2af028268db0b1248b442185406d46d58f28b9d05e3f3cd8ce837b0e7f"
 
 [[files]]
 file = "config/yosbr/shaderpacks/ComplementaryReimagined_r5.10.zip.txt"
-hash = "50393d898ec560c9a700bd12e31089b33f0920589e03cb865ae00000b7d168d0"
+hash = "89f291d589730d6b9278730a66331e2b70bfc57919fe4a7517f022ca07a5ef7e"
 
 [[files]]
 file = "icon.png"
@@ -727,6 +735,11 @@ metafile = true
 [[files]]
 file = "mods/doggy-talents-next.pw.toml"
 hash = "64c0ec6e5bda2d77f3882a27466607b4f66072440a35ca9c014b6782ec0153ed"
+metafile = true
+
+[[files]]
+file = "mods/dynamic-fps.pw.toml"
+hash = "be7a7349694e9910ac894d9570fc67bfcd52b5fb96189faf76c4c66f02fa37cd"
 metafile = true
 
 [[files]]

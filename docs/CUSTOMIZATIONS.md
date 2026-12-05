@@ -1,6 +1,6 @@
 # Barry Cooked — Pack Customizations
 
-Master registry for **Barry Cooked** (`Minecraft 1.21.1` / `NeoForge 21.1.268`). Only the **53 paths** in [`tracked-configs.txt`](../tracked-configs.txt) are synced into `pack/` and tracked in Git.
+Master registry for **Barry Cooked** (`Minecraft 1.21.1` / `NeoForge 21.1.268`). Only the **55 paths** in [`tracked-configs.txt`](../tracked-configs.txt) are synced into `pack/` and tracked in Git.
 
 ---
 
@@ -42,8 +42,8 @@ Master registry for **Barry Cooked** (`Minecraft 1.21.1` / `NeoForge 21.1.268`).
 | `tide/tide_server.json` | Starter book cleanup | Disabled loose `journal.giveJournal = false` *(pre-loaded in starter Tome)*. |
 | `treechop-common.toml` | Tree felling | `choppingRequiresFastBreakingTool = true`; debug spam off. |
 | `fallingtrees/common.json` | Tree physics | `requireTool = true`; whitelisted `silentgear:saw` and `paxel` alongside `#minecraft:axes`. |
-| `particular-common.toml` | Particle dedup | Disabled 9 overlapping effects owned by Subtle Effects. |
-| `subtle_effects/` | Particles & sparkles | Disabled 6 water/spore overlaps (owned by Particular); `[itemRarity]` set to `NOT_COMMON` (`density: 0.35`, `height: 0.6`, `speed: 0.7`); `onlyAllowInHabitatBiomes = true` (fireflies); `particleRenderDistance = 4`. |
+| `particular-common.toml` | Particle dedup | Disabled 9 overlapping effects owned by Subtle Effects; tuned `cascadeSettings` (`maxIntensity = 1.1`, `foamDensity = 0.6`, `mistDensity = 0.5`) to lighten waterfall physics ticks. |
+| `subtle_effects/` | Particles & sparkles | Disabled 6 water/spore overlaps + `small/largeWaterfallsEnabled = false` (owned by Particular); `enableParticleCulling = false` (Sodium handles frustum culling without `fzzy_config` per-particle overhead); `[itemRarity]` set to `NOT_COMMON` (`density: 0.35`, `height: 0.6`, `speed: 0.7`); `onlyAllowInHabitatBiomes = true` (fireflies); `particleRenderDistance = 4`. |
 | `entity_model_features.json` | Entity animation LOD | Sets `animationLODDistance = 12` and `retainDetailOnLowFps = false` so distant Fresh Animations models scale down cleanly under load. |
 | `emi_loot_config.toml` | EMI tab cleanup | Sets `parseBlockLoot = false` to disable the noisy Block Drops tab while keeping Chest, Mob, Gameplay, and Archaeology loot tables. |
 | `jei_biome/features.toml` | EMI overlap cleanup | Disables Biome Blocks/Ores/Terrain/Feature pages (`show_*_blocks = false`) so `EMI Ores` owns ore gen while keeping `show_mob_spawns = true` for mob-to-biome lookups. |
@@ -56,6 +56,8 @@ Master registry for **Barry Cooked** (`Minecraft 1.21.1` / `NeoForge 21.1.268`).
 | `immersive_aircraft.json` | Aircraft fuel & safety | Sets `fuelConsumption = 1.25`, keeps crashes/weapons non-destructive, and registers Create Diesel Generators & C&A liquid fuels (`plant_oil`/`seed_oil`, `ethanol`/`bioethanol`, `biodiesel`, `diesel`, `gasoline`) in `fluidFuelList`. |
 | `apotheosis/apothic_attributes.cfg` | UI overlap fix | Moves the Apothic Attributes inventory button to `top_left` (`x = 3, y = 3`) inside the player preview box so it doesn't overlap the Accessories button (`top_right`). |
 | `moblassos-server.toml` | Mob Lassos balance | Sets Golden, Aqua, Hostile, and Emerald lasso hold timers to `300s` (5 min) while keeping Diamond Lasso unlimited (`-1`). |
+| `streamsreflowing-client.properties` | Particle dedup & perf | Sets `waterfallFoam=1` (Particular owns waterfall foam), `particlesOnVanillaWater=false`, `streamParticleScanRadius=64`, and `maxStreamParticlesPerTick=150`. |
+| `dynamic_fps.json` | Background GPU/FPS | Sets `invisible` to `0` FPS (prevents minimized 100% GPU spike), `unfocused` to `15` FPS, `hovered` to `60` FPS, `run_garbage_collector: false`, and disables `battery_tracker` / `download_natives`. |
 
 ---
 
@@ -63,8 +65,8 @@ Master registry for **Barry Cooked** (`Minecraft 1.21.1` / `NeoForge 21.1.268`).
 
 Applied once on first launch via **YOSBR** so personal player tweaks persist across pack updates:
 - **`options.txt`:** Locks bottom-to-top priority order for all **16 resource packs** plus the tracked `barry_cooked_emi_filters` folder pack at the top of the stack (Stay True + 3D Crops/Lanterns/Ladders → Create-styled RS2/Backpacks/Aircrafts → Low Fire/Shield → Mandala's Darkmode/Add-Ons/Utopia → Fresh Animations/Extensions/Player → `barry_cooked_emi_filters`), suppresses `5` format prompts, defaults `enableVsync:false` and `maxFps:260` (Unlimited), and ships curated conflict-free keybinds (`R` Combat Roll, `F7–F9` Iris Shaders, `` ` `` Veinminer, `B`/`Alt+C` Backpacks, `I` Accessories, `M/N/U/Z` Xaero Map/Waypoints, `G/H` Jetpack, `O` Stock Ticker, `P` Lantern, `K` Death History, `Alt+Q` Quiver).
-- **`config/iris.properties` + `shaderpacks/ComplementaryReimagined_r5.10.zip.txt`:** Enables `ComplementaryReimagined_r5.10.zip` at a performance-tuned **`LOW` preset** (`SHADOW_QUALITY=-1` [shadows OFF], `shadowDistance=64.0`, `WATER_REFLECT_QUALITY=1`, `BLOCK_REFLECT_QUALITY=0`, `DETAIL_QUALITY=1`, `COLORED_LIGHTING=0`, `RAIN_PUDDLES=0`, `ENTITY_SHADOW=-1`, `LIGHTSHAFT_QUALI_DEFINE=0`).
-- **`config/DistantHorizons.toml`:** `lodChunkRenderDistanceRadius = 128`, `maxHorizontalResolution = "TWO_BLOCKS"`, `horizontalQuality = "LOW"`, `verticalQuality = "LOW"`, `vanillaFadeMode = "SINGLE_PASS"`, `lodBiomeBlending = 1`, `enableMultiLayerClouds = false`.
+- **`config/iris.properties` + `shaderpacks/ComplementaryReimagined_r5.10.zip.txt`:** Enables `ComplementaryReimagined_r5.10.zip` at a performance-tuned **`LOW` preset** (`SHADOW_QUALITY=-1` [shadows OFF], `shadowDistance=64.0`, `WATER_REFLECT_QUALITY=1`, `BLOCK_REFLECT_QUALITY=0`, `DETAIL_QUALITY=1`, `COLORED_LIGHTING=0`, `RAIN_PUDDLES=0`, `ENTITY_SHADOW=-1`, `PLAYER_SHADOW=-1`, `LIGHTSHAFT_QUALI_DEFINE=0`).
+- **`config/DistantHorizons.toml`:** `lodChunkRenderDistanceRadius = 128`, `maxHorizontalResolution = "TWO_BLOCKS"`, `horizontalQuality = "LOW"`, `verticalQuality = "LOW"`, `vanillaFadeMode = "SINGLE_PASS"`, `lodBiomeBlending = 1`, `transparency = "FAKE"`, `enableCloudRendering = false`, `enableMultiLayerClouds = false`, `numberOfThreads = 4`, `threadRunTimeRatio = "0.5"`.
 - **`config/inventoryprofilesnext/inventoryprofiles.json`:** Disables IPN's Equipment Profiles & bottom Profile Selector (`enable_profiles: false`, `enable_profiles_ui: false`, avoiding TrashSlot overlap), hides top-left Settings & Overlay Editor corner buttons (`enable_inventory_settings_button: false`, `enable_inventory_editor_button: false`, avoiding EMI Bookmark overlap), disables the green hovered-item highlight (`highlight_foused_items: false`, `highlight_clicking_slot: false`), disables tool/armor replacement and durability/replace notifications (`refill_before_tool_break: false`, `refill_armor: false`, visual/audio alerts off), and hides the purple Auto-Refill slot arrows (`auto_refill_enable_indicator_icons: false`, `auto_refill_enable_horbar_indicator_icons: false`) while keeping stack auto-refill active.
 - **`config/jade/jade.json`:** Sets `"fluidMode": "FALLBACK"` so Jade looks through water to identify underwater blocks/mobs and only falls back to showing fluids when nothing else is targeted.
 - **`config/xaero/`:** Sets player radar `"icons": 2.0` (`minimap/default_radar_categories_client.json`), World Map QoL (`display_player_as_arrow = true`, `arrow_color = 2` [cyan-blue], `legible_cave_maps = true` + `minimap_legible_cave_maps = true`, `opening_animation = false`, `unlimited_zoom_in = true`, `footsteps = false`, `minimum_zoom_for_local_waypoints = 0.25`), and performance map defaults (`block_colors = 1` / `minimap_block_colors = 1` Vanilla colors, `biome_blending = false`, `display_flowers = false`, `minimap_anti_aliasing = false`, keeping `force_fast_map_writing = false`).

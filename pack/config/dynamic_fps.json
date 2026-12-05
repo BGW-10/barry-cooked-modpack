@@ -1,0 +1,20 @@
+{
+  "download_natives": false,
+  "battery_tracker": {
+    "enabled": false,
+    "notifications": false
+  },
+  "states": {
+    "hovered": {
+      "frame_rate_target": 60
+    },
+    "unfocused": {
+      "frame_rate_target": 15,
+      "run_garbage_collector": false
+    },
+    "invisible": {
+      "frame_rate_target": 0,
+      "run_garbage_collector": false
+    }
+  }
+}

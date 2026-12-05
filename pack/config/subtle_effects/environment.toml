@@ -93,13 +93,13 @@ habitatBiomeDensity = 3
 
 [waterfalls]
 waterfallsEnabled = false
-smallWaterfallsEnabled = true
+smallWaterfallsEnabled = false
 waterfallUpdateFrequency = 6
 randomizeWaterfallParticleRotation = false
 mediumWaterfallParticleDensity = 1.0
 mediumWaterfallHeightThreshold = 6
 forceSpawnMediumWaterfallParticles = true
-largeWaterfallsEnabled = true
+largeWaterfallsEnabled = false
 largeWaterfallParticleDensity = 1.0
 largeWaterfallHeightThreshold = 10
 forceSpawnLargeWaterfallParticles = true
