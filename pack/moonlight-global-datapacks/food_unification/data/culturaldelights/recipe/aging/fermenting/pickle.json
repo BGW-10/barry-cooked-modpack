@@ -1,0 +1,28 @@
+{
+  "type": "culturaldelights:aging",
+  "cooktime": 200,
+  "ingredients": [
+    {
+      "tag": "c:crops/cucumber"
+    },
+    {
+      "tag": "c:crops/cucumber"
+    },
+    {
+      "tag": "c:crops/cucumber"
+    },
+    {
+      "tag": "c:crops/cucumber"
+    },
+    {
+      "item": "culturaldelights:vinegar"
+    },
+    {
+      "tag": "c:dusts/salt"
+    }
+  ],
+  "result": {
+    "id": "culturaldelights:pickle",
+    "count": 4
+  }
+}

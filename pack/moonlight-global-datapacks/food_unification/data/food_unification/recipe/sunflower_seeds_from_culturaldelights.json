@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "culturaldelights:sunflower_seeds"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "adorablehamsterpets:sunflower_seeds"
+  }
+}

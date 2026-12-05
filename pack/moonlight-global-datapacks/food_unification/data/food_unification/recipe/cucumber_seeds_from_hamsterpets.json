@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "adorablehamsterpets:cucumber_seeds"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "culturaldelights:cucumber_seeds"
+  }
+}

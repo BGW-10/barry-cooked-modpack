@@ -33,6 +33,17 @@ All cross-mod data fixes go into these 4 tracked datapacks (avoid `kubejs` or re
 
 **Always audit new and updated mods for duplicates across entities, crops/seeds, materials/blocks, particles, and EMI/JEI tabs before finishing.**
 
+### Deduplication Terminology & Retired Contract
+Use these exact terms across requests, docs, and audits:
+- **Canonical (`canonical` item / entity / crop):** The single decided-upon owner kept active in the pack (worldgen, natural spawns, loot, and visible in EMI/JEI).
+- **Retired (`retired` item / entity / crop):** A deduplicated duplicate replaced by a Canonical owner. Every Retired entry must satisfy the **Retired Contract**:
+  1. **No new generation/spawns (and Canonical block drops):** Worldgen, natural spawns, abandoned fields, grass loot modifiers, and crafting recipes that *output* the Retired item are disabled (`neoforge:none`, `neoforge:false`, or `0` weight), and any Retired crop/wild-plant block loot tables are overridden so already-placed Retired plants drop Canonical seeds/crops/wild blocks when broken.
+  2. **Hidden from recipe viewers:** Added to `pack_cohesion/data/c/tags/item/hidden_from_recipe_viewers.json` (`"required": false`) — including spawn eggs for Retired entities — so Retired variants behave as if they don't exist.
+  3. **Full functional parity:** Additive (`"replace": false`) `#c:` tags + recipe overrides (including hardcoded Canonical recipes across crafting, cooking, cutting, milling, haunting, compacting, aging, and storage blocks/crates) ensure existing Retired items work identically to the Canonical item.
+  4. **1:1 migration bridges:** Add 1:1 shapeless conversions in `food_unification/` (or `animal_deduplication/`) from Retired seeds/bulbs (and non-colliding Retired crop items) to the Canonical item.
+  5. **System repointing:** Repoint mod progression hooks (Guild Commissions, Bounty Board `bounty_huntable` tags, entity hunt targets, cross-mod bridges) from Retired IDs to Canonical IDs.
+- **Steer toward Canonical / Retired definitions:** When the user expresses deduplication intent informally (e.g., *"the decided-upon crop/animal"*, *"the default one"*, *"the duplicate/disabled version"*, *"make it work like the real one"*, or *"make it act like it doesn't exist"*), explicitly adopt and restate their decision using **Canonical** and **Retired**, confirm which owner is Canonical if ambiguous, and apply all 5 requirements of the **Retired Contract** by default unless the user explicitly asks to skip a step.
+
 ### A. Guidebooks & Pre-Loaded Starter Eccentric Tome
 - **Whitelist manuals:** Add read-only guidebooks/manuals from new mods to `items` in `minecraft/config/eccentrictome-common.toml` (and add mod ID mappings under `aliases` for addons of existing tome mods, like Ars Nouveau). Never whitelist functional item-holding books (e.g., `silentgear:blueprint_book`).
 - **Centralize first-join overworld books:** If a new mod gives players a loose book on first world join:
@@ -63,7 +74,7 @@ Check every new entity against all active animal/aquatic mods and enforce the pa
   - **Supplementaries:** `flax`.
   - **Adorable Hamster Pets:** `sunflower_seeds`, `green_beans`.
   - **Farm & Charm:** `barley`, `oat`, `lettuce`, `strawberry`, `emmer`, `nettle`, `ribwort`.
-  - For overlapping duplicates: disable worldgen (`neoforge:none`), remove from `abandoned_field_*` configured features, and zero grass loot modifiers (`random_chance: 0.0`); convert hardcoded recipes to `#c:crops/*` and add progression bridges in `food_unification/`; preserve existing player items via additive `"replace": false` `#c:` tags; and hide retired items in `pack_cohesion/data/c/tags/item/hidden_from_recipe_viewers.json` (`"required": false`).
+  - For overlapping duplicates: follow the **Retired Contract** above — disable worldgen (`neoforge:none`), remove from `abandoned_field_*` configured features, and zero grass loot modifiers (`random_chance: 0.0`); override Retired crop/wild-plant block loot tables to drop Canonical seeds/crops; add 1:1 shapeless seed/bulb (and non-colliding Retired crop) conversion recipes in `food_unification/data/food_unification/recipe/` to the Canonical item; cross-tag existing items via additive `"replace": false` `#c:` tags and override hardcoded Canonical/mod recipes to `#c:crops/*` / `#c:seeds/*` so Retired products work identically to Canonical ones; and hide all Retired items in `pack_cohesion/data/c/tags/item/hidden_from_recipe_viewers.json` (`"required": false`).
 - **Additive tags only:** Put cross-mod bridges (`"replace": false`) in `food_unification/` (`c:salt`, `c:salts`, `c:dusts/salt`, dairy, dough/flour, crops, eggs, meats, `c:foods/raw_*` & `cooked_*`).
 - **Fix hardcoded recipes:** If a new food mod hardcodes its own salt, milk, cheese, crop, or egg instead of a tag, override those recipes to accept `#c:*` tags.
 - **Fuel & seasons:** Register new fermentable crops/fruits in `pack_cohesion/` under `#createdieselgenerators:fermentable` and Serene Seasons `spring/summer/autumn/winter_crops` tags (`out_of_season_crop_behavior = 0`).

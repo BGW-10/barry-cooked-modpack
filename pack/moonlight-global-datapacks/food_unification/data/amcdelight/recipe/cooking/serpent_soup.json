@@ -1,0 +1,26 @@
+{
+  "type": "farmersdelight:cooking",
+  "recipe_book_tab": "meals",
+  "cookingtime": 300,
+  "experience": 1.5,
+  "ingredients": [
+    {
+      "item": "amcdelight:cooked_reptile_cut"
+    },
+    {
+      "item": "alexsmobs:shed_snake_skin"
+    },
+    {
+      "tag": "c:crops/onion"
+    },
+    {
+      "item": "minecraft:carrot"
+    }
+  ],
+  "container": {
+    "id": "minecraft:bowl"
+  },
+  "result": {
+    "id": "amcdelight:serpent_soup"
+  }
+}

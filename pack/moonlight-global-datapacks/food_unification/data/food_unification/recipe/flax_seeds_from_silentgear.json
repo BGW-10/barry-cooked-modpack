@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "silentgear:flax_seeds"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "supplementaries:flax_seeds"
+  }
+}

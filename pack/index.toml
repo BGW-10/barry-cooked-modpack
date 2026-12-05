@@ -2292,8 +2292,16 @@ file = "moonlight-global-datapacks/animal_deduplication/pack.mcmeta"
 hash = "dfe3ab609e0dbf90cad19468d1afba63879dfaa0fcd718a65555e40bf1880c64"
 
 [[files]]
+file = "moonlight-global-datapacks/food_unification/data/adorablehamsterpets/loot_table/blocks/cucumber_crop.json"
+hash = "4f5a22fd0f229e965168d5efd1562172ed9efe1af460ae84eabd7da91289ae11"
+
+[[files]]
 file = "moonlight-global-datapacks/food_unification/data/adorablehamsterpets/neoforge/biome_modifier/add_wild_cucumber_bush.json"
 hash = "99b969132018e9da1071065a8593ba9564928b1ed0aa5ae3ab45f9dac071f7d5"
+
+[[files]]
+file = "moonlight-global-datapacks/food_unification/data/adorablehamsterpets/recipe/create_compat/compacting_ahp_sunflower_seeds.json"
+hash = "39695ace1a527e2a7b6fccccf256249a57f6abbcfe5b80376513bc2d5a12d689"
 
 [[files]]
 file = "moonlight-global-datapacks/food_unification/data/adorablehamsterpets/recipe/cucumber.json"
@@ -2302,6 +2310,10 @@ hash = "866f7f50912c8575ef854dfd7d2d8551e13d2de796b462b6ddd3d6df1a5a19d7"
 [[files]]
 file = "moonlight-global-datapacks/food_unification/data/adorablehamsterpets/recipe/cucumber_crate.json"
 hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
+
+[[files]]
+file = "moonlight-global-datapacks/food_unification/data/adorablehamsterpets/recipe/hamster_food_mix_from_ingredients.json"
+hash = "27e6683133f831c513dbc639fdc8d7c83a71afdb411b9c45c5dc680695eb137f"
 
 [[files]]
 file = "moonlight-global-datapacks/food_unification/data/adorablehamsterpets/recipe/sliced_cucumber.json"
@@ -2326,6 +2338,46 @@ hash = "33fc8284ede6a56ed1bf87b15a346d22ed32bf1e35c00ce83832c3af8fab2120"
 [[files]]
 file = "moonlight-global-datapacks/food_unification/data/aether/recipe/skyroot_milk_bucket_moa_egg_cake.json"
 hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
+
+[[files]]
+file = "moonlight-global-datapacks/food_unification/data/amcdelight/recipe/cooking/catfish_gumbo.json"
+hash = "69da1d92dceddcdfa2a5f93deeaadbe1d7473d4b184dd0066d38ffa4017eea5d"
+
+[[files]]
+file = "moonlight-global-datapacks/food_unification/data/amcdelight/recipe/cooking/emu_omelette.json"
+hash = "717ef7fa31b60b30a00c1c243a28787d58ee41b9d14f1e40552a31e66b12d0d6"
+
+[[files]]
+file = "moonlight-global-datapacks/food_unification/data/amcdelight/recipe/cooking/gongylidia_risotto.json"
+hash = "9b47b764d068f30643c211a4fcaadb87abe8dce0ef4ea7c12093b94e40ade535"
+
+[[files]]
+file = "moonlight-global-datapacks/food_unification/data/amcdelight/recipe/cooking/kangaroo_stew.json"
+hash = "4b3f56814786da54cacc0f5a0dafce5b76ebed66642b58240cd33016ad99ac6d"
+
+[[files]]
+file = "moonlight-global-datapacks/food_unification/data/amcdelight/recipe/cooking/lobster_bisque.json"
+hash = "a152765cf99b6ec747d5702e4ac5277df3d08ace73175d2165ee2ca2931d9c42"
+
+[[files]]
+file = "moonlight-global-datapacks/food_unification/data/amcdelight/recipe/cooking/moose_roast.json"
+hash = "915e819ff05d0ba4583faa0788ef97492bd2eaab20edd41e143e8e004a7b89cb"
+
+[[files]]
+file = "moonlight-global-datapacks/food_unification/data/amcdelight/recipe/cooking/serpent_soup.json"
+hash = "d3b05e56d05208e3a8763a402088ca89b865580b6dc5adf843e963e4060170b0"
+
+[[files]]
+file = "moonlight-global-datapacks/food_unification/data/amcdelight/recipe/cooking/sunbird_roast.json"
+hash = "71d70645181e924000b62ce648f9a0f370d901d7319276a717774077cde825e5"
+
+[[files]]
+file = "moonlight-global-datapacks/food_unification/data/amcdelight/recipe/cooking/tiger_curry.json"
+hash = "1aa2f381a12af6ffea554cab4d054d81f92825c4ded1ec106bdcf28a67665001"
+
+[[files]]
+file = "moonlight-global-datapacks/food_unification/data/arsdelight/recipe/cooking/honey_glazed_chimera.json"
+hash = "a6a4dbb3104e3581638e4a3ef481c0a2502e29a70cfee4a85be61b63479a7f98"
 
 [[files]]
 file = "moonlight-global-datapacks/food_unification/data/bakery/tags/item/flour.json"
@@ -2362,6 +2414,10 @@ hash = "9a1a29a9e485125e3250b09f4f6bf4c1ad581c7b11ff5a0ba7413fa0b310623a"
 [[files]]
 file = "moonlight-global-datapacks/food_unification/data/c/tags/item/crops/rice.json"
 hash = "c9e29c3c9f69cc45f0f41b13b398c7c0d2d5faf9a4b4cdc6dc20efdea51ca593"
+
+[[files]]
+file = "moonlight-global-datapacks/food_unification/data/c/tags/item/crops/rice_panicle.json"
+hash = "e530af8aba4df5a4e33f7ca4aadf0ce8692de7df44e1b0514c9edd392225fb9a"
 
 [[files]]
 file = "moonlight-global-datapacks/food_unification/data/c/tags/item/crops/tomato.json"
@@ -2508,12 +2564,48 @@ file = "moonlight-global-datapacks/food_unification/data/c/tags/item/seeds/corn.
 hash = "1f7ec76a7783bc2c67af7ff2bc3d1f69862ec87aa1b01da591089fc5a6f2a3ca"
 
 [[files]]
+file = "moonlight-global-datapacks/food_unification/data/c/tags/item/seeds/rice.json"
+hash = "8d97ff344a922788a4e90275f4c305232cd0e37369f62c216ea15befd81d90c8"
+
+[[files]]
+file = "moonlight-global-datapacks/food_unification/data/c/tags/item/seeds/sunflower.json"
+hash = "84bb0e4ff13abf5f04666d8a2a93dcba407872ef24ba818de560376e69808322"
+
+[[files]]
 file = "moonlight-global-datapacks/food_unification/data/c/tags/item/vegetables/corn.json"
 hash = "062183c5d573523a869237ac9cfa6c50c061713d3654039b96196bedb3ecd95c"
 
 [[files]]
 file = "moonlight-global-datapacks/food_unification/data/c/tags/item/vegetables/cucumber.json"
 hash = "676e193fd4bc4c5c33fe321f4a95f639786de70ede0c4486cd1a83ad58402f6b"
+
+[[files]]
+file = "moonlight-global-datapacks/food_unification/data/create/recipe/haunting/compat/farmersdelight/rotten_tomato.json"
+hash = "5d065d6e2f1f1723383b2f9dcc7863cb539aaab19220447c6a5b9cef8030ca2e"
+
+[[files]]
+file = "moonlight-global-datapacks/food_unification/data/create/recipe/milling/compat/supplementaries/flax.json"
+hash = "075929f7afa718847e3c065ac1932ba926558f1c3663b207a97a0327641464c6"
+
+[[files]]
+file = "moonlight-global-datapacks/food_unification/data/culturaldelights/recipe/aging/fermenting/pickle.json"
+hash = "7337a87fe4ba69ba2b30c09e6297b0f8f26375e63dfce6e81cb92708bbcdb561"
+
+[[files]]
+file = "moonlight-global-datapacks/food_unification/data/culturaldelights/recipe/cooking/cinnamon_mint_curry.json"
+hash = "e23d7f28cc8261dd5dce52a2220225f82ddd963345551202881eb9626dad0749"
+
+[[files]]
+file = "moonlight-global-datapacks/food_unification/data/culturaldelights/recipe/cucumber_crate.json"
+hash = "5f72a8f84c93ef9b4899e32cd161b63a3bdb7ea6986d76acd885c922efdce302"
+
+[[files]]
+file = "moonlight-global-datapacks/food_unification/data/culturaldelights/recipe/cutting/cut_cucumber.json"
+hash = "83bcd2f57d15ace29ca772ecbe1ce2ee21dce2b37af2a21bf9233d7460c8f2da"
+
+[[files]]
+file = "moonlight-global-datapacks/food_unification/data/culturaldelights/recipe/tofu/cinnamon_mint_curry.json"
+hash = "a135bc9290d4a1c0f562b2eeba98506a10e6d2938281436b878461ef290855f0"
 
 [[files]]
 file = "moonlight-global-datapacks/food_unification/data/culturaldelights/tags/item/cheese_wedges.json"
@@ -2524,12 +2616,56 @@ file = "moonlight-global-datapacks/food_unification/data/doggytalents/loot_modif
 hash = "52855fb0e2da5db9ace8a8d6be17f206b245778722b1ac70e1b22bfc077619d2"
 
 [[files]]
+file = "moonlight-global-datapacks/food_unification/data/doggytalents/loot_table/blocks/rice_crop.json"
+hash = "85cd037c902539ab274970e35cef001243b0ecebd53214cb31f49728f8d6d519"
+
+[[files]]
 file = "moonlight-global-datapacks/food_unification/data/doggytalents/recipe/rice_grains.json"
 hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
 
 [[files]]
 file = "moonlight-global-datapacks/food_unification/data/doggytalents/recipe/rice_mill.json"
 hash = "45d9e0889260105172788a9e61977b4e1e5bfa942032c9d074b4b5c5d9c60331"
+
+[[files]]
+file = "moonlight-global-datapacks/food_unification/data/farm_and_charm/loot_table/blocks/corn_crop.json"
+hash = "d77366b76d37a56fd3de03b685ce3e04d8edb837d07d44e3790bbd74ad75c84c"
+
+[[files]]
+file = "moonlight-global-datapacks/food_unification/data/farm_and_charm/loot_table/blocks/onion_crop.json"
+hash = "f9b94b31daa4f4f980460766d59f301f54d2f4e3fb6bba4df7895128f175dda5"
+
+[[files]]
+file = "moonlight-global-datapacks/food_unification/data/farm_and_charm/loot_table/blocks/tomato_crop.json"
+hash = "2e0a8e1e66c65a28bffe7ad5d81e3bf735ca6c23a9d46e1e1d7ce037a8a40c4d"
+
+[[files]]
+file = "moonlight-global-datapacks/food_unification/data/farm_and_charm/loot_table/blocks/tomato_crop_body.json"
+hash = "24a03d0205a4e681d8ddf8841dc801bb730eb41a0aa8cd6673aa4e26984bacd9"
+
+[[files]]
+file = "moonlight-global-datapacks/food_unification/data/farm_and_charm/loot_table/blocks/wild_beetroots.json"
+hash = "e3b6674a385b45d93d0636f75d206a6cc08c78cb2f2fe755360dd3152f6f1305"
+
+[[files]]
+file = "moonlight-global-datapacks/food_unification/data/farm_and_charm/loot_table/blocks/wild_carrots.json"
+hash = "5542a42e2c8626ed7290b75b246e649541b9ba47aae2247519b0f31918fc25f1"
+
+[[files]]
+file = "moonlight-global-datapacks/food_unification/data/farm_and_charm/loot_table/blocks/wild_corn.json"
+hash = "027161a6ae98a6381a4bee3760cf7a0b889562d7c1ad2adf41dfc0f9c5d6f81e"
+
+[[files]]
+file = "moonlight-global-datapacks/food_unification/data/farm_and_charm/loot_table/blocks/wild_onions.json"
+hash = "b659b54943ba15edd4a101814cf0f58320b2d24019a71a68bb82308c57a2062a"
+
+[[files]]
+file = "moonlight-global-datapacks/food_unification/data/farm_and_charm/loot_table/blocks/wild_potatoes.json"
+hash = "017891d66601c9240fcf415859ae0f17b1aca1bfc387fe17b1a0f66118e87d9a"
+
+[[files]]
+file = "moonlight-global-datapacks/food_unification/data/farm_and_charm/loot_table/blocks/wild_tomatoes.json"
+hash = "6e6feee6aa2059a50612a17dc76d2e40160d444d88ab8b4ff84470301f5f9e50"
 
 [[files]]
 file = "moonlight-global-datapacks/food_unification/data/farm_and_charm/neoforge/biome_modifier/add_wild_beetroots.json"
@@ -2636,12 +2772,84 @@ file = "moonlight-global-datapacks/food_unification/data/farm_and_charm/worldgen
 hash = "bd956de5439f9e6c0c91b040185dc7259264da9549b984e0f18ddbffd268f270"
 
 [[files]]
+file = "moonlight-global-datapacks/food_unification/data/farmerd_naturalist_compat/recipe/bushmeat_strip_sandwich.json"
+hash = "2e3a5a8c2b5c6475ab6e42d25aa7b6693295f042c809c293c20a8ddcf43e0839"
+
+[[files]]
+file = "moonlight-global-datapacks/food_unification/data/farmersdelight/recipe/cutting/rice_panicle.json"
+hash = "e917fe4c7026214c83fd1ffcfea1419b69aa39938e7b7640862e625d7dc6a765"
+
+[[files]]
+file = "moonlight-global-datapacks/food_unification/data/farmersdelight/recipe/integration/create/milling/rice_panicle.json"
+hash = "aec84c0380d74e530e3b497616280a0d5e35397b79f13a0ba00b499b162de924"
+
+[[files]]
+file = "moonlight-global-datapacks/food_unification/data/farmersdelight/recipe/onion_crate.json"
+hash = "b8cdba840920b861a69ffa35db5fb3cca6211ce08ef9b93055aea90b685f63ef"
+
+[[files]]
+file = "moonlight-global-datapacks/food_unification/data/farmersdelight/recipe/rice.json"
+hash = "9d972d79983a40d0c557e1f49ebf5733d91d1af593d26ea88455018bc4d696c2"
+
+[[files]]
+file = "moonlight-global-datapacks/food_unification/data/farmersdelight/recipe/rice_bag.json"
+hash = "9d3109d9822f046514480fda731312654c0ee10d55671d44d748d6cebc473997"
+
+[[files]]
+file = "moonlight-global-datapacks/food_unification/data/farmersdelight/recipe/rice_bale.json"
+hash = "203a6a4a65c18dbfd2469438694cb436ece6658248f7e58c960e404dd5b088d4"
+
+[[files]]
+file = "moonlight-global-datapacks/food_unification/data/farmersdelight/recipe/tomato_crate.json"
+hash = "3862862532d34d72da03b50225c897dfee7714ecbbcf599be1a001ce823ea1a3"
+
+[[files]]
+file = "moonlight-global-datapacks/food_unification/data/farmersdelight/recipe/tomato_seeds.json"
+hash = "ec58dcc6092305cd4cdbef028c1104fcb307ac66758dac0ffb942e3e0ddbbb57"
+
+[[files]]
+file = "moonlight-global-datapacks/food_unification/data/food_unification/recipe/corn_cob_from_farm_and_charm.json"
+hash = "a4c0830d32a2718adc221b43d4de0063a8f7675b10b4223afcdcfe35f2041a9a"
+
+[[files]]
+file = "moonlight-global-datapacks/food_unification/data/food_unification/recipe/corn_kernels_from_farm_and_charm.json"
+hash = "a2e73e81c3ec8333a84540bb4b5ce4d810f57b8f91fac18791955ffa49662cb8"
+
+[[files]]
+file = "moonlight-global-datapacks/food_unification/data/food_unification/recipe/cucumber_seeds_from_hamsterpets.json"
+hash = "e392a9be157916810bd21d2bbd48b9c591b0f8999eaa6130041e0e36d84880d7"
+
+[[files]]
 file = "moonlight-global-datapacks/food_unification/data/food_unification/recipe/doggytalents_rice_wheat_from_fd.json"
 hash = "6c4bad1005703f55b14799c617f06f9d80aa3c57a381b6b6af17d953b11457c2"
 
 [[files]]
 file = "moonlight-global-datapacks/food_unification/data/food_unification/recipe/doggytalents_uncooked_rice_from_fd.json"
 hash = "d930159d976825bf853c5b2f5b1afc5b366d0803897c34b2626c1ce31cd022d2"
+
+[[files]]
+file = "moonlight-global-datapacks/food_unification/data/food_unification/recipe/flax_seeds_from_silentgear.json"
+hash = "75ec2b54dfbfbcf4ce7321104553d7f3e38387b13833f9964d64c96f0ca722f9"
+
+[[files]]
+file = "moonlight-global-datapacks/food_unification/data/food_unification/recipe/onion_from_farm_and_charm.json"
+hash = "f891162dab4ccb47d275052ce09f4a715f6e987633950a4567d1261199843ecf"
+
+[[files]]
+file = "moonlight-global-datapacks/food_unification/data/food_unification/recipe/rice_from_doggytalents_grains.json"
+hash = "3a0bfdde06b0df44b1aef143a63b6181eab5dc0c850836e6ac651b826472f627"
+
+[[files]]
+file = "moonlight-global-datapacks/food_unification/data/food_unification/recipe/sunflower_seeds_from_culturaldelights.json"
+hash = "280dd67270adb38ef20a5a43a7415c3f29d10fb1e3001824832b4c6ab1e446bf"
+
+[[files]]
+file = "moonlight-global-datapacks/food_unification/data/food_unification/recipe/tomato_from_farm_and_charm.json"
+hash = "8c9d45f5f41732685c4822af1a32faacab1a8860e76475bbee2f1259ba990885"
+
+[[files]]
+file = "moonlight-global-datapacks/food_unification/data/food_unification/recipe/tomato_seeds_from_farm_and_charm.json"
+hash = "f1b0a90315d9612d00a8f4290b891ea4dc351205759025cb4b47e0833700a6ea"
 
 [[files]]
 file = "moonlight-global-datapacks/food_unification/data/hybrid_delights/recipe/cooking/cured_carp_roe.json"
@@ -2696,6 +2904,18 @@ file = "moonlight-global-datapacks/food_unification/data/minecraft/tags/item/mea
 hash = "665de398450d3a6cf1d7de67f20c14814e68dc7187185f73e92d9334e275a251"
 
 [[files]]
+file = "moonlight-global-datapacks/food_unification/data/oceansdelight/recipe/stuffed_squid.json"
+hash = "64f4dc38e4ae9c463c664515e2f3b5b35bbdcf408092748197313ff406e76e8f"
+
+[[files]]
+file = "moonlight-global-datapacks/food_unification/data/silentgear/loot_table/blocks/flax_plant.json"
+hash = "489b004672abb180680efe886dcd0ef99b22ef32deacd2b1a583ac5e0cdc95cf"
+
+[[files]]
+file = "moonlight-global-datapacks/food_unification/data/silentgear/loot_table/blocks/wild_flax_plant.json"
+hash = "8e3e562e7f818a6f2be72212138d1c45711683287b64127ed7c00d4cd3a4ee4d"
+
+[[files]]
 file = "moonlight-global-datapacks/food_unification/data/silentgear/neoforge/biome_modifier/overworld_ores.json"
 hash = "999e8bdedb3a2f255c7654dde94ffa237ba343ac401ec74639037d36790d514e"
 
@@ -2706,6 +2926,18 @@ hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
 [[files]]
 file = "moonlight-global-datapacks/food_unification/data/silentgear/recipe/flax_string.json"
 hash = "8e286a61f58f7cf4e013748480b6438cbfc1e95799651e3cf76e78d61cde2bc1"
+
+[[files]]
+file = "moonlight-global-datapacks/food_unification/data/supplementaries/recipe/awnings/awning.json"
+hash = "bc8e5864217e0da54782d524ee4044f449a96277576195f861f5462a4e58ad41"
+
+[[files]]
+file = "moonlight-global-datapacks/food_unification/data/supplementaries/recipe/flax_block.json"
+hash = "3cf2b9e98d9b39766798b88a57ad3c2f449fa352f22bfcb99a4de430f91124e0"
+
+[[files]]
+file = "moonlight-global-datapacks/food_unification/data/supplementaries/recipe/strings.json"
+hash = "1c35c6c43c82471c3ac94c9e02e223ba306f13f313aa9a4ee89ea52de81122a8"
 
 [[files]]
 file = "moonlight-global-datapacks/food_unification/pack.mcmeta"

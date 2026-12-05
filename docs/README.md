@@ -2,6 +2,8 @@
 
 **Baseline:** Minecraft `1.21.1` · NeoForge `21.1.268` · **299 Mods** · **16 Resource Packs** · **3 Shader Packs**
 
+**Deduplication Terminology:** Across these docs, **Canonical** means the single decided-upon owner kept active in worldgen, natural spawns, loot, and EMI/JEI; **Retired** means a deduplicated variant disabled from new generation/spawns/output recipes, hidden in EMI/JEI (including spawn eggs), bridged 1:1 where applicable, and kept functionally identical to its Canonical owner via tags and recipe overrides.
+
 A cohesive multiplayer **Vanilla+ Exploration, Create 6 Engineering, Cozy Agriculture, and Fantasy Adventure** modpack tuned for Distant Horizons + shaders without mod bloat or duplicate clutter.
 
 ---
