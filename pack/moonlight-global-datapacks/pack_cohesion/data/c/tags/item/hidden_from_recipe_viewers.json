@@ -1,26 +1,185 @@
 {
   "replace": false,
   "values": [
-    { "id": "smallships:aether_skyroot_cog", "required": false },
-    { "id": "smallships:aether_skyroot_brigg", "required": false },
-    { "id": "smallships:aether_skyroot_galley", "required": false },
-    { "id": "smallships:aether_skyroot_dhow", "required": false },
-    { "id": "smallships:aether_skyroot_drakkar", "required": false },
-    { "id": "smallships:aether_skyroot_galleon", "required": false },
-    { "id": "smallships:aether_skyroot_caravel", "required": false },
-    { "id": "smallships:culturaldelights_beanstalk_cog", "required": false },
-    { "id": "smallships:culturaldelights_beanstalk_brigg", "required": false },
-    { "id": "smallships:culturaldelights_beanstalk_galley", "required": false },
-    { "id": "smallships:culturaldelights_beanstalk_dhow", "required": false },
-    { "id": "smallships:culturaldelights_beanstalk_drakkar", "required": false },
-    { "id": "smallships:culturaldelights_beanstalk_galleon", "required": false },
-    { "id": "smallships:culturaldelights_beanstalk_caravel", "required": false },
-    { "id": "smallships:fishofthieves_coconut_cog", "required": false },
-    { "id": "smallships:fishofthieves_coconut_brigg", "required": false },
-    { "id": "smallships:fishofthieves_coconut_galley", "required": false },
-    { "id": "smallships:fishofthieves_coconut_dhow", "required": false },
-    { "id": "smallships:fishofthieves_coconut_drakkar", "required": false },
-    { "id": "smallships:fishofthieves_coconut_galleon", "required": false },
-    { "id": "smallships:fishofthieves_coconut_caravel", "required": false }
+    {
+      "id": "smallships:aether_skyroot_cog",
+      "required": false
+    },
+    {
+      "id": "smallships:aether_skyroot_brigg",
+      "required": false
+    },
+    {
+      "id": "smallships:aether_skyroot_galley",
+      "required": false
+    },
+    {
+      "id": "smallships:aether_skyroot_dhow",
+      "required": false
+    },
+    {
+      "id": "smallships:aether_skyroot_drakkar",
+      "required": false
+    },
+    {
+      "id": "smallships:aether_skyroot_galleon",
+      "required": false
+    },
+    {
+      "id": "smallships:aether_skyroot_caravel",
+      "required": false
+    },
+    {
+      "id": "smallships:culturaldelights_beanstalk_cog",
+      "required": false
+    },
+    {
+      "id": "smallships:culturaldelights_beanstalk_brigg",
+      "required": false
+    },
+    {
+      "id": "smallships:culturaldelights_beanstalk_galley",
+      "required": false
+    },
+    {
+      "id": "smallships:culturaldelights_beanstalk_dhow",
+      "required": false
+    },
+    {
+      "id": "smallships:culturaldelights_beanstalk_drakkar",
+      "required": false
+    },
+    {
+      "id": "smallships:culturaldelights_beanstalk_galleon",
+      "required": false
+    },
+    {
+      "id": "smallships:culturaldelights_beanstalk_caravel",
+      "required": false
+    },
+    {
+      "id": "smallships:fishofthieves_coconut_cog",
+      "required": false
+    },
+    {
+      "id": "smallships:fishofthieves_coconut_brigg",
+      "required": false
+    },
+    {
+      "id": "smallships:fishofthieves_coconut_galley",
+      "required": false
+    },
+    {
+      "id": "smallships:fishofthieves_coconut_dhow",
+      "required": false
+    },
+    {
+      "id": "smallships:fishofthieves_coconut_drakkar",
+      "required": false
+    },
+    {
+      "id": "smallships:fishofthieves_coconut_galleon",
+      "required": false
+    },
+    {
+      "id": "smallships:fishofthieves_coconut_caravel",
+      "required": false
+    },
+    {
+      "id": "silentgear:flax_seeds",
+      "required": false
+    },
+    {
+      "id": "silentgear:flax_fiber",
+      "required": false
+    },
+    {
+      "id": "silentgear:flax_flowers",
+      "required": false
+    },
+    {
+      "id": "silentgear:wild_flax_plant",
+      "required": false
+    },
+    {
+      "id": "farm_and_charm:corn",
+      "required": false
+    },
+    {
+      "id": "farm_and_charm:kernels",
+      "required": false
+    },
+    {
+      "id": "farm_and_charm:wild_corn",
+      "required": false
+    },
+    {
+      "id": "farm_and_charm:corn_bag",
+      "required": false
+    },
+    {
+      "id": "farm_and_charm:tomato",
+      "required": false
+    },
+    {
+      "id": "farm_and_charm:tomato_seeds",
+      "required": false
+    },
+    {
+      "id": "farm_and_charm:wild_tomatoes",
+      "required": false
+    },
+    {
+      "id": "farm_and_charm:tomato_bag",
+      "required": false
+    },
+    {
+      "id": "farm_and_charm:onion",
+      "required": false
+    },
+    {
+      "id": "farm_and_charm:wild_onions",
+      "required": false
+    },
+    {
+      "id": "farm_and_charm:onion_bag",
+      "required": false
+    },
+    {
+      "id": "farm_and_charm:wild_beetroots",
+      "required": false
+    },
+    {
+      "id": "farm_and_charm:wild_carrots",
+      "required": false
+    },
+    {
+      "id": "farm_and_charm:wild_potatoes",
+      "required": false
+    },
+    {
+      "id": "adorablehamsterpets:cucumber",
+      "required": false
+    },
+    {
+      "id": "adorablehamsterpets:cucumber_seeds",
+      "required": false
+    },
+    {
+      "id": "adorablehamsterpets:wild_cucumber_bush",
+      "required": false
+    },
+    {
+      "id": "adorablehamsterpets:cucumber_crate",
+      "required": false
+    },
+    {
+      "id": "culturaldelights:sunflower_seeds",
+      "required": false
+    },
+    {
+      "id": "doggytalents:rice_grains",
+      "required": false
+    }
   ]
 }

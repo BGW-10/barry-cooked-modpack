@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "E": {
+      "item": "minecraft:ender_pearl"
+    },
+    "G": {
+      "item": "create:golden_sheet"
+    },
+    "R": {
+      "tag": "c:ropes"
+    }
+  },
+  "pattern": [
+    "GRG",
+    "RER",
+    "GRG"
+  ],
+  "result": {
+    "count": 1,
+    "id": "moblassos:golden_lasso"
+  }
+}

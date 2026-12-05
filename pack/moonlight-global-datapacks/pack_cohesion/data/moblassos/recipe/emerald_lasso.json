@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "B": {
+      "item": "create:brass_sheet"
+    },
+    "E": {
+      "item": "minecraft:emerald"
+    },
+    "G": {
+      "item": "moblassos:golden_lasso"
+    }
+  },
+  "pattern": [
+    "BEB",
+    "EGE",
+    "BEB"
+  ],
+  "result": {
+    "count": 1,
+    "id": "moblassos:emerald_lasso"
+  }
+}

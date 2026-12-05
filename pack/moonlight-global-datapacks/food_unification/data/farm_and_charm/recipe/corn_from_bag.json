@@ -1,0 +1,12 @@
+{
+  "type": "crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "farm_and_charm:corn_bag"
+    }
+  ],
+  "result": {
+    "id": "culturaldelights:corn_cob",
+    "count": 9
+  }
+}

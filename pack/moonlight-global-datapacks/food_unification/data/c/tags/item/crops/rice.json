@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "farmersdelight:rice",
+    "farmersdelight:rice_panicle",
+    "doggytalents:rice_wheat",
+    "doggytalents:uncooked_rice"
+  ]
+}

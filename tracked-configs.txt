@@ -48,6 +48,7 @@ config/apotheosis/apothic_attributes.cfg
 config/entity_model_features.json
 config/emi_loot_config.toml
 config/jei_biome/features.toml
+config/moblassos-server.toml
 resourcepacks/barry_cooked_emi_filters
 moonlight-global-datapacks/animal_deduplication
 moonlight-global-datapacks/food_unification

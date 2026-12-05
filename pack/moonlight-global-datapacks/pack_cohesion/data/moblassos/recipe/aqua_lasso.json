@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "C": {
+      "item": "create:copper_sheet"
+    },
+    "F": {
+      "tag": "c:foods/raw_fish"
+    },
+    "G": {
+      "item": "moblassos:golden_lasso"
+    },
+    "P": {
+      "item": "minecraft:prismarine_shard"
+    }
+  },
+  "pattern": [
+    " P ",
+    "FGF",
+    "CPC"
+  ],
+  "result": {
+    "count": 1,
+    "id": "moblassos:aqua_lasso"
+  }
+}

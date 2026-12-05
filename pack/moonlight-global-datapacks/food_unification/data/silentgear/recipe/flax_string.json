@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "c:crops/flax"
+    },
+    {
+      "tag": "c:crops/flax"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "silentgear:flax_string"
+  }
+}

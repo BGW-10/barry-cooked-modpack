@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "culturaldelights:cucumber_seeds",
+    "culturaldelights:corn_kernels",
+    "supplementaries:flax_seeds",
+    "farmersdelight:tomato_seeds",
+    "farmersdelight:cabbage_seeds"
+  ]
+}

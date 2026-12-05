@@ -23,13 +23,15 @@ Baseline: **Minecraft `1.21.1` / NeoForge `21.1.268`** managed in **PrismLaunche
 
 All cross-mod data fixes go into these 4 tracked datapacks (avoid `kubejs` or redundant extra packs):
 1. **`animal_deduplication/`:** Biome modifiers (`neoforge:none`), spawn biome tags, WilderNature guild commissions, drop-bridge crafting/cutting recipes, and wildlife loot upgrades.
-2. **`food_unification/`:** Additive (`"replace": false`) `c:` / mod item tags and recipe overrides for crops, dairy, salt, eggs, meat, and seafood.
+2. **`food_unification/`:** Additive (`"replace": false`) `c:` / mod item tags, crop deduplication (biome modifiers, abandoned field overrides, loot-modifier disabling, progression bridges), and recipe overrides for crops, dairy, salt, eggs, meat, and seafood.
 3. **`waystones_balance/`:** `neoforge:false` recipe overrides keeping Waystones & Sharestones discovery-only.
-4. **`pack_cohesion/`:** Biofuel/fermentable tags, Serene Seasons crop tags, vanilla anti-grind loot tables, one-time pre-loaded starter Eccentric Tome advancement + loot table, and Terralith toast suppression (`terralith:toast`).
+4. **`pack_cohesion/`:** Biofuel/fermentable tags, Serene Seasons crop tags, vanilla anti-grind loot tables, one-time pre-loaded starter Eccentric Tome advancement + loot table, one-time `playersSleepingPercentage 50` gamerule, Create-integrated `immersive_aircraft` / `man_of_many_planes` recipes, `#hapi:net_catchable` (`"required": false`), `#c:hidden_from_recipe_viewers`, and Terralith toast suppression (`terralith:toast`).
 
 ---
 
 ## 3. Checklist When Adding or Updating Mods
+
+**Always audit new and updated mods for duplicates across entities, crops/seeds, materials/blocks, particles, and EMI/JEI tabs before finishing.**
 
 ### A. Guidebooks & Pre-Loaded Starter Eccentric Tome
 - **Whitelist manuals:** Add read-only guidebooks/manuals from new mods to `items` in `minecraft/config/eccentrictome-common.toml` (and add mod ID mappings under `aliases` for addons of existing tome mods, like Ars Nouveau). Never whitelist functional item-holding books (e.g., `silentgear:blueprint_book`).
@@ -47,22 +49,31 @@ Check every new entity against all active animal/aquatic mods and enforce the pa
 5. **Specialists:** `Friends&Foes` (`crab`, `penguin`), `Critters & Companions` (`otter`, `red_panda`, `koi_fish`, `dragonfly`), `Fowl Play` (`cardinal`, `robin`, `sparrow`, `goose` via dedicated `AMBIENT_BIRDS` / `BIRDS` caps), `WilderNature` (`beaver`), `Clutter: Bestiary` (`butterfly` for Elytra Shards).
 6. **Naturalist:** Vanilla+ land baseline (`black_bear`, `alligator`, `boar`, `capybara`, `duck`, `giraffe`, `hedgehog`, `hippo`, `desert_scorpion`, `jungle_scorpion`, `snail`, `turkey`, `whale`, etc.).
 7. **Tide:** Rod-first progression — disable ambient world spawns for any species present in the world via another mod, while keeping Tide's fishing catches intact.
-- **Bridge & Balance:** Bridge any stranded drops/recipes (`animal_deduplication/data/animal_deduplication/recipe/`), repoint affected `wildernature:guild_commission` targets, upgrade larger empty-drop wildlife loot tables (with Fire Aspect smelting + Looting), and verify weights against `config/servercore/config.yml` (`CREATURE: 15`, `WATER_AMBIENT: 28`, `WATER_CREATURE: 8`).
+- **Bridge & Balance:** Bridge any stranded drops/recipes (`animal_deduplication/data/animal_deduplication/recipe/`), repoint affected `wildernature:guild_commission` targets, upgrade larger empty-drop wildlife loot tables (with Fire Aspect smelting + Looting), keep `#hapi:net_catchable` (`pack_cohesion/`, using `"required": false`) updated for small aquatic/critter/bird entities, and verify weights against `config/servercore/config.yml` (`CREATURE: 15`, `WATER_AMBIENT: 28`, `WATER_CREATURE: 8`).
 
 ### C. Materials, Copycats & AlmostUnified
 - **Explicit priorities only:** Keep `mod_priorities` in `minecraft/config/almostunified/unification/materials.json` ordered (`minecraft > create > create_new_age > createdieselgenerators > createaddition > createdeco > createcasing > silentgear`). Never rely on alphabetical fallback for overlapping ingots, plates, rods, wires, or dusts.
 - **Preserve intentional variants:** Keep `c:rods/wooden` (`aether:skyroot_stick`, `silentgear:netherwood_stick`) and crop crates vs burlap bags (`c:storage_blocks/{beetroot,carrot,onion,potato,tomato}`) in `ignored_tags`.
 - **Single copycat owner:** **Create: Copycats+** owns copycats; disable competing copycat feature flags in other Create addons (like `create_connected-common.toml`).
 
-### D. Food, Salt, Seafood, Biofuels & Seasons
+### D. Crops, Food, Salt, Seafood, Biofuels & Seasons
+- **Crop & seed deduplication:** Enforce canonical pack crop owners whenever a new mod adds crops, seeds, or wild plants:
+  - **Farmer's Delight:** `tomato`, `onion`, `cabbage`, `rice`, wild vanilla `beetroot`/`carrot`/`potato`.
+  - **Cultural Delights:** `corn`, `cucumber`, `eggplant`, `beans`, `avocado`, `lemon`, `mint`.
+  - **Supplementaries:** `flax`.
+  - **Adorable Hamster Pets:** `sunflower_seeds`, `green_beans`.
+  - **Farm & Charm:** `barley`, `oat`, `lettuce`, `strawberry`, `emmer`, `nettle`, `ribwort`.
+  - For overlapping duplicates: disable worldgen (`neoforge:none`), remove from `abandoned_field_*` configured features, and zero grass loot modifiers (`random_chance: 0.0`); convert hardcoded recipes to `#c:crops/*` and add progression bridges in `food_unification/`; preserve existing player items via additive `"replace": false` `#c:` tags; and hide retired items in `pack_cohesion/data/c/tags/item/hidden_from_recipe_viewers.json` (`"required": false`).
 - **Additive tags only:** Put cross-mod bridges (`"replace": false`) in `food_unification/` (`c:salt`, `c:salts`, `c:dusts/salt`, dairy, dough/flour, crops, eggs, meats, `c:foods/raw_*` & `cooked_*`).
-- **Fix hardcoded recipes:** If a new food mod hardcodes its own salt, milk, cheese, or egg instead of a tag, override those recipes to accept `#c:*` tags.
+- **Fix hardcoded recipes:** If a new food mod hardcodes its own salt, milk, cheese, crop, or egg instead of a tag, override those recipes to accept `#c:*` tags.
 - **Fuel & seasons:** Register new fermentable crops/fruits in `pack_cohesion/` under `#createdieselgenerators:fermentable` and Serene Seasons `spring/summer/autumn/winter_crops` tags (`out_of_season_crop_behavior = 0`).
 
-### E. Progression, Tools & Client Polish
+### E. Progression, Tools, EMI & Client Polish
 - **Progression invariants:** Keep Waystones discovery-only (`waystones_balance/` + `everycomp-entries.toml`), total max health capped at **21 hearts** (`10` base + `6` Spice of Life + `5` Aether), RSInfinityBooster power-gated (`512` / `2048` FE/t), and Mobile Packages Robo-Bees capped (`256` blocks).
+- **EMI & viewer deduplication:** `EMI Ores` owns ore/geode generation (`config/jei_biome/features.toml` keeps `show_mob_spawns=true` with all block/ore pages disabled; never track the runtime cache `config/jei_biome/biome_blocks.json`); `EMI Loot` keeps `parseBlockLoot = false`. Hide noisy or overlapping EMI tabs in `minecraft/resourcepacks/barry_cooked_emi_filters/assets/emi/recipe/filters/barry_cooked_filters.json` and retired/untextured items in `#c:hidden_from_recipe_viewers`.
 - **Tree felling:** Add any new modded saw/paxel/special axe tools to `config/fallingtrees/common.json`.
-- **Particles & UI hygiene:** `Particular` owns water/splash/spore overlaps; `Subtle Effects` owns other ambient particles. Disable debug overlays, update checker nags, and intrusive HUD notification bells in new mod configs. Keep keybinds and the 16-pack resource priority order synced between `minecraft/options.txt` and `minecraft/config/yosbr/options.txt`.
+- **IPN integration hints:** Prefer per-button `"hide": true` hints over `"ignore": true` on storage screens (`sophisticated.json`) so bidirectional Shift+click-and-drag stays working.
+- **Particles & UI hygiene:** `Particular` owns water/splash/spore overlaps; `Subtle Effects` owns other ambient particles. Disable debug overlays, update checker nags, and intrusive HUD notification bells in new mod configs. Keep keybinds and the **16-pack + `barry_cooked_emi_filters`** resource priority order synced between `minecraft/options.txt` and `minecraft/config/yosbr/options.txt` (keeping `FreshAnimations` strictly below `FA+All_Extensions` and `FA+Player`), and preserve YOSBR/Prism performance defaults (Complementary `LOW` with shadows `OFF`, DH `128`/`LOW`, EMF `animationLODDistance = 12`, Xaero Vanilla colors, and `2–8 GB` import-zip RAM).
 
 ---
 
