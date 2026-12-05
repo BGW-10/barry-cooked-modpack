@@ -27,7 +27,7 @@ Applied once on first launch without overwriting personal player tweaks on later
 - `OverrideJavaArgs=true`, `JvmArgs=-XX:+UseZGC -XX:+ZGenerational`, `OverrideMemory=true`, `MinMemAlloc=2048`, `MaxMemAlloc=8192` in the Prism import zip (`10240` on 32 GB local host) — prevents Windows swap saturation while keeping ZGC pauses sub-millisecond.
 
 ### Optimization Defaults
-- **ServerCore (`servercore/config.yml`):** `xp`/`item-merge-radius: 1.5`, `lobotomize-villagers: true`, `activation-range: true` (excluding Create contraptions & Robo-Bees), and `CREATURE: 15` (`spawn-interval: 300`), `WATER_AMBIENT: 28`, `WATER_CREATURE: 8`.
+- **ServerCore (`servercore/config.yml`):** `xp`/`item-merge-radius: 1.5`, `lobotomize-villagers: true`, `activation-range: true` (excluding Create contraptions & Robo-Bees), and `CREATURE: 22` (`spawn-interval: 300`), `WATER_AMBIENT: 28`, `WATER_CREATURE: 8`.
 - **MoreCulling (`moreculling.toml`):** `leavesCullingMode = "DEPTH"` (depth `2`), `includeMangroveRoots = true`.
 - **ModernFix (`modernfix-mixins.properties`):** `mixin.perf.dynamic_resources`, `deduplicate_location`, and `faster_item_rendering` enabled.
 

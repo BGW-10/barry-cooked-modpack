@@ -18,7 +18,7 @@
 	[disable_mobs.land_mobs]
 		alligator_removed = false
 		bear_removed = true
-		bird_removed = false
+		bird_removed = true
 		black_bear_removed = false
 		boar_removed = false
 		capybara_removed = false

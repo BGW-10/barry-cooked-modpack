@@ -1,7 +1,7 @@
 # Don't change this! Version used to track needed updates.
 version = 0
 # Adjusts hamster spawn frequency. Higher = more chaos. 1 = blissful silence.
-spawnWeight = 10
+spawnWeight = 6
 # Maximum hamsters per spawn group. Because sometimes one just isn't cute enough.
 maxGroupSize = 1
 # A list of biome tags where hamsters can spawn. Format: 'mod_id:tag_name'. For example, 'minecraft:is_forest'.

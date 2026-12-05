@@ -144,7 +144,7 @@ mob-spawning:
       despawn-distance: 128
 
     - category: 'CREATURE'
-      mobcap: 15
+      mobcap: 22
       spawn-interval: 300
       despawn-distance: 128
 

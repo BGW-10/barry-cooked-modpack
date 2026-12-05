@@ -1,13 +1,13 @@
 #Which vanilla animals and natural features appear in the world. Changes need a game restart.
 [World]
 	#Sheep, pigs, chickens and cows no longer spawn in savannas.
-	removeSavannaAnimals = true
+	removeSavannaAnimals = false
 	#Sheep, pigs, chickens and cows no longer spawn in swamps.
-	removeSwampAnimals = true
+	removeSwampAnimals = false
 	#Pigs, chickens and cows no longer spawn in jungles.
-	removeJungleAnimals = true
+	removeJungleAnimals = false
 	#Pigs and chickens no longer spawn in forests.
-	removeForestAnimals = true
+	removeForestAnimals = false
 	#Frogs spawn in jungles.
 	enableJungleFrogs = true
 	#Wild hazelnut bushes generate in the world.
@@ -78,7 +78,7 @@
 	#How often the squirrel spawns compared to other animals. 0 = never.
 	# Default: 10
 	# Range: 0 ~ 100
-	squirrelSpawnWeight = 10
+	squirrelSpawnWeight = 6
 	#Smallest number of squirrels that spawn together.
 	# Default: 2
 	# Range: 1 ~ 10

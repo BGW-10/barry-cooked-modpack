@@ -10,7 +10,7 @@ hash = "c5ac6af7055b851587ca791f09c61667add51b9d6fee07ddce40a041aa3a45c7"
 
 [[files]]
 file = "config/adorablehamsterpets/worldgen.toml"
-hash = "73c8ac036c4fb8ffc7442a51315aafbea567c2f115f7dabee3c7e8d65f366719"
+hash = "01af4db8698268ca661bf8292c962a21c5491118e599073597555df6cc5e8bca"
 
 [[files]]
 file = "config/aether-common.toml"
@@ -26,7 +26,7 @@ hash = "5a0a34627bbf31bd4248bd3ad66c63d65af8ca674e05516c2514b8774256ef5f"
 
 [[files]]
 file = "config/amc.json"
-hash = "c985a40333eda218ea9a7df5e3879631efe731b9ec834a05fb860c64ada4955d"
+hash = "ed9bc5a9b312a82a4bee482c591f0064d09f10f0268cbaf3aea5539060fcd8e1"
 
 [[files]]
 file = "config/apotheosis/apothic_attributes.cfg"
@@ -42,7 +42,7 @@ hash = "f2073537d6018c00d2f8c56eec2ae03a47aa0ace6ba2950ddd24f47f8256714b"
 
 [[files]]
 file = "config/clutter/clutterbestiary_config.json"
-hash = "6e241405c207d374153299fddb49d4ecfdec8f496e12461e12ec1bae31cbeec3"
+hash = "fc2378d726824880052d39e50cc6638f82b07dea5081f326493f7176f687ff0b"
 
 [[files]]
 file = "config/create_connected-common.toml"
@@ -126,7 +126,7 @@ hash = "5b9e8399b9388f317f81b36d67d4fa8d9622cfffa85045330caa7f0edf5c6fc4"
 
 [[files]]
 file = "config/naturalist-server.toml"
-hash = "749b46a18c63424e20853746717834a1964fb7fa992ce47800ea113baf1ab028"
+hash = "6760114bf8d771ecc7ecb85d77c5bcb9558fb3826db931daa28f40a022c7d743"
 
 [[files]]
 file = "config/particular-common.toml"
@@ -142,7 +142,7 @@ hash = "d492a090e91316423a99122ac501162ab5f7e5cdbcc5ddcadfb50d5982a23ffe"
 
 [[files]]
 file = "config/servercore/config.yml"
-hash = "d1441028bf6f73856e70cdd169663fb2d04272ec56171dca319441bb6b68f174"
+hash = "6286a00bdc660cfd5271e6455e477d38820692ef0441b444cacb52a2871e2f32"
 
 [[files]]
 file = "config/silentgear-common.toml"
@@ -194,7 +194,7 @@ hash = "444773fb50b76b1a0cdfe7ecd035a58d5ce9ad088cb5003da79ad2c0b0dd89d6"
 
 [[files]]
 file = "config/wildernature-common.toml"
-hash = "e48a443b75aba4f34dbf92e572a3da7b90a09e5136c5dc56aa97ecbc7c520c8a"
+hash = "5b4e2ba60e7ac78c01c1b954c046381084f172caeedd0d7ad2f138cf3c4005b3"
 
 [[files]]
 file = "config/xaero/lib/common.cfg"
@@ -1731,12 +1731,32 @@ hash = "8681b0a7788308fc91ec773dabb22b6fa115cdc6499c772f223086b16fbbbf36"
 metafile = true
 
 [[files]]
+file = "moonlight-global-datapacks/animal_deduplication/data/alexsmobs/loot_table/entities/bison.json"
+hash = "1c938a99bdf7df421e162eb099fcdc251f003df4d73c05b949c91f5ff04dbb46"
+
+[[files]]
+file = "moonlight-global-datapacks/animal_deduplication/data/alexsmobs/loot_table/entities/gazelle.json"
+hash = "4bddb63c21f0c8a03cff7f9c21f530e82290a2ec604cb1eaef51ed86341a7c05"
+
+[[files]]
+file = "moonlight-global-datapacks/animal_deduplication/data/alexsmobs/loot_table/entities/moose.json"
+hash = "aaefb72a0a108e85b846fc08e996db48f07da139967fdd9b23fb019e9fe81efc"
+
+[[files]]
+file = "moonlight-global-datapacks/animal_deduplication/data/animal_deduplication/neoforge/biome_modifier/boost_farm_animals.json"
+hash = "91d65851a67e4de5e7d0d4d8649125875454f715acc65311aef6ebd69eb09110"
+
+[[files]]
 file = "moonlight-global-datapacks/animal_deduplication/data/animal_deduplication/recipe/alexsmobs_bear_fur_from_naturalist.json"
 hash = "e6b47aeefac53734476b2a262f552a26661e9dfafee747817d40d02adfa35d36"
 
 [[files]]
 file = "moonlight-global-datapacks/animal_deduplication/data/animal_deduplication/recipe/alexsmobs_crocodile_scute_from_primal.json"
 hash = "4c78107dfde6f1bf402e4b556709fbd1cf6273392afd83aaf19d891881d05672"
+
+[[files]]
+file = "moonlight-global-datapacks/animal_deduplication/data/animal_deduplication/recipe/candle_from_naturalist_fat.json"
+hash = "a38c490a265f58c7ac831eb55dac977a4ae4b5087510a4c935579ea22810bd01"
 
 [[files]]
 file = "moonlight-global-datapacks/animal_deduplication/data/animal_deduplication/recipe/hybrid_aquatic_blobfish_from_alexsmobs.json"
@@ -1757,6 +1777,10 @@ hash = "c35554af1d9f675d4abfe5847c8c2672006d01b3414280134dd90bce2a7419f6"
 [[files]]
 file = "moonlight-global-datapacks/animal_deduplication/data/animal_deduplication/recipe/hybrid_birds_turducken_from_naturalist.json"
 hash = "3be949eb9bc11b9bfa4ddbd6e07dfe341e0cc0b4c2d91e528c0a4a2626f55ab9"
+
+[[files]]
+file = "moonlight-global-datapacks/animal_deduplication/data/animal_deduplication/recipe/leather_from_hide.json"
+hash = "380b226bfb206faf8111ff43b3bb09e70ddca811be223da42aba7f4ae78ebbcc"
 
 [[files]]
 file = "moonlight-global-datapacks/animal_deduplication/data/animal_deduplication/recipe/naturalist_azure_froglass.json"
@@ -1781,6 +1805,34 @@ hash = "95efd18c1e3dca4d664bbb7161a75317bc0ae7c7b8b0755d38368adf7c170841"
 [[files]]
 file = "moonlight-global-datapacks/animal_deduplication/data/animal_deduplication/recipe/primal_venison_to_strips.json"
 hash = "1a156125f896f94a6f6be1d1120417d6d26528b77681fb71e1e6af13c00b918d"
+
+[[files]]
+file = "moonlight-global-datapacks/animal_deduplication/data/animal_deduplication/recipe/white_wool_from_bear_fur.json"
+hash = "96f92d2b3f946fca4f8de0f45c3f45bb7ca10c2ff6af00c226b7cc62b3094da6"
+
+[[files]]
+file = "moonlight-global-datapacks/animal_deduplication/data/animal_deduplication/recipe/white_wool_from_bison_fur.json"
+hash = "868397a70e0891a4e78caad0dfffb743b5374a6d5e6c980d8328b65893e423bc"
+
+[[files]]
+file = "moonlight-global-datapacks/animal_deduplication/data/animal_deduplication/recipe/white_wool_from_naturalist_fur.json"
+hash = "d1aeeb56b366b07d4c4896d5ffba1c0e167dbd473285113fd56927e0e1aceac9"
+
+[[files]]
+file = "moonlight-global-datapacks/animal_deduplication/data/animal_deduplication/tags/worldgen/biome/farm_animal_boost_biomes.json"
+hash = "a4e6f1edefccbec17a2a32e6abba8851884500065801b7bfbf7c8ceba649573e"
+
+[[files]]
+file = "moonlight-global-datapacks/animal_deduplication/data/c/tags/item/feathers.json"
+hash = "7f6f04d2070ee42345787923ccbfd51a8201dc536527ec2df6a8a0f7fa9714c6"
+
+[[files]]
+file = "moonlight-global-datapacks/animal_deduplication/data/c/tags/item/leathers.json"
+hash = "d30ae1d03d13a1fdb99985cd76faef20d6308bfc926c60c4e77b4656d36da772"
+
+[[files]]
+file = "moonlight-global-datapacks/animal_deduplication/data/c/tags/item/strings.json"
+hash = "0f5b300f19190e4894c5da3576967708120ce23b2be839824c47e20b728a17fa"
 
 [[files]]
 file = "moonlight-global-datapacks/animal_deduplication/data/clutterbestiary/loot_table/entities/coati.json"
@@ -2007,8 +2059,60 @@ file = "moonlight-global-datapacks/animal_deduplication/data/hybrid_birds/neofor
 hash = "99b969132018e9da1071065a8593ba9564928b1ed0aa5ae3ab45f9dac071f7d5"
 
 [[files]]
+file = "moonlight-global-datapacks/animal_deduplication/data/minecraft/recipe/arrow.json"
+hash = "e54bc4ab9b0ecf554ca5c35d140e1983e2a79dc2bebfedb55711454320f210fe"
+
+[[files]]
+file = "moonlight-global-datapacks/animal_deduplication/data/minecraft/recipe/book.json"
+hash = "c72d56b5039d31a36c115736b605ac7d0421b8b210aa7e34e19951fee51dff34"
+
+[[files]]
+file = "moonlight-global-datapacks/animal_deduplication/data/minecraft/recipe/item_frame.json"
+hash = "1c84238e92c6114afd108dd650452f42046f0dee434fbdf14a6991b573bf4431"
+
+[[files]]
+file = "moonlight-global-datapacks/animal_deduplication/data/minecraft/recipe/leather_boots.json"
+hash = "a7505b532e37017abfd67fbdaf4d6e8eebe75d3e59280eb45e0b000cd579305d"
+
+[[files]]
+file = "moonlight-global-datapacks/animal_deduplication/data/minecraft/recipe/leather_chestplate.json"
+hash = "96073156a1b3c916469cd1b961c3a805dc5fbb427d91d0cdc093c3760240701a"
+
+[[files]]
+file = "moonlight-global-datapacks/animal_deduplication/data/minecraft/recipe/leather_helmet.json"
+hash = "2cc8d6ef96882bcb8e8eed79ba47a84665eee1584aa497b0709ffaf0c434ca27"
+
+[[files]]
+file = "moonlight-global-datapacks/animal_deduplication/data/minecraft/recipe/leather_horse_armor.json"
+hash = "62cf2bb1e73c6e9f379c5d634eb323dba1cb4abaa44edf344b0fc758045043fc"
+
+[[files]]
+file = "moonlight-global-datapacks/animal_deduplication/data/minecraft/recipe/leather_leggings.json"
+hash = "5a983d8a5e4a4e3d6625bb998f1e866936fd4e7c6b7480425b263836b348a893"
+
+[[files]]
+file = "moonlight-global-datapacks/animal_deduplication/data/minecraft/recipe/writable_book.json"
+hash = "3ecbe7006602840002679fea0b7826e80591ce0b34a90318be0fe521486e64ea"
+
+[[files]]
 file = "moonlight-global-datapacks/animal_deduplication/data/naturalist/loot_table/entities/hippo.json"
 hash = "5d486005c7bfa68db1f7f530b0aab07898ef522f1a440f52ccef24d16066f1e5"
+
+[[files]]
+file = "moonlight-global-datapacks/animal_deduplication/data/naturalist/neoforge/biome_modifier/remove_farm_animals_savanna.json"
+hash = "99b969132018e9da1071065a8593ba9564928b1ed0aa5ae3ab45f9dac071f7d5"
+
+[[files]]
+file = "moonlight-global-datapacks/animal_deduplication/data/naturalist/neoforge/biome_modifier/remove_farm_animals_swamp.json"
+hash = "99b969132018e9da1071065a8593ba9564928b1ed0aa5ae3ab45f9dac071f7d5"
+
+[[files]]
+file = "moonlight-global-datapacks/animal_deduplication/data/naturalist/neoforge/biome_modifier/remove_forest_pigs.json"
+hash = "99b969132018e9da1071065a8593ba9564928b1ed0aa5ae3ab45f9dac071f7d5"
+
+[[files]]
+file = "moonlight-global-datapacks/animal_deduplication/data/naturalist/recipe/leather_from_smelting_hide.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
 
 [[files]]
 file = "moonlight-global-datapacks/animal_deduplication/data/naturalist/tags/worldgen/biome/has_bluejay.json"
@@ -2033,6 +2137,10 @@ hash = "be059780330cd3be7e4ded84f4049f507f059968dcfa7a251fa8e41ebd6a6dd2"
 [[files]]
 file = "moonlight-global-datapacks/animal_deduplication/data/primal/loot_table/entities/crocodile.json"
 hash = "3f6ac11cd248491809c60c578f1b9658011f54f0b05408fe65b5160194d0bfd7"
+
+[[files]]
+file = "moonlight-global-datapacks/animal_deduplication/data/primal/loot_table/entities/deer.json"
+hash = "8e2dc213fd1f470c75f9c5a8eeda439d7d1a5e6536cbdec4d5a5458c634b9733"
 
 [[files]]
 file = "moonlight-global-datapacks/animal_deduplication/data/primal/loot_table/entities/lion.json"
@@ -2149,6 +2257,10 @@ hash = "8029c9284379ee7722121d4312f10e26ddaf80f2aa6067ce95cf78c1362177c9"
 [[files]]
 file = "moonlight-global-datapacks/animal_deduplication/data/wildernature/loot_table/entities/beaver.json"
 hash = "2135bad2d86c804659e9b596c2f4d2726fc325f2c795b9eeed51e96bbb4917f9"
+
+[[files]]
+file = "moonlight-global-datapacks/animal_deduplication/data/wildernature/loot_table/entities/minisheep.json"
+hash = "252d75eed47bd289bfa20a4bf17e747b813218ca516ba7139033a7bc8ccb427d"
 
 [[files]]
 file = "moonlight-global-datapacks/animal_deduplication/data/wildernature/loot_table/entities/swift_fox.json"

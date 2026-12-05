@@ -9,7 +9,7 @@
   },
   "kiwi_spawn_weight": {
     "comment": "Spawn weight for kiwi.",
-    "value": 30
+    "value": 12
   },
   "echofin_max_group_size": {
     "comment": "Maximum group size for echofin.",
@@ -189,7 +189,7 @@
   },
   "butterfly_spawn_weight": {
     "comment": "Spawn weight for butterfly.",
-    "value": 20
+    "value": 10
   },
   "crocodile_min_group_size": {
     "comment": "Minimum group size for crocodile.",
@@ -361,7 +361,7 @@
   },
   "stoat_spawn_weight": {
     "comment": "Spawn weight for stoat.",
-    "value": 25
+    "value": 10
   },
   "jellyfish_min_group_size": {
     "comment": "Minimum group size for jellyfish.",
@@ -381,7 +381,7 @@
   },
   "coati_spawn_weight": {
     "comment": "Spawn weight for coati.",
-    "value": 20
+    "value": 10
   },
   "crimson_newt_spawn_weight": {
     "comment": "Spawn weight for crimson_newt.",

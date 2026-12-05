@@ -1,13 +1,13 @@
 # Barry Cooked — Animal Deduplication & Wildlife Tuning
 
-**Baseline:** **Naturalist** serves as the pack's vanilla+ land wildlife baseline, **Hybrid Aquatic** owns reef/deep-sea fish and coastal/trench wildlife (`Hybrid Delights` integration), **Alex's Mobs** owns utility/biome specialists (including Tiger, Rhino, and Orca), and **Primal**, **Critters & Companions**, **Friends&Foes**, **Clutter: Bestiary**, **WilderNature**, **Ben's Sharks**, **Fowl Play**, and **Upgrade Aquatic** cover their standout species. All edits live in native configs + `minecraft/moonlight-global-datapacks/animal_deduplication/` (`107` files).
+**Baseline:** **Naturalist** serves as the pack's vanilla+ land wildlife baseline, **Hybrid Aquatic** owns reef/deep-sea fish and coastal/trench wildlife (`Hybrid Delights` integration), **Alex's Mobs** owns utility/biome specialists (including Tiger, Rhino, and Orca), and **Primal**, **Critters & Companions**, **Friends&Foes**, **Clutter: Bestiary**, **WilderNature**, **Ben's Sharks**, **Fowl Play**, and **Upgrade Aquatic** cover their standout species. All edits live in native configs + `minecraft/moonlight-global-datapacks/animal_deduplication/` (`135` files).
 
 ---
 
 ## 1. Active Animal & Aquatic Mods (17)
 
 - **Overlapping (14):** `Naturalist` (20 overlaps + 4 bird tags disabled; kept Black Bear, Bass, Alligator, Elephant-free savanna/swamp wildlife), `Alex's Mobs` (Grizzly & Crocodile disabled; restored Tiger `30` & Rhino `24`; owns Orca, Blobfish, Flying Fish, Frilled/Hammerhead Sharks, Giant Squid, Lobster), `Primal` (sharks + Frozen Peaks eagle disabled; kept 8 high-craft wildlife mobs), `WilderNature` (12 overlaps disabled; kept Beaver, Dog, Minisheep, Squirrel, Swift Fox, Termite + Bounty Board), `Clutter: Bestiary` (10 overlaps incl. Seahorse disabled; kept Butterfly, Kiwi, Coati, Stoat, River Turtle), `Critters & Companions` (Snail disabled; kept Red Panda, Koi, Otter, Dragonfly), `Friends&Foes` (kept Crab & Penguin), `Ben's Sharks` (kept 15+ sharks & Barracuda), `Tide` (17 ambient spawns disabled; 100% rod-catchable), `Fowl Play` (5 overlaps + chicken model disabled), `Hybrid Birds` (4 overlaps disabled, 5 weight-throttled), `Hybrid Aquatic` (39 modifiers disabled across 13 overlapping species; owns Anglerfish, Giant Isopod, Jellyfish, Manta Ray/Stingray, Piranha, Seahorse, Starfish, 90+ reef/tropical/deep fish, Dugong, Manatee, Octopus, Cuttlefish, Anemones, Plushies), `Upgrade Aquatic` (Lionfish disabled; Nautilus & Pike weights tuned; kept Perch & Thrasher), `Fish of Thieves` (balanced `fishWeight` for stylized collectible fish & reefs).
-- **Non-Overlapping (3):** `Adorable Hamster Pets` (`spawnWeight: 10`, Deep Dark removed), `[Let's Do] Meadow` (Wooly Cows & Water Buffalo), `Ribbits` (swamp villagers).
+- **Non-Overlapping (3):** `Adorable Hamster Pets` (`spawnWeight: 6`, Deep Dark removed), `[Let's Do] Meadow` (Wooly Cows & Water Buffalo), `Ribbits` (swamp villagers).
 
 ---
 
@@ -72,16 +72,17 @@
 ## 3. Spawning Protection, Compatibility Bridges & Loot Upgrades
 
 ### `CREATURE` & Water Mob Cap Protection
-- **ServerCore (`config/servercore/config.yml`):** Bumped `CREATURE` (`10 → 15`, `spawn-interval: 300`), `WATER_AMBIENT` (`20 → 28`), and `WATER_CREATURE` (`5 → 8`) so livestock and rich reef oceans thrive cleanly with `activation-range` throttling distant water ticks.
+- **ServerCore (`config/servercore/config.yml`):** Bumped `CREATURE` (`10 → 22`, `spawn-interval: 300`), `WATER_AMBIENT` (`20 → 28`), and `WATER_CREATURE` (`5 → 8`) so livestock and rich reef oceans thrive cleanly with `activation-range` throttling distant water ticks.
+- **Farm-Animal & Critter Rebalance:** Disabled Naturalist's (`naturalist/neoforge/biome_modifier/remove_*`) and WilderNature's (`remove*Animals = false`) vanilla farm-animal removals, gently trimmed high-weight tiny critters & plains grazers (`wildernature` squirrel `6`, `amc.json` songbirds/critters `6–8` & grazers `10–18`, `clutter` `10–12`, `adorablehamsterpets` `6`, `naturalist` `bird_removed = true`), and added a light `#animal_deduplication:farm_animal_boost_biomes` (`plains`, `forest`, `taiga`, `savanna`) boost (`sheep: 8`, `cow: 6`, `pig: 5`, `chicken: 5`).
 - **Fowl Play (`config/fowlplay.json5`):** Uses dedicated `AMBIENT_BIRDS` (`12`) and `BIRDS` (`14`) spawn caps so songbirds/geese never consume vanilla `CREATURE` slots.
 - **Hybrid Birds / Upgrade Aquatic / Fish of Thieves:** Disabled overlaps and tuned weights (Hybrid Birds `weight: 2`; Upgrade Aquatic Nautilus `50 → 12` & Pike `28 → 10`; Fish of Thieves `splashtail`/`pondie: 10`, `wrecker: 20`).
 
 ### Crafting & Guild Commission Bridges (`animal_deduplication/`)
-- **13 Crafting/Cutting Bridges:** `naturalist:fur` + `honeycomb` → `2x alexsmobs:bear_fur` · `primal:crocodile_scute` → `alexsmobs:crocodile_scute` · `benssharks` / `alexsmobs:shark_tooth` → `primal:shark_tooth` · `benssharks:shark_tooth` → `hybrid_aquatic:shark_tooth` · `alexsmobs:lobster_tail` (`1x` / `2x`) → `hybrid_aquatic:raw_lobster_tail` / `raw_lobster` · `alexsmobs:blobfish` → `hybrid_aquatic:blobfish` · 3 Froglight + Glass → Naturalist Froglass · `primal:venison` cutting → `2x venison_strips` · `naturalist:drumstick` + `naturalist:duck` + `chicken` → `hybrid_birds:turducken`.
+- **18 Crafting/Cutting Bridges + Resource Tags (`#c:leathers`, `#c:feathers`, `#c:strings`):** `naturalist:hide`, `alexsmobs:kangaroo_hide`, and `wildernature:thick_leather` work directly as leather across 9 overridden vanilla recipes (`book`, `writable_book`, `arrow`, `item_frame`, `leather_*` armor/horse armor) plus a 1:1 instant `naturalist:hide` → `minecraft:leather` fallback (replacing Naturalist's smelting recipe); `alexsmobs:{emu,roadrunner}_feather` and `friendsandfoes:penguin_feather` join `#c:feathers`; `crittersandcompanions:silk` joins `#c:strings`; `2x` `alexsmobs:bison_fur` / `naturalist:fur` / `alexsmobs:bear_fur` → `white_wool`; `naturalist:fat` + `#c:strings` → `2x candle`; plus `naturalist:fur` + `honeycomb` → `2x alexsmobs:bear_fur` · `primal:crocodile_scute` → `alexsmobs:crocodile_scute` · `benssharks` / `alexsmobs:shark_tooth` → `primal:shark_tooth` · `benssharks:shark_tooth` → `hybrid_aquatic:shark_tooth` · `alexsmobs:lobster_tail` (`1x` / `2x`) → `hybrid_aquatic:raw_lobster_tail` / `raw_lobster` · `alexsmobs:blobfish` → `hybrid_aquatic:blobfish` · 3 Froglight + Glass → Naturalist Froglass · `primal:venison` cutting → `2x venison_strips` · `naturalist:drumstick` + `naturalist:duck` + `chicken` → `hybrid_birds:turducken`.
 - **3 WilderNature Guild Commissions Repointed:** `big_game_hunter` (`alexsmobs:elephant`), `boar_beneath_the_oaks` (`naturalist:boar`), `horn_of_the_plains` (`alexsmobs:bison`).
 
-### Wildlife Loot Table Upgrades (17 Entities, Fire-Smelt + Looting)
-Tiny songbirds stay feather-only ambience and `clutterbestiary:butterfly` stays non-lethal for cocoon breeding; 17 larger/empty-drop mobs were upgraded:
+### Wildlife Loot Table Upgrades (22 Entities, Fire-Smelt + Looting)
+Tiny songbirds stay feather-only ambience and `clutterbestiary:butterfly` stays non-lethal for cocoon breeding; 22 larger/resource wildlife mobs were upgraded:
 
 | Entity | Upgraded Drops |
 | :--- | :--- |
@@ -97,9 +98,13 @@ Tiny songbirds stay feather-only ambience and `clutterbestiary:butterfly` stays 
 | **`primal:walrus`** | `1–2x cod` + `1–2x naturalist:fat` |
 | **`primal:crocodile` / `snake`** | `1x naturalist:bushmeat` + `35%` `primal:crocodile_scute` / `0–1x naturalist:hide` |
 | **`upgrade_aquatic:nautilus`** | `75%` base `nautilus_shell` drop (`+ Looting` scaling, paired with lower Nautilus weight `50 → 12`) |
+| **`primal:deer`** | Stock `venison` + rare antlers + `1–2x naturalist:hide` (`+ Looting`) |
+| **`alexsmobs:gazelle`** | Stock `mutton` + `gazelle_horn` + `0–2x naturalist:hide` (`+ Looting`) |
+| **`alexsmobs:bison` / `moose`** | Stock `beef` + `bison_fur` / `moose_ribs` + `2–3x` / `1–3x minecraft:leather` (`+ Looting`) |
+| **`wildernature:minisheep`** | Stock `mutton` + `1x minecraft:white_wool` on kill |
 
 ---
 
 ## 4. Files Modified
 - **10 Native Configs:** `naturalist-server.toml`, `amc.json`, `primal-common.toml`, `wildernature-common.toml`, `clutterbestiary_config.json`, `crittersandcompanions-common.json5`, `adorablehamsterpets/worldgen.toml`, `fowlplay.json5`, `fishofthieves.json`, `servercore/config.yml`.
-- **1 Global Datapack (`107` files):** `minecraft/moonlight-global-datapacks/animal_deduplication/` (`17` Tide modifiers, `4` Naturalist tags, `1` Primal eagle tag, `9` Hybrid Birds modifiers, `39` Hybrid Aquatic modifiers, `3` Upgrade Aquatic modifiers, `3` WilderNature commissions, `13` recipe bridges, `17` loot tables, `pack.mcmeta`).
+- **1 Global Datapack (`135` files):** `minecraft/moonlight-global-datapacks/animal_deduplication/` (`17` Tide modifiers, `4` Naturalist tags, `3` Naturalist removal overrides + `1` farm-animal boost modifier + `1` biome tag, `1` Primal eagle tag, `9` Hybrid Birds modifiers, `39` Hybrid Aquatic modifiers, `3` Upgrade Aquatic modifiers, `3` WilderNature commissions, `3` `#c:` item tags, `18` recipe bridges, `9` vanilla recipe overrides + `1` Naturalist smelting disable, `22` loot tables, `pack.mcmeta`).
