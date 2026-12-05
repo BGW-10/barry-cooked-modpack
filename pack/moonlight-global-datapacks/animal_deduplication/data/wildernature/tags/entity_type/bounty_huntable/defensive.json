@@ -1,0 +1,13 @@
+{
+  "replace": true,
+  "values": [
+    "minecraft:bee",
+    "minecraft:goat",
+    "minecraft:llama",
+    "alexsmobs:bison",
+    "primal:cassowary",
+    "naturalist:hippo",
+    "alexsmobs:elephant",
+    "primal:lion"
+  ]
+}

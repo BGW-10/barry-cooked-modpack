@@ -1,0 +1,33 @@
+{
+  "mod_priorities": [
+    "minecraft",
+    "naturalist",
+    "alexsmobs",
+    "wildernature",
+    "friendsandfoes"
+  ],
+  "priority_overrides": {},
+  "stone_variants": [],
+  "tags": [
+    "c:leathers",
+    "c:feathers"
+  ],
+  "ignored_tags": [],
+  "ignored_items": [],
+  "ignored_recipe_types": [
+    "cucumber:shaped_tag"
+  ],
+  "ignored_recipe_ids": [
+    "alexsmobs:emu_leggings",
+    "alexsmobs:banner_pattern_australia_0",
+    "alexsmobs:banner_pattern_australia_1",
+    "alexsmobs:falconry_hood",
+    "alexsmobs:falconry_hood_alt",
+    "alexsmobs:roadrunner_boots",
+    "alexsmobs:kangaroo_hide_to_leather",
+    "animal_deduplication:leather_from_hide"
+  ],
+  "recipe_viewer_hiding": false,
+  "loot_unification": false,
+  "ignored_loot_tables": []
+}

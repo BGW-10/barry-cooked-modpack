@@ -11,6 +11,7 @@ config/crittersandcompanions-common.json5
 config/clutter/clutterbestiary_config.json
 config/yosbr
 config/almostunified/unification/materials.json
+config/almostunified/unification/animal_materials.json
 config/waystones-common.toml
 config/sparsestructures.json5
 config/particular-common.toml
