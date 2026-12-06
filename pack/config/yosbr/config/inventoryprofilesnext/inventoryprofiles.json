@@ -67,5 +67,12 @@
     "enable_profiles": {
       "value": false
     }
+  },
+  "LockedSlotsSettings": {
+    "lock_slots_switch_config_modifier": {
+      "main": {
+        "keys": "LEFT_CONTROL"
+      }
+    }
   }
 }

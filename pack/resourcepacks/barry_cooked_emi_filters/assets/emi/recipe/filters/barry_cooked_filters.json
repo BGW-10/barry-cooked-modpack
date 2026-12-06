@@ -1,9 +1,6 @@
 {
   "filters": [
     {
-      "category": "emi:tag"
-    },
-    {
       "category": "minecraft:tag_recipes/block"
     },
     {

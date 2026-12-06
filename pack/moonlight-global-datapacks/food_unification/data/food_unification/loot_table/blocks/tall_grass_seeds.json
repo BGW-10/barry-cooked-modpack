@@ -1,0 +1,37 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:wheat_seeds",
+          "weight": 60
+        },
+        {
+          "type": "minecraft:item",
+          "name": "farm_and_charm:barley_seeds",
+          "weight": 10
+        },
+        {
+          "type": "minecraft:item",
+          "name": "farm_and_charm:oat_seeds",
+          "weight": 10
+        },
+        {
+          "type": "minecraft:item",
+          "name": "supplementaries:flax_seeds",
+          "weight": 10
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:beetroot_seeds",
+          "weight": 10
+        }
+      ],
+      "rolls": 1.0
+    }
+  ],
+  "random_sequence": "food_unification:blocks/tall_grass_seeds"
+}

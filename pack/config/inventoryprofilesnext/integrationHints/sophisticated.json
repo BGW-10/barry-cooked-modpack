@@ -4,18 +4,18 @@
     "playerSideOnly": false,
     "force": true,
     "buttonHints": {
-      "SORT": { "hide": true },
-      "SORT_COLUMNS": { "hide": true },
-      "SORT_ROWS": { "hide": true },
-      "MOVE_TO_CONTAINER": { "hide": true },
-      "MOVE_TO_PLAYER": { "hide": true },
-      "CONTINUOUS_CRAFTING": { "hide": true },
-      "PROFILE_SELECTOR": { "hide": true },
-      "SHOW_EDITOR": { "hide": true },
-      "SETTINGS": { "hide": true },
-      "SORT_PLAYER": { "hide": true },
-      "SORT_COLUMNS_PLAYER": { "hide": true },
-      "SORT_ROWS_PLAYER": { "hide": true }
+      "SORT": { "hide": true, "horizontalOffset": 10000, "top": -10000, "bottom": 10000 },
+      "SORT_COLUMNS": { "hide": true, "horizontalOffset": 10000, "top": -10000, "bottom": 10000 },
+      "SORT_ROWS": { "hide": true, "horizontalOffset": 10000, "top": -10000, "bottom": 10000 },
+      "MOVE_TO_CONTAINER": { "hide": true, "horizontalOffset": 10000, "top": -10000, "bottom": 10000 },
+      "MOVE_TO_PLAYER": { "hide": true, "horizontalOffset": 10000, "top": -10000, "bottom": 10000 },
+      "CONTINUOUS_CRAFTING": { "hide": true, "horizontalOffset": 10000, "top": -10000, "bottom": 10000 },
+      "PROFILE_SELECTOR": { "hide": true, "horizontalOffset": 10000, "top": -10000, "bottom": 10000 },
+      "SHOW_EDITOR": { "hide": true, "horizontalOffset": 10000, "top": -10000, "bottom": 10000 },
+      "SETTINGS": { "hide": true, "horizontalOffset": 10000, "top": -10000, "bottom": 10000 },
+      "SORT_PLAYER": { "hide": true, "horizontalOffset": 10000, "top": -10000, "bottom": 10000 },
+      "SORT_COLUMNS_PLAYER": { "hide": true, "horizontalOffset": 10000, "top": -10000, "bottom": 10000 },
+      "SORT_ROWS_PLAYER": { "hide": true, "horizontalOffset": 10000, "top": -10000, "bottom": 10000 }
     }
   },
   "net.p3pp3rf1y.sophisticatedstorage.client.gui.StorageScreen": {
@@ -23,18 +23,18 @@
     "playerSideOnly": false,
     "force": true,
     "buttonHints": {
-      "SORT": { "hide": true },
-      "SORT_COLUMNS": { "hide": true },
-      "SORT_ROWS": { "hide": true },
-      "MOVE_TO_CONTAINER": { "hide": true },
-      "MOVE_TO_PLAYER": { "hide": true },
-      "CONTINUOUS_CRAFTING": { "hide": true },
-      "PROFILE_SELECTOR": { "hide": true },
-      "SHOW_EDITOR": { "hide": true },
-      "SETTINGS": { "hide": true },
-      "SORT_PLAYER": { "hide": true },
-      "SORT_COLUMNS_PLAYER": { "hide": true },
-      "SORT_ROWS_PLAYER": { "hide": true }
+      "SORT": { "hide": true, "horizontalOffset": 10000, "top": -10000, "bottom": 10000 },
+      "SORT_COLUMNS": { "hide": true, "horizontalOffset": 10000, "top": -10000, "bottom": 10000 },
+      "SORT_ROWS": { "hide": true, "horizontalOffset": 10000, "top": -10000, "bottom": 10000 },
+      "MOVE_TO_CONTAINER": { "hide": true, "horizontalOffset": 10000, "top": -10000, "bottom": 10000 },
+      "MOVE_TO_PLAYER": { "hide": true, "horizontalOffset": 10000, "top": -10000, "bottom": 10000 },
+      "CONTINUOUS_CRAFTING": { "hide": true, "horizontalOffset": 10000, "top": -10000, "bottom": 10000 },
+      "PROFILE_SELECTOR": { "hide": true, "horizontalOffset": 10000, "top": -10000, "bottom": 10000 },
+      "SHOW_EDITOR": { "hide": true, "horizontalOffset": 10000, "top": -10000, "bottom": 10000 },
+      "SETTINGS": { "hide": true, "horizontalOffset": 10000, "top": -10000, "bottom": 10000 },
+      "SORT_PLAYER": { "hide": true, "horizontalOffset": 10000, "top": -10000, "bottom": 10000 },
+      "SORT_COLUMNS_PLAYER": { "hide": true, "horizontalOffset": 10000, "top": -10000, "bottom": 10000 },
+      "SORT_ROWS_PLAYER": { "hide": true, "horizontalOffset": 10000, "top": -10000, "bottom": 10000 }
     }
   },
   "net.p3pp3rf1y.sophisticatedstoragecreateintegration.client.MountedStorageScreen": {
@@ -42,18 +42,18 @@
     "playerSideOnly": false,
     "force": true,
     "buttonHints": {
-      "SORT": { "hide": true },
-      "SORT_COLUMNS": { "hide": true },
-      "SORT_ROWS": { "hide": true },
-      "MOVE_TO_CONTAINER": { "hide": true },
-      "MOVE_TO_PLAYER": { "hide": true },
-      "CONTINUOUS_CRAFTING": { "hide": true },
-      "PROFILE_SELECTOR": { "hide": true },
-      "SHOW_EDITOR": { "hide": true },
-      "SETTINGS": { "hide": true },
-      "SORT_PLAYER": { "hide": true },
-      "SORT_COLUMNS_PLAYER": { "hide": true },
-      "SORT_ROWS_PLAYER": { "hide": true }
+      "SORT": { "hide": true, "horizontalOffset": 10000, "top": -10000, "bottom": 10000 },
+      "SORT_COLUMNS": { "hide": true, "horizontalOffset": 10000, "top": -10000, "bottom": 10000 },
+      "SORT_ROWS": { "hide": true, "horizontalOffset": 10000, "top": -10000, "bottom": 10000 },
+      "MOVE_TO_CONTAINER": { "hide": true, "horizontalOffset": 10000, "top": -10000, "bottom": 10000 },
+      "MOVE_TO_PLAYER": { "hide": true, "horizontalOffset": 10000, "top": -10000, "bottom": 10000 },
+      "CONTINUOUS_CRAFTING": { "hide": true, "horizontalOffset": 10000, "top": -10000, "bottom": 10000 },
+      "PROFILE_SELECTOR": { "hide": true, "horizontalOffset": 10000, "top": -10000, "bottom": 10000 },
+      "SHOW_EDITOR": { "hide": true, "horizontalOffset": 10000, "top": -10000, "bottom": 10000 },
+      "SETTINGS": { "hide": true, "horizontalOffset": 10000, "top": -10000, "bottom": 10000 },
+      "SORT_PLAYER": { "hide": true, "horizontalOffset": 10000, "top": -10000, "bottom": 10000 },
+      "SORT_COLUMNS_PLAYER": { "hide": true, "horizontalOffset": 10000, "top": -10000, "bottom": 10000 },
+      "SORT_ROWS_PLAYER": { "hide": true, "horizontalOffset": 10000, "top": -10000, "bottom": 10000 }
     }
   }
 }

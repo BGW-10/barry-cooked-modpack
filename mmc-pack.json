@@ -22,6 +22,12 @@
             "version": "1.21.1"
         },
         {
+            "cachedConflicts": [
+                {
+                    "equals": "1.21.1",
+                    "uid": "net.minecraft"
+                }
+            ],
             "cachedName": "NeoForge",
             "cachedRequires": [
                 {
