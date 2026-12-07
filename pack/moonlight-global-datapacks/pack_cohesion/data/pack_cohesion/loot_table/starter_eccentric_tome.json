@@ -35,6 +35,15 @@
                         "count": 1
                       }
                     ],
+                    "patchouli": [
+                      {
+                        "id": "patchouli:guide_book",
+                        "count": 1,
+                        "components": {
+                          "patchouli:book": "patchouli:barry_cooked_guide"
+                        }
+                      }
+                    ],
                     "silentgear": [
                       {
                         "id": "silentgear:material_book",

@@ -13,3 +13,7 @@
 !Publish-Pack.bat
 !scripts/
 !pack/
+
+# Ignore Python bytecode inside allowlisted folders
+**/__pycache__/
+*.py[cod]

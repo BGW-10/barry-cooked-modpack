@@ -1,0 +1,18 @@
+{
+  "name": "Jetpacks, Elytra & Aircraft",
+  "icon": "create_jetpack:jetpack",
+  "category": "patchouli:controls_travel",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Jetpacks & Elytra",
+      "text": "$(li)$(key)$(k:key.jetpack.toggle_active.description)$(/key) — Toggle Jetpack.$(li)$(key)$(k:key.jetpack.toggle_hover.description)$(/key) — Toggle Hover Mode.$(li)$(key)$(k:key.jetpack.activate_elytra.description)$(/key) — Activate Elytra Mode.$(li)$(key)$(k:key.deeperdarker.boost)$(/key) — Boost Soul Elytra.$(li)$(key)$(k:key.createornithopterglider.boost_glider)$(/key) — Boost Ornithopter Glider."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Immersive Aircraft",
+      "text": "$(li)$(key)$(k:key.immersive_aircraft.boost)$(/key) — Aircraft Boost.$(li)$(key)$(k:key.immersive_aircraft.dismount)$(/key) — Dismount aircraft.$(li)$(key)$(k:key.immersive_aircraft.mouse_control)$(/key) — Toggle Mouse Steering.$(li)$(key)$(k:key.immersive_aircraft.free_look)$(/key) — Hold for Free Look.$(br2)Tip: Aircraft also run on Create biofuels, diesel, and gasoline."
+    }
+  ]
+}

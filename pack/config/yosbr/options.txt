@@ -1,6 +1,6 @@
 version:3955
 resourcePacks:["vanilla","mod_resources","eatinganimations_compat","moonlight:merged_pack","vinery:bushy_leaves","mod/meadow:resourcepacks/betterleaves","mod/meadow:resourcepacks/connectedtexturesupport","mod/culturaldelights:resourcepacks/supplementaries","file/Stay True 1.21.5.zip","file/crops-3d(2).zip","file/Better+Lanterns+v1.2(mc-1.21).zip","file/§l3D§f+Ladders+v1.2(mc-1.21).zip","file/Refined Storage - ReCreated v0.7.zip","file/RS Addons - ReCreated Style 1.21.1 v1.0.zip","file/CreateSophBackpacks.zip","file/Create Immersive Aircrafts Resource Pack 1.21.1 - 3.0.zip","file/Low Fire.zip","file/Low Shield.zip","file/MandalasGUI+Dakmode_1.21.6_v2.1.zip","file/MandalasGUI_AddOn+DarkModded_V5.0.zip","file/mandala_utopia_1.21-1.21.1-0.12.zip","file/FreshAnimations_v1.11.2_1.20+.zip","file/FA+All_Extensions-v1.10.1.zip","file/FA+Player-v1.1.zip","file/barry_cooked_emi_filters"]
-incompatibleResourcePacks:["file/Stay True 1.21.5.zip","file/crops-3d(2).zip","file/Low Shield.zip","file/MandalasGUI+Dakmode_1.21.6_v2.1.zip","file/MandalasGUI_AddOn+DarkModded_V5.0.zip"]
+incompatibleResourcePacks:["file/Stay True 1.21.5.zip","file/crops-3d(2).zip","file/MandalasGUI+Dakmode_1.21.6_v2.1.zip","file/MandalasGUI_AddOn+DarkModded_V5.0.zip"]
 enableVsync:false
 maxFps:260
 key_iris.keybind.shaderPackSelection:key.keyboard.f7
@@ -31,14 +31,26 @@ key_key.pipeorgans.midi_config:key.keyboard.unknown
 key_create_mobile_packages.keyinfo.open_player_networks_screen:key.keyboard.unknown
 key_key.adorablehamsterpets.throw_hamster:key.keyboard.unknown
 key_key.ars_nouveau.head_curio_hotkey:key.keyboard.unknown
-key_key.ars_nouveau.next_slot:key.keyboard.unknown
-key_key.ars_nouveau.previous_slot:key.keyboard.unknown
+key_key.ars_nouveau.next_slot:key.keyboard.period
+key_key.ars_nouveau.previous_slot:key.keyboard.comma
 key_key.silentgear.cycle.next:key.keyboard.unknown
 key_key.silentgear.cycle.back:key.keyboard.unknown
-key_key.deeperdarker.boost:key.keyboard.unknown
-key_key.deeperdarker.transmit:key.keyboard.unknown
+key_key.deeperdarker.boost:key.keyboard.space:SHIFT
+key_key.deeperdarker.transmit:key.keyboard.t:ALT
 key_key.aether.invisibility_toggle.desc:key.keyboard.unknown
-key_key.cataclysm.helmet_ability:key.keyboard.unknown
-key_key.cataclysm.boots_ability:key.keyboard.unknown
-key_key.cataclysm.ability:key.keyboard.unknown
+key_key.cataclysm.helmet_ability:key.keyboard.y:SHIFT
+key_key.cataclysm.boots_ability:key.keyboard.y:CONTROL
+key_key.cataclysm.ability:key.keyboard.y:ALT
 key_key.cataclysm.chestplate_ability:key.keyboard.y
+key_key.immersive_aircraft.boost:key.keyboard.left.control
+key_key.saveToolbarActivator:key.keyboard.unknown
+key_key.loadToolbarActivator:key.keyboard.unknown
+key_key.universalgrid.open_wireless_universal_grid:key.keyboard.b:ALT
+key_key.universalgrid.switch_wireless_universal_grid_type:key.keyboard.v:ALT
+key_key.sophisticatedbackpacks.tool_swap:key.keyboard.f:ALT
+key_artifacts.key.universal_attractor.toggle:key.keyboard.m:ALT
+key_artifacts.key.night_vision_goggles.toggle:key.keyboard.n:ALT
+key_key.ars_additions.open_lectern:key.keyboard.o:ALT
+key_keybinds.bettercombat.feint:key.keyboard.r:ALT
+key_keybinds.bettercombat.toggle_mine_with_weapons:key.keyboard.semicolon
+key_key.jetpack.activate_elytra.description:key.keyboard.g:ALT

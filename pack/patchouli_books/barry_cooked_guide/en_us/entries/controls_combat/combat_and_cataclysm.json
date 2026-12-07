@@ -1,0 +1,18 @@
+{
+  "name": "Combat & Cataclysm Abilities",
+  "icon": "cataclysm:the_incinerator",
+  "category": "patchouli:controls_combat",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Combat & Dodging",
+      "text": "$(li)$(key)$(k:keybinds.combat_roll.roll)$(/key) — Combat Roll (dodge attacks).$(li)$(key)$(k:keybinds.bettercombat.feint)$(/key) — Feint (cancels heavy weapon swings mid-windup).$(li)$(key)$(k:keybinds.bettercombat.toggle_mine_with_weapons)$(/key) — Toggle Mine with Weapons (break cobwebs or grass with swords).$(li)$(key)$(k:supplementaries.keybind.quiver)$(/key) — Cycle arrows in Quiver."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Cataclysm Boss Abilities",
+      "text": "Equipped Cataclysm boss weapons and armor pieces each have dedicated hotkeys:$(li)$(key)$(k:key.cataclysm.ability)$(/key) — Weapon Ability$(li)$(key)$(k:key.cataclysm.helmet_ability)$(/key) — Helmet Ability$(li)$(key)$(k:key.cataclysm.chestplate_ability)$(/key) — Chestplate Ability$(li)$(key)$(k:key.cataclysm.boots_ability)$(/key) — Boots Ability"
+    }
+  ]
+}

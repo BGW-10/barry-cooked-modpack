@@ -1,0 +1,18 @@
+{
+  "name": "Inventory, Locking & EMI",
+  "icon": "minecraft:chest",
+  "category": "patchouli:controls_inventory",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Inventory & Slot Locking",
+      "text": "$(li)$(key)Left Ctrl + Left-Click$(/key) — Lock or favorite a slot in your inventory so quick-deposit never moves it.$(li)$(key)R + C$(/key) — Open Inventory Profiles Next settings.$(li)$(key)$(k:key.trashslot.delete)$(/key) / $(key)$(k:key.trashslot.delete_all)$(/key) — Delete hovered or all matching items.$(li)$(key)$(k:key.trashslot.toggle)$(/key) — Toggle TrashSlot UI.$(li)$(key)$(k:key.sneak) + Right-Click$(/key) (empty hands) — Pick up chests, machines, or mobs via Carry On."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "EMI Recipe Viewer",
+      "text": "$(li)$(key)R$(/key) / $(key)Left-Click$(/key) — View recipes.$(li)$(key)U$(/key) / $(key)Right-Click$(/key) — View uses.$(li)$(key)A$(/key) — Favorite hovered item.$(li)$(key)T$(/key) — Open $(l)Recipe Tree$() for full raw-material breakdown.$(li)$(key)Ctrl + F$(/key) — Search EMI · $(key)Ctrl + O$(/key) — Hide/show overlay.$(br2)Tip: Click any cycling tag ingredient to view every valid item."
+    }
+  ]
+}

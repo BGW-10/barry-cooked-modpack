@@ -1,0 +1,22 @@
+{
+  "name": "Barry Cooked Field Guide",
+  "subtitle": "Controls & Pack Reference",
+  "landing_text": "Welcome to $(l)Barry Cooked$()!$(br2)This pocket guide lists the pack's curated keybinds (live-updated if you rebind them) and core gameplay tweaks.$(br2)Use your $(item)Eccentric Tome$() to swap between starter manuals, or search keybinds by mod in $(l)Options -> Controls$().",
+  "version": "1",
+  "book_texture": "patchouli:textures/gui/book_brown.png",
+  "model": "patchouli:book_brown",
+  "creative_tab": "minecraft:tools_and_utilities",
+  "text_color": "2b1e16",
+  "header_color": "5c2d0c",
+  "nameplate_color": "f5e2c4",
+  "link_color": "0e6b6b",
+  "link_hover_color": "c97a16",
+  "show_progress": false,
+  "i18n": false,
+  "use_resource_pack": false,
+  "pause_game": true,
+  "macros": {
+    "$(key)": "$(l)$(#7a2e00)",
+    "$(/key)": "$()"
+  }
+}

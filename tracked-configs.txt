@@ -57,3 +57,4 @@ moonlight-global-datapacks/animal_deduplication
 moonlight-global-datapacks/food_unification
 moonlight-global-datapacks/waystones_balance
 moonlight-global-datapacks/pack_cohesion
+patchouli_books/barry_cooked_guide

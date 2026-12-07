@@ -1,0 +1,18 @@
+{
+  "name": "Maps, Mining & Shaders",
+  "icon": "minecraft:compass",
+  "category": "patchouli:controls_travel",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Xaero's Maps & Corpse",
+      "text": "$(li)$(key)$(k:gui.xaero_open_map)$(/key) — Open World Map.$(li)$(key)$(k:gui.xaero_new_waypoint)$(/key) — New Waypoint · $(key)$(k:gui.xaero_waypoints_key)$(/key) — Waypoint List.$(li)$(key)$(k:gui.xaero_enlarge_map)$(/key) — Enlarge Minimap.$(li)$(key)$(k:gui.xaero_instant_waypoint)$(/key) — Quick Waypoint at crosshair.$(li)$(key)$(k:key.corpse.death_history)$(/key) — Open Corpse Death History."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Mining, Trees & Shaders",
+      "text": "$(li)Hold $(key)$(k:key.veinminer_client.hold)$(/key) to Veinmine (drops merge automatically).$(li)Axes chop whole trees via TreeChop — hold $(key)$(k:key.sneak)$(/key) to chop a single log.$(li)Shaders: $(key)$(k:iris.keybind.shaderPackSelection)$(/key) Select · $(key)$(k:iris.keybind.reload)$(/key) Reload · $(key)$(k:iris.keybind.toggleShaders)$(/key) Toggle."
+    }
+  ]
+}

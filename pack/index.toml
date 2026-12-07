@@ -217,6 +217,10 @@ file = "config/yosbr/config/DistantHorizons.toml"
 hash = "5967dc698d3505c95d28db0c99b7446b774900bb870f583c0da3e183f5cf9e0b"
 
 [[files]]
+file = "config/yosbr/config/emi.css"
+hash = "62194606af3831eec5d37c6a26333db7b8cb4c38e0b0cd2e7d3974b297ffe9b8"
+
+[[files]]
 file = "config/yosbr/config/inventoryprofilesnext/inventoryprofiles.json"
 hash = "52e047ce5b8d6c714f55ecae7638037200dc83ee0b2733693c890d34c2942a5f"
 
@@ -238,11 +242,11 @@ hash = "ec907cf73cb8823227d1b8df1711096136c9fd4e87e54051e3cb955747fe3689"
 
 [[files]]
 file = "config/yosbr/config/xaero/world-map/profiles/default.cfg"
-hash = "9eebf0246ff305ef730e57f6e85e69fdb772f1c61d8b51ba78b40a3d997eac19"
+hash = "c4b8326f5b74564c45b1f5143ed9f017cd8d289e5c0c6c72f5ad4ab6ca9df6dc"
 
 [[files]]
 file = "config/yosbr/options.txt"
-hash = "51312d2af028268db0b1248b442185406d46d58f28b9d05e3f3cd8ce837b0e7f"
+hash = "35b8086be55e119c162f9993bf019ecee5b49b1e2ba8b6ad5b6043d6781560e7"
 
 [[files]]
 file = "config/yosbr/shaderpacks/ComplementaryReimagined_r5.10.zip.txt"
@@ -3125,7 +3129,11 @@ hash = "5be954b33a31edac512b9033fda66c621b84b9cfdf225e049f2dc9478f85abf1"
 
 [[files]]
 file = "moonlight-global-datapacks/pack_cohesion/data/pack_cohesion/loot_table/starter_eccentric_tome.json"
-hash = "d6a8654f1a12b3e193dfe8ce370be685b709870e37332ed1078cba7806d90c0a"
+hash = "fb2d6e2f6c04723b8a092a54f06d804576f60471a5de962bdb6338dcf6f3e6d6"
+
+[[files]]
+file = "moonlight-global-datapacks/pack_cohesion/data/pack_cohesion/recipe/barry_cooked_guide.json"
+hash = "83f2dcd104c541ba5687b47b954534a5830f2c84beeff0d003bff2411d673b3c"
 
 [[files]]
 file = "moonlight-global-datapacks/pack_cohesion/data/sereneseasons/tags/block/autumn_crops.json"
@@ -3274,6 +3282,54 @@ hash = "f84ffe73c9e5b3c63ae716f0d32906e9e40d613dd8e4cc756d914e4db9fc5666"
 [[files]]
 file = "moonlight-global-datapacks/waystones_balance/pack.mcmeta"
 hash = "b9b9eae5aac4a2542b61041de094e89808e9990558832694840b0a52a4f30e0f"
+
+[[files]]
+file = "patchouli_books/barry_cooked_guide/book.json"
+hash = "bc2aafbb914316805fd03c046dfdbce7223c1732fd600ad156634ac66b9cde98"
+
+[[files]]
+file = "patchouli_books/barry_cooked_guide/en_us/categories/controls_combat.json"
+hash = "7fbf389ffbb796890e9268820c4f60059137dfdb149349136bf7856c600b09ca"
+
+[[files]]
+file = "patchouli_books/barry_cooked_guide/en_us/categories/controls_inventory.json"
+hash = "2440254b5fb2187151071c10d05016a3ed763312ac4576757c4e23c90dde3220"
+
+[[files]]
+file = "patchouli_books/barry_cooked_guide/en_us/categories/controls_travel.json"
+hash = "44f5a2c87babb1c3c98594dc60b0a49c3b8e6cc3806f5ae4357302ce8cb0949e"
+
+[[files]]
+file = "patchouli_books/barry_cooked_guide/en_us/categories/pack_tips.json"
+hash = "678a029b6ff474659c15a5f5e64808e6c9b32d2cc9df49ed4963056c89555533"
+
+[[files]]
+file = "patchouli_books/barry_cooked_guide/en_us/entries/controls_combat/combat_and_cataclysm.json"
+hash = "c94ef332ea7646f6a06d270cc19738f77cfe9cf80054589716d62ea8b57392cb"
+
+[[files]]
+file = "patchouli_books/barry_cooked_guide/en_us/entries/controls_combat/magic_and_accessories.json"
+hash = "45c4211996da292bd6df4081232a72e274f402a78aa6dc2392f6975c49d28619"
+
+[[files]]
+file = "patchouli_books/barry_cooked_guide/en_us/entries/controls_inventory/backpacks_and_grids.json"
+hash = "3a5ecfba1e4286979b12b6315a1c5082d612f0a133814135737ff70e50c0f051"
+
+[[files]]
+file = "patchouli_books/barry_cooked_guide/en_us/entries/controls_inventory/inventory_and_emi.json"
+hash = "c6d482c25833a2f4094ea4c0c169cc9afe8c965a5f75877a062a8d33bece1bf5"
+
+[[files]]
+file = "patchouli_books/barry_cooked_guide/en_us/entries/controls_travel/flight_and_vehicles.json"
+hash = "2d4ee8cc9a6689b6c4bd71ec7c38492063b8fca3e9c22bbe6d05e0875c32bb6b"
+
+[[files]]
+file = "patchouli_books/barry_cooked_guide/en_us/entries/controls_travel/maps_and_gathering.json"
+hash = "d924b66cb1e2a2097ca433fdafcca0df4f9001d33218977bd6307e0a9173827c"
+
+[[files]]
+file = "patchouli_books/barry_cooked_guide/en_us/entries/pack_tips/overview_and_crafting.json"
+hash = "b80fa156b415c9f1bd97a32b5b0deee702783234aeec3b905fffc289aeab6e30"
 
 [[files]]
 file = "resourcepacks/3d-crops.pw.toml"

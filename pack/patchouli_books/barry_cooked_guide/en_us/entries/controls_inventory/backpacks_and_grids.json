@@ -1,0 +1,18 @@
+{
+  "name": "Backpacks & Wireless Grids",
+  "icon": "universalgrid:wireless_universal_grid",
+  "category": "patchouli:controls_inventory",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Sophisticated Backpacks",
+      "text": "$(li)$(key)$(k:key.sophisticatedbackpacks.open_backpack)$(/key) — Open equipped backpack.$(li)$(key)$(k:key.sophisticatedbackpacks.tool_swap)$(/key) — Tool Swapper (pulls best tool for looked-at block/mob).$(li)$(key)$(k:key.sophisticatedbackpacks.inventory_interaction)$(/key) — Quick chest/inventory interaction.$(li)$(key)$(k:key.sophisticatedbackpacks.toggle_upgrade_1)$(/key) / $(key)$(k:key.sophisticatedbackpacks.toggle_upgrade_2)$(/key) — Toggle upgrades 1 & 2.$(li)$(key)$(k:key.sophisticatedcore.transfer_to_storage)$(/key) / $(key)$(k:key.sophisticatedcore.transfer_to_inventory)$(/key) — Transfer stacks."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Wireless Grids & Logistics",
+      "text": "$(li)$(key)$(k:key.universalgrid.open_wireless_universal_grid)$(/key) — Open Wireless Universal Grid (works from Accessories/Curios slot!).$(li)$(key)$(k:key.universalgrid.switch_wireless_universal_grid_type)$(/key) — Switch Grid / Crafting / Autocrafting mode.$(li)$(key)$(k:create_mobile_packages.keyinfo.open_portable_stock_ticker)$(/key) — Open Create Portable Stock Ticker.$(li)$(key)$(k:key.deeperdarker.transmit)$(/key) — Use Sculk Transmitter.$(li)$(key)$(k:key.ars_additions.open_lectern)$(/key) — Activate Ars Warp Index."
+    }
+  ]
+}

@@ -32,7 +32,7 @@ Everything lives in this single PrismLauncher instance folder:
 1. Manage mods, resource packs, shaders, and settings directly inside **PrismLauncher's GUI**, or edit configs/datapacks inside `minecraft/`.
 2. *(Only if you customize a new config file)* Add its relative path under `minecraft/` to [`tracked-configs.txt`](tracked-configs.txt).
 3. Double-click **`Publish-Pack.bat`**.
-   - Runs [`scripts/sync_from_prism.py`](scripts/sync_from_prism.py) (Python 3 + Packwiz), updates `pack/`, refreshes `pack/index.toml`, rebuilds `dist/Barry-Cooked-Prism-Import.zip`, and prompts to commit and push to GitHub.
+   - Runs [`scripts/sync_from_prism.py`](scripts/sync_from_prism.py) (Python 3 + Packwiz), updates `pack/`, refreshes `pack/index.toml`, regenerates [`docs/MODLIST.md`](docs/MODLIST.md), rebuilds `dist/Barry-Cooked-Prism-Import.zip`, and prompts to commit and push to GitHub.
 
 ---
 
@@ -50,6 +50,7 @@ Everything lives in this single PrismLauncher instance folder:
 
 - [`AGENTS.md`](AGENTS.md) — **Agent & Maintenance Rules** (conventions, sync workflow, starter Tome, deduplication & unification checklists).
 - [`docs/README.md`](docs/README.md) — **Documentation Hub** & overview of gameplay pillars.
+- [`docs/MODLIST.md`](docs/MODLIST.md) — Auto-generated full list of all mods, resource packs, shaders, global datapacks, and guidebooks.
 - [`docs/CUSTOMIZATIONS.md`](docs/CUSTOMIZATIONS.md) — Complete registry of all tracked configs, YOSBR defaults, JVM args, and Moonlight global datapacks.
 - [`docs/BALANCE_AND_UNIFICATION.md`](docs/BALANCE_AND_UNIFICATION.md) — Progression tuning (Waystones, health scaling, RS2, Create 6, Artifacts, tree felling) and item/fluid/crop unification.
 - [`docs/WORLDGEN_AND_CLIENT_DEFAULTS.md`](docs/WORLDGEN_AND_CLIENT_DEFAULTS.md) — Worldgen/dimensions pacing, client/shader/ZGC defaults, and particle deduplication.

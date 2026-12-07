@@ -1,0 +1,19 @@
+{
+  "name": "Pack Overview & Crafting",
+  "icon": "eccentrictome:tome",
+  "category": "patchouli:pack_tips",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Core Pack Rules",
+      "text": "$(li)$(l)Waystones & Sharestones$() are discovery-only (scrolls & warp stones stay craftable).$(li)$(l)Max Health$() caps at 21 hearts (10 base + 6 Spice of Life variety + 5 Aether Life Shards).$(li)$(l)Overworld Tall Grass$() drops wheat, barley, oat, flax, and beetroot seeds.$(li)$(l)Creature Net$() catches pack aquatic, bird, and critter mobs."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "pack_cohesion:barry_cooked_guide",
+      "title": "Crafting This Guide",
+      "text": "Craft a replacement anytime with 1 Book + 1 Stick, and combine it with your Eccentric Tome in a crafting grid to store it."
+    }
+  ]
+}

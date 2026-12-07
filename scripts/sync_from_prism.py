@@ -13,6 +13,8 @@ import zipfile
 from datetime import datetime
 from pathlib import Path
 
+from generate_modlist import generate_modlist
+
 PACKWIZ_URL = (
     "https://raw.githubusercontent.com/BGW-10/barry-cooked-modpack/main/pack/pack.toml"
 )
@@ -289,6 +291,7 @@ def main() -> int:
         raise RuntimeError(f"packwiz refresh failed with exit code {refresh.returncode}")
 
     zip_path = build_import_zip(instance_root, bootstrap_jar)
+    modlist_path = generate_modlist(instance_root, pack_root)
 
     print("\n=== Sync Complete ===")
     print(
@@ -298,6 +301,7 @@ def main() -> int:
     )
     print(f"Tracked config entries synced: {tracked_count}")
     print(f"Prism import zip rebuilt: {zip_path}")
+    print(f"Modlist generated: {modlist_path}")
 
     if args.no_git:
         return 0

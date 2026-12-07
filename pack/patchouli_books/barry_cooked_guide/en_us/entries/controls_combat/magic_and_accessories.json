@@ -1,0 +1,18 @@
+{
+  "name": "Magic, Gear & Accessories",
+  "icon": "ars_nouveau:novice_spell_book",
+  "category": "patchouli:controls_combat",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Ars Nouveau & Silent Gear",
+      "text": "$(li)$(key)$(k:key.ars_nouveau.open_book)$(/key) — Open Spell Book.$(li)$(key)$(k:key.ars_nouveau.selection_hud)$(/key) — Hold for Spell Wheel.$(li)$(key)$(k:key.ars_nouveau.previous_slot)$(/key) / $(key)$(k:key.ars_nouveau.next_slot)$(/key) — Quick-cycle spell slots without opening the wheel.$(li)$(key)$(k:key.ars_elemental.open_pouch)$(/key) — Open Caster's Pouch.$(li)$(key)$(k:key.silentgear.openItem)$(/key) — Open Silent Gear Blueprint Book or Tool."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Accessories, Artifacts & Light",
+      "text": "$(li)$(key)$(k:accessories.key.open_accessories_screen)$(/key) — Open Accessories screen.$(li)$(key)$(k:artifacts.key.universal_attractor.toggle)$(/key) — Toggle Item Magnet (Universal Attractor).$(li)$(key)$(k:artifacts.key.night_vision_goggles.toggle)$(/key) — Toggle Night Vision Goggles.$(li)$(key)$(k:key.beltborne_lanterns.toggle_lantern)$(/key) — Toggle Belt Lantern.$(br2)Tip: Helium Flamingo air-swim activates with $(key)$(k:key.sprint)$(/key)."
+    }
+  ]
+}
