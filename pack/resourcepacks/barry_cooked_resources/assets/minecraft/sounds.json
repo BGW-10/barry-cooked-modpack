@@ -1,0 +1,13 @@
+{
+  "block.portal.ambient": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "portal/portal",
+        "volume": 0.15,
+        "attenuation_distance": 5
+      }
+    ],
+    "subtitle": "subtitles.block.portal.ambient"
+  }
+}

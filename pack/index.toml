@@ -193,6 +193,10 @@ file = "config/tide/tide_server.json"
 hash = "962ac9f09c4e4d22d8cc7259cba291057f62d4112617d979b9c125f5cc46cdfa"
 
 [[files]]
+file = "config/travelerstitles-neoforge-1_21.toml"
+hash = "61365dbe2ba313d61c0ea6df6a0a6ddd484ed096cc3360487d0c5291ec38777e"
+
+[[files]]
 file = "config/treechop-common.toml"
 hash = "f777955b397b9b6483c76c25f671435b3c8cff660e940d5f721074be47496614"
 
@@ -246,7 +250,7 @@ hash = "c4b8326f5b74564c45b1f5143ed9f017cd8d289e5c0c6c72f5ad4ab6ca9df6dc"
 
 [[files]]
 file = "config/yosbr/options.txt"
-hash = "35b8086be55e119c162f9993bf019ecee5b49b1e2ba8b6ad5b6043d6781560e7"
+hash = "ae165ee7de8885ead08a729ba3ba3db7919c010179653f826239d7e86a7376ca"
 
 [[files]]
 file = "config/yosbr/shaderpacks/ComplementaryReimagined_r5.10.zip.txt"
@@ -3342,12 +3346,16 @@ hash = "04fbbc9ee41dc046b5e66f88dd4bbcc12e2adaca3b03d24d7f5c47f03592983f"
 metafile = true
 
 [[files]]
-file = "resourcepacks/barry_cooked_emi_filters/assets/emi/recipe/filters/barry_cooked_filters.json"
+file = "resourcepacks/barry_cooked_resources/assets/emi/recipe/filters/barry_cooked_filters.json"
 hash = "189485ee6dcc20e5f0d5204b6d02920a7eb0868d22c15743cad1fd008ffdbde5"
 
 [[files]]
-file = "resourcepacks/barry_cooked_emi_filters/pack.mcmeta"
-hash = "51a478cc28ef23025dcff0414095dedf66d959321ea0c49332842daa94a90060"
+file = "resourcepacks/barry_cooked_resources/assets/minecraft/sounds.json"
+hash = "1fb8356669a3d2500cbdb8c7f7c4a90d2d6f88a5a52dda1dc69dbbcaf57caa35"
+
+[[files]]
+file = "resourcepacks/barry_cooked_resources/pack.mcmeta"
+hash = "bba02c38add0ab1430bf9d94ce06f419b5da08d682c4d0c73c7d23b19c345ba0"
 
 [[files]]
 file = "resourcepacks/better-lanterns.pw.toml"

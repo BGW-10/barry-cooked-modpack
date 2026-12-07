@@ -52,7 +52,8 @@ config/jei_biome/features.toml
 config/moblassos-server.toml
 config/streamsreflowing-client.properties
 config/dynamic_fps.json
-resourcepacks/barry_cooked_emi_filters
+config/travelerstitles-neoforge-1_21.toml
+resourcepacks/barry_cooked_resources
 moonlight-global-datapacks/animal_deduplication
 moonlight-global-datapacks/food_unification
 moonlight-global-datapacks/waystones_balance

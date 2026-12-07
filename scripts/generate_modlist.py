@@ -78,7 +78,7 @@ def read_pack_description(pack_mcmeta: Path) -> str:
 
 
 def load_local_resourcepacks(folder: Path) -> list[ManifestEntry]:
-    """Load tracked local folder resource packs (e.g., barry_cooked_emi_filters)."""
+    """Load tracked local folder resource packs (e.g., barry_cooked_resources)."""
     if not folder.is_dir():
         return []
 

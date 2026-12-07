@@ -320,7 +320,7 @@ Jump to: [Mods](#mods) · [Resource Packs](#resource-packs) · [Shader Packs](#s
 | ---: | :--- | :--- | :--- | :--- | :--- |
 | 1 | [3D crops Revamped](https://modrinth.com/resourcepack/PgpTtNoI) | 3 | client | Modrinth | `crops-3d(2).zip` |
 | 2 | [3D Ladders](https://modrinth.com/resourcepack/ti9eZ3CP) | 1.2+1.21 | client | Modrinth | `§l3D§f+Ladders+v1.2(mc-1.21).zip` |
-| 3 | barry_cooked_emi_filters | pack_format 34 | client | Local (Tracked) | `barry_cooked_emi_filters/` |
+| 3 | barry_cooked_resources | pack_format 34 | client | Local (Tracked) | `barry_cooked_resources/` |
 | 4 | [Better Lanterns](https://modrinth.com/resourcepack/PGGrfcvL) | 1.2+1.21 | client | Modrinth | `Better+Lanterns+v1.2(mc-1.21).zip` |
 | 5 | [Create Immersive Aircrafts](https://modrinth.com/resourcepack/u2gFNctb) | 3.0 | client | Modrinth | `Create Immersive Aircrafts Resource Pack 1.21.1 - 3.0.zip` |
 | 6 | [Create Style Sophisticated Backpacks](https://modrinth.com/resourcepack/srJbhHkf) | 1.2 | client | Modrinth | `CreateSophBackpacks.zip` |
