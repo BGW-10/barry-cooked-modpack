@@ -37,8 +37,12 @@ file = "config/apotheosis/apothic_attributes.cfg"
 hash = "3ba25fd3f901ea475a5f21beb3cdcdd55914630d523a8f55f650b9322bae318d"
 
 [[files]]
+file = "config/ars_elemental-common.toml"
+hash = "4b0333ddc779b7d8d5fa31707125a1a68b61a039af8b1b190f1b95a052bbc18b"
+
+[[files]]
 file = "config/ars_nouveau-common.toml"
-hash = "97b9b2314b196f3bf665622d7f28c506594038ac0b3944d3f96441eeadf46089"
+hash = "fc6a20ada1dc2897cb5d135897722074604ec45caf5a0713764a87dfe2c50d51"
 
 [[files]]
 file = "config/artifacts/general.toml"
@@ -93,6 +97,10 @@ file = "config/fowlplay.json5"
 hash = "d13022251052de8f7d9723ee76a57078dd9f75155907f1e3a6ccdfc4e0a08e9f"
 
 [[files]]
+file = "config/friendsandfoes.json"
+hash = "42abaff93b70df094a852a16f8f79327577abb49b1775a3966a7b08d7a4af643"
+
+[[files]]
 file = "config/geo_mod/geo_mod.json"
 hash = "640411fe8e239be5c12a67db6f0a5a583eb1a1422b8647ba7ee8f63868710c57"
 
@@ -121,6 +129,10 @@ file = "config/lootr-common.toml"
 hash = "3058623967460e269b41c85f64b38ff491e6301f73e0d7176ae1ddc66017d916"
 
 [[files]]
+file = "config/meadow-common.toml"
+hash = "062597ae76c1301b1410745e27582a19b3b29e152ae786b14ce81abe22b5a334"
+
+[[files]]
 file = "config/moblassos-server.toml"
 hash = "c44ad7d1857a0af8d5cbf1b49b74d9220a0fdd77d002bd101992a5fd32996aa0"
 
@@ -133,6 +145,10 @@ file = "config/moreculling.toml"
 hash = "5b9e8399b9388f317f81b36d67d4fa8d9622cfffa85045330caa7f0edf5c6fc4"
 
 [[files]]
+file = "config/mowziesmobs-common.toml"
+hash = "b74eeaaec048f132ba59fb6117799e8ae66008dd9f19f5b1f3ff7023e278414a"
+
+[[files]]
 file = "config/naturalist-server.toml"
 hash = "6760114bf8d771ecc7ecb85d77c5bcb9558fb3826db931daa28f40a022c7d743"
 
@@ -142,7 +158,7 @@ hash = "7139a09b72fc05b806b9992dda5f1b6f17604a69402e208f0d9cac1c6a0a05d8"
 
 [[files]]
 file = "config/primal-common.toml"
-hash = "3b651fba10847328206692d0b166c44397d09f1d3834e640813658b2945529fb"
+hash = "bbd1d16284cb74374a6bde90bd4a9e7ab81444b6d6e2d1465a9d9b6dee54d791"
 
 [[files]]
 file = "config/rsinfinitybooster-server.toml"
@@ -190,7 +206,7 @@ hash = "bc8f25f3e4bbd2c57b6de94c9b1750b5882900f6d1a8f406f7764e8a7fe79bce"
 
 [[files]]
 file = "config/tide/tide_server.json"
-hash = "962ac9f09c4e4d22d8cc7259cba291057f62d4112617d979b9c125f5cc46cdfa"
+hash = "a47143f19a0ff3b2a3df989753ab0f6c91a26816877be54854ccde027ddabb47"
 
 [[files]]
 file = "config/travelerstitles-neoforge-1_21.toml"
@@ -1876,6 +1892,90 @@ file = "moonlight-global-datapacks/animal_deduplication/data/clutterbestiary/loo
 hash = "045c5e0cde38265978e137c010c603fb72b557adaf90ec64606eb556cb168c39"
 
 [[files]]
+file = "moonlight-global-datapacks/animal_deduplication/data/fishofthieves/fishing/fish/freshwater/pondie.json"
+hash = "812fb68807ca3b963671ab419dc2547a2fa31522146aeb82510728e91dd08bd8"
+
+[[files]]
+file = "moonlight-global-datapacks/animal_deduplication/data/fishofthieves/fishing/fish/freshwater/stormfish.json"
+hash = "b7c19aa522b6857c4c0b3bebf542baf9680bfbb88b4b48d36de0979c3b8b97a5"
+
+[[files]]
+file = "moonlight-global-datapacks/animal_deduplication/data/fishofthieves/fishing/fish/freshwater/wildsplash.json"
+hash = "a624353494c0f2f0d1ffe473b04e7fd25d909a95af942deb3229591c4d63d260"
+
+[[files]]
+file = "moonlight-global-datapacks/animal_deduplication/data/fishofthieves/fishing/fish/saltwater/ancientscale.json"
+hash = "339c14a0e85720a6f05c617bf993eeabd78f98a01532167f6e38f788fdcdd892"
+
+[[files]]
+file = "moonlight-global-datapacks/animal_deduplication/data/fishofthieves/fishing/fish/saltwater/battlegill.json"
+hash = "8fcbd9a4df24e2fdbda4b94ef691af67bb2fd900979c31af21f89fd723d280e8"
+
+[[files]]
+file = "moonlight-global-datapacks/animal_deduplication/data/fishofthieves/fishing/fish/saltwater/islehopper.json"
+hash = "6e9854b48e1e136b793fa7347c29510dc51e34c3589c4d3c282770f5c4ecc549"
+
+[[files]]
+file = "moonlight-global-datapacks/animal_deduplication/data/fishofthieves/fishing/fish/saltwater/plentifin.json"
+hash = "b89bc91eb7866bc7a3d75c7ac569e621a748e48473478e6a7f85119971f165e1"
+
+[[files]]
+file = "moonlight-global-datapacks/animal_deduplication/data/fishofthieves/fishing/fish/saltwater/splashtail.json"
+hash = "83e06ee3a3bdbf8454f430fd16bd275e1400f0c97ccff91bcdc03941b9feec1c"
+
+[[files]]
+file = "moonlight-global-datapacks/animal_deduplication/data/fishofthieves/fishing/fish/saltwater/wrecker.json"
+hash = "5bad6728ff7c28693a6fae58cd3c5d6b8be3b65ca9feafd528633484e816c1b5"
+
+[[files]]
+file = "moonlight-global-datapacks/animal_deduplication/data/fishofthieves/fishing/fish/underground/devilfish.json"
+hash = "ff74b4c4c5a9026f76f30ac29a0a11c6cd7391a0bbcb88a41c1df02ce7ca8c04"
+
+[[files]]
+file = "moonlight-global-datapacks/animal_deduplication/data/fishofthieves/neoforge/biome_modifier/add_ancientscales.json"
+hash = "99b969132018e9da1071065a8593ba9564928b1ed0aa5ae3ab45f9dac071f7d5"
+
+[[files]]
+file = "moonlight-global-datapacks/animal_deduplication/data/fishofthieves/neoforge/biome_modifier/add_battlegills.json"
+hash = "99b969132018e9da1071065a8593ba9564928b1ed0aa5ae3ab45f9dac071f7d5"
+
+[[files]]
+file = "moonlight-global-datapacks/animal_deduplication/data/fishofthieves/neoforge/biome_modifier/add_devilfish.json"
+hash = "99b969132018e9da1071065a8593ba9564928b1ed0aa5ae3ab45f9dac071f7d5"
+
+[[files]]
+file = "moonlight-global-datapacks/animal_deduplication/data/fishofthieves/neoforge/biome_modifier/add_islehoppers.json"
+hash = "99b969132018e9da1071065a8593ba9564928b1ed0aa5ae3ab45f9dac071f7d5"
+
+[[files]]
+file = "moonlight-global-datapacks/animal_deduplication/data/fishofthieves/neoforge/biome_modifier/add_plentifins.json"
+hash = "99b969132018e9da1071065a8593ba9564928b1ed0aa5ae3ab45f9dac071f7d5"
+
+[[files]]
+file = "moonlight-global-datapacks/animal_deduplication/data/fishofthieves/neoforge/biome_modifier/add_pondies.json"
+hash = "99b969132018e9da1071065a8593ba9564928b1ed0aa5ae3ab45f9dac071f7d5"
+
+[[files]]
+file = "moonlight-global-datapacks/animal_deduplication/data/fishofthieves/neoforge/biome_modifier/add_splashtails.json"
+hash = "99b969132018e9da1071065a8593ba9564928b1ed0aa5ae3ab45f9dac071f7d5"
+
+[[files]]
+file = "moonlight-global-datapacks/animal_deduplication/data/fishofthieves/neoforge/biome_modifier/add_stormfish.json"
+hash = "99b969132018e9da1071065a8593ba9564928b1ed0aa5ae3ab45f9dac071f7d5"
+
+[[files]]
+file = "moonlight-global-datapacks/animal_deduplication/data/fishofthieves/neoforge/biome_modifier/add_wildsplash.json"
+hash = "99b969132018e9da1071065a8593ba9564928b1ed0aa5ae3ab45f9dac071f7d5"
+
+[[files]]
+file = "moonlight-global-datapacks/animal_deduplication/data/fishofthieves/neoforge/biome_modifier/add_wreckers.json"
+hash = "99b969132018e9da1071065a8593ba9564928b1ed0aa5ae3ab45f9dac071f7d5"
+
+[[files]]
+file = "moonlight-global-datapacks/animal_deduplication/data/fishofthieves/tags/worldgen/biome/spawns_shoal.json"
+hash = "bef4d172fc1bfb34d342e79090726c4a0c272dd404783c3ea022b992e0e0415e"
+
+[[files]]
 file = "moonlight-global-datapacks/animal_deduplication/data/fowlplay/loot_table/entities/goose.json"
 hash = "9ac42daf3267748aac66762f108e6d98a3842b13e857601d002a143f1796e819"
 
@@ -2492,6 +2592,10 @@ file = "moonlight-global-datapacks/food_unification/data/c/tags/item/foods/cooke
 hash = "8ac28c0ee4f0e697499550e7741a95f1241177d576fdeb467bc77cb295dc5eeb"
 
 [[files]]
+file = "moonlight-global-datapacks/food_unification/data/c/tags/item/foods/cooked_rice.json"
+hash = "31e24a17b6650dfacdbe21284b20b958bfe45afcfc46cfb6e7b5c836c8b7a6de"
+
+[[files]]
 file = "moonlight-global-datapacks/food_unification/data/c/tags/item/foods/cooked_squid.json"
 hash = "927662ab51955122920e99fd60d2863234907d655e9c6f1b30cb401f8960048a"
 
@@ -2538,6 +2642,14 @@ hash = "76a21db10aa96693cef780f9f86a20f2d03431065cc78645e8e85693c2a153fa"
 [[files]]
 file = "moonlight-global-datapacks/food_unification/data/c/tags/item/foods/raw_venison.json"
 hash = "7a25cc2afe4f7609dbc7ea5e5884a6698670a07c478ff0af7e56d90b47f7114c"
+
+[[files]]
+file = "moonlight-global-datapacks/food_unification/data/c/tags/item/foods/sausage.json"
+hash = "d5316741d8be7f69ada87f241c6ef8024afe7c9fe5bbbab6c87f6f6a45a915c8"
+
+[[files]]
+file = "moonlight-global-datapacks/food_unification/data/c/tags/item/foods/tofu.json"
+hash = "aee058198d3c4e801f6476661e7ae63df226e4bb1d1ef5bd826b45d72bfe9585"
 
 [[files]]
 file = "moonlight-global-datapacks/food_unification/data/c/tags/item/foods/tomato.json"
@@ -2628,12 +2740,92 @@ file = "moonlight-global-datapacks/food_unification/data/doggytalents/loot_table
 hash = "85cd037c902539ab274970e35cef001243b0ecebd53214cb31f49728f8d6d519"
 
 [[files]]
+file = "moonlight-global-datapacks/food_unification/data/doggytalents/recipe/aburaage_camping.json"
+hash = "92aebb013950e3f015ad8a2ddaac38e3e3b3593b46373aa07fd90ce23c436ec5"
+
+[[files]]
+file = "moonlight-global-datapacks/food_unification/data/doggytalents/recipe/aburaage_smelting.json"
+hash = "13acdcb69877dafcdceece75a777ab9add4da281ae86e1aca34a03162d8d9524"
+
+[[files]]
+file = "moonlight-global-datapacks/food_unification/data/doggytalents/recipe/aburaage_smoking.json"
+hash = "e125d435d8a77132bcc6904a7d1c4a5b4a2e5e5967b852928969da597206ac31"
+
+[[files]]
+file = "moonlight-global-datapacks/food_unification/data/doggytalents/recipe/egg_sandwich.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
+
+[[files]]
+file = "moonlight-global-datapacks/food_unification/data/doggytalents/recipe/gyudon.json"
+hash = "5bf41607d8947aecc8345656355f1f22c1c64448d58c98fca972175e7d3e099b"
+
+[[files]]
+file = "moonlight-global-datapacks/food_unification/data/doggytalents/recipe/hot_dog.json"
+hash = "5be33e67c11fe130c332b3721d116d236f9d37c53a49536c7a8a17ffb1b672b1"
+
+[[files]]
+file = "moonlight-global-datapacks/food_unification/data/doggytalents/recipe/koji.json"
+hash = "da1606f11f54096bd8aa6c0079827c00a19780521795c6838df11632b84d437f"
+
+[[files]]
+file = "moonlight-global-datapacks/food_unification/data/doggytalents/recipe/miso_soup.json"
+hash = "86d896dabbbcf84ccca9f528768e4aeb538a21787cb0020a97bc47a8ab215dd0"
+
+[[files]]
+file = "moonlight-global-datapacks/food_unification/data/doggytalents/recipe/natto_rice.json"
+hash = "2c76529a51cf8563f387d220e4559e276327a40e9ba64250e5dcf938dc85d5ce"
+
+[[files]]
+file = "moonlight-global-datapacks/food_unification/data/doggytalents/recipe/onigiri.json"
+hash = "2b9cdc42242ae1d308d255aa06b8366305e4db3b020963f0cc38544a4d2c8236"
+
+[[files]]
+file = "moonlight-global-datapacks/food_unification/data/doggytalents/recipe/oyakodon.json"
+hash = "fb00522b1324e951360e0f4eab9a337619fe4aec6afa89fbbe1f4477c72616f1"
+
+[[files]]
+file = "moonlight-global-datapacks/food_unification/data/doggytalents/recipe/rice_bowl_camping.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
+
+[[files]]
+file = "moonlight-global-datapacks/food_unification/data/doggytalents/recipe/rice_bowl_smelting.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
+
+[[files]]
+file = "moonlight-global-datapacks/food_unification/data/doggytalents/recipe/rice_bowl_smoking.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
+
+[[files]]
 file = "moonlight-global-datapacks/food_unification/data/doggytalents/recipe/rice_grains.json"
 hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
 
 [[files]]
 file = "moonlight-global-datapacks/food_unification/data/doggytalents/recipe/rice_mill.json"
 hash = "45d9e0889260105172788a9e61977b4e1e5bfa942032c9d074b4b5c5d9c60331"
+
+[[files]]
+file = "moonlight-global-datapacks/food_unification/data/doggytalents/recipe/salmon_sushi.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
+
+[[files]]
+file = "moonlight-global-datapacks/food_unification/data/doggytalents/recipe/sausage.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
+
+[[files]]
+file = "moonlight-global-datapacks/food_unification/data/doggytalents/recipe/tofu.json"
+hash = "0a4967b2b20f160b4522d9397152818507b1929102e472692b5b6f9d443ce824"
+
+[[files]]
+file = "moonlight-global-datapacks/food_unification/data/doggytalents/recipe/training_treat.json"
+hash = "eb6bdca5638581d639d9024f828b4920ea391d108c685b0a08e1eec2c9dec53f"
+
+[[files]]
+file = "moonlight-global-datapacks/food_unification/data/doggytalents/recipe/uncooked_rice_bowl.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
+
+[[files]]
+file = "moonlight-global-datapacks/food_unification/data/doggytalents/tags/item/whitelist_food.json"
+hash = "9cfa834b56aab522e16a1b357d6afad86127c1977ad939203c2e8b148853b215"
 
 [[files]]
 file = "moonlight-global-datapacks/food_unification/data/farm_and_charm/loot_table/blocks/corn_crop.json"
@@ -2820,6 +3012,14 @@ file = "moonlight-global-datapacks/food_unification/data/food_unification/loot_t
 hash = "9849d449090c0b3ad1aa7c124a00ebadc62cb36cd4ec9e07fe56023a7fd8fa95"
 
 [[files]]
+file = "moonlight-global-datapacks/food_unification/data/food_unification/recipe/cooked_rice_from_doggytalents_rice_bowl.json"
+hash = "26789344d803656d22d583177d081afb2210489c4e44ed9f9ab6a80b15d9e6bf"
+
+[[files]]
+file = "moonlight-global-datapacks/food_unification/data/food_unification/recipe/cooked_sausage_from_doggytalents.json"
+hash = "f49b5c354817f79f79e84701e263b0da66edb7d1b81b0c11d75f9ce63b0ea833"
+
+[[files]]
 file = "moonlight-global-datapacks/food_unification/data/food_unification/recipe/corn_cob_from_farm_and_charm.json"
 hash = "a4c0830d32a2718adc221b43d4de0063a8f7675b10b4223afcdcfe35f2041a9a"
 
@@ -2832,12 +3032,12 @@ file = "moonlight-global-datapacks/food_unification/data/food_unification/recipe
 hash = "e392a9be157916810bd21d2bbd48b9c591b0f8999eaa6130041e0e36d84880d7"
 
 [[files]]
-file = "moonlight-global-datapacks/food_unification/data/food_unification/recipe/doggytalents_rice_wheat_from_fd.json"
-hash = "6c4bad1005703f55b14799c617f06f9d80aa3c57a381b6b6af17d953b11457c2"
+file = "moonlight-global-datapacks/food_unification/data/food_unification/recipe/doggytalents_koji_starter.json"
+hash = "e807b2401b6f67b1a92240a9b7511aca4ea2cc7e6cd41cd6965c3237c4094e42"
 
 [[files]]
-file = "moonlight-global-datapacks/food_unification/data/food_unification/recipe/doggytalents_uncooked_rice_from_fd.json"
-hash = "d930159d976825bf853c5b2f5b1afc5b366d0803897c34b2626c1ce31cd022d2"
+file = "moonlight-global-datapacks/food_unification/data/food_unification/recipe/egg_sandwich_from_doggytalents.json"
+hash = "433f73566e0126130eda95b94c2edf5edc831d95ad8596a110685b431e185bc0"
 
 [[files]]
 file = "moonlight-global-datapacks/food_unification/data/food_unification/recipe/flax_seeds_from_silentgear.json"
@@ -2852,8 +3052,28 @@ file = "moonlight-global-datapacks/food_unification/data/food_unification/recipe
 hash = "3a0bfdde06b0df44b1aef143a63b6181eab5dc0c850836e6ac651b826472f627"
 
 [[files]]
+file = "moonlight-global-datapacks/food_unification/data/food_unification/recipe/rice_from_doggytalents_uncooked_rice.json"
+hash = "fb61542e06c6e97dee62d2b421f0a096deb9bfaba676431d0d782e4e74d039c8"
+
+[[files]]
+file = "moonlight-global-datapacks/food_unification/data/food_unification/recipe/rice_from_doggytalents_uncooked_rice_bowl.json"
+hash = "09dcb52c824fc3bba21b265394f54d31be56fb54fc8a917ba02f69eb925c2a4f"
+
+[[files]]
+file = "moonlight-global-datapacks/food_unification/data/food_unification/recipe/rice_panicle_from_doggytalents_rice_wheat.json"
+hash = "b6083a0708773b1e860b3096806490fb2c632c79251cdd95017045c7ab0f7b2b"
+
+[[files]]
+file = "moonlight-global-datapacks/food_unification/data/food_unification/recipe/salmon_roll_from_doggytalents.json"
+hash = "de42886a53e243762f98bc09ee50d0121ccff619cefd349a2fe531dcdcf35b5b"
+
+[[files]]
 file = "moonlight-global-datapacks/food_unification/data/food_unification/recipe/sunflower_seeds_from_culturaldelights.json"
 hash = "280dd67270adb38ef20a5a43a7415c3f29d10fb1e3001824832b4c6ab1e446bf"
+
+[[files]]
+file = "moonlight-global-datapacks/food_unification/data/food_unification/recipe/tofu_from_doggytalents.json"
+hash = "9cfde1fa47e1a0ec5c5b4bd7d5832f81ef463c2ceadfef54f33dd5003f4eced0"
 
 [[files]]
 file = "moonlight-global-datapacks/food_unification/data/food_unification/recipe/tomato_from_farm_and_charm.json"
@@ -2973,7 +3193,7 @@ hash = "da3d9a85019fc6ef63282f73e5867f42e00676195757895cf25ad743bbcfafd5"
 
 [[files]]
 file = "moonlight-global-datapacks/pack_cohesion/data/c/tags/item/hidden_from_recipe_viewers.json"
-hash = "7d20ed1e4e812f162faa300d6ef04810e989f4969df87684d26e0f554fa403de"
+hash = "6f55edb57cb5f0c0ce11b0ce4848157ba33d6280519c5e2b1d8e8a995ddeb1f7"
 
 [[files]]
 file = "moonlight-global-datapacks/pack_cohesion/data/createdieselgenerators/tags/item/fermentable.json"

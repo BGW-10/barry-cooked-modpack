@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "doggytalents:uncooked_rice"
+    }
+  ],
+  "result": {
+    "id": "farmersdelight:rice",
+    "count": 1
+  }
+}

@@ -39,6 +39,7 @@ config/modernfix-mixins.properties
 config/universalgrid-common.toml
 config/fishofthieves.json
 config/ars_nouveau-common.toml
+config/ars_elemental-common.toml
 config/silentgear-common.toml
 config/tide/tide_server.json
 config/inventoryprofilesnext/integrationHints/accessories.json
@@ -53,6 +54,9 @@ config/moblassos-server.toml
 config/streamsreflowing-client.properties
 config/dynamic_fps.json
 config/travelerstitles-neoforge-1_21.toml
+config/friendsandfoes.json
+config/mowziesmobs-common.toml
+config/meadow-common.toml
 resourcepacks/barry_cooked_resources
 moonlight-global-datapacks/animal_deduplication
 moonlight-global-datapacks/food_unification

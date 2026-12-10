@@ -158,7 +158,7 @@
 			#Default=20
 			# Default: 20
 			# Range: > 1
-			crocodileNormalSpawnWeight = 20
+			crocodileNormalSpawnWeight = 10
 			#Minimum group size for crocodiles in swampy/jungle biomes, it MUST be lesser than max group size
 			#Default=1
 			# Default: 1

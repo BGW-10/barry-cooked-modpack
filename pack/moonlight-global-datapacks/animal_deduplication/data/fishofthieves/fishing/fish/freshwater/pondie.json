@@ -1,0 +1,40 @@
+{
+  "conditions": [
+    {
+      "type": "tide:dimension",
+      "dimensions": [
+        "minecraft:overworld"
+      ]
+    },
+    {
+      "type": "tide:fluid",
+      "fluid": "water"
+    },
+    {
+      "type": "tide:above",
+      "y": 40
+    },
+    {
+      "type": "tide:freshwater"
+    }
+  ],
+  "display_data": {
+    "entity": "fishofthieves:pondie",
+    "x": 0.04
+  },
+  "fish": "fishofthieves:pondie",
+  "journal_profile": {
+    "description": "journal.description.fishofthieves.pondie",
+    "group": "freshwater",
+    "location": "journal.info.location.freshwater"
+  },
+  "selection_weight": 0.0,
+  "size": {
+    "record_high_cm": 85.0,
+    "typical_high_cm": 45.0,
+    "typical_low_cm": 30.0
+  },
+  "strength": 0.4,
+  "show_in_journal": false,
+  "selection_quality": 0.0
+}

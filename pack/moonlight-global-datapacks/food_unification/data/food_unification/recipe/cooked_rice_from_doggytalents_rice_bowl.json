@@ -3,11 +3,11 @@
   "category": "misc",
   "ingredients": [
     {
-      "item": "farmersdelight:rice_panicle"
+      "item": "doggytalents:rice_bowl"
     }
   ],
   "result": {
-    "count": 1,
-    "id": "doggytalents:rice_wheat"
+    "id": "farmersdelight:cooked_rice",
+    "count": 1
   }
 }

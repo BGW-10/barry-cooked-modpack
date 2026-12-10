@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "doggytalents:rice_wheat"
+    }
+  ],
+  "result": {
+    "id": "farmersdelight:rice_panicle",
+    "count": 1
+  }
+}

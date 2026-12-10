@@ -3,11 +3,11 @@
   "category": "misc",
   "ingredients": [
     {
-      "item": "farmersdelight:rice"
+      "item": "doggytalents:salmon_sushi"
     }
   ],
   "result": {
-    "count": 1,
-    "id": "doggytalents:uncooked_rice"
+    "id": "farmersdelight:salmon_roll",
+    "count": 1
   }
 }

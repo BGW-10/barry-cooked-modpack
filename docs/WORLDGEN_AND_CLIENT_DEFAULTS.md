@@ -10,6 +10,7 @@ World generation pacing, client/YOSBR defaults, JVM flags, and visual/UI polish 
 - **Terralith Toast Silenced (`pack_cohesion/`):** Overrode `data/terralith/function/toast.mcfunction` with a no-op comment to remove the first-join uninstall chat warning.
 - **Seasons (`sereneseasons/`):** Overworld-only 8-day sub-seasons starting in Early Spring (`starting_sub_season = 1`, `out_of_season_crop_behavior = 0`), with cross-mod crop tags in `pack_cohesion/`.
 - **Structure Spacing (`sparsestructures.json5` & `aether-common.toml`):** Global `spreadFactor = 1.4` (`idBasedSalt = true`), `villages = 1.25`, `nether_complexes = 1.15`, `woodland_mansions = 1.5`, `strongholds`/`end_cities = 1.0`. Enabled Aether Ruined Portals (`"Add Ruined Portals automatically" = true`).
+- **Archwood Forest Frequency (`ars_nouveau-common.toml` & `ars_elemental-common.toml`):** Sets `archwoodForest = 1` *(default `2`)* and `extra_biomes = 0` *(disables the 5 extra single-color Archwood forests)* so Archwood forests stay rare while keeping Arcane Libraries and Overworld Archwood trees intact.
 
 ---
 

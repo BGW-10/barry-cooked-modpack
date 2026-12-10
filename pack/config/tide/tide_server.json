@@ -20,7 +20,18 @@
         "height": 50
       }
     ],
-    "autoFishDataBlacklist": [],
+    "autoFishDataBlacklist": [
+      "fishofthieves:ancientscale",
+      "fishofthieves:battlegill",
+      "fishofthieves:devilfish",
+      "fishofthieves:islehopper",
+      "fishofthieves:plentifin",
+      "fishofthieves:pondie",
+      "fishofthieves:splashtail",
+      "fishofthieves:stormfish",
+      "fishofthieves:wildsplash",
+      "fishofthieves:wrecker"
+    ],
     "crateWeight": 4.0,
     "crateQuality": 1.0,
     "logDataErrors": false

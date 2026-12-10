@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "farmersdelight:cooked_rice",
+    "farmersdelight:egg_sandwich",
+    "farmersdelight:salmon_roll",
+    "culturaldelights:tofu",
+    "culturaldelights:cooked_sausage",
+    "brewery:sausage"
+  ]
+}

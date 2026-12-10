@@ -352,8 +352,8 @@ Jump to: [Mods](#mods) · [Resource Packs](#resource-packs) · [Shader Packs](#s
 
 | Type | Name | Path | Details |
 | :--- | :--- | :--- | :--- |
-| Global Datapack | animal_deduplication | `pack/moonlight-global-datapacks/animal_deduplication/` | 136 files — Barry Cooked - Animal & aquatic deduplication, compatibility bridges, and wildlife loot tuning |
-| Global Datapack | food_unification | `pack/moonlight-global-datapacks/food_unification/` | 165 files — Barry Cooked - Cross-mod food, crop, dairy, salt, meat, and seafood tag & recipe unification |
+| Global Datapack | animal_deduplication | `pack/moonlight-global-datapacks/animal_deduplication/` | 157 files — Barry Cooked - Animal & aquatic deduplication, compatibility bridges, and wildlife loot tuning |
+| Global Datapack | food_unification | `pack/moonlight-global-datapacks/food_unification/` | 195 files — Barry Cooked - Cross-mod food, crop, dairy, salt, meat, and seafood tag & recipe unification |
 | Global Datapack | pack_cohesion | `pack/moonlight-global-datapacks/pack_cohesion/` | 56 files — Barry Cooked - Biofuel/season tags, anti-grind loot, starter Eccentric Tome, sleep gamerule, universal Creature Net, Create aircraft recipes (adapted from nicky__21), and Terralith toast fix |
 | Global Datapack | waystones_balance | `pack/moonlight-global-datapacks/waystones_balance/` | 26 files — Barry Cooked - Makes Waystones and Sharestones discovery-only (disables from-scratch crafting) |
 | Patchouli Book | Barry Cooked Field Guide | `pack/patchouli_books/barry_cooked_guide/` | 7 entries — Controls & Pack Reference |

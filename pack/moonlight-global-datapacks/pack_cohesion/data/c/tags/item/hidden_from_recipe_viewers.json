@@ -182,6 +182,38 @@
       "required": false
     },
     {
+      "id": "doggytalents:rice_wheat",
+      "required": false
+    },
+    {
+      "id": "doggytalents:uncooked_rice",
+      "required": false
+    },
+    {
+      "id": "doggytalents:uncooked_rice_bowl",
+      "required": false
+    },
+    {
+      "id": "doggytalents:rice_bowl",
+      "required": false
+    },
+    {
+      "id": "doggytalents:egg_sandwich",
+      "required": false
+    },
+    {
+      "id": "doggytalents:tofu",
+      "required": false
+    },
+    {
+      "id": "doggytalents:sausage",
+      "required": false
+    },
+    {
+      "id": "doggytalents:salmon_sushi",
+      "required": false
+    },
+    {
       "id": "naturalist:anglerfish_spawn_egg",
       "required": false
     },
@@ -467,6 +499,166 @@
     },
     {
       "id": "wildernature:thick_leather",
+      "required": false
+    },
+    {
+      "id": "fishofthieves:ancientscale",
+      "required": false
+    },
+    {
+      "id": "fishofthieves:cooked_ancientscale",
+      "required": false
+    },
+    {
+      "id": "fishofthieves:ancientscale_bucket",
+      "required": false
+    },
+    {
+      "id": "fishofthieves:ancientscale_spawn_egg",
+      "required": false
+    },
+    {
+      "id": "fishofthieves:battlegill",
+      "required": false
+    },
+    {
+      "id": "fishofthieves:cooked_battlegill",
+      "required": false
+    },
+    {
+      "id": "fishofthieves:battlegill_bucket",
+      "required": false
+    },
+    {
+      "id": "fishofthieves:battlegill_spawn_egg",
+      "required": false
+    },
+    {
+      "id": "fishofthieves:devilfish",
+      "required": false
+    },
+    {
+      "id": "fishofthieves:cooked_devilfish",
+      "required": false
+    },
+    {
+      "id": "fishofthieves:devilfish_bucket",
+      "required": false
+    },
+    {
+      "id": "fishofthieves:devilfish_spawn_egg",
+      "required": false
+    },
+    {
+      "id": "fishofthieves:islehopper",
+      "required": false
+    },
+    {
+      "id": "fishofthieves:cooked_islehopper",
+      "required": false
+    },
+    {
+      "id": "fishofthieves:islehopper_bucket",
+      "required": false
+    },
+    {
+      "id": "fishofthieves:islehopper_spawn_egg",
+      "required": false
+    },
+    {
+      "id": "fishofthieves:plentifin",
+      "required": false
+    },
+    {
+      "id": "fishofthieves:cooked_plentifin",
+      "required": false
+    },
+    {
+      "id": "fishofthieves:plentifin_bucket",
+      "required": false
+    },
+    {
+      "id": "fishofthieves:plentifin_spawn_egg",
+      "required": false
+    },
+    {
+      "id": "fishofthieves:pondie",
+      "required": false
+    },
+    {
+      "id": "fishofthieves:cooked_pondie",
+      "required": false
+    },
+    {
+      "id": "fishofthieves:pondie_bucket",
+      "required": false
+    },
+    {
+      "id": "fishofthieves:pondie_spawn_egg",
+      "required": false
+    },
+    {
+      "id": "fishofthieves:splashtail",
+      "required": false
+    },
+    {
+      "id": "fishofthieves:cooked_splashtail",
+      "required": false
+    },
+    {
+      "id": "fishofthieves:splashtail_bucket",
+      "required": false
+    },
+    {
+      "id": "fishofthieves:splashtail_spawn_egg",
+      "required": false
+    },
+    {
+      "id": "fishofthieves:stormfish",
+      "required": false
+    },
+    {
+      "id": "fishofthieves:cooked_stormfish",
+      "required": false
+    },
+    {
+      "id": "fishofthieves:stormfish_bucket",
+      "required": false
+    },
+    {
+      "id": "fishofthieves:stormfish_spawn_egg",
+      "required": false
+    },
+    {
+      "id": "fishofthieves:wildsplash",
+      "required": false
+    },
+    {
+      "id": "fishofthieves:cooked_wildsplash",
+      "required": false
+    },
+    {
+      "id": "fishofthieves:wildsplash_bucket",
+      "required": false
+    },
+    {
+      "id": "fishofthieves:wildsplash_spawn_egg",
+      "required": false
+    },
+    {
+      "id": "fishofthieves:wrecker",
+      "required": false
+    },
+    {
+      "id": "fishofthieves:cooked_wrecker",
+      "required": false
+    },
+    {
+      "id": "fishofthieves:wrecker_bucket",
+      "required": false
+    },
+    {
+      "id": "fishofthieves:wrecker_spawn_egg",
       "required": false
     }
   ]
