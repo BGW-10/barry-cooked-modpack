@@ -2,7 +2,7 @@
 
 # Barry Cooked — Pack Content List
 
-**Baseline:** Minecraft `1.21.1` · NeoForge `21.1.268` · **299 Mods** · **16 Resource Packs (+ 1 tracked local)** · **3 Shader Packs** · **4 Global Datapacks** · **1 Field Guide**
+**Baseline:** Minecraft `1.21.1` · NeoForge `21.1.268` · **299 Mods** · **16 Resource Packs (+ 1 tracked local)** · **3 Shader Packs** · **13 Global Datapacks** · **1 Field Guide**
 
 Jump to: [Mods](#mods) · [Resource Packs](#resource-packs) · [Shader Packs](#shader-packs) · [Global Datapacks & Guidebooks](#global-datapacks--guidebooks)
 
@@ -353,7 +353,16 @@ Jump to: [Mods](#mods) · [Resource Packs](#resource-packs) · [Shader Packs](#s
 | Type | Name | Path | Details |
 | :--- | :--- | :--- | :--- |
 | Global Datapack | animal_deduplication | `pack/moonlight-global-datapacks/animal_deduplication/` | 157 files — Barry Cooked - Animal & aquatic deduplication, compatibility bridges, and wildlife loot tuning |
+| Global Datapack | create_compasses | `pack/moonlight-global-datapacks/create_compasses/` | 3 files — Barry Cooked - Create 6 progression recipes for Nature's Compass and Explorer's Compass |
+| Global Datapack | create_immersive_aircraft | `pack/moonlight-global-datapacks/create_immersive_aircraft/` | 23 files — Barry Cooked - Create 6 aircraft recipes for Immersive Aircraft and Man of Many Planes (adapted from nicky__21) |
+| Global Datapack | create_mob_lassos | `pack/moonlight-global-datapacks/create_mob_lassos/` | 6 files — Barry Cooked - Create 6 tiered progression recipes for Mob Lassos |
+| Global Datapack | create_modular_routers | `pack/moonlight-global-datapacks/create_modular_routers/` | 7 files — Barry Cooked - Create 6 Brass-Age recipe progression for Modular Routers |
+| Global Datapack | create_ore_compat | `pack/moonlight-global-datapacks/create_ore_compat/` | 10 files — Barry Cooked - Create 6 Crushing Wheel compatibility for Meadow Alpine Ores |
+| Global Datapack | create_refined_storage | `pack/moonlight-global-datapacks/create_refined_storage/` | 30 files — Barry Cooked - Create 6 recipe progression for Refined Storage 2 and ExtraStorage |
+| Global Datapack | create_silent_gear | `pack/moonlight-global-datapacks/create_silent_gear/` | 12 files — Barry Cooked - Create 6 Crushing Wheel & Mechanical Mixer compatibility for Silent Gear |
+| Global Datapack | create_small_ships | `pack/moonlight-global-datapacks/create_small_ships/` | 6 files — Barry Cooked - Create 6 ship fittings and naval ordnance recipes for Small Ships |
+| Global Datapack | create_sophisticated | `pack/moonlight-global-datapacks/create_sophisticated/` | 12 files — Barry Cooked - Create 6 automation & upgrade tier integration for Sophisticated Storage and Backpacks |
 | Global Datapack | food_unification | `pack/moonlight-global-datapacks/food_unification/` | 195 files — Barry Cooked - Cross-mod food, crop, dairy, salt, meat, and seafood tag & recipe unification |
-| Global Datapack | pack_cohesion | `pack/moonlight-global-datapacks/pack_cohesion/` | 56 files — Barry Cooked - Biofuel/season tags, anti-grind loot, starter Eccentric Tome, sleep gamerule, universal Creature Net, Create aircraft recipes (adapted from nicky__21), and Terralith toast fix |
+| Global Datapack | pack_cohesion | `pack/moonlight-global-datapacks/pack_cohesion/` | 36 files — Barry Cooked - Biofuel/season tags, anti-grind loot, starter Eccentric Tome, sleep gamerule, universal Creature Net, EMI hiding, and Terralith toast fix |
 | Global Datapack | waystones_balance | `pack/moonlight-global-datapacks/waystones_balance/` | 26 files — Barry Cooked - Makes Waystones and Sharestones discovery-only (disables from-scratch crafting) |
 | Patchouli Book | Barry Cooked Field Guide | `pack/patchouli_books/barry_cooked_guide/` | 7 entries — Controls & Pack Reference |

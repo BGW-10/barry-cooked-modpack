@@ -1,0 +1,20 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "c:strings"
+    },
+    {
+      "tag": "c:strings"
+    },
+    {
+      "tag": "c:slime_balls"
+    }
+  ],
+  "results": [
+    {
+      "count": 8,
+      "id": "refinedstorage:processor_binding"
+    }
+  ]
+}

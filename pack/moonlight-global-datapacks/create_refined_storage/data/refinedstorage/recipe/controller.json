@@ -1,0 +1,40 @@
+{
+  "type": "create:mechanical_crafting",
+  "accept_mirrored": false,
+  "category": "misc",
+  "key": {
+    "B": {
+      "tag": "c:plates/brass"
+    },
+    "E": {
+      "item": "refinedstorage:quartz_enriched_iron"
+    },
+    "A": {
+      "item": "refinedstorage:advanced_processor"
+    },
+    "S": {
+      "tag": "c:silicon"
+    },
+    "G": {
+      "item": "create:electron_tube"
+    },
+    "P": {
+      "item": "create:precision_mechanism"
+    },
+    "M": {
+      "item": "refinedstorage:machine_casing"
+    }
+  },
+  "pattern": [
+    "BEAEB",
+    "ESGSE",
+    "PGMGP",
+    "ESGSE",
+    "BEAEB"
+  ],
+  "result": {
+    "count": 1,
+    "id": "refinedstorage:controller"
+  },
+  "show_notification": false
+}

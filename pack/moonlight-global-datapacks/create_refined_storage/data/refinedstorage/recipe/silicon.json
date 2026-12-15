@@ -1,0 +1,18 @@
+{
+  "type": "create:milling",
+  "ingredients": [
+    {
+      "tag": "c:gems/quartz"
+    }
+  ],
+  "processing_time": 150,
+  "results": [
+    {
+      "id": "refinedstorage:silicon"
+    },
+    {
+      "chance": 0.25,
+      "id": "refinedstorage:silicon"
+    }
+  ]
+}

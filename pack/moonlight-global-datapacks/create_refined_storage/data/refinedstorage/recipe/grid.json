@@ -1,0 +1,34 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PCG",
+    "EMD",
+    "PKG"
+  ],
+  "key": {
+    "P": {
+      "item": "refinedstorage:improved_processor"
+    },
+    "C": {
+      "item": "refinedstorage:construction_core"
+    },
+    "K": {
+      "item": "refinedstorage:destruction_core"
+    },
+    "G": {
+      "tag": "c:glass_blocks"
+    },
+    "E": {
+      "item": "create:electron_tube"
+    },
+    "M": {
+      "item": "refinedstorage:machine_casing"
+    },
+    "D": {
+      "item": "create:display_board"
+    }
+  },
+  "result": {
+    "id": "refinedstorage:grid"
+  }
+}

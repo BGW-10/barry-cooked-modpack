@@ -1,0 +1,27 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "item": "silentgear:blackstone_crimson_iron_ore"
+    }
+  ],
+  "processing_time": 350,
+  "results": [
+    {
+      "count": 2,
+      "id": "silentgear:raw_crimson_iron"
+    },
+    {
+      "chance": 0.25,
+      "id": "silentgear:raw_crimson_iron"
+    },
+    {
+      "chance": 0.75,
+      "id": "create:experience_nugget"
+    },
+    {
+      "chance": 0.125,
+      "id": "minecraft:blackstone"
+    }
+  ]
+}

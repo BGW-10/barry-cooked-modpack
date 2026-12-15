@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "  S",
+    "PIB",
+    " LL"
+  ],
+  "key": {
+    "S": {
+      "tag": "c:strings"
+    },
+    "P": {
+      "tag": "c:plates/iron"
+    },
+    "I": {
+      "item": "minecraft:iron_block"
+    },
+    "B": {
+      "item": "create:andesite_alloy"
+    },
+    "L": {
+      "tag": "minecraft:logs"
+    }
+  },
+  "result": {
+    "id": "smallships:cannon"
+  }
+}

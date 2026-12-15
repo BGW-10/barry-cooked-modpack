@@ -30,7 +30,7 @@ hash = "5a0a34627bbf31bd4248bd3ad66c63d65af8ca674e05516c2514b8774256ef5f"
 
 [[files]]
 file = "config/amc.json"
-hash = "89c2eb1f34753467f7dddfb18f923e21a99a0404cd717ece968d58da0e11e421"
+hash = "9efb9bb660e16f8b2388288f79407db7ef7cd91ec8f225d430fba78a084b9699"
 
 [[files]]
 file = "config/apotheosis/apothic_attributes.cfg"
@@ -2400,6 +2400,442 @@ file = "moonlight-global-datapacks/animal_deduplication/pack.mcmeta"
 hash = "dfe3ab609e0dbf90cad19468d1afba63879dfaa0fcd718a65555e40bf1880c64"
 
 [[files]]
+file = "moonlight-global-datapacks/create_compasses/data/explorerscompass/recipe/explorers_compass.json"
+hash = "49d32499761bf428fda497b200ebd8a1a711f1b04c77c17dc1ad1bae5dbe61b2"
+
+[[files]]
+file = "moonlight-global-datapacks/create_compasses/data/naturescompass/recipe/natures_compass.json"
+hash = "ce565a23d1639120622c603a924f4e05fd49a5184844156a47758b08809181e9"
+
+[[files]]
+file = "moonlight-global-datapacks/create_compasses/pack.mcmeta"
+hash = "01f61ecd2154394c2decca992c2e7571f0a9ca0fa6a375226125612a36fd29dc"
+
+[[files]]
+file = "moonlight-global-datapacks/create_immersive_aircraft/data/immersive_aircraft/recipe/airship.json"
+hash = "fb179376c3718fbbdd1883d6a3682a6e24e24215028c63f5691e0623f4e6ff9d"
+
+[[files]]
+file = "moonlight-global-datapacks/create_immersive_aircraft/data/immersive_aircraft/recipe/bamboo_hopper.json"
+hash = "708550763f51d909a5cec2c3fbccd341ce4a176e8940e529b645bca9b46af459"
+
+[[files]]
+file = "moonlight-global-datapacks/create_immersive_aircraft/data/immersive_aircraft/recipe/biplane.json"
+hash = "41caa319a060c389b0fc5209bfa4923e296222a92553c19ac234fb6a0b4fd09f"
+
+[[files]]
+file = "moonlight-global-datapacks/create_immersive_aircraft/data/immersive_aircraft/recipe/boiler.json"
+hash = "04c835baf653c1103dea05e7f4a8b4acc77efa327dabe9bf171c585b316673c1"
+
+[[files]]
+file = "moonlight-global-datapacks/create_immersive_aircraft/data/immersive_aircraft/recipe/eco_engine.json"
+hash = "0b3150bc2cd2aeafec2b2ac6e628ef99fef0b63998ab382a23a28cd8f2fa88c5"
+
+[[files]]
+file = "moonlight-global-datapacks/create_immersive_aircraft/data/immersive_aircraft/recipe/engine.json"
+hash = "7218e4873114d62c7b51a843bcb9c1ca5ff850bff55755c9ec4e0863f98438b1"
+
+[[files]]
+file = "moonlight-global-datapacks/create_immersive_aircraft/data/immersive_aircraft/recipe/enhanced_propeller.json"
+hash = "91ee738a8f55c2999dea717fa1dc91ae27da334bd922800abe9c8a2638f17b94"
+
+[[files]]
+file = "moonlight-global-datapacks/create_immersive_aircraft/data/immersive_aircraft/recipe/gyrodyne.json"
+hash = "dd142c023cae3853c9d7a959019b230391b028785f8a872f73e970cbd5263281"
+
+[[files]]
+file = "moonlight-global-datapacks/create_immersive_aircraft/data/immersive_aircraft/recipe/gyroscope.json"
+hash = "0d2e5b8b5a99b7c74c2a0744d438c001cc4cdab9a17c913865a7192538d09238"
+
+[[files]]
+file = "moonlight-global-datapacks/create_immersive_aircraft/data/immersive_aircraft/recipe/hull.json"
+hash = "b28e76855e4d53c8ffd7d793cabe978c3ec3b0dd40763e8743d9366708fec474"
+
+[[files]]
+file = "moonlight-global-datapacks/create_immersive_aircraft/data/immersive_aircraft/recipe/hull_reinforcement.json"
+hash = "10310ecd52d56947666c1d79526095481abfe609fcf80d68f6a700c286d28787"
+
+[[files]]
+file = "moonlight-global-datapacks/create_immersive_aircraft/data/immersive_aircraft/recipe/improved_landing_gear.json"
+hash = "1e252534ce3ef7e251170a5fee25a5b8d5cf1f5631ad1d6e9826064a21de5f8a"
+
+[[files]]
+file = "moonlight-global-datapacks/create_immersive_aircraft/data/immersive_aircraft/recipe/industrial_gears.json"
+hash = "c347b5e9ee918ad4bfd90f324d0f43f812f766b54531c0e08047b839e61fcb30"
+
+[[files]]
+file = "moonlight-global-datapacks/create_immersive_aircraft/data/immersive_aircraft/recipe/nether_engine.json"
+hash = "b19af3363e65f4d956e71683623934a96b2afaea5f3f47c6af3ff2dda992e7bf"
+
+[[files]]
+file = "moonlight-global-datapacks/create_immersive_aircraft/data/immersive_aircraft/recipe/propeller.json"
+hash = "7ea6c090b25f7ce0e6e8cba5e65f9b2336fea22fad748bdcd879998400a9c55a"
+
+[[files]]
+file = "moonlight-global-datapacks/create_immersive_aircraft/data/immersive_aircraft/recipe/quadrocopter.json"
+hash = "8b60d50de375f296e9c72118525bdc41a3be6ebce05fa83e108013043ef3b189"
+
+[[files]]
+file = "moonlight-global-datapacks/create_immersive_aircraft/data/immersive_aircraft/recipe/sail.json"
+hash = "4a89ee0258e83eec8367d931e8fafabdd8d09db06c69f9e21af00b9a7257cfcd"
+
+[[files]]
+file = "moonlight-global-datapacks/create_immersive_aircraft/data/immersive_aircraft/recipe/steel_boiler.json"
+hash = "aaef5bd8be89fea81f0f48c9068b13d5e9f92a9a0254c6583871a5f9a7a198fd"
+
+[[files]]
+file = "moonlight-global-datapacks/create_immersive_aircraft/data/immersive_aircraft/recipe/sturdy_pipes.json"
+hash = "7eaab5ab8a24fd9693cec6f3f4c2f11f5e3349c46f6ec1a0b690a7a43c45b79d"
+
+[[files]]
+file = "moonlight-global-datapacks/create_immersive_aircraft/data/immersive_aircraft/recipe/warship.json"
+hash = "46b7475e79d74e0d05de66599cdaf3a5c2e10c560f0487ff84522433f54d07a3"
+
+[[files]]
+file = "moonlight-global-datapacks/create_immersive_aircraft/data/man_of_many_planes/recipe/economy_plane.json"
+hash = "95950f12ae7fcf63a93012293ef91cf13a0834e3c1b6cfa56d5bc16b1a2bfe08"
+
+[[files]]
+file = "moonlight-global-datapacks/create_immersive_aircraft/data/man_of_many_planes/recipe/scarlet_biplane.json"
+hash = "6e20de775492a3cd228dffa956da8348c932718eacc6cc0f6c72639b5b936881"
+
+[[files]]
+file = "moonlight-global-datapacks/create_immersive_aircraft/pack.mcmeta"
+hash = "802d9d3ff7b7eac5383dab2b2dbe281024a8fd4ce80e0611961d2e315de011c9"
+
+[[files]]
+file = "moonlight-global-datapacks/create_mob_lassos/data/moblassos/recipe/aqua_lasso.json"
+hash = "1b55783a38465b5b5f70cc94a6101dd4a69076f28376ffd2922ecb88ad8775c4"
+
+[[files]]
+file = "moonlight-global-datapacks/create_mob_lassos/data/moblassos/recipe/diamond_lasso.json"
+hash = "f3045a61bc99e638aacf192a93c1bffa0f39df74acf6d1b7db972fc36047b75d"
+
+[[files]]
+file = "moonlight-global-datapacks/create_mob_lassos/data/moblassos/recipe/emerald_lasso.json"
+hash = "23630420fe7b1bb5a33f7a10eb31229d0f4e638c5fc23a035eda05ab55c0adaf"
+
+[[files]]
+file = "moonlight-global-datapacks/create_mob_lassos/data/moblassos/recipe/golden_lasso.json"
+hash = "a9fd3a53b1c8abd0f5c7abe5cc0ddcec10bb8e717613bf784c274d1185aa64d9"
+
+[[files]]
+file = "moonlight-global-datapacks/create_mob_lassos/data/moblassos/recipe/hostile_lasso.json"
+hash = "39750e726af0d5174db8728eeaa1b36f075f6b88aed8068c91643f37d487b40a"
+
+[[files]]
+file = "moonlight-global-datapacks/create_mob_lassos/pack.mcmeta"
+hash = "12c048b13ea1abe4d863e3ce8e4bcf8f2388bb8681ea3be09ecd448af4e37a14"
+
+[[files]]
+file = "moonlight-global-datapacks/create_modular_routers/data/modularrouters/recipe/augment_core.json"
+hash = "d695e489259cea04fd54fc1423f2c3c888a41196f3870389d272b3657a1938af"
+
+[[files]]
+file = "moonlight-global-datapacks/create_modular_routers/data/modularrouters/recipe/blank_module.json"
+hash = "3eb9addbe4efe4b3276f29899d5d187f64398884dee48ea95e6d2e954f425fb3"
+
+[[files]]
+file = "moonlight-global-datapacks/create_modular_routers/data/modularrouters/recipe/blank_upgrade.json"
+hash = "e49b2f48449edec25cb75f4484d2d503d919c555c8a6352c375c20a9176f80f4"
+
+[[files]]
+file = "moonlight-global-datapacks/create_modular_routers/data/modularrouters/recipe/distributor_module.json"
+hash = "2cfa40ad3eb318f1cd7260434eb29ada64f2a50fd1d65e0f6c5cb0de9ac280d4"
+
+[[files]]
+file = "moonlight-global-datapacks/create_modular_routers/data/modularrouters/recipe/modular_router.json"
+hash = "d2c04afcd9d1a905d654dad7ab9c688ba19cbf5cad581dc881c2a11effb2aa25"
+
+[[files]]
+file = "moonlight-global-datapacks/create_modular_routers/data/modularrouters/recipe/sender_module_3.json"
+hash = "8f45a8df2c42b25804316bbff3db5b43ab8bebb0c1064ee3332ad681c9f59f25"
+
+[[files]]
+file = "moonlight-global-datapacks/create_modular_routers/pack.mcmeta"
+hash = "0efb71b057e9433d363fd3bf3e38a9d83a347b44ce1f2baaea2529826c6e0109"
+
+[[files]]
+file = "moonlight-global-datapacks/create_ore_compat/data/create_ore_compat/recipe/crushing/meadow_alpine_coal_ore.json"
+hash = "9641655ab7f84a48f9cb421174fc95946bbfaace62a436a13f072173eb9f3a21"
+
+[[files]]
+file = "moonlight-global-datapacks/create_ore_compat/data/create_ore_compat/recipe/crushing/meadow_alpine_copper_ore.json"
+hash = "3713f48b6cc38cd2508e645385a6811cb639b49e3ff0de5e890f086db0cad930"
+
+[[files]]
+file = "moonlight-global-datapacks/create_ore_compat/data/create_ore_compat/recipe/crushing/meadow_alpine_diamond_ore.json"
+hash = "95cd0f894f0681070ef1bbb1bc99114fdd3d3592bde370ffc0fea44590ad93ae"
+
+[[files]]
+file = "moonlight-global-datapacks/create_ore_compat/data/create_ore_compat/recipe/crushing/meadow_alpine_emerald_ore.json"
+hash = "80eb268d9717f012405d945984110de829e74d584944ea947a4ae1b2dda4a366"
+
+[[files]]
+file = "moonlight-global-datapacks/create_ore_compat/data/create_ore_compat/recipe/crushing/meadow_alpine_gold_ore.json"
+hash = "1e5725589ecfcd63f9bab4461b7de4ee81de3b6c7d91166990796ff588e66443"
+
+[[files]]
+file = "moonlight-global-datapacks/create_ore_compat/data/create_ore_compat/recipe/crushing/meadow_alpine_iron_ore.json"
+hash = "ffbb43083c9158276c46bb9db21230a8e173f3e95b0ac876ffd9297fb69edf66"
+
+[[files]]
+file = "moonlight-global-datapacks/create_ore_compat/data/create_ore_compat/recipe/crushing/meadow_alpine_lapis_ore.json"
+hash = "554036f42d9ea1f96a236602dbb69b621dcfdaa1b5fe1c902214167136f1ed46"
+
+[[files]]
+file = "moonlight-global-datapacks/create_ore_compat/data/create_ore_compat/recipe/crushing/meadow_alpine_redstone_ore.json"
+hash = "95d8f60aef787661c6d98ec19ca72b349448a6d2775f85ce107fca55adbe6e85"
+
+[[files]]
+file = "moonlight-global-datapacks/create_ore_compat/data/create_ore_compat/recipe/crushing/meadow_alpine_salt_ore.json"
+hash = "733a9b3f201d21c3501e0f03e0a1f9a8aa5e0482fa900709d0e092d22e6c52a3"
+
+[[files]]
+file = "moonlight-global-datapacks/create_ore_compat/pack.mcmeta"
+hash = "8ab77e05aae247188692a6e0623efe9b9080ac043e5dc91311ccfd3fb1000a07"
+
+[[files]]
+file = "moonlight-global-datapacks/create_refined_storage/data/extrastorage/recipe/raw_neural_processor.json"
+hash = "24ca4fdd092ac8ea8647597e520d7a00a2ae75f79f5ffccf7496d6c8d51e4b59"
+
+[[files]]
+file = "moonlight-global-datapacks/create_refined_storage/data/refinedstorage/recipe/autocrafter.json"
+hash = "e96f867c4148f104fedec95ae2fe2597ec482439419e50130df6aa31f7f5c485"
+
+[[files]]
+file = "moonlight-global-datapacks/create_refined_storage/data/refinedstorage/recipe/autocrafter_manager.json"
+hash = "7b38bf543858e49b3612ef41530464ecdb72db79f9c4ada2470fe14aa82f7c56"
+
+[[files]]
+file = "moonlight-global-datapacks/create_refined_storage/data/refinedstorage/recipe/autocrafting_monitor.json"
+hash = "ea948c0b47048adb7cba9e2fdfbb505af7c8fc7f2c3d6ba5045e11240f641432"
+
+[[files]]
+file = "moonlight-global-datapacks/create_refined_storage/data/refinedstorage/recipe/construction_core.json"
+hash = "7c19525b81912b09e6db9537d68de4fe22418f28de87adc737318ea6f0a154d6"
+
+[[files]]
+file = "moonlight-global-datapacks/create_refined_storage/data/refinedstorage/recipe/controller.json"
+hash = "179d18f5e86f6b78b008949984b1dcafe3b9e000535a8155d4cb0859a516797c"
+
+[[files]]
+file = "moonlight-global-datapacks/create_refined_storage/data/refinedstorage/recipe/crafting_grid.json"
+hash = "bf14193b6608c6a6dbe16fc95dc3b42ea61d14673157c347cc457c5d054515ea"
+
+[[files]]
+file = "moonlight-global-datapacks/create_refined_storage/data/refinedstorage/recipe/destruction_core.json"
+hash = "775e44d735b6e6f31dfe55c319e98a8535051791999748c2871c287969bdbc90"
+
+[[files]]
+file = "moonlight-global-datapacks/create_refined_storage/data/refinedstorage/recipe/disk_drive.json"
+hash = "4e1c552e4bec400a97a60b20ede790ca50ec3da6e597d552216cf4f051b16cfb"
+
+[[files]]
+file = "moonlight-global-datapacks/create_refined_storage/data/refinedstorage/recipe/exporter.json"
+hash = "dfec0429a1e65c0cfb706814881056b86d741a50f7120966a7bf9b638bfa4668"
+
+[[files]]
+file = "moonlight-global-datapacks/create_refined_storage/data/refinedstorage/recipe/external_storage.json"
+hash = "6f1b47e2c4f8f4f18c23a88664b70fae903236ce0f2ee432dddd61881b19faa6"
+
+[[files]]
+file = "moonlight-global-datapacks/create_refined_storage/data/refinedstorage/recipe/grid.json"
+hash = "6aa0389be9f598947cf2e267f592d4f2a1cad4a4a216ab2217b63e3d3561356e"
+
+[[files]]
+file = "moonlight-global-datapacks/create_refined_storage/data/refinedstorage/recipe/importer.json"
+hash = "9bcc10943982fd19a2398228a7d51e7d2326315251333f385331b1b3e7acd092"
+
+[[files]]
+file = "moonlight-global-datapacks/create_refined_storage/data/refinedstorage/recipe/interface.json"
+hash = "96d0df6de4371ede179c795158e1f589cbb99ff1dc19bdc46d12e1848e53fb22"
+
+[[files]]
+file = "moonlight-global-datapacks/create_refined_storage/data/refinedstorage/recipe/machine_casing.json"
+hash = "231b003167592464a13a85fb9c6626a17ebe97b9644dd9d530209fdd03ea4a72"
+
+[[files]]
+file = "moonlight-global-datapacks/create_refined_storage/data/refinedstorage/recipe/network_receiver.json"
+hash = "30805771496b43c0bdc5d1f55f11dac8321e29f1342e94498a2d5ac004c77b2c"
+
+[[files]]
+file = "moonlight-global-datapacks/create_refined_storage/data/refinedstorage/recipe/network_transmitter.json"
+hash = "1a9430a59e1572bfddb36ba3bb8d5c080acdc8419abb064bf8688c50b4438f83"
+
+[[files]]
+file = "moonlight-global-datapacks/create_refined_storage/data/refinedstorage/recipe/pattern_grid.json"
+hash = "5a065ed150c63538962f880ba2b971e8caafc4b3af8a2a32e396fd8f15179c8b"
+
+[[files]]
+file = "moonlight-global-datapacks/create_refined_storage/data/refinedstorage/recipe/processor_binding.json"
+hash = "700ba97976fe783943a176d1ba7b67b55fb96c5c4ef8b743fd2dfed6faeac399"
+
+[[files]]
+file = "moonlight-global-datapacks/create_refined_storage/data/refinedstorage/recipe/quartz_enriched_copper.json"
+hash = "7c300fb788e2201c7435a24a1b2b4fe2855a3a8bc4c40bd55e08900e05e9b2b1"
+
+[[files]]
+file = "moonlight-global-datapacks/create_refined_storage/data/refinedstorage/recipe/quartz_enriched_iron.json"
+hash = "f310d4b1d7d0c9f0421d2ed6be11c756274097cab73c2164f14b6eb179d19594"
+
+[[files]]
+file = "moonlight-global-datapacks/create_refined_storage/data/refinedstorage/recipe/raw_advanced_processor.json"
+hash = "81236ec4c6c1038e5f0c98be6f61ebbfa8a33e0891705b47bbe54f400ef07679"
+
+[[files]]
+file = "moonlight-global-datapacks/create_refined_storage/data/refinedstorage/recipe/raw_basic_processor.json"
+hash = "1e33c9957076e39d76030d5e52d8b9e7a5e472df775ef538139673484751d9e8"
+
+[[files]]
+file = "moonlight-global-datapacks/create_refined_storage/data/refinedstorage/recipe/raw_improved_processor.json"
+hash = "815554a0ffe38f60ee1cd3f0101700bc1df835dd6b0ebcc78880b5ea20885a09"
+
+[[files]]
+file = "moonlight-global-datapacks/create_refined_storage/data/refinedstorage/recipe/silicon.json"
+hash = "259ac8063ebba26ca5a97030167bf7ba00b18154251609aae921122ece2192a6"
+
+[[files]]
+file = "moonlight-global-datapacks/create_refined_storage/data/refinedstorage/recipe/storage_housing.json"
+hash = "64ea49239a154bfad00874f6f32d824f5a4f4f87e51f085a70d3a8a8fcf664b5"
+
+[[files]]
+file = "moonlight-global-datapacks/create_refined_storage/data/refinedstorage/recipe/storage_monitor.json"
+hash = "9be1969d0a4d25de0a3b57e179d362cf358047c98fb41dce2aa1f7e87c29524b"
+
+[[files]]
+file = "moonlight-global-datapacks/create_refined_storage/data/refinedstorage/recipe/upgrade.json"
+hash = "31d4f759736e619b66a18efc19794b74637b8b6db50cff068101b4b730cc9858"
+
+[[files]]
+file = "moonlight-global-datapacks/create_refined_storage/data/refinedstorage/recipe/wireless_transmitter.json"
+hash = "0594a14c539888b0799c6d9a0c5ee48f8dce144d8ea3f8f34ced3f2dc4d69cbd"
+
+[[files]]
+file = "moonlight-global-datapacks/create_refined_storage/pack.mcmeta"
+hash = "5a094af18f0fe2e4bd025e75817f4feb95bad5c9effd9d3df77f57871a8b55dd"
+
+[[files]]
+file = "moonlight-global-datapacks/create_silent_gear/data/create_silent_gear/recipe/crushing/azure_silver_ore.json"
+hash = "9b15ce4681c263a4f0dc201ae41652abbbfaf32a31309acf27757222a0ec0b24"
+
+[[files]]
+file = "moonlight-global-datapacks/create_silent_gear/data/create_silent_gear/recipe/crushing/blackstone_crimson_iron_ore.json"
+hash = "9336ced0df4e1c44a28b21d3ee6e51f861d32bdfcdaa9e1ff4e6fef75ba49d14"
+
+[[files]]
+file = "moonlight-global-datapacks/create_silent_gear/data/create_silent_gear/recipe/crushing/bort_ore.json"
+hash = "bc2ea37e91b4a012824ebee7f22b5995fb8f18e1be0fa82605eb0e6529e9d559"
+
+[[files]]
+file = "moonlight-global-datapacks/create_silent_gear/data/create_silent_gear/recipe/crushing/crimson_iron_ore.json"
+hash = "a11ff8b45dc097dc57ef2d80c97171100c4b42eaed73b6d6af586af5a3075835"
+
+[[files]]
+file = "moonlight-global-datapacks/create_silent_gear/data/create_silent_gear/recipe/crushing/deepslate_bort_ore.json"
+hash = "b86cff291e84c4518cc77a35d4f7f62fff3a744a1a20ebafd770145661cc23e1"
+
+[[files]]
+file = "moonlight-global-datapacks/create_silent_gear/data/create_silent_gear/recipe/crushing/raw_azure_silver.json"
+hash = "9f114657ab40847b41fea2f51b6db58d885ff43f9059848758f4617da3567ddc"
+
+[[files]]
+file = "moonlight-global-datapacks/create_silent_gear/data/create_silent_gear/recipe/crushing/raw_crimson_iron.json"
+hash = "5047be8c11f86102b8324ea6e9e8930c8b61a2219ac8f3be1198be14d28fd140"
+
+[[files]]
+file = "moonlight-global-datapacks/create_silent_gear/data/create_silent_gear/recipe/mixing/azure_electrum_ingot.json"
+hash = "4431f420a58148ebefbae5f8bf4a1e3f51d0beb8080361d1254cfb527ac0de9b"
+
+[[files]]
+file = "moonlight-global-datapacks/create_silent_gear/data/create_silent_gear/recipe/mixing/blaze_gold_ingot.json"
+hash = "2c0b581ac9f8b0d5c663ab78c4b2b4d05d28a39d33d67c461f0729b665a4cd12"
+
+[[files]]
+file = "moonlight-global-datapacks/create_silent_gear/data/create_silent_gear/recipe/mixing/crimson_steel_ingot.json"
+hash = "087b2eac46e3f915bb2a79cadf19d9720aaf92ba224a2cfe84990b26f2d1d77f"
+
+[[files]]
+file = "moonlight-global-datapacks/create_silent_gear/data/create_silent_gear/recipe/mixing/tyrian_steel_ingot.json"
+hash = "6771804dc7510cdedfcb1d88830395bd42938064cb593cbf73edb1e715b9a0a5"
+
+[[files]]
+file = "moonlight-global-datapacks/create_silent_gear/pack.mcmeta"
+hash = "071db550719e450f48b76ba558ba05238ce091878c049f28bef99c0eb3a86ad2"
+
+[[files]]
+file = "moonlight-global-datapacks/create_small_ships/data/smallships/recipe/cannon.json"
+hash = "30565d03df23062ca9c153d4bdf488ede4aa867e9d73ffcf6938c0ad92900182"
+
+[[files]]
+file = "moonlight-global-datapacks/create_small_ships/data/smallships/recipe/cannon_ball.json"
+hash = "6454e874456a44756ade5cd5bed76095c3289cfe57611b7d26bc6f47d6d9d142"
+
+[[files]]
+file = "moonlight-global-datapacks/create_small_ships/data/smallships/recipe/copper_plating.json"
+hash = "f4b3d63ed1d3e1f6ad117af3e7146e5b1881f4e528a4fd548280b594e0abf2cf"
+
+[[files]]
+file = "moonlight-global-datapacks/create_small_ships/data/smallships/recipe/cotton_sails.json"
+hash = "bbe3ab549a2e3178c5059cfb40946650ed08e3a28d973f77012d3bd9a8c6087f"
+
+[[files]]
+file = "moonlight-global-datapacks/create_small_ships/data/smallships/recipe/iron_scantlings.json"
+hash = "23cc75880a3f6d53b344fa54f9b4a34e4d89c1633ba05126151928c0b2c39a1a"
+
+[[files]]
+file = "moonlight-global-datapacks/create_small_ships/pack.mcmeta"
+hash = "e2b2f11400cbe426fc34f1039e3c27342b1b4a7ec08770ecdd9da0e19948704b"
+
+[[files]]
+file = "moonlight-global-datapacks/create_sophisticated/data/sophisticatedbackpacks/recipe/advanced_magnet_upgrade.json"
+hash = "97570e4d6c58cbec428e23ee9578727cefb1c40b41b30824e624bdf31632863d"
+
+[[files]]
+file = "moonlight-global-datapacks/create_sophisticated/data/sophisticatedbackpacks/recipe/advanced_pickup_upgrade.json"
+hash = "1a30f6c5c476735e0e338febffe3b796dfbf4afa25ef8f9a5804cde33c55b921"
+
+[[files]]
+file = "moonlight-global-datapacks/create_sophisticated/data/sophisticatedbackpacks/recipe/upgrade_base.json"
+hash = "9f969884ddd3355c6a7f7a54d5fadd9725baef4e60ef8e239ff143079b017738"
+
+[[files]]
+file = "moonlight-global-datapacks/create_sophisticated/data/sophisticatedstorage/recipe/advanced_magnet_upgrade.json"
+hash = "d95e1e82df0a299529a7a395782a1d0316f3418f47f06be961a98a6ccf1025bd"
+
+[[files]]
+file = "moonlight-global-datapacks/create_sophisticated/data/sophisticatedstorage/recipe/advanced_pickup_upgrade.json"
+hash = "d8252642e30a697a26de47c47efdce023a29a5de86b2a33c0d2ada1ebafdc770"
+
+[[files]]
+file = "moonlight-global-datapacks/create_sophisticated/data/sophisticatedstorage/recipe/controller.json"
+hash = "073f4aa193758f5839a74187e05af11feb490a8b1a99c5fd5c7c78762e36ad36"
+
+[[files]]
+file = "moonlight-global-datapacks/create_sophisticated/data/sophisticatedstorage/recipe/storage_input.json"
+hash = "0abb47d87d86a5cba5b669f21dc19aa274458f98f9e186e6868465b892733d25"
+
+[[files]]
+file = "moonlight-global-datapacks/create_sophisticated/data/sophisticatedstorage/recipe/storage_io.json"
+hash = "6244c86204e57aebe639d73f6a2d214976203374ef8beb16002d2df43fd81d1e"
+
+[[files]]
+file = "moonlight-global-datapacks/create_sophisticated/data/sophisticatedstorage/recipe/storage_link.json"
+hash = "ceac674c5e1d56d627d365f36bdb682a8c254bfe66281f7d17893501ab7cc14a"
+
+[[files]]
+file = "moonlight-global-datapacks/create_sophisticated/data/sophisticatedstorage/recipe/storage_output.json"
+hash = "f07d65e69910f4a6e3f9a506e7442266cd192824e4998350f076d7b968ac106d"
+
+[[files]]
+file = "moonlight-global-datapacks/create_sophisticated/data/sophisticatedstorage/recipe/upgrade_base.json"
+hash = "3fe989b9f2a591c9427f4fa0688b6e350a3ec1b35270a162f0b7bb6c443aaf48"
+
+[[files]]
+file = "moonlight-global-datapacks/create_sophisticated/pack.mcmeta"
+hash = "12c9e190eb54030821476a6c0bfb1817703c83db7cec828ccc94d14f6b67f43a"
+
+[[files]]
 file = "moonlight-global-datapacks/food_unification/data/adorablehamsterpets/loot_table/blocks/cucumber_crop.json"
 hash = "4f5a22fd0f229e965168d5efd1562172ed9efe1af460ae84eabd7da91289ae11"
 
@@ -3193,7 +3629,35 @@ hash = "da3d9a85019fc6ef63282f73e5867f42e00676195757895cf25ad743bbcfafd5"
 
 [[files]]
 file = "moonlight-global-datapacks/pack_cohesion/data/c/tags/item/hidden_from_recipe_viewers.json"
-hash = "6f55edb57cb5f0c0ce11b0ce4848157ba33d6280519c5e2b1d8e8a995ddeb1f7"
+hash = "c6fdbf2e1051416ff82bb3c8a7daf7857b6583a2d9e2658a0868a222165fd675"
+
+[[files]]
+file = "moonlight-global-datapacks/pack_cohesion/data/createdieselgenerators/recipe/compat/createaddition/electrum_sheet.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
+
+[[files]]
+file = "moonlight-global-datapacks/pack_cohesion/data/createdieselgenerators/recipe/compat/createaddition/zinc_sheet.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
+
+[[files]]
+file = "moonlight-global-datapacks/pack_cohesion/data/createdieselgenerators/recipe/crafting/hammer.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
+
+[[files]]
+file = "moonlight-global-datapacks/pack_cohesion/data/createdieselgenerators/recipe/hammering/brass_sheet.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
+
+[[files]]
+file = "moonlight-global-datapacks/pack_cohesion/data/createdieselgenerators/recipe/hammering/copper_sheet.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
+
+[[files]]
+file = "moonlight-global-datapacks/pack_cohesion/data/createdieselgenerators/recipe/hammering/gold_sheet.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
+
+[[files]]
+file = "moonlight-global-datapacks/pack_cohesion/data/createdieselgenerators/recipe/hammering/iron_sheet.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
 
 [[files]]
 file = "moonlight-global-datapacks/pack_cohesion/data/createdieselgenerators/tags/item/fermentable.json"
@@ -3202,94 +3666,6 @@ hash = "1a067da27e444dd8622a2f111a73a6345433c3afb60759fb99dafc49eaea7ad8"
 [[files]]
 file = "moonlight-global-datapacks/pack_cohesion/data/hapi/tags/entity_type/net_catchable.json"
 hash = "cceb574031c638009823aff3db9765d374d26d038f298b73d3471fa771989beb"
-
-[[files]]
-file = "moonlight-global-datapacks/pack_cohesion/data/immersive_aircraft/recipe/airship.json"
-hash = "fb179376c3718fbbdd1883d6a3682a6e24e24215028c63f5691e0623f4e6ff9d"
-
-[[files]]
-file = "moonlight-global-datapacks/pack_cohesion/data/immersive_aircraft/recipe/bamboo_hopper.json"
-hash = "708550763f51d909a5cec2c3fbccd341ce4a176e8940e529b645bca9b46af459"
-
-[[files]]
-file = "moonlight-global-datapacks/pack_cohesion/data/immersive_aircraft/recipe/biplane.json"
-hash = "41caa319a060c389b0fc5209bfa4923e296222a92553c19ac234fb6a0b4fd09f"
-
-[[files]]
-file = "moonlight-global-datapacks/pack_cohesion/data/immersive_aircraft/recipe/boiler.json"
-hash = "04c835baf653c1103dea05e7f4a8b4acc77efa327dabe9bf171c585b316673c1"
-
-[[files]]
-file = "moonlight-global-datapacks/pack_cohesion/data/immersive_aircraft/recipe/eco_engine.json"
-hash = "0b3150bc2cd2aeafec2b2ac6e628ef99fef0b63998ab382a23a28cd8f2fa88c5"
-
-[[files]]
-file = "moonlight-global-datapacks/pack_cohesion/data/immersive_aircraft/recipe/engine.json"
-hash = "7218e4873114d62c7b51a843bcb9c1ca5ff850bff55755c9ec4e0863f98438b1"
-
-[[files]]
-file = "moonlight-global-datapacks/pack_cohesion/data/immersive_aircraft/recipe/enhanced_propeller.json"
-hash = "91ee738a8f55c2999dea717fa1dc91ae27da334bd922800abe9c8a2638f17b94"
-
-[[files]]
-file = "moonlight-global-datapacks/pack_cohesion/data/immersive_aircraft/recipe/gyrodyne.json"
-hash = "dd142c023cae3853c9d7a959019b230391b028785f8a872f73e970cbd5263281"
-
-[[files]]
-file = "moonlight-global-datapacks/pack_cohesion/data/immersive_aircraft/recipe/gyroscope.json"
-hash = "0d2e5b8b5a99b7c74c2a0744d438c001cc4cdab9a17c913865a7192538d09238"
-
-[[files]]
-file = "moonlight-global-datapacks/pack_cohesion/data/immersive_aircraft/recipe/hull.json"
-hash = "b28e76855e4d53c8ffd7d793cabe978c3ec3b0dd40763e8743d9366708fec474"
-
-[[files]]
-file = "moonlight-global-datapacks/pack_cohesion/data/immersive_aircraft/recipe/hull_reinforcement.json"
-hash = "10310ecd52d56947666c1d79526095481abfe609fcf80d68f6a700c286d28787"
-
-[[files]]
-file = "moonlight-global-datapacks/pack_cohesion/data/immersive_aircraft/recipe/improved_landing_gear.json"
-hash = "1e252534ce3ef7e251170a5fee25a5b8d5cf1f5631ad1d6e9826064a21de5f8a"
-
-[[files]]
-file = "moonlight-global-datapacks/pack_cohesion/data/immersive_aircraft/recipe/industrial_gears.json"
-hash = "c347b5e9ee918ad4bfd90f324d0f43f812f766b54531c0e08047b839e61fcb30"
-
-[[files]]
-file = "moonlight-global-datapacks/pack_cohesion/data/immersive_aircraft/recipe/nether_engine.json"
-hash = "b19af3363e65f4d956e71683623934a96b2afaea5f3f47c6af3ff2dda992e7bf"
-
-[[files]]
-file = "moonlight-global-datapacks/pack_cohesion/data/immersive_aircraft/recipe/propeller.json"
-hash = "7ea6c090b25f7ce0e6e8cba5e65f9b2336fea22fad748bdcd879998400a9c55a"
-
-[[files]]
-file = "moonlight-global-datapacks/pack_cohesion/data/immersive_aircraft/recipe/quadrocopter.json"
-hash = "8b60d50de375f296e9c72118525bdc41a3be6ebce05fa83e108013043ef3b189"
-
-[[files]]
-file = "moonlight-global-datapacks/pack_cohesion/data/immersive_aircraft/recipe/sail.json"
-hash = "4a89ee0258e83eec8367d931e8fafabdd8d09db06c69f9e21af00b9a7257cfcd"
-
-[[files]]
-file = "moonlight-global-datapacks/pack_cohesion/data/immersive_aircraft/recipe/steel_boiler.json"
-hash = "aaef5bd8be89fea81f0f48c9068b13d5e9f92a9a0254c6583871a5f9a7a198fd"
-
-[[files]]
-file = "moonlight-global-datapacks/pack_cohesion/data/immersive_aircraft/recipe/sturdy_pipes.json"
-hash = "7eaab5ab8a24fd9693cec6f3f4c2f11f5e3349c46f6ec1a0b690a7a43c45b79d"
-
-[[files]]
-file = "moonlight-global-datapacks/pack_cohesion/data/immersive_aircraft/recipe/warship.json"
-hash = "46b7475e79d74e0d05de66599cdaf3a5c2e10c560f0487ff84522433f54d07a3"
-
-[[files]]
-file = "moonlight-global-datapacks/pack_cohesion/data/man_of_many_planes/recipe/economy_plane.json"
-hash = "95950f12ae7fcf63a93012293ef91cf13a0834e3c1b6cfa56d5bc16b1a2bfe08"
-
-[[files]]
-file = "moonlight-global-datapacks/pack_cohesion/data/man_of_many_planes/recipe/scarlet_biplane.json"
-hash = "6e20de775492a3cd228dffa956da8348c932718eacc6cc0f6c72639b5b936881"
 
 [[files]]
 file = "moonlight-global-datapacks/pack_cohesion/data/minecraft/loot_table/entities/drowned.json"
@@ -3322,26 +3698,6 @@ hash = "c6ad6c09b91241c1002d854540af00e64cf411ffbaecba4e74c7737b695a936e"
 [[files]]
 file = "moonlight-global-datapacks/pack_cohesion/data/minecraft/tags/function/load.json"
 hash = "c6e2a9139aff3b225118b7972a95efdb0392582983a613f2431634dbcb4b468f"
-
-[[files]]
-file = "moonlight-global-datapacks/pack_cohesion/data/moblassos/recipe/aqua_lasso.json"
-hash = "1b55783a38465b5b5f70cc94a6101dd4a69076f28376ffd2922ecb88ad8775c4"
-
-[[files]]
-file = "moonlight-global-datapacks/pack_cohesion/data/moblassos/recipe/diamond_lasso.json"
-hash = "f3045a61bc99e638aacf192a93c1bffa0f39df74acf6d1b7db972fc36047b75d"
-
-[[files]]
-file = "moonlight-global-datapacks/pack_cohesion/data/moblassos/recipe/emerald_lasso.json"
-hash = "23630420fe7b1bb5a33f7a10eb31229d0f4e638c5fc23a035eda05ab55c0adaf"
-
-[[files]]
-file = "moonlight-global-datapacks/pack_cohesion/data/moblassos/recipe/golden_lasso.json"
-hash = "a9fd3a53b1c8abd0f5c7abe5cc0ddcec10bb8e717613bf784c274d1185aa64d9"
-
-[[files]]
-file = "moonlight-global-datapacks/pack_cohesion/data/moblassos/recipe/hostile_lasso.json"
-hash = "39750e726af0d5174db8728eeaa1b36f075f6b88aed8068c91643f37d487b40a"
 
 [[files]]
 file = "moonlight-global-datapacks/pack_cohesion/data/pack_cohesion/advancement/starter_eccentric_tome.json"
@@ -3401,7 +3757,7 @@ hash = "a929945b286aeca972a7c72d453d749e6238d08a69306fe686b3f3595820e1fe"
 
 [[files]]
 file = "moonlight-global-datapacks/pack_cohesion/pack.mcmeta"
-hash = "6146e66f259bb9ab4385fc70fcafdec360abd5a92f7cad938ac0c550f47fa008"
+hash = "c503d5a691702139bd2046b267da33a19f6925aa74ff1bd7700452c8063ce306"
 
 [[files]]
 file = "moonlight-global-datapacks/waystones_balance/data/waystones/recipe/black_sharestone.json"
@@ -3553,7 +3909,7 @@ hash = "d924b66cb1e2a2097ca433fdafcca0df4f9001d33218977bd6307e0a9173827c"
 
 [[files]]
 file = "patchouli_books/barry_cooked_guide/en_us/entries/pack_tips/overview_and_crafting.json"
-hash = "b80fa156b415c9f1bd97a32b5b0deee702783234aeec3b905fffc289aeab6e30"
+hash = "a9ac7a5b96f6381f7d25e0eb17dde183e2a25e2d0ed6fe54eaf4e2275bbc2c16"
 
 [[files]]
 file = "resourcepacks/3d-crops.pw.toml"

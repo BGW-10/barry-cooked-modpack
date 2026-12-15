@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "BVB",
+    "EME",
+    "EPE"
+  ],
+  "key": {
+    "B": {
+      "tag": "c:plates/brass"
+    },
+    "V": {
+      "item": "create:item_vault"
+    },
+    "E": {
+      "item": "refinedstorage:quartz_enriched_iron"
+    },
+    "M": {
+      "item": "refinedstorage:machine_casing"
+    },
+    "P": {
+      "item": "refinedstorage:advanced_processor"
+    }
+  },
+  "result": {
+    "id": "refinedstorage:disk_drive"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "create:deploying",
+  "ingredients": [
+    {
+      "item": "refinedstorage:basic_processor"
+    },
+    {
+      "tag": "c:dusts/glowstone"
+    }
+  ],
+  "results": [
+    {
+      "id": "refinedstorage:construction_core"
+    }
+  ]
+}

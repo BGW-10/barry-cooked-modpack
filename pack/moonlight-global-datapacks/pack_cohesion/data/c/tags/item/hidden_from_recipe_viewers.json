@@ -660,6 +660,10 @@
     {
       "id": "fishofthieves:wrecker_spawn_egg",
       "required": false
+    },
+    {
+      "id": "createdieselgenerators:hammer",
+      "required": false
     }
   ]
 }

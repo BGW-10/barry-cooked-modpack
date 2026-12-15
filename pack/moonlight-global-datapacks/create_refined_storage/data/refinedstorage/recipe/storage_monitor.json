@@ -1,0 +1,34 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PCG",
+    "LMB",
+    "PDG"
+  ],
+  "key": {
+    "P": {
+      "item": "refinedstorage:basic_processor"
+    },
+    "C": {
+      "item": "refinedstorage:construction_core"
+    },
+    "D": {
+      "item": "refinedstorage:destruction_core"
+    },
+    "G": {
+      "tag": "c:glass_blocks"
+    },
+    "L": {
+      "item": "create:display_link"
+    },
+    "M": {
+      "item": "refinedstorage:machine_casing"
+    },
+    "B": {
+      "item": "create:display_board"
+    }
+  },
+  "result": {
+    "id": "refinedstorage:storage_monitor"
+  }
+}

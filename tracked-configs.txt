@@ -62,4 +62,13 @@ moonlight-global-datapacks/animal_deduplication
 moonlight-global-datapacks/food_unification
 moonlight-global-datapacks/waystones_balance
 moonlight-global-datapacks/pack_cohesion
+moonlight-global-datapacks/create_refined_storage
+moonlight-global-datapacks/create_immersive_aircraft
+moonlight-global-datapacks/create_mob_lassos
+moonlight-global-datapacks/create_modular_routers
+moonlight-global-datapacks/create_compasses
+moonlight-global-datapacks/create_sophisticated
+moonlight-global-datapacks/create_small_ships
+moonlight-global-datapacks/create_silent_gear
+moonlight-global-datapacks/create_ore_compat
 patchouli_books/barry_cooked_guide

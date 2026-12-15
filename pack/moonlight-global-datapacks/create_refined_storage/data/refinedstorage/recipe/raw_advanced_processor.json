@@ -1,0 +1,78 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "refinedstorage:processor_binding"
+  },
+  "loops": 1,
+  "results": [
+    {
+      "id": "refinedstorage:raw_advanced_processor"
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "refinedstorage:processor_binding"
+        },
+        {
+          "tag": "c:gems/diamond"
+        }
+      ],
+      "results": [
+        {
+          "id": "refinedstorage:processor_binding"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "refinedstorage:processor_binding"
+        },
+        {
+          "tag": "c:silicon"
+        }
+      ],
+      "results": [
+        {
+          "id": "refinedstorage:processor_binding"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "refinedstorage:processor_binding"
+        },
+        {
+          "item": "create:electron_tube"
+        }
+      ],
+      "results": [
+        {
+          "id": "refinedstorage:processor_binding"
+        }
+      ]
+    },
+    {
+      "type": "create:pressing",
+      "ingredients": [
+        {
+          "item": "refinedstorage:processor_binding"
+        }
+      ],
+      "results": [
+        {
+          "id": "refinedstorage:processor_binding"
+        }
+      ]
+    }
+  ],
+  "transitional_item": {
+    "id": "refinedstorage:processor_binding"
+  }
+}

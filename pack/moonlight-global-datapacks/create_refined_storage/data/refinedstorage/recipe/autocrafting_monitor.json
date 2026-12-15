@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PAG",
+    "LMB",
+    "PAG"
+  ],
+  "key": {
+    "P": {
+      "item": "refinedstorage:improved_processor"
+    },
+    "A": {
+      "item": "refinedstorage:pattern"
+    },
+    "G": {
+      "tag": "c:glass_blocks"
+    },
+    "L": {
+      "item": "create:display_link"
+    },
+    "M": {
+      "item": "refinedstorage:machine_casing"
+    },
+    "B": {
+      "item": "create:display_board"
+    }
+  },
+  "result": {
+    "id": "refinedstorage:autocrafting_monitor"
+  }
+}

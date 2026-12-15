@@ -111,7 +111,7 @@
     "// voidWormSummonable": "Whether the void worm boss is summonable or not, via the mysterious worm item.",
     "voidWormSummonable": true,
     "// seagullStealing": "Whether seagulls should steal food out of players\u0027 hotbar slots.",
-    "seagullStealing": true,
+    "seagullStealing": false,
     "// seagullStealingBlacklist": "List of items that seagulls cannot take from players.",
     "seagullStealingBlacklist": [],
     "// clingingFlipEffect": "Whether the Clinging Potion effect should flip the screen. Warning: may cause nausea.",

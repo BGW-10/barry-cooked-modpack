@@ -1,0 +1,26 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "item": "silentgear:azure_silver_ore"
+    }
+  ],
+  "processing_time": 350,
+  "results": [
+    {
+      "id": "silentgear:raw_azure_silver"
+    },
+    {
+      "chance": 0.75,
+      "id": "silentgear:raw_azure_silver"
+    },
+    {
+      "chance": 0.75,
+      "id": "create:experience_nugget"
+    },
+    {
+      "chance": 0.125,
+      "id": "minecraft:end_stone"
+    }
+  ]
+}

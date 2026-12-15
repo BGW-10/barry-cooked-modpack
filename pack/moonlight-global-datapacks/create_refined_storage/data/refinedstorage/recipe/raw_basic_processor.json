@@ -1,0 +1,78 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "refinedstorage:processor_binding"
+  },
+  "loops": 1,
+  "results": [
+    {
+      "id": "refinedstorage:raw_basic_processor"
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "refinedstorage:processor_binding"
+        },
+        {
+          "tag": "c:plates/iron"
+        }
+      ],
+      "results": [
+        {
+          "id": "refinedstorage:processor_binding"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "refinedstorage:processor_binding"
+        },
+        {
+          "tag": "c:silicon"
+        }
+      ],
+      "results": [
+        {
+          "id": "refinedstorage:processor_binding"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "refinedstorage:processor_binding"
+        },
+        {
+          "tag": "c:dusts/redstone"
+        }
+      ],
+      "results": [
+        {
+          "id": "refinedstorage:processor_binding"
+        }
+      ]
+    },
+    {
+      "type": "create:pressing",
+      "ingredients": [
+        {
+          "item": "refinedstorage:processor_binding"
+        }
+      ],
+      "results": [
+        {
+          "id": "refinedstorage:processor_binding"
+        }
+      ]
+    }
+  ],
+  "transitional_item": {
+    "id": "refinedstorage:processor_binding"
+  }
+}

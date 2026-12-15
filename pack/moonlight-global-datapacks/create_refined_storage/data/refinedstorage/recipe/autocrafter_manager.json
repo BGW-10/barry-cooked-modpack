@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PCG",
+    "LMB",
+    "PCG"
+  ],
+  "key": {
+    "P": {
+      "item": "refinedstorage:advanced_processor"
+    },
+    "C": {
+      "tag": "refinedstorage:autocrafters"
+    },
+    "G": {
+      "tag": "c:glass_blocks"
+    },
+    "L": {
+      "item": "create:clipboard"
+    },
+    "M": {
+      "item": "refinedstorage:machine_casing"
+    },
+    "B": {
+      "item": "create:display_board"
+    }
+  },
+  "result": {
+    "id": "refinedstorage:autocrafter_manager"
+  }
+}

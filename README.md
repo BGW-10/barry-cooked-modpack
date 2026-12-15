@@ -2,7 +2,7 @@
 
 A curated **Minecraft 1.21.1 (NeoForge 21.1.268)** vanilla+, adventure, and Create 6 modpack managed directly inside **PrismLauncher** and published via Packwiz (`pack/`) so friends receive automatic updates from GitHub without storing `.jar` or `.zip` binaries in Git.
 
-- **299 Mods** · **16 Resource Packs** · **3 Shader Packs** (`ComplementaryReimagined_r5.10.zip` defaulting to a performance-tuned **LOW** preset with shadows `OFF`)
+- **299 Mods** · **16 Resource Packs** (+ local pack resources) · **3 Shader Packs** (`ComplementaryReimagined_r5.10.zip` defaulting to a performance-tuned **LOW** preset with shadows `OFF`)
 - **Out-of-the-Box Performance Defaults:** Generational ZGC (`-XX:+UseZGC -XX:+ZGenerational`), `2–8 GB` Prism memory allocation (`10 GB` recommended on 32 GB hosts), VSync OFF, Unlimited FPS (`260`), Distant Horizons (`128` chunks / `LOW` quality), EMF animation LODs, Xaero Vanilla map colors, and ordered resource packs applied via **YOSBR** on first launch.
 - **Cohesive World & Progression:** Cross-mod animal, particle, metal, food, biofuel, and seasonal crop unification, discovery-only Waystones, and full documentation in [`docs/`](docs/README.md).
 
@@ -55,6 +55,7 @@ Everything lives in this single PrismLauncher instance folder:
 - [`docs/BALANCE_AND_UNIFICATION.md`](docs/BALANCE_AND_UNIFICATION.md) — Progression tuning (Waystones, health scaling, RS2, Create 6, Artifacts, tree felling) and item/fluid/crop unification.
 - [`docs/WORLDGEN_AND_CLIENT_DEFAULTS.md`](docs/WORLDGEN_AND_CLIENT_DEFAULTS.md) — Worldgen/dimensions pacing, client/shader/ZGC defaults, and particle deduplication.
 - [`docs/ANIMAL_DEDUPLICATION_REPORT.md`](docs/ANIMAL_DEDUPLICATION_REPORT.md) — Species-by-species wildlife deduplication matrix and compatibility bridges.
+- [`docs/FUTURE_IDEAS.md`](docs/FUTURE_IDEAS.md) — Parked progression ideas, upstream fixes to watch, and fresh-world cleanups.
 - [`pack/`](pack/) — Packwiz manifest (`pack.toml`, `index.toml`), `.pw.toml` manifests, tracked configs, YOSBR defaults, and global datapacks.
 - [`scripts/sync_from_prism.py`](scripts/sync_from_prism.py) & [`Publish-Pack.bat`](Publish-Pack.bat) — 1-click sync, packaging, and Git publish helper.
 - **Local-only (gitignored):** `minecraft/`, `.tools/`, `dist/`, and `instance.cfg`.

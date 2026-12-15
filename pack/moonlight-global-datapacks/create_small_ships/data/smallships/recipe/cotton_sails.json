@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "smallships_upgrade",
+  "pattern": [
+    "WWW",
+    "WLW",
+    "WSW"
+  ],
+  "key": {
+    "W": {
+      "item": "create:white_sail"
+    },
+    "L": {
+      "item": "minecraft:lead"
+    },
+    "S": {
+      "tag": "c:ropes"
+    }
+  },
+  "result": {
+    "id": "smallships:cotton_sails",
+    "count": 1
+  }
+}

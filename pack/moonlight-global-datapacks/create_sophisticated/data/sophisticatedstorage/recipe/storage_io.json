@@ -1,0 +1,36 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "sophisticatedcore:item_enabled",
+      "itemRegistryName": "sophisticatedstorage:storage_io"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "S": {
+      "tag": "c:stones"
+    },
+    "P": {
+      "tag": "minecraft:planks"
+    },
+    "F": {
+      "item": "create:brass_funnel"
+    },
+    "B": {
+      "type": "sophisticatedstorage:base_tier_wooden_storage"
+    },
+    "G": {
+      "item": "create:electron_tube"
+    }
+  },
+  "pattern": [
+    "SPS",
+    "FBG",
+    "SPS"
+  ],
+  "result": {
+    "count": 1,
+    "id": "sophisticatedstorage:storage_io"
+  }
+}

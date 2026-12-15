@@ -1,0 +1,62 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "minecraft:copper_block"
+  },
+  "loops": 1,
+  "results": [
+    {
+      "id": "smallships:copper_plating"
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "minecraft:copper_block"
+        },
+        {
+          "tag": "c:plates/copper"
+        }
+      ],
+      "results": [
+        {
+          "id": "minecraft:copper_block"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "minecraft:copper_block"
+        },
+        {
+          "tag": "c:plates/copper"
+        }
+      ],
+      "results": [
+        {
+          "id": "minecraft:copper_block"
+        }
+      ]
+    },
+    {
+      "type": "create:pressing",
+      "ingredients": [
+        {
+          "item": "minecraft:copper_block"
+        }
+      ],
+      "results": [
+        {
+          "id": "minecraft:copper_block"
+        }
+      ]
+    }
+  ],
+  "transitional_item": {
+    "id": "minecraft:copper_block"
+  }
+}

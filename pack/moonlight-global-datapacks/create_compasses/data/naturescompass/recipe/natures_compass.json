@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "tools",
+  "pattern": [
+    "SBS",
+    "RCR",
+    "SLS"
+  ],
+  "key": {
+    "S": {
+      "tag": "minecraft:saplings"
+    },
+    "B": {
+      "tag": "c:plates/brass"
+    },
+    "R": {
+      "item": "create:polished_rose_quartz"
+    },
+    "C": {
+      "item": "minecraft:compass"
+    },
+    "L": {
+      "tag": "minecraft:logs"
+    }
+  },
+  "result": {
+    "id": "naturescompass:naturescompass"
+  }
+}

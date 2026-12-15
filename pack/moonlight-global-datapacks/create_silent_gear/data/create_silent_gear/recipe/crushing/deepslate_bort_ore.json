@@ -1,0 +1,27 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "item": "silentgear:deepslate_bort_ore"
+    }
+  ],
+  "processing_time": 450,
+  "results": [
+    {
+      "count": 2,
+      "id": "silentgear:bort"
+    },
+    {
+      "chance": 0.25,
+      "id": "silentgear:bort"
+    },
+    {
+      "chance": 0.75,
+      "id": "create:experience_nugget"
+    },
+    {
+      "chance": 0.125,
+      "id": "minecraft:cobbled_deepslate"
+    }
+  ]
+}

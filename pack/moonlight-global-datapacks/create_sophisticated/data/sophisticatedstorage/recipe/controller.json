@@ -1,0 +1,33 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "sophisticatedcore:item_enabled",
+      "itemRegistryName": "sophisticatedstorage:controller"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "create:brass_casing"
+    },
+    "C": {
+      "item": "create:stock_link"
+    },
+    "P": {
+      "tag": "minecraft:planks"
+    },
+    "V": {
+      "type": "sophisticatedstorage:base_tier_wooden_storage"
+    }
+  },
+  "pattern": [
+    "BCB",
+    "PVP",
+    "BCB"
+  ],
+  "result": {
+    "count": 1,
+    "id": "sophisticatedstorage:controller"
+  }
+}
