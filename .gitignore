@@ -13,6 +13,8 @@
 !Publish-Pack.bat
 !scripts/
 !pack/
+!.vscode/
+!ruff.toml
 
 # Ignore Python bytecode inside allowlisted folders
 **/__pycache__/

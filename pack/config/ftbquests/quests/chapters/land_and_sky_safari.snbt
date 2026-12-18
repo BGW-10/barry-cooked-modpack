@@ -7,7 +7,68 @@
 		id: "minecraft:spyglass"
 	}
 	id: "1A00000000000002"
-	images: [ ]
+	images: [
+		{
+			corner: 1b
+			height: 0.95d
+			id: "048F95212FB2ED0A"
+			image: "barry_cooked:textures/quests/banners/ch2_safari_gear.png"
+			rotation: 0.0d
+			width: 7.18d
+			x: 2.63d
+			y: 0.05d
+		}
+		{
+			corner: 1b
+			height: 0.95d
+			id: "44FA2F205C53ECCF"
+			image: "barry_cooked:textures/quests/banners/ch2_vanilla_land.png"
+			rotation: 0.0d
+			width: 10.82d
+			x: 4.2d
+			y: 3.05d
+		}
+		{
+			corner: 1b
+			height: 0.95d
+			id: "17E0D6357802516D"
+			image: "barry_cooked:textures/quests/banners/ch2_mod_mammals.png"
+			rotation: 0.0d
+			width: 10.5d
+			x: 4.07d
+			y: 7.3d
+		}
+		{
+			corner: 1b
+			height: 0.95d
+			id: "353A3D138A85C5EA"
+			image: "barry_cooked:textures/quests/banners/ch2_reptiles_bugs.png"
+			rotation: 0.0d
+			width: 9.87d
+			x: 3.79d
+			y: 14.05d
+		}
+		{
+			corner: 1b
+			height: 0.95d
+			id: "24A0E117B484FBF7"
+			image: "barry_cooked:textures/quests/banners/ch2_wild_birds.png"
+			rotation: 0.0d
+			width: 5.7d
+			x: 2.0d
+			y: 18.3d
+		}
+		{
+			corner: 1b
+			height: 0.95d
+			id: "08EEB7CA7D9C2620"
+			image: "barry_cooked:textures/quests/banners/ch2_exotic_dim.png"
+			rotation: 0.0d
+			width: 11.03d
+			x: 4.29d
+			y: 23.8d
+		}
+	]
 	order_index: 1
 	quest_links: [ ]
 	quests: [
@@ -15,27 +76,10 @@
 			icon: {
 				id: "minecraft:spyglass"
 			}
-			id: "2A00000000000059"
-			shape: "hexagon"
-			size: 1.25d
+			id: "2A00000000000053"
 			tasks: [{
-				id: "3A00000000000059"
-				type: "checkmark"
-			}]
-			x: 0.0d
-			y: 0.0d
-		}
-		{
-			icon: {
-				id: "minecraft:spyglass"
-			}
-			id: "2A0000000000005A"
-			tasks: [{
-				id: "3A0000000000005A"
-				item: {
-					count: 1
-					id: "minecraft:spyglass"
-				}
+				id: "3A00000000000053"
+				item: { count: 1, id: "minecraft:spyglass" }
 				type: "item"
 			}]
 			x: 0.0d
@@ -45,13 +89,10 @@
 			icon: {
 				id: "exposure:camera"
 			}
-			id: "2A0000000000005B"
+			id: "2A00000000000054"
 			tasks: [{
-				id: "3A0000000000005B"
-				item: {
-					count: 1
-					id: "exposure:camera"
-				}
+				id: "3A00000000000054"
+				item: { count: 1, id: "exposure:camera" }
 				type: "item"
 			}]
 			x: 1.15d
@@ -61,13 +102,10 @@
 			icon: {
 				id: "wildernature:bounty_board"
 			}
-			id: "2A0000000000005C"
+			id: "2A00000000000055"
 			tasks: [{
-				id: "3A0000000000005C"
-				item: {
-					count: 1
-					id: "wildernature:bounty_board"
-				}
+				id: "3A00000000000055"
+				item: { count: 1, id: "wildernature:bounty_board" }
 				type: "item"
 			}]
 			x: 2.3d
@@ -77,13 +115,10 @@
 			icon: {
 				id: "clutterbestiary:butterfly_elytra_smithing_template"
 			}
-			id: "2A0000000000005D"
+			id: "2A00000000000056"
 			tasks: [{
-				id: "3A0000000000005D"
-				item: {
-					count: 1
-					id: "clutterbestiary:butterfly_elytra_smithing_template"
-				}
+				id: "3A00000000000056"
+				item: { count: 1, id: "clutterbestiary:butterfly_elytra_smithing_template" }
 				type: "item"
 			}]
 			x: 3.45d
@@ -91,25 +126,11 @@
 		}
 		{
 			icon: {
-				id: "minecraft:grass_block"
-			}
-			id: "2A0000000000005E"
-			shape: "hexagon"
-			size: 1.25d
-			tasks: [{
-				id: "3A0000000000005E"
-				type: "checkmark"
-			}]
-			x: 0.0d
-			y: 3.0d
-		}
-		{
-			icon: {
 				id: "minecraft:cow_spawn_egg"
 			}
-			id: "2A0000000000005F"
+			id: "2A00000000000057"
 			tasks: [{
-				id: "3A0000000000005F"
+				id: "3A00000000000057"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -123,9 +144,9 @@
 			icon: {
 				id: "minecraft:mooshroom_spawn_egg"
 			}
-			id: "2A00000000000060"
+			id: "2A00000000000058"
 			tasks: [{
-				id: "3A00000000000060"
+				id: "3A00000000000058"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -139,9 +160,9 @@
 			icon: {
 				id: "minecraft:pig_spawn_egg"
 			}
-			id: "2A00000000000061"
+			id: "2A00000000000059"
 			tasks: [{
-				id: "3A00000000000061"
+				id: "3A00000000000059"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -155,9 +176,9 @@
 			icon: {
 				id: "minecraft:sheep_spawn_egg"
 			}
-			id: "2A00000000000062"
+			id: "2A0000000000005A"
 			tasks: [{
-				id: "3A00000000000062"
+				id: "3A0000000000005A"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -171,9 +192,9 @@
 			icon: {
 				id: "minecraft:chicken_spawn_egg"
 			}
-			id: "2A00000000000063"
+			id: "2A0000000000005B"
 			tasks: [{
-				id: "3A00000000000063"
+				id: "3A0000000000005B"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -187,9 +208,9 @@
 			icon: {
 				id: "minecraft:rabbit_spawn_egg"
 			}
-			id: "2A00000000000064"
+			id: "2A0000000000005C"
 			tasks: [{
-				id: "3A00000000000064"
+				id: "3A0000000000005C"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -203,9 +224,9 @@
 			icon: {
 				id: "minecraft:fox_spawn_egg"
 			}
-			id: "2A00000000000065"
+			id: "2A0000000000005D"
 			tasks: [{
-				id: "3A00000000000065"
+				id: "3A0000000000005D"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -219,9 +240,9 @@
 			icon: {
 				id: "minecraft:ocelot_spawn_egg"
 			}
-			id: "2A00000000000066"
+			id: "2A0000000000005E"
 			tasks: [{
-				id: "3A00000000000066"
+				id: "3A0000000000005E"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -235,9 +256,9 @@
 			icon: {
 				id: "minecraft:panda_spawn_egg"
 			}
-			id: "2A00000000000067"
+			id: "2A0000000000005F"
 			tasks: [{
-				id: "3A00000000000067"
+				id: "3A0000000000005F"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -251,9 +272,9 @@
 			icon: {
 				id: "minecraft:polar_bear_spawn_egg"
 			}
-			id: "2A00000000000068"
+			id: "2A00000000000060"
 			tasks: [{
-				id: "3A00000000000068"
+				id: "3A00000000000060"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -267,9 +288,9 @@
 			icon: {
 				id: "minecraft:goat_spawn_egg"
 			}
-			id: "2A00000000000069"
+			id: "2A00000000000061"
 			tasks: [{
-				id: "3A00000000000069"
+				id: "3A00000000000061"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -283,9 +304,9 @@
 			icon: {
 				id: "minecraft:bee_spawn_egg"
 			}
-			id: "2A0000000000006A"
+			id: "2A00000000000062"
 			tasks: [{
-				id: "3A0000000000006A"
+				id: "3A00000000000062"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -299,9 +320,9 @@
 			icon: {
 				id: "minecraft:bat_spawn_egg"
 			}
-			id: "2A0000000000006B"
+			id: "2A00000000000063"
 			tasks: [{
-				id: "3A0000000000006B"
+				id: "3A00000000000063"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -315,9 +336,9 @@
 			icon: {
 				id: "minecraft:armadillo_spawn_egg"
 			}
-			id: "2A0000000000006C"
+			id: "2A00000000000064"
 			tasks: [{
-				id: "3A0000000000006C"
+				id: "3A00000000000064"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -331,9 +352,9 @@
 			icon: {
 				id: "minecraft:sniffer_spawn_egg"
 			}
-			id: "2A0000000000006D"
+			id: "2A00000000000065"
 			tasks: [{
-				id: "3A0000000000006D"
+				id: "3A00000000000065"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -347,9 +368,9 @@
 			icon: {
 				id: "minecraft:frog_spawn_egg"
 			}
-			id: "2A0000000000006E"
+			id: "2A00000000000066"
 			tasks: [{
-				id: "3A0000000000006E"
+				id: "3A00000000000066"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -363,9 +384,9 @@
 			icon: {
 				id: "minecraft:tadpole_spawn_egg"
 			}
-			id: "2A0000000000006F"
+			id: "2A00000000000067"
 			tasks: [{
-				id: "3A0000000000006F"
+				id: "3A00000000000067"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -379,9 +400,9 @@
 			icon: {
 				id: "minecraft:turtle_spawn_egg"
 			}
-			id: "2A00000000000070"
+			id: "2A00000000000068"
 			tasks: [{
-				id: "3A00000000000070"
+				id: "3A00000000000068"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -395,9 +416,9 @@
 			icon: {
 				id: "minecraft:allay_spawn_egg"
 			}
-			id: "2A00000000000071"
+			id: "2A00000000000069"
 			tasks: [{
-				id: "3A00000000000071"
+				id: "3A00000000000069"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -411,9 +432,9 @@
 			icon: {
 				id: "minecraft:strider_spawn_egg"
 			}
-			id: "2A00000000000072"
+			id: "2A0000000000006A"
 			tasks: [{
-				id: "3A00000000000072"
+				id: "3A0000000000006A"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -425,25 +446,11 @@
 		}
 		{
 			icon: {
-				id: "minecraft:spyglass"
-			}
-			id: "2A00000000000073"
-			shape: "hexagon"
-			size: 1.25d
-			tasks: [{
-				id: "3A00000000000073"
-				type: "checkmark"
-			}]
-			x: 0.0d
-			y: 7.25d
-		}
-		{
-			icon: {
 				id: "primal:deer_spawn_egg"
 			}
-			id: "2A00000000000074"
+			id: "2A0000000000006B"
 			tasks: [{
-				id: "3A00000000000074"
+				id: "3A0000000000006B"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -457,9 +464,9 @@
 			icon: {
 				id: "naturalist:black_bear_spawn_egg"
 			}
-			id: "2A00000000000075"
+			id: "2A0000000000006C"
 			tasks: [{
-				id: "3A00000000000075"
+				id: "3A0000000000006C"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -473,9 +480,9 @@
 			icon: {
 				id: "naturalist:boar_spawn_egg"
 			}
-			id: "2A00000000000076"
+			id: "2A0000000000006D"
 			tasks: [{
-				id: "3A00000000000076"
+				id: "3A0000000000006D"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -489,9 +496,9 @@
 			icon: {
 				id: "naturalist:hippo_spawn_egg"
 			}
-			id: "2A00000000000077"
+			id: "2A0000000000006E"
 			tasks: [{
-				id: "3A00000000000077"
+				id: "3A0000000000006E"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -505,9 +512,9 @@
 			icon: {
 				id: "naturalist:mammoth_spawn_egg"
 			}
-			id: "2A00000000000078"
+			id: "2A0000000000006F"
 			tasks: [{
-				id: "3A00000000000078"
+				id: "3A0000000000006F"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -521,9 +528,9 @@
 			icon: {
 				id: "naturalist:mole_spawn_egg"
 			}
-			id: "2A00000000000079"
+			id: "2A00000000000070"
 			tasks: [{
-				id: "3A00000000000079"
+				id: "3A00000000000070"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -537,9 +544,9 @@
 			icon: {
 				id: "naturalist:ant_spawn_egg"
 			}
-			id: "2A0000000000007A"
+			id: "2A00000000000071"
 			tasks: [{
-				id: "3A0000000000007A"
+				id: "3A00000000000071"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -553,9 +560,9 @@
 			icon: {
 				id: "alexsmobs:spawn_egg_anteater"
 			}
-			id: "2A0000000000007B"
+			id: "2A00000000000072"
 			tasks: [{
-				id: "3A0000000000007B"
+				id: "3A00000000000072"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -569,9 +576,9 @@
 			icon: {
 				id: "alexsmobs:spawn_egg_bison"
 			}
-			id: "2A0000000000007C"
+			id: "2A00000000000073"
 			tasks: [{
-				id: "3A0000000000007C"
+				id: "3A00000000000073"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -585,9 +592,9 @@
 			icon: {
 				id: "alexsmobs:spawn_egg_gazelle"
 			}
-			id: "2A0000000000007D"
+			id: "2A00000000000074"
 			tasks: [{
-				id: "3A0000000000007D"
+				id: "3A00000000000074"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -601,9 +608,9 @@
 			icon: {
 				id: "alexsmobs:spawn_egg_gelada_monkey"
 			}
-			id: "2A0000000000007E"
+			id: "2A00000000000075"
 			tasks: [{
-				id: "3A0000000000007E"
+				id: "3A00000000000075"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -617,9 +624,9 @@
 			icon: {
 				id: "alexsmobs:spawn_egg_jerboa"
 			}
-			id: "2A0000000000007F"
+			id: "2A00000000000076"
 			tasks: [{
-				id: "3A0000000000007F"
+				id: "3A00000000000076"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -633,9 +640,9 @@
 			icon: {
 				id: "alexsmobs:spawn_egg_maned_wolf"
 			}
-			id: "2A00000000000080"
+			id: "2A00000000000077"
 			tasks: [{
-				id: "3A00000000000080"
+				id: "3A00000000000077"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -649,9 +656,9 @@
 			icon: {
 				id: "alexsmobs:spawn_egg_moose"
 			}
-			id: "2A00000000000081"
+			id: "2A00000000000078"
 			tasks: [{
-				id: "3A00000000000081"
+				id: "3A00000000000078"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -665,9 +672,9 @@
 			icon: {
 				id: "alexsmobs:spawn_egg_platypus"
 			}
-			id: "2A00000000000082"
+			id: "2A00000000000079"
 			tasks: [{
-				id: "3A00000000000082"
+				id: "3A00000000000079"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -681,9 +688,9 @@
 			icon: {
 				id: "alexsmobs:spawn_egg_rhinoceros"
 			}
-			id: "2A00000000000083"
+			id: "2A0000000000007A"
 			tasks: [{
-				id: "3A00000000000083"
+				id: "3A0000000000007A"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -697,9 +704,9 @@
 			icon: {
 				id: "alexsmobs:spawn_egg_seal"
 			}
-			id: "2A00000000000084"
+			id: "2A0000000000007B"
 			tasks: [{
-				id: "3A00000000000084"
+				id: "3A0000000000007B"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -713,9 +720,9 @@
 			icon: {
 				id: "alexsmobs:spawn_egg_skunk"
 			}
-			id: "2A00000000000085"
+			id: "2A0000000000007C"
 			tasks: [{
-				id: "3A00000000000085"
+				id: "3A0000000000007C"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -729,9 +736,9 @@
 			icon: {
 				id: "alexsmobs:spawn_egg_snow_leopard"
 			}
-			id: "2A00000000000086"
+			id: "2A0000000000007D"
 			tasks: [{
-				id: "3A00000000000086"
+				id: "3A0000000000007D"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -745,9 +752,9 @@
 			icon: {
 				id: "alexsmobs:spawn_egg_tasmanian_devil"
 			}
-			id: "2A00000000000087"
+			id: "2A0000000000007E"
 			tasks: [{
-				id: "3A00000000000087"
+				id: "3A0000000000007E"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -761,9 +768,9 @@
 			icon: {
 				id: "alexsmobs:spawn_egg_tiger"
 			}
-			id: "2A00000000000088"
+			id: "2A0000000000007F"
 			tasks: [{
-				id: "3A00000000000088"
+				id: "3A0000000000007F"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -777,9 +784,9 @@
 			icon: {
 				id: "wildernature:beaver_spawn_egg"
 			}
-			id: "2A00000000000089"
+			id: "2A00000000000080"
 			tasks: [{
-				id: "3A00000000000089"
+				id: "3A00000000000080"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -793,9 +800,9 @@
 			icon: {
 				id: "wildernature:minisheep_spawn_egg"
 			}
-			id: "2A0000000000008A"
+			id: "2A00000000000081"
 			tasks: [{
-				id: "3A0000000000008A"
+				id: "3A00000000000081"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -809,9 +816,9 @@
 			icon: {
 				id: "wildernature:squirrel_spawn_egg"
 			}
-			id: "2A0000000000008B"
+			id: "2A00000000000082"
 			tasks: [{
-				id: "3A0000000000008B"
+				id: "3A00000000000082"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -825,9 +832,9 @@
 			icon: {
 				id: "wildernature:swift_fox_spawn_egg"
 			}
-			id: "2A0000000000008C"
+			id: "2A00000000000083"
 			tasks: [{
-				id: "3A0000000000008C"
+				id: "3A00000000000083"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -841,9 +848,9 @@
 			icon: {
 				id: "crittersandcompanions:otter_spawn_egg"
 			}
-			id: "2A0000000000008D"
+			id: "2A00000000000084"
 			tasks: [{
-				id: "3A0000000000008D"
+				id: "3A00000000000084"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -857,9 +864,9 @@
 			icon: {
 				id: "meadow:highland_wooly_cow_spawn_egg"
 			}
-			id: "2A0000000000008E"
+			id: "2A00000000000085"
 			tasks: [{
-				id: "3A0000000000008E"
+				id: "3A00000000000085"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -873,9 +880,9 @@
 			icon: {
 				id: "meadow:umbra_wooly_cow_spawn_egg"
 			}
-			id: "2A0000000000008F"
+			id: "2A00000000000086"
 			tasks: [{
-				id: "3A0000000000008F"
+				id: "3A00000000000086"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -889,9 +896,9 @@
 			icon: {
 				id: "meadow:warped_wooly_cow_spawn_egg"
 			}
-			id: "2A00000000000090"
+			id: "2A00000000000087"
 			tasks: [{
-				id: "3A00000000000090"
+				id: "3A00000000000087"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -905,9 +912,9 @@
 			icon: {
 				id: "meadow:water_buffalo_spawn_egg"
 			}
-			id: "2A00000000000091"
+			id: "2A00000000000088"
 			tasks: [{
-				id: "3A00000000000091"
+				id: "3A00000000000088"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -921,9 +928,9 @@
 			icon: {
 				id: "friendsandfoes:glare_spawn_egg"
 			}
-			id: "2A00000000000092"
+			id: "2A00000000000089"
 			tasks: [{
-				id: "3A00000000000092"
+				id: "3A00000000000089"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -937,9 +944,9 @@
 			icon: {
 				id: "friendsandfoes:moobloom_spawn_egg"
 			}
-			id: "2A00000000000093"
+			id: "2A0000000000008A"
 			tasks: [{
-				id: "3A00000000000093"
+				id: "3A0000000000008A"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -953,9 +960,9 @@
 			icon: {
 				id: "friendsandfoes:mauler_spawn_egg"
 			}
-			id: "2A00000000000094"
+			id: "2A0000000000008B"
 			tasks: [{
-				id: "3A00000000000094"
+				id: "3A0000000000008B"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -969,9 +976,9 @@
 			icon: {
 				id: "ribbits:ribbit_fisherman_spawn_egg"
 			}
-			id: "2A00000000000095"
+			id: "2A0000000000008C"
 			tasks: [{
-				id: "3A00000000000095"
+				id: "3A0000000000008C"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -985,23 +992,9 @@
 			icon: {
 				id: "primal:crocodile_spawn_egg"
 			}
-			id: "2A00000000000096"
-			shape: "hexagon"
-			size: 1.25d
+			id: "2A0000000000008D"
 			tasks: [{
-				id: "3A00000000000096"
-				type: "checkmark"
-			}]
-			x: 0.0d
-			y: 14.0d
-		}
-		{
-			icon: {
-				id: "primal:crocodile_spawn_egg"
-			}
-			id: "2A00000000000097"
-			tasks: [{
-				id: "3A00000000000097"
+				id: "3A0000000000008D"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -1015,9 +1008,9 @@
 			icon: {
 				id: "naturalist:alligator_spawn_egg"
 			}
-			id: "2A00000000000098"
+			id: "2A0000000000008E"
 			tasks: [{
-				id: "3A00000000000098"
+				id: "3A0000000000008E"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -1031,9 +1024,9 @@
 			icon: {
 				id: "naturalist:desert_scorpion_spawn_egg"
 			}
-			id: "2A00000000000099"
+			id: "2A0000000000008F"
 			tasks: [{
-				id: "3A00000000000099"
+				id: "3A0000000000008F"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -1047,9 +1040,9 @@
 			icon: {
 				id: "naturalist:jungle_scorpion_spawn_egg"
 			}
-			id: "2A0000000000009A"
+			id: "2A00000000000090"
 			tasks: [{
-				id: "3A0000000000009A"
+				id: "3A00000000000090"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -1063,9 +1056,9 @@
 			icon: {
 				id: "naturalist:firefly_spawn_egg"
 			}
-			id: "2A0000000000009B"
+			id: "2A00000000000091"
 			tasks: [{
-				id: "3A0000000000009B"
+				id: "3A00000000000091"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -1079,9 +1072,9 @@
 			icon: {
 				id: "naturalist:snail_spawn_egg"
 			}
-			id: "2A0000000000009C"
+			id: "2A00000000000092"
 			tasks: [{
-				id: "3A0000000000009C"
+				id: "3A00000000000092"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -1095,9 +1088,9 @@
 			icon: {
 				id: "alexsmobs:spawn_egg_alligator_snapping_turtle"
 			}
-			id: "2A0000000000009D"
+			id: "2A00000000000093"
 			tasks: [{
-				id: "3A0000000000009D"
+				id: "3A00000000000093"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -1111,9 +1104,9 @@
 			icon: {
 				id: "alexsmobs:spawn_egg_anaconda"
 			}
-			id: "2A0000000000009E"
+			id: "2A00000000000094"
 			tasks: [{
-				id: "3A0000000000009E"
+				id: "3A00000000000094"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -1127,9 +1120,9 @@
 			icon: {
 				id: "alexsmobs:spawn_egg_banana_slug"
 			}
-			id: "2A0000000000009F"
+			id: "2A00000000000095"
 			tasks: [{
-				id: "3A0000000000009F"
+				id: "3A00000000000095"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -1143,9 +1136,9 @@
 			icon: {
 				id: "alexsmobs:spawn_egg_cockroach"
 			}
-			id: "2A000000000000A0"
+			id: "2A00000000000096"
 			tasks: [{
-				id: "3A000000000000A0"
+				id: "3A00000000000096"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -1159,9 +1152,9 @@
 			icon: {
 				id: "alexsmobs:spawn_egg_fly"
 			}
-			id: "2A000000000000A1"
+			id: "2A00000000000097"
 			tasks: [{
-				id: "3A000000000000A1"
+				id: "3A00000000000097"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -1175,9 +1168,9 @@
 			icon: {
 				id: "alexsmobs:spawn_egg_leafcutter_ant"
 			}
-			id: "2A000000000000A2"
+			id: "2A00000000000098"
 			tasks: [{
-				id: "3A000000000000A2"
+				id: "3A00000000000098"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -1191,9 +1184,9 @@
 			icon: {
 				id: "alexsmobs:spawn_egg_rain_frog"
 			}
-			id: "2A000000000000A3"
+			id: "2A00000000000099"
 			tasks: [{
-				id: "3A000000000000A3"
+				id: "3A00000000000099"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -1207,9 +1200,9 @@
 			icon: {
 				id: "alexsmobs:spawn_egg_rattlesnake"
 			}
-			id: "2A000000000000A4"
+			id: "2A0000000000009A"
 			tasks: [{
-				id: "3A000000000000A4"
+				id: "3A0000000000009A"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -1223,9 +1216,9 @@
 			icon: {
 				id: "alexsmobs:spawn_egg_terrapin"
 			}
-			id: "2A000000000000A5"
+			id: "2A0000000000009B"
 			tasks: [{
-				id: "3A000000000000A5"
+				id: "3A0000000000009B"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -1239,9 +1232,9 @@
 			icon: {
 				id: "wildernature:termite_spawn_egg"
 			}
-			id: "2A000000000000A6"
+			id: "2A0000000000009C"
 			tasks: [{
-				id: "3A000000000000A6"
+				id: "3A0000000000009C"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -1255,9 +1248,9 @@
 			icon: {
 				id: "crittersandcompanions:leaf_insect_spawn_egg"
 			}
-			id: "2A000000000000A7"
+			id: "2A0000000000009D"
 			tasks: [{
-				id: "3A000000000000A7"
+				id: "3A0000000000009D"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -1271,9 +1264,9 @@
 			icon: {
 				id: "clutterbestiary:butterfly_spawn_egg"
 			}
-			id: "2A000000000000A8"
+			id: "2A0000000000009E"
 			tasks: [{
-				id: "3A000000000000A8"
+				id: "3A0000000000009E"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -1287,9 +1280,9 @@
 			icon: {
 				id: "clutterbestiary:river_turtle_spawn_egg"
 			}
-			id: "2A000000000000A9"
+			id: "2A0000000000009F"
 			tasks: [{
-				id: "3A000000000000A9"
+				id: "3A0000000000009F"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -1301,25 +1294,11 @@
 		}
 		{
 			icon: {
-				id: "fowlplay:cardinal_spawn_egg"
-			}
-			id: "2A000000000000AA"
-			shape: "hexagon"
-			size: 1.25d
-			tasks: [{
-				id: "3A000000000000AA"
-				type: "checkmark"
-			}]
-			x: 0.0d
-			y: 18.25d
-		}
-		{
-			icon: {
 				id: "primal:cassowary_spawn_egg"
 			}
-			id: "2A000000000000AB"
+			id: "2A000000000000A0"
 			tasks: [{
-				id: "3A000000000000AB"
+				id: "3A000000000000A0"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -1333,9 +1312,9 @@
 			icon: {
 				id: "naturalist:duck_spawn_egg"
 			}
-			id: "2A000000000000AC"
+			id: "2A000000000000A1"
 			tasks: [{
-				id: "3A000000000000AC"
+				id: "3A000000000000A1"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -1349,9 +1328,9 @@
 			icon: {
 				id: "naturalist:turkey_spawn_egg"
 			}
-			id: "2A000000000000AD"
+			id: "2A000000000000A2"
 			tasks: [{
-				id: "3A000000000000AD"
+				id: "3A000000000000A2"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -1365,9 +1344,9 @@
 			icon: {
 				id: "naturalist:vulture_spawn_egg"
 			}
-			id: "2A000000000000AE"
+			id: "2A000000000000A3"
 			tasks: [{
-				id: "3A000000000000AE"
+				id: "3A000000000000A3"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -1381,9 +1360,9 @@
 			icon: {
 				id: "fowlplay:cardinal_spawn_egg"
 			}
-			id: "2A000000000000AF"
+			id: "2A000000000000A4"
 			tasks: [{
-				id: "3A000000000000AF"
+				id: "3A000000000000A4"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -1397,9 +1376,9 @@
 			icon: {
 				id: "fowlplay:chickadee_spawn_egg"
 			}
-			id: "2A000000000000B0"
+			id: "2A000000000000A5"
 			tasks: [{
-				id: "3A000000000000B0"
+				id: "3A000000000000A5"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -1413,9 +1392,9 @@
 			icon: {
 				id: "fowlplay:goose_spawn_egg"
 			}
-			id: "2A000000000000B1"
+			id: "2A000000000000A6"
 			tasks: [{
-				id: "3A000000000000B1"
+				id: "3A000000000000A6"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -1429,9 +1408,9 @@
 			icon: {
 				id: "fowlplay:hawk_spawn_egg"
 			}
-			id: "2A000000000000B2"
+			id: "2A000000000000A7"
 			tasks: [{
-				id: "3A000000000000B2"
+				id: "3A000000000000A7"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -1445,9 +1424,9 @@
 			icon: {
 				id: "fowlplay:robin_spawn_egg"
 			}
-			id: "2A000000000000B3"
+			id: "2A000000000000A8"
 			tasks: [{
-				id: "3A000000000000B3"
+				id: "3A000000000000A8"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -1461,9 +1440,9 @@
 			icon: {
 				id: "fowlplay:sparrow_spawn_egg"
 			}
-			id: "2A000000000000B4"
+			id: "2A000000000000A9"
 			tasks: [{
-				id: "3A000000000000B4"
+				id: "3A000000000000A9"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -1477,9 +1456,9 @@
 			icon: {
 				id: "hybrid_birds:albatross_spawn_egg"
 			}
-			id: "2A000000000000B5"
+			id: "2A000000000000AA"
 			tasks: [{
-				id: "3A000000000000B5"
+				id: "3A000000000000AA"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -1493,9 +1472,9 @@
 			icon: {
 				id: "hybrid_birds:guinea_fowl_spawn_egg"
 			}
-			id: "2A000000000000B6"
+			id: "2A000000000000AB"
 			tasks: [{
-				id: "3A000000000000B6"
+				id: "3A000000000000AB"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -1509,9 +1488,9 @@
 			icon: {
 				id: "hybrid_birds:peacock_spawn_egg"
 			}
-			id: "2A000000000000B7"
+			id: "2A000000000000AC"
 			tasks: [{
-				id: "3A000000000000B7"
+				id: "3A000000000000AC"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -1525,9 +1504,9 @@
 			icon: {
 				id: "hybrid_birds:pelican_spawn_egg"
 			}
-			id: "2A000000000000B8"
+			id: "2A000000000000AD"
 			tasks: [{
-				id: "3A000000000000B8"
+				id: "3A000000000000AD"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -1541,9 +1520,9 @@
 			icon: {
 				id: "hybrid_birds:puffin_spawn_egg"
 			}
-			id: "2A000000000000B9"
+			id: "2A000000000000AE"
 			tasks: [{
-				id: "3A000000000000B9"
+				id: "3A000000000000AE"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -1557,9 +1536,9 @@
 			icon: {
 				id: "hybrid_birds:rooster_spawn_egg"
 			}
-			id: "2A000000000000BA"
+			id: "2A000000000000AF"
 			tasks: [{
-				id: "3A000000000000BA"
+				id: "3A000000000000AF"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -1573,9 +1552,9 @@
 			icon: {
 				id: "hybrid_birds:swan_spawn_egg"
 			}
-			id: "2A000000000000BB"
+			id: "2A000000000000B0"
 			tasks: [{
-				id: "3A000000000000BB"
+				id: "3A000000000000B0"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -1589,9 +1568,9 @@
 			icon: {
 				id: "alexsmobs:spawn_egg_emu"
 			}
-			id: "2A000000000000BC"
+			id: "2A000000000000B1"
 			tasks: [{
-				id: "3A000000000000BC"
+				id: "3A000000000000B1"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -1605,9 +1584,9 @@
 			icon: {
 				id: "alexsmobs:spawn_egg_hummingbird"
 			}
-			id: "2A000000000000BD"
+			id: "2A000000000000B2"
 			tasks: [{
-				id: "3A000000000000BD"
+				id: "3A000000000000B2"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -1621,9 +1600,9 @@
 			icon: {
 				id: "alexsmobs:spawn_egg_potoo"
 			}
-			id: "2A000000000000BE"
+			id: "2A000000000000B3"
 			tasks: [{
-				id: "3A000000000000BE"
+				id: "3A000000000000B3"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -1637,9 +1616,9 @@
 			icon: {
 				id: "alexsmobs:spawn_egg_roadrunner"
 			}
-			id: "2A000000000000BF"
+			id: "2A000000000000B4"
 			tasks: [{
-				id: "3A000000000000BF"
+				id: "3A000000000000B4"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -1653,9 +1632,9 @@
 			icon: {
 				id: "alexsmobs:spawn_egg_seagull"
 			}
-			id: "2A000000000000C0"
+			id: "2A000000000000B5"
 			tasks: [{
-				id: "3A000000000000C0"
+				id: "3A000000000000B5"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -1669,9 +1648,9 @@
 			icon: {
 				id: "alexsmobs:spawn_egg_shoebill"
 			}
-			id: "2A000000000000C1"
+			id: "2A000000000000B6"
 			tasks: [{
-				id: "3A000000000000C1"
+				id: "3A000000000000B6"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -1685,9 +1664,9 @@
 			icon: {
 				id: "alexsmobs:spawn_egg_toucan"
 			}
-			id: "2A000000000000C2"
+			id: "2A000000000000B7"
 			tasks: [{
-				id: "3A000000000000C2"
+				id: "3A000000000000B7"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -1701,9 +1680,9 @@
 			icon: {
 				id: "clutterbestiary:kiwi_bird_spawn_egg"
 			}
-			id: "2A000000000000C3"
+			id: "2A000000000000B8"
 			tasks: [{
-				id: "3A000000000000C3"
+				id: "3A000000000000B8"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -1717,9 +1696,9 @@
 			icon: {
 				id: "clutterbestiary:woodpecker_spawn_egg"
 			}
-			id: "2A000000000000C4"
+			id: "2A000000000000B9"
 			tasks: [{
-				id: "3A000000000000C4"
+				id: "3A000000000000B9"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -1733,9 +1712,9 @@
 			icon: {
 				id: "friendsandfoes:penguin_spawn_egg"
 			}
-			id: "2A000000000000C5"
+			id: "2A000000000000BA"
 			tasks: [{
-				id: "3A000000000000C5"
+				id: "3A000000000000BA"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -1749,23 +1728,9 @@
 			icon: {
 				id: "aether:aerwhale_spawn_egg"
 			}
-			id: "2A000000000000C6"
-			shape: "hexagon"
-			size: 1.25d
+			id: "2A000000000000BB"
 			tasks: [{
-				id: "3A000000000000C6"
-				type: "checkmark"
-			}]
-			x: 0.0d
-			y: 23.75d
-		}
-		{
-			icon: {
-				id: "aether:aerwhale_spawn_egg"
-			}
-			id: "2A000000000000C7"
-			tasks: [{
-				id: "3A000000000000C7"
+				id: "3A000000000000BB"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -1779,9 +1744,9 @@
 			icon: {
 				id: "aether:sheepuff_spawn_egg"
 			}
-			id: "2A000000000000C8"
+			id: "2A000000000000BC"
 			tasks: [{
-				id: "3A000000000000C8"
+				id: "3A000000000000BC"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -1795,9 +1760,9 @@
 			icon: {
 				id: "clutterbestiary:ember_tortoise_spawn_egg"
 			}
-			id: "2A000000000000C9"
+			id: "2A000000000000BD"
 			tasks: [{
-				id: "3A000000000000C9"
+				id: "3A000000000000BD"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -1811,9 +1776,9 @@
 			icon: {
 				id: "clutterbestiary:chorus_beetle_spawn_egg"
 			}
-			id: "2A000000000000CA"
+			id: "2A000000000000BE"
 			tasks: [{
-				id: "3A000000000000CA"
+				id: "3A000000000000BE"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -1827,9 +1792,9 @@
 			icon: {
 				id: "clutterbestiary:echofin_spawn_egg"
 			}
-			id: "2A000000000000CB"
+			id: "2A000000000000BF"
 			tasks: [{
-				id: "3A000000000000CB"
+				id: "3A000000000000BF"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -1843,9 +1808,9 @@
 			icon: {
 				id: "clutterbestiary:booplet_spawn_egg"
 			}
-			id: "2A000000000000CC"
+			id: "2A000000000000C0"
 			tasks: [{
-				id: "3A000000000000CC"
+				id: "3A000000000000C0"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -1859,9 +1824,9 @@
 			icon: {
 				id: "clutterbestiary:potion_wasp_spawn_egg"
 			}
-			id: "2A000000000000CD"
+			id: "2A000000000000C1"
 			tasks: [{
-				id: "3A000000000000CD"
+				id: "3A000000000000C1"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -1875,9 +1840,9 @@
 			icon: {
 				id: "alexsmobs:spawn_egg_bunfungus"
 			}
-			id: "2A000000000000CE"
+			id: "2A000000000000C2"
 			tasks: [{
-				id: "3A000000000000CE"
+				id: "3A000000000000C2"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -1891,9 +1856,9 @@
 			icon: {
 				id: "alexsmobs:spawn_egg_bone_serpent"
 			}
-			id: "2A000000000000CF"
+			id: "2A000000000000C3"
 			tasks: [{
-				id: "3A000000000000CF"
+				id: "3A000000000000C3"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -1907,9 +1872,9 @@
 			icon: {
 				id: "alexsmobs:spawn_egg_centipede"
 			}
-			id: "2A000000000000D0"
+			id: "2A000000000000C4"
 			tasks: [{
-				id: "3A000000000000D0"
+				id: "3A000000000000C4"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -1923,9 +1888,9 @@
 			icon: {
 				id: "alexsmobs:spawn_egg_crimson_mosquito"
 			}
-			id: "2A000000000000D1"
+			id: "2A000000000000C5"
 			tasks: [{
-				id: "3A000000000000D1"
+				id: "3A000000000000C5"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -1939,9 +1904,9 @@
 			icon: {
 				id: "alexsmobs:spawn_egg_dropbear"
 			}
-			id: "2A000000000000D2"
+			id: "2A000000000000C6"
 			tasks: [{
-				id: "3A000000000000D2"
+				id: "3A000000000000C6"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -1955,9 +1920,9 @@
 			icon: {
 				id: "alexsmobs:spawn_egg_endergrade"
 			}
-			id: "2A000000000000D3"
+			id: "2A000000000000C7"
 			tasks: [{
-				id: "3A000000000000D3"
+				id: "3A000000000000C7"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -1971,9 +1936,9 @@
 			icon: {
 				id: "alexsmobs:spawn_egg_enderiophage"
 			}
-			id: "2A000000000000D4"
+			id: "2A000000000000C8"
 			tasks: [{
-				id: "3A000000000000D4"
+				id: "3A000000000000C8"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -1987,9 +1952,9 @@
 			icon: {
 				id: "alexsmobs:spawn_egg_farseer"
 			}
-			id: "2A000000000000D5"
+			id: "2A000000000000C9"
 			tasks: [{
-				id: "3A000000000000D5"
+				id: "3A000000000000C9"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -2003,9 +1968,9 @@
 			icon: {
 				id: "alexsmobs:spawn_egg_froststalker"
 			}
-			id: "2A000000000000D6"
+			id: "2A000000000000CA"
 			tasks: [{
-				id: "3A000000000000D6"
+				id: "3A000000000000CA"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -2019,9 +1984,9 @@
 			icon: {
 				id: "alexsmobs:spawn_egg_guster"
 			}
-			id: "2A000000000000D7"
+			id: "2A000000000000CB"
 			tasks: [{
-				id: "3A000000000000D7"
+				id: "3A000000000000CB"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -2035,9 +2000,9 @@
 			icon: {
 				id: "alexsmobs:spawn_egg_laviathan"
 			}
-			id: "2A000000000000D8"
+			id: "2A000000000000CC"
 			tasks: [{
-				id: "3A000000000000D8"
+				id: "3A000000000000CC"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -2051,9 +2016,9 @@
 			icon: {
 				id: "alexsmobs:spawn_egg_mimicube"
 			}
-			id: "2A000000000000D9"
+			id: "2A000000000000CD"
 			tasks: [{
-				id: "3A000000000000D9"
+				id: "3A000000000000CD"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -2067,9 +2032,9 @@
 			icon: {
 				id: "alexsmobs:spawn_egg_mungus"
 			}
-			id: "2A000000000000DA"
+			id: "2A000000000000CE"
 			tasks: [{
-				id: "3A000000000000DA"
+				id: "3A000000000000CE"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -2083,9 +2048,9 @@
 			icon: {
 				id: "alexsmobs:spawn_egg_murmur"
 			}
-			id: "2A000000000000DB"
+			id: "2A000000000000CF"
 			tasks: [{
-				id: "3A000000000000DB"
+				id: "3A000000000000CF"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -2099,9 +2064,9 @@
 			icon: {
 				id: "alexsmobs:spawn_egg_rocky_roller"
 			}
-			id: "2A000000000000DC"
+			id: "2A000000000000D0"
 			tasks: [{
-				id: "3A000000000000DC"
+				id: "3A000000000000D0"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -2115,9 +2080,9 @@
 			icon: {
 				id: "alexsmobs:spawn_egg_skreecher"
 			}
-			id: "2A000000000000DD"
+			id: "2A000000000000D1"
 			tasks: [{
-				id: "3A000000000000DD"
+				id: "3A000000000000D1"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -2131,9 +2096,9 @@
 			icon: {
 				id: "alexsmobs:spawn_egg_soul_vulture"
 			}
-			id: "2A000000000000DE"
+			id: "2A000000000000D2"
 			tasks: [{
-				id: "3A000000000000DE"
+				id: "3A000000000000D2"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -2147,9 +2112,9 @@
 			icon: {
 				id: "alexsmobs:spawn_egg_spectre"
 			}
-			id: "2A000000000000DF"
+			id: "2A000000000000D3"
 			tasks: [{
-				id: "3A000000000000DF"
+				id: "3A000000000000D3"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -2163,9 +2128,9 @@
 			icon: {
 				id: "alexsmobs:spawn_egg_straddler"
 			}
-			id: "2A000000000000E0"
+			id: "2A000000000000D4"
 			tasks: [{
-				id: "3A000000000000E0"
+				id: "3A000000000000D4"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -2179,9 +2144,9 @@
 			icon: {
 				id: "alexsmobs:spawn_egg_stradpole"
 			}
-			id: "2A000000000000E1"
+			id: "2A000000000000D5"
 			tasks: [{
-				id: "3A000000000000E1"
+				id: "3A000000000000D5"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -2195,9 +2160,9 @@
 			icon: {
 				id: "alexsmobs:spawn_egg_sunbird"
 			}
-			id: "2A000000000000E2"
+			id: "2A000000000000D6"
 			tasks: [{
-				id: "3A000000000000E2"
+				id: "3A000000000000D6"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -2211,9 +2176,9 @@
 			icon: {
 				id: "alexsmobs:spawn_egg_tusklin"
 			}
-			id: "2A000000000000E3"
+			id: "2A000000000000D7"
 			tasks: [{
-				id: "3A000000000000E3"
+				id: "3A000000000000D7"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -2227,9 +2192,9 @@
 			icon: {
 				id: "alexsmobs:spawn_egg_underminer"
 			}
-			id: "2A000000000000E4"
+			id: "2A000000000000D8"
 			tasks: [{
-				id: "3A000000000000E4"
+				id: "3A000000000000D8"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -2243,9 +2208,9 @@
 			icon: {
 				id: "alexsmobs:spawn_egg_void_worm"
 			}
-			id: "2A000000000000E5"
+			id: "2A000000000000D9"
 			tasks: [{
-				id: "3A000000000000E5"
+				id: "3A000000000000D9"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
@@ -2259,9 +2224,9 @@
 			icon: {
 				id: "alexsmobs:spawn_egg_warped_mosco"
 			}
-			id: "2A000000000000E6"
+			id: "2A000000000000DA"
 			tasks: [{
-				id: "3A000000000000E6"
+				id: "3A000000000000DA"
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L

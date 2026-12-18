@@ -1,0 +1,22 @@
+{
+  // Point Pylance at the local uv-managed .venv so third-party imports used by
+  // `uv run` scripts (e.g. Pillow in scripts/build_quest_banners.py) resolve.
+  // Recreate it with:
+  //   uv venv .venv
+  //   uv pip install --python .venv -r scripts/build_quest_banners.py
+  "python.defaultInterpreterPath": "${workspaceFolder}/.venv/Scripts/python.exe",
+  "python.analysis.extraPaths": ["${workspaceFolder}/scripts"],
+  "python.terminal.activateEnvironment": false,
+
+  // Format + organize imports on save with Ruff (config in ruff.toml).
+  "[python]": {
+    "editor.defaultFormatter": "charliermarsh.ruff",
+    "editor.formatOnSave": true,
+    "editor.codeActionsOnSave": {
+      "source.organizeImports.ruff": "explicit"
+    }
+  },
+  "[json][jsonc]": {
+    "editor.formatOnSave": false
+  }
+}

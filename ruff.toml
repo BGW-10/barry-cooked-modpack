@@ -1,0 +1,10 @@
+# Ruff config for scripts/ (used by the VS Code Ruff extension on save).
+line-length = 120
+target-version = "py311"
+
+[lint]
+select = ["E", "F", "I"]
+ignore = ["E501"]
+
+[lint.isort]
+known-first-party = ["generate_modlist"]

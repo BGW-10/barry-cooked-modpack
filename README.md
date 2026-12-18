@@ -58,7 +58,8 @@ Everything lives in this single PrismLauncher instance folder:
 - [`docs/FUTURE_IDEAS.md`](docs/FUTURE_IDEAS.md) — Parked progression ideas, upstream fixes to watch, and fresh-world cleanups.
 - [`pack/`](pack/) — Packwiz manifest (`pack.toml`, `index.toml`), `.pw.toml` manifests, tracked configs, YOSBR defaults, and global datapacks.
 - [`scripts/sync_from_prism.py`](scripts/sync_from_prism.py) & [`Publish-Pack.bat`](Publish-Pack.bat) — 1-click sync, packaging, and Git publish helper.
-- **Local-only (gitignored):** `minecraft/`, `.tools/`, `dist/`, and `instance.cfg`.
+- **Editor setup (optional):** [`.vscode/settings.json`](.vscode/settings.json) points VS Code at a local `.venv` so `uv run` script imports (Pillow) resolve — create it with `uv venv .venv` then `uv pip install --python .venv -r scripts/build_quest_banners.py`.
+- **Local-only (gitignored):** `minecraft/`, `.tools/`, `.venv/`, `dist/`, and `instance.cfg`.
 
 ---
 

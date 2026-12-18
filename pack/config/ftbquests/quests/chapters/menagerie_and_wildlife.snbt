@@ -7,33 +7,80 @@
 		id: "minecraft:lead"
 	}
 	id: "1A00000000000001"
-	images: [ ]
+	images: [
+		{
+			corner: 1b
+			height: 0.95d
+			id: "6B22EBDB5436DA39"
+			image: "barry_cooked:textures/quests/banners/ch1_land_pets.png"
+			rotation: 0.0d
+			width: 7.92d
+			x: 2.95d
+			y: 0.05d
+		}
+		{
+			corner: 1b
+			height: 0.95d
+			id: "46102B29DB5AC59D"
+			image: "barry_cooked:textures/quests/banners/ch1_doggy_talents.png"
+			rotation: 0.0d
+			width: 6.65d
+			x: 2.41d
+			y: 5.55d
+		}
+		{
+			corner: 1b
+			height: 0.95d
+			id: "2E12B9F1767FFE98"
+			image: "barry_cooked:textures/quests/banners/ch1_pet_gear.png"
+			rotation: 0.0d
+			width: 9.03d
+			x: 3.43d
+			y: 8.55d
+		}
+		{
+			corner: 1b
+			height: 0.95d
+			id: "11E0CCE898C9E283"
+			image: "barry_cooked:textures/quests/banners/ch1_bugs_critters.png"
+			rotation: 0.0d
+			width: 6.97d
+			x: 2.54d
+			y: 11.55d
+		}
+		{
+			corner: 1b
+			height: 0.95d
+			id: "59191E688A49364F"
+			image: "barry_cooked:textures/quests/banners/ch1_birds_mounts.png"
+			rotation: 0.0d
+			width: 6.54d
+			x: 2.36d
+			y: 14.55d
+		}
+		{
+			corner: 1b
+			height: 0.95d
+			id: "1AF141D9CBC7136F"
+			image: "barry_cooked:textures/quests/banners/ch1_mythical_pets.png"
+			rotation: 0.0d
+			width: 10.45d
+			x: 4.04d
+			y: 18.8d
+		}
+	]
 	order_index: 0
 	quest_links: [ ]
 	quests: [
 		{
 			icon: {
-				id: "minecraft:bone"
-			}
-			id: "2A00000000000001"
-			shape: "hexagon"
-			size: 1.25d
-			tasks: [{
-				id: "3A00000000000001"
-				type: "checkmark"
-			}]
-			x: 0.0d
-			y: 0.0d
-		}
-		{
-			icon: {
 				id: "minecraft:wolf_spawn_egg"
 			}
-			id: "2A00000000000002"
+			id: "2A00000000000001"
 			tasks: [{
-				id: "3A00000000000002"
 				advancement: "quest_triggers:tame/wolf"
 				criterion: ""
+				id: "3A00000000000001"
 				type: "advancement"
 			}]
 			x: 0.0d
@@ -43,11 +90,11 @@
 			icon: {
 				id: "minecraft:cat_spawn_egg"
 			}
-			id: "2A00000000000003"
+			id: "2A00000000000002"
 			tasks: [{
-				id: "3A00000000000003"
 				advancement: "quest_triggers:tame/cat"
 				criterion: ""
+				id: "3A00000000000002"
 				type: "advancement"
 			}]
 			x: 1.15d
@@ -57,11 +104,11 @@
 			icon: {
 				id: "adorablehamsterpets:hamster_spawn_egg"
 			}
-			id: "2A00000000000004"
+			id: "2A00000000000003"
 			tasks: [{
-				id: "3A00000000000004"
 				advancement: "quest_triggers:tame/hamster"
 				criterion: ""
+				id: "3A00000000000003"
 				type: "advancement"
 			}]
 			x: 2.3d
@@ -71,11 +118,11 @@
 			icon: {
 				id: "crittersandcompanions:ferret_spawn_egg"
 			}
-			id: "2A00000000000005"
+			id: "2A00000000000004"
 			tasks: [{
-				id: "3A00000000000005"
 				advancement: "quest_triggers:tame/ferret"
 				criterion: ""
+				id: "3A00000000000004"
 				type: "advancement"
 			}]
 			x: 3.45d
@@ -85,11 +132,11 @@
 			icon: {
 				id: "crittersandcompanions:red_panda_spawn_egg"
 			}
-			id: "2A00000000000006"
+			id: "2A00000000000005"
 			tasks: [{
-				id: "3A00000000000006"
 				advancement: "quest_triggers:tame/red_panda"
 				criterion: ""
+				id: "3A00000000000005"
 				type: "advancement"
 			}]
 			x: 4.6d
@@ -99,11 +146,11 @@
 			icon: {
 				id: "naturalist:capybara_spawn_egg"
 			}
-			id: "2A00000000000007"
+			id: "2A00000000000006"
 			tasks: [{
-				id: "3A00000000000007"
 				advancement: "quest_triggers:tame/capybara"
 				criterion: ""
+				id: "3A00000000000006"
 				type: "advancement"
 			}]
 			x: 5.75d
@@ -113,11 +160,11 @@
 			icon: {
 				id: "naturalist:hedgehog_spawn_egg"
 			}
-			id: "2A00000000000008"
+			id: "2A00000000000007"
 			tasks: [{
-				id: "3A00000000000008"
 				advancement: "quest_triggers:tame/hedgehog"
 				criterion: ""
+				id: "3A00000000000007"
 				type: "advancement"
 			}]
 			x: 6.9d
@@ -127,11 +174,11 @@
 			icon: {
 				id: "wildernature:dog_spawn_egg"
 			}
-			id: "2A00000000000009"
+			id: "2A00000000000008"
 			tasks: [{
-				id: "3A00000000000009"
 				advancement: "quest_triggers:tame/wildernature_dog"
 				criterion: ""
+				id: "3A00000000000008"
 				type: "advancement"
 			}]
 			x: 8.05d
@@ -141,11 +188,11 @@
 			icon: {
 				id: "clutterbestiary:coati_spawn_egg"
 			}
-			id: "2A0000000000000A"
+			id: "2A00000000000009"
 			tasks: [{
-				id: "3A0000000000000A"
 				advancement: "quest_triggers:tame/coati"
 				criterion: ""
+				id: "3A00000000000009"
 				type: "advancement"
 			}]
 			x: 9.2d
@@ -155,11 +202,11 @@
 			icon: {
 				id: "clutterbestiary:stoat_spawn_egg"
 			}
-			id: "2A0000000000000B"
+			id: "2A0000000000000A"
 			tasks: [{
-				id: "3A0000000000000B"
 				advancement: "quest_triggers:tame/stoat"
 				criterion: ""
+				id: "3A0000000000000A"
 				type: "advancement"
 			}]
 			x: 0.0d
@@ -169,11 +216,11 @@
 			icon: {
 				id: "alexsmobs:spawn_egg_raccoon"
 			}
-			id: "2A0000000000000C"
+			id: "2A0000000000000B"
 			tasks: [{
-				id: "3A0000000000000C"
 				advancement: "quest_triggers:tame/raccoon"
 				criterion: ""
+				id: "3A0000000000000B"
 				type: "advancement"
 			}]
 			x: 1.15d
@@ -183,11 +230,11 @@
 			icon: {
 				id: "alexsmobs:spawn_egg_capuchin_monkey"
 			}
-			id: "2A0000000000000D"
+			id: "2A0000000000000C"
 			tasks: [{
-				id: "3A0000000000000D"
 				advancement: "quest_triggers:tame/capuchin_monkey"
 				criterion: ""
+				id: "3A0000000000000C"
 				type: "advancement"
 			}]
 			x: 2.3d
@@ -197,11 +244,11 @@
 			icon: {
 				id: "alexsmobs:spawn_egg_sugar_glider"
 			}
-			id: "2A0000000000000E"
+			id: "2A0000000000000D"
 			tasks: [{
-				id: "3A0000000000000E"
 				advancement: "quest_triggers:tame/sugar_glider"
 				criterion: ""
+				id: "3A0000000000000D"
 				type: "advancement"
 			}]
 			x: 3.45d
@@ -211,11 +258,11 @@
 			icon: {
 				id: "alexsmobs:spawn_egg_flutter"
 			}
-			id: "2A0000000000000F"
+			id: "2A0000000000000E"
 			tasks: [{
-				id: "3A0000000000000F"
 				advancement: "quest_triggers:tame/flutter"
 				criterion: ""
+				id: "3A0000000000000E"
 				type: "advancement"
 			}]
 			x: 4.6d
@@ -225,11 +272,11 @@
 			icon: {
 				id: "naturalist:rat_spawn_egg"
 			}
-			id: "2A00000000000010"
+			id: "2A0000000000000F"
 			tasks: [{
-				id: "3A00000000000010"
 				advancement: "quest_triggers:tame/rat"
 				criterion: ""
+				id: "3A0000000000000F"
 				type: "advancement"
 			}]
 			x: 5.75d
@@ -239,11 +286,11 @@
 			icon: {
 				id: "naturalist:lizard_spawn_egg"
 			}
-			id: "2A00000000000011"
+			id: "2A00000000000010"
 			tasks: [{
-				id: "3A00000000000011"
 				advancement: "quest_triggers:tame/lizard"
 				criterion: ""
+				id: "3A00000000000010"
 				type: "advancement"
 			}]
 			x: 6.9d
@@ -253,11 +300,11 @@
 			icon: {
 				id: "clutterbestiary:chameleon_spawn_egg"
 			}
-			id: "2A00000000000012"
+			id: "2A00000000000011"
 			tasks: [{
-				id: "3A00000000000012"
 				advancement: "quest_triggers:tame/chameleon"
 				criterion: ""
+				id: "3A00000000000011"
 				type: "advancement"
 			}]
 			x: 8.05d
@@ -267,11 +314,11 @@
 			icon: {
 				id: "naturalist:tortoise_spawn_egg"
 			}
-			id: "2A00000000000013"
+			id: "2A00000000000012"
 			tasks: [{
-				id: "3A00000000000013"
 				advancement: "quest_triggers:tame/tortoise"
 				criterion: ""
+				id: "3A00000000000012"
 				type: "advancement"
 			}]
 			x: 9.2d
@@ -281,11 +328,11 @@
 			icon: {
 				id: "primal:bear_spawn_egg"
 			}
-			id: "2A00000000000014"
+			id: "2A00000000000013"
 			tasks: [{
-				id: "3A00000000000014"
 				advancement: "quest_triggers:tame/primal_bear"
 				criterion: ""
+				id: "3A00000000000013"
 				type: "advancement"
 			}]
 			x: 0.0d
@@ -295,11 +342,11 @@
 			icon: {
 				id: "primal:lion_spawn_egg"
 			}
-			id: "2A00000000000015"
+			id: "2A00000000000014"
 			tasks: [{
-				id: "3A00000000000015"
 				advancement: "quest_triggers:tame/primal_lion"
 				criterion: ""
+				id: "3A00000000000014"
 				type: "advancement"
 			}]
 			x: 1.15d
@@ -309,11 +356,11 @@
 			icon: {
 				id: "primal:snake_spawn_egg"
 			}
-			id: "2A00000000000016"
+			id: "2A00000000000015"
 			tasks: [{
-				id: "3A00000000000016"
 				advancement: "quest_triggers:tame/primal_snake"
 				criterion: ""
+				id: "3A00000000000015"
 				type: "advancement"
 			}]
 			x: 2.3d
@@ -323,11 +370,11 @@
 			icon: {
 				id: "alexsmobs:spawn_egg_komodo_dragon"
 			}
-			id: "2A00000000000017"
+			id: "2A00000000000016"
 			tasks: [{
-				id: "3A00000000000017"
 				advancement: "quest_triggers:tame/komodo_dragon"
 				criterion: ""
+				id: "3A00000000000016"
 				type: "advancement"
 			}]
 			x: 3.45d
@@ -337,11 +384,11 @@
 			icon: {
 				id: "alexsmobs:spawn_egg_kangaroo"
 			}
-			id: "2A00000000000018"
+			id: "2A00000000000017"
 			tasks: [{
-				id: "3A00000000000018"
 				advancement: "quest_triggers:tame/kangaroo"
 				criterion: ""
+				id: "3A00000000000017"
 				type: "advancement"
 			}]
 			x: 4.6d
@@ -351,11 +398,11 @@
 			icon: {
 				id: "alexsmobs:spawn_egg_gorilla"
 			}
-			id: "2A00000000000019"
+			id: "2A00000000000018"
 			tasks: [{
-				id: "3A00000000000019"
 				advancement: "quest_triggers:tame/gorilla"
 				criterion: ""
+				id: "3A00000000000018"
 				type: "advancement"
 			}]
 			x: 5.75d
@@ -365,11 +412,11 @@
 			icon: {
 				id: "alexsmobs:spawn_egg_caiman"
 			}
-			id: "2A0000000000001A"
+			id: "2A00000000000019"
 			tasks: [{
-				id: "3A0000000000001A"
 				advancement: "quest_triggers:tame/caiman"
 				criterion: ""
+				id: "3A00000000000019"
 				type: "advancement"
 			}]
 			x: 6.9d
@@ -379,11 +426,11 @@
 			icon: {
 				id: "alexsmobs:spawn_egg_mudskipper"
 			}
-			id: "2A0000000000001B"
+			id: "2A0000000000001A"
 			tasks: [{
-				id: "3A0000000000001B"
 				advancement: "quest_triggers:tame/mudskipper"
 				criterion: ""
+				id: "3A0000000000001A"
 				type: "advancement"
 			}]
 			x: 8.05d
@@ -393,124 +440,85 @@
 			icon: {
 				id: "doggytalents:training_treat"
 			}
-			id: "2A0000000000001C"
-			shape: "hexagon"
-			size: 1.25d
-			tasks: [{
-				id: "3A0000000000001C"
-				type: "checkmark"
-			}]
-			x: 0.0d
-			y: 5.5d
-		}
-		{
-			icon: {
-				id: "doggytalents:training_treat"
-			}
-			id: "2A0000000000001D"
+			id: "2A0000000000001B"
 			shape: "rsquare"
 			tasks: [{
-				id: "3A0000000000001D"
-				item: {
-					count: 1
-					id: "doggytalents:training_treat"
-				}
+				id: "3A0000000000001B"
+				item: { count: 1, id: "doggytalents:training_treat" }
 				type: "item"
 			}]
 			x: 0.0d
 			y: 6.75d
 		}
 		{
-			dependencies: [
-				"2A0000000000001D"
-			]
+			dependencies: ["2A0000000000001B"]
 			icon: {
 				id: "doggytalents:dog_bed"
 			}
-			id: "2A0000000000001E"
+			id: "2A0000000000001C"
 			shape: "rsquare"
 			tasks: [{
-				id: "3A0000000000001E"
-				item: {
-					count: 1
-					id: "doggytalents:dog_bed"
-				}
+				id: "3A0000000000001C"
+				item: { count: 1, id: "doggytalents:dog_bed" }
 				type: "item"
 			}]
 			x: 1.25d
 			y: 6.75d
 		}
 		{
-			dependencies: [
-				"2A0000000000001E"
-			]
+			dependencies: ["2A0000000000001C"]
 			icon: {
 				id: "doggytalents:whistle"
 			}
-			id: "2A0000000000001F"
+			id: "2A0000000000001D"
 			shape: "rsquare"
 			tasks: [{
-				id: "3A0000000000001F"
-				item: {
-					count: 1
-					id: "doggytalents:whistle"
-				}
+				id: "3A0000000000001D"
+				item: { count: 1, id: "doggytalents:whistle" }
 				type: "item"
 			}]
 			x: 2.5d
 			y: 6.75d
 		}
 		{
-			dependencies: [
-				"2A0000000000001F"
-			]
+			dependencies: ["2A0000000000001D"]
 			icon: {
 				id: "doggytalents:treat_bag"
 			}
-			id: "2A00000000000020"
+			id: "2A0000000000001E"
 			shape: "rsquare"
 			tasks: [{
-				id: "3A00000000000020"
-				item: {
-					count: 1
-					id: "doggytalents:treat_bag"
-				}
+				id: "3A0000000000001E"
+				item: { count: 1, id: "doggytalents:treat_bag" }
 				type: "item"
 			}]
 			x: 3.75d
 			y: 6.75d
 		}
 		{
-			dependencies: [
-				"2A00000000000020"
-			]
+			dependencies: ["2A0000000000001E"]
 			icon: {
 				id: "doggytalents:radio_collar"
 			}
-			id: "2A00000000000021"
+			id: "2A0000000000001F"
 			shape: "rsquare"
 			tasks: [{
-				id: "3A00000000000021"
-				item: {
-					count: 1
-					id: "doggytalents:radio_collar"
-				}
+				id: "3A0000000000001F"
+				item: { count: 1, id: "doggytalents:radio_collar" }
 				type: "item"
 			}]
 			x: 5.0d
 			y: 6.75d
 		}
 		{
-			dependencies: [
-				"2A00000000000021"
-			]
+			dependencies: ["2A0000000000001F"]
 			icon: {
 				id: "doggytalents:super_treat"
 			}
-			id: "2A00000000000022"
+			id: "2A00000000000020"
 			shape: "rsquare"
 			tasks: [{
-				id: "3A00000000000022"
+				id: "3A00000000000020"
 				type: "checkmark"
 			}]
 			x: 6.25d
@@ -518,29 +526,12 @@
 		}
 		{
 			icon: {
-				id: "moblassos:golden_lasso"
-			}
-			id: "2A00000000000023"
-			shape: "hexagon"
-			size: 1.25d
-			tasks: [{
-				id: "3A00000000000023"
-				type: "checkmark"
-			}]
-			x: 0.0d
-			y: 8.5d
-		}
-		{
-			icon: {
 				id: "animal_feeding_trough:feeding_trough"
 			}
-			id: "2A00000000000024"
+			id: "2A00000000000021"
 			tasks: [{
-				id: "3A00000000000024"
-				item: {
-					count: 1
-					id: "animal_feeding_trough:feeding_trough"
-				}
+				id: "3A00000000000021"
+				item: { count: 1, id: "animal_feeding_trough:feeding_trough" }
 				type: "item"
 			}]
 			x: 0.0d
@@ -550,13 +541,10 @@
 			icon: {
 				id: "moblassos:golden_lasso"
 			}
-			id: "2A00000000000025"
+			id: "2A00000000000022"
 			tasks: [{
-				id: "3A00000000000025"
-				item: {
-					count: 1
-					id: "moblassos:golden_lasso"
-				}
+				id: "3A00000000000022"
+				item: { count: 1, id: "moblassos:golden_lasso" }
 				type: "item"
 			}]
 			x: 1.15d
@@ -566,13 +554,10 @@
 			icon: {
 				id: "moblassos:aqua_lasso"
 			}
-			id: "2A00000000000026"
+			id: "2A00000000000023"
 			tasks: [{
-				id: "3A00000000000026"
-				item: {
-					count: 1
-					id: "moblassos:aqua_lasso"
-				}
+				id: "3A00000000000023"
+				item: { count: 1, id: "moblassos:aqua_lasso" }
 				type: "item"
 			}]
 			x: 2.3d
@@ -582,13 +567,10 @@
 			icon: {
 				id: "moblassos:diamond_lasso"
 			}
-			id: "2A00000000000027"
+			id: "2A00000000000024"
 			tasks: [{
-				id: "3A00000000000027"
-				item: {
-					count: 1
-					id: "moblassos:diamond_lasso"
-				}
+				id: "3A00000000000024"
+				item: { count: 1, id: "moblassos:diamond_lasso" }
 				type: "item"
 			}]
 			x: 3.45d
@@ -598,13 +580,10 @@
 			icon: {
 				id: "adorablehamsterpets:hamster_food_mix"
 			}
-			id: "2A00000000000028"
+			id: "2A00000000000025"
 			tasks: [{
-				id: "3A00000000000028"
-				item: {
-					count: 1
-					id: "adorablehamsterpets:hamster_food_mix"
-				}
+				id: "3A00000000000025"
+				item: { count: 1, id: "adorablehamsterpets:hamster_food_mix" }
 				type: "item"
 			}]
 			x: 4.6d
@@ -614,13 +593,10 @@
 			icon: {
 				id: "adorablehamsterpets:hamster_armor_acorn"
 			}
-			id: "2A00000000000029"
+			id: "2A00000000000026"
 			tasks: [{
-				id: "3A00000000000029"
-				item: {
-					count: 1
-					id: "adorablehamsterpets:hamster_armor_acorn"
-				}
+				id: "3A00000000000026"
+				item: { count: 1, id: "adorablehamsterpets:hamster_armor_acorn" }
 				type: "item"
 			}]
 			x: 5.75d
@@ -630,13 +606,10 @@
 			icon: {
 				id: "crittersandcompanions:iron_dragonfly_armor"
 			}
-			id: "2A0000000000002A"
+			id: "2A00000000000027"
 			tasks: [{
-				id: "3A0000000000002A"
-				item: {
-					count: 1
-					id: "crittersandcompanions:iron_dragonfly_armor"
-				}
+				id: "3A00000000000027"
+				item: { count: 1, id: "crittersandcompanions:iron_dragonfly_armor" }
 				type: "item"
 			}]
 			x: 6.9d
@@ -646,13 +619,10 @@
 			icon: {
 				id: "alexsmobs:falconry_glove"
 			}
-			id: "2A0000000000002B"
+			id: "2A00000000000028"
 			tasks: [{
-				id: "3A0000000000002B"
-				item: {
-					count: 1
-					id: "alexsmobs:falconry_glove"
-				}
+				id: "3A00000000000028"
+				item: { count: 1, id: "alexsmobs:falconry_glove" }
 				type: "item"
 			}]
 			x: 8.05d
@@ -662,13 +632,10 @@
 			icon: {
 				id: "doggytalents:dog_plushie_toy_item"
 			}
-			id: "2A0000000000002C"
+			id: "2A00000000000029"
 			tasks: [{
-				id: "3A0000000000002C"
-				item: {
-					count: 1
-					id: "doggytalents:dog_plushie_toy_item"
-				}
+				id: "3A00000000000029"
+				item: { count: 1, id: "doggytalents:dog_plushie_toy_item" }
 				type: "item"
 			}]
 			x: 9.2d
@@ -678,25 +645,11 @@
 			icon: {
 				id: "crittersandcompanions:jumping_spider_spawn_egg"
 			}
-			id: "2A0000000000002D"
-			shape: "hexagon"
-			size: 1.25d
+			id: "2A0000000000002A"
 			tasks: [{
-				id: "3A0000000000002D"
-				type: "checkmark"
-			}]
-			x: 0.0d
-			y: 11.5d
-		}
-		{
-			icon: {
-				id: "crittersandcompanions:jumping_spider_spawn_egg"
-			}
-			id: "2A0000000000002E"
-			tasks: [{
-				id: "3A0000000000002E"
 				advancement: "quest_triggers:tame/jumping_spider"
 				criterion: ""
+				id: "3A0000000000002A"
 				type: "advancement"
 			}]
 			x: 0.0d
@@ -706,11 +659,11 @@
 			icon: {
 				id: "crittersandcompanions:dragonfly_spawn_egg"
 			}
-			id: "2A0000000000002F"
+			id: "2A0000000000002B"
 			tasks: [{
-				id: "3A0000000000002F"
 				advancement: "quest_triggers:tame/dragonfly"
 				criterion: ""
+				id: "3A0000000000002B"
 				type: "advancement"
 			}]
 			x: 1.15d
@@ -720,11 +673,11 @@
 			icon: {
 				id: "crittersandcompanions:ladybug_spawn_egg"
 			}
-			id: "2A00000000000030"
+			id: "2A0000000000002C"
 			tasks: [{
-				id: "3A00000000000030"
 				advancement: "quest_triggers:tame/ladybug"
 				criterion: ""
+				id: "3A0000000000002C"
 				type: "advancement"
 			}]
 			x: 2.3d
@@ -734,11 +687,11 @@
 			icon: {
 				id: "crittersandcompanions:roly_poly_spawn_egg"
 			}
-			id: "2A00000000000031"
+			id: "2A0000000000002D"
 			tasks: [{
-				id: "3A00000000000031"
 				advancement: "quest_triggers:tame/roly_poly"
 				criterion: ""
+				id: "3A0000000000002D"
 				type: "advancement"
 			}]
 			x: 3.45d
@@ -748,11 +701,11 @@
 			icon: {
 				id: "crittersandcompanions:stag_beetle_spawn_egg"
 			}
-			id: "2A00000000000032"
+			id: "2A0000000000002E"
 			tasks: [{
-				id: "3A00000000000032"
 				advancement: "quest_triggers:tame/stag_beetle"
 				criterion: ""
+				id: "3A0000000000002E"
 				type: "advancement"
 			}]
 			x: 4.6d
@@ -762,11 +715,11 @@
 			icon: {
 				id: "crittersandcompanions:stick_bug_spawn_egg"
 			}
-			id: "2A00000000000033"
+			id: "2A0000000000002F"
 			tasks: [{
-				id: "3A00000000000033"
 				advancement: "quest_triggers:tame/stick_bug"
 				criterion: ""
+				id: "3A0000000000002F"
 				type: "advancement"
 			}]
 			x: 5.75d
@@ -776,11 +729,11 @@
 			icon: {
 				id: "crittersandcompanions:weevil_spawn_egg"
 			}
-			id: "2A00000000000034"
+			id: "2A00000000000030"
 			tasks: [{
-				id: "3A00000000000034"
 				advancement: "quest_triggers:tame/weevil"
 				criterion: ""
+				id: "3A00000000000030"
 				type: "advancement"
 			}]
 			x: 6.9d
@@ -790,11 +743,11 @@
 			icon: {
 				id: "alexsmobs:spawn_egg_tarantula_hawk"
 			}
-			id: "2A00000000000035"
+			id: "2A00000000000031"
 			tasks: [{
-				id: "3A00000000000035"
 				advancement: "quest_triggers:tame/tarantula_hawk"
 				criterion: ""
+				id: "3A00000000000031"
 				type: "advancement"
 			}]
 			x: 8.05d
@@ -802,27 +755,13 @@
 		}
 		{
 			icon: {
-				id: "minecraft:feather"
-			}
-			id: "2A00000000000036"
-			shape: "hexagon"
-			size: 1.25d
-			tasks: [{
-				id: "3A00000000000036"
-				type: "checkmark"
-			}]
-			x: 0.0d
-			y: 14.5d
-		}
-		{
-			icon: {
 				id: "minecraft:parrot_spawn_egg"
 			}
-			id: "2A00000000000037"
+			id: "2A00000000000032"
 			tasks: [{
-				id: "3A00000000000037"
 				advancement: "quest_triggers:tame/parrot"
 				criterion: ""
+				id: "3A00000000000032"
 				type: "advancement"
 			}]
 			x: 0.0d
@@ -832,11 +771,11 @@
 			icon: {
 				id: "crittersandcompanions:shima_enaga_spawn_egg"
 			}
-			id: "2A00000000000038"
+			id: "2A00000000000033"
 			tasks: [{
-				id: "3A00000000000038"
 				advancement: "quest_triggers:tame/shima_enaga"
 				criterion: ""
+				id: "3A00000000000033"
 				type: "advancement"
 			}]
 			x: 1.15d
@@ -846,11 +785,11 @@
 			icon: {
 				id: "alexsmobs:spawn_egg_bald_eagle"
 			}
-			id: "2A00000000000039"
+			id: "2A00000000000034"
 			tasks: [{
-				id: "3A00000000000039"
 				advancement: "quest_triggers:tame/bald_eagle"
 				criterion: ""
+				id: "3A00000000000034"
 				type: "advancement"
 			}]
 			x: 2.3d
@@ -860,11 +799,11 @@
 			icon: {
 				id: "primal:eagle_spawn_egg"
 			}
-			id: "2A0000000000003A"
+			id: "2A00000000000035"
 			tasks: [{
-				id: "3A0000000000003A"
 				advancement: "quest_triggers:tame/primal_eagle"
 				criterion: ""
+				id: "3A00000000000035"
 				type: "advancement"
 			}]
 			x: 3.45d
@@ -874,11 +813,11 @@
 			icon: {
 				id: "alexsmobs:spawn_egg_blue_jay"
 			}
-			id: "2A0000000000003B"
+			id: "2A00000000000036"
 			tasks: [{
-				id: "3A0000000000003B"
 				advancement: "quest_triggers:tame/blue_jay"
 				criterion: ""
+				id: "3A00000000000036"
 				type: "advancement"
 			}]
 			x: 4.6d
@@ -888,11 +827,11 @@
 			icon: {
 				id: "alexsmobs:spawn_egg_crow"
 			}
-			id: "2A0000000000003C"
+			id: "2A00000000000037"
 			tasks: [{
-				id: "3A0000000000003C"
 				advancement: "quest_triggers:tame/crow"
 				criterion: ""
+				id: "3A00000000000037"
 				type: "advancement"
 			}]
 			x: 5.75d
@@ -902,11 +841,11 @@
 			icon: {
 				id: "fowlplay:pigeon_spawn_egg"
 			}
-			id: "2A0000000000003D"
+			id: "2A00000000000038"
 			tasks: [{
-				id: "3A0000000000003D"
 				advancement: "quest_triggers:tame/pigeon"
 				criterion: ""
+				id: "3A00000000000038"
 				type: "advancement"
 			}]
 			x: 6.9d
@@ -916,11 +855,11 @@
 			icon: {
 				id: "fowlplay:raven_spawn_egg"
 			}
-			id: "2A0000000000003E"
+			id: "2A00000000000039"
 			tasks: [{
-				id: "3A0000000000003E"
 				advancement: "quest_triggers:tame/raven"
 				criterion: ""
+				id: "3A00000000000039"
 				type: "advancement"
 			}]
 			x: 8.05d
@@ -930,11 +869,11 @@
 			icon: {
 				id: "minecraft:horse_spawn_egg"
 			}
-			id: "2A0000000000003F"
+			id: "2A0000000000003A"
 			tasks: [{
-				id: "3A0000000000003F"
 				advancement: "quest_triggers:tame/horse"
 				criterion: ""
+				id: "3A0000000000003A"
 				type: "advancement"
 			}]
 			x: 0.0d
@@ -944,11 +883,11 @@
 			icon: {
 				id: "minecraft:donkey_spawn_egg"
 			}
-			id: "2A00000000000040"
+			id: "2A0000000000003B"
 			tasks: [{
-				id: "3A00000000000040"
 				advancement: "quest_triggers:tame/donkey_or_mule"
 				criterion: ""
+				id: "3A0000000000003B"
 				type: "advancement"
 			}]
 			x: 1.15d
@@ -958,11 +897,11 @@
 			icon: {
 				id: "minecraft:llama_spawn_egg"
 			}
-			id: "2A00000000000041"
+			id: "2A0000000000003C"
 			tasks: [{
-				id: "3A00000000000041"
 				advancement: "quest_triggers:tame/llama"
 				criterion: ""
+				id: "3A0000000000003C"
 				type: "advancement"
 			}]
 			x: 2.3d
@@ -972,11 +911,11 @@
 			icon: {
 				id: "minecraft:camel_spawn_egg"
 			}
-			id: "2A00000000000042"
+			id: "2A0000000000003D"
 			tasks: [{
-				id: "3A00000000000042"
 				advancement: "quest_triggers:tame/camel"
 				criterion: ""
+				id: "3A0000000000003D"
 				type: "advancement"
 			}]
 			x: 3.45d
@@ -986,11 +925,11 @@
 			icon: {
 				id: "naturalist:zebra_spawn_egg"
 			}
-			id: "2A00000000000043"
+			id: "2A0000000000003E"
 			tasks: [{
-				id: "3A00000000000043"
 				advancement: "quest_triggers:tame/zebra"
 				criterion: ""
+				id: "3A0000000000003E"
 				type: "advancement"
 			}]
 			x: 4.6d
@@ -1000,11 +939,11 @@
 			icon: {
 				id: "alexsmobs:spawn_egg_elephant"
 			}
-			id: "2A00000000000044"
+			id: "2A0000000000003F"
 			tasks: [{
-				id: "3A00000000000044"
 				advancement: "quest_triggers:tame/elephant"
 				criterion: ""
+				id: "3A0000000000003F"
 				type: "advancement"
 			}]
 			x: 5.75d
@@ -1014,11 +953,11 @@
 			icon: {
 				id: "naturalist:giraffe_spawn_egg"
 			}
-			id: "2A00000000000045"
+			id: "2A00000000000040"
 			tasks: [{
-				id: "3A00000000000045"
 				advancement: "quest_triggers:tame/giraffe"
 				criterion: ""
+				id: "3A00000000000040"
 				type: "advancement"
 			}]
 			x: 6.9d
@@ -1028,11 +967,11 @@
 			icon: {
 				id: "naturalist:ostrich_spawn_egg"
 			}
-			id: "2A00000000000046"
+			id: "2A00000000000041"
 			tasks: [{
-				id: "3A00000000000046"
 				advancement: "quest_triggers:tame/ostrich"
 				criterion: ""
+				id: "3A00000000000041"
 				type: "advancement"
 			}]
 			x: 8.05d
@@ -1042,11 +981,11 @@
 			icon: {
 				id: "primal:walrus_spawn_egg"
 			}
-			id: "2A00000000000047"
+			id: "2A00000000000042"
 			tasks: [{
-				id: "3A00000000000047"
 				advancement: "quest_triggers:tame/primal_walrus"
 				criterion: ""
+				id: "3A00000000000042"
 				type: "advancement"
 			}]
 			x: 9.2d
@@ -1056,11 +995,11 @@
 			icon: {
 				id: "clutterbestiary:mossbloom_spawn_egg"
 			}
-			id: "2A00000000000048"
+			id: "2A00000000000043"
 			tasks: [{
-				id: "3A00000000000048"
 				advancement: "quest_triggers:tame/mossbloom"
 				criterion: ""
+				id: "3A00000000000043"
 				type: "advancement"
 			}]
 			x: 10.35d
@@ -1068,27 +1007,13 @@
 		}
 		{
 			icon: {
-				id: "aether:blue_moa_egg"
-			}
-			id: "2A00000000000049"
-			shape: "hexagon"
-			size: 1.25d
-			tasks: [{
-				id: "3A00000000000049"
-				type: "checkmark"
-			}]
-			x: 0.0d
-			y: 18.75d
-		}
-		{
-			icon: {
 				id: "alexsmobs:spawn_egg_mantis_shrimp"
 			}
-			id: "2A0000000000004A"
+			id: "2A00000000000044"
 			tasks: [{
-				id: "3A0000000000004A"
 				advancement: "quest_triggers:tame/mantis_shrimp"
 				criterion: ""
+				id: "3A00000000000044"
 				type: "advancement"
 			}]
 			x: 0.0d
@@ -1098,11 +1023,11 @@
 			icon: {
 				id: "alexsmobs:spawn_egg_mimic_octopus"
 			}
-			id: "2A0000000000004B"
+			id: "2A00000000000045"
 			tasks: [{
-				id: "3A0000000000004B"
 				advancement: "quest_triggers:tame/mimic_octopus"
 				criterion: ""
+				id: "3A00000000000045"
 				type: "advancement"
 			}]
 			x: 1.15d
@@ -1112,11 +1037,11 @@
 			icon: {
 				id: "benssharks:land_shark_spawn_egg"
 			}
-			id: "2A0000000000004C"
+			id: "2A00000000000046"
 			tasks: [{
-				id: "3A0000000000004C"
 				advancement: "quest_triggers:tame/land_shark"
 				criterion: ""
+				id: "3A00000000000046"
 				type: "advancement"
 			}]
 			x: 2.3d
@@ -1126,11 +1051,11 @@
 			icon: {
 				id: "benssharks:nurse_shark_spawn_egg"
 			}
-			id: "2A0000000000004D"
+			id: "2A00000000000047"
 			tasks: [{
-				id: "3A0000000000004D"
 				advancement: "quest_triggers:tame/nurse_shark"
 				criterion: ""
+				id: "3A00000000000047"
 				type: "advancement"
 			}]
 			x: 3.45d
@@ -1140,11 +1065,11 @@
 			icon: {
 				id: "alexsmobs:spawn_egg_warped_toad"
 			}
-			id: "2A0000000000004E"
+			id: "2A00000000000048"
 			tasks: [{
-				id: "3A0000000000004E"
 				advancement: "quest_triggers:tame/warped_toad"
 				criterion: ""
+				id: "3A00000000000048"
 				type: "advancement"
 			}]
 			x: 4.6d
@@ -1154,11 +1079,11 @@
 			icon: {
 				id: "clutterbestiary:crimson_newt_spawn_egg"
 			}
-			id: "2A0000000000004F"
+			id: "2A00000000000049"
 			tasks: [{
-				id: "3A0000000000004F"
 				advancement: "quest_triggers:tame/crimson_newt"
 				criterion: ""
+				id: "3A00000000000049"
 				type: "advancement"
 			}]
 			x: 5.75d
@@ -1168,11 +1093,11 @@
 			icon: {
 				id: "clutterbestiary:warped_newt_spawn_egg"
 			}
-			id: "2A00000000000050"
+			id: "2A0000000000004A"
 			tasks: [{
-				id: "3A00000000000050"
 				advancement: "quest_triggers:tame/warped_newt"
 				criterion: ""
+				id: "3A0000000000004A"
 				type: "advancement"
 			}]
 			x: 6.9d
@@ -1182,11 +1107,11 @@
 			icon: {
 				id: "aether:aerbunny_spawn_egg"
 			}
-			id: "2A00000000000051"
+			id: "2A0000000000004B"
 			tasks: [{
-				id: "3A00000000000051"
 				advancement: "quest_triggers:tame/aerbunny"
 				criterion: ""
+				id: "3A0000000000004B"
 				type: "advancement"
 			}]
 			x: 0.0d
@@ -1196,11 +1121,11 @@
 			icon: {
 				id: "aether:moa_spawn_egg"
 			}
-			id: "2A00000000000052"
+			id: "2A0000000000004C"
 			tasks: [{
-				id: "3A00000000000052"
 				advancement: "quest_triggers:tame/moa"
 				criterion: ""
+				id: "3A0000000000004C"
 				type: "advancement"
 			}]
 			x: 1.15d
@@ -1210,11 +1135,11 @@
 			icon: {
 				id: "aether:phyg_spawn_egg"
 			}
-			id: "2A00000000000053"
+			id: "2A0000000000004D"
 			tasks: [{
-				id: "3A00000000000053"
 				advancement: "quest_triggers:tame/phyg"
 				criterion: ""
+				id: "3A0000000000004D"
 				type: "advancement"
 			}]
 			x: 2.3d
@@ -1224,11 +1149,11 @@
 			icon: {
 				id: "aether:flying_cow_spawn_egg"
 			}
-			id: "2A00000000000054"
+			id: "2A0000000000004E"
 			tasks: [{
-				id: "3A00000000000054"
 				advancement: "quest_triggers:tame/flying_cow"
 				criterion: ""
+				id: "3A0000000000004E"
 				type: "advancement"
 			}]
 			x: 3.45d
@@ -1238,11 +1163,11 @@
 			icon: {
 				id: "alexsmobs:spawn_egg_cosmaw"
 			}
-			id: "2A00000000000055"
+			id: "2A0000000000004F"
 			tasks: [{
-				id: "3A00000000000055"
 				advancement: "quest_triggers:tame/cosmaw"
 				criterion: ""
+				id: "3A0000000000004F"
 				type: "advancement"
 			}]
 			x: 4.6d
@@ -1252,11 +1177,11 @@
 			icon: {
 				id: "cataclysm:modern_remnant_spawn_egg"
 			}
-			id: "2A00000000000056"
+			id: "2A00000000000050"
 			tasks: [{
-				id: "3A00000000000056"
 				advancement: "quest_triggers:tame/modern_remnant"
 				criterion: ""
+				id: "3A00000000000050"
 				type: "advancement"
 			}]
 			x: 5.75d
@@ -1266,11 +1191,11 @@
 			icon: {
 				id: "cataclysm:the_baby_leviathan_spawn_egg"
 			}
-			id: "2A00000000000057"
+			id: "2A00000000000051"
 			tasks: [{
-				id: "3A00000000000057"
 				advancement: "quest_triggers:tame/the_baby_leviathan"
 				criterion: ""
+				id: "3A00000000000051"
 				type: "advancement"
 			}]
 			x: 6.9d
@@ -1280,11 +1205,11 @@
 			icon: {
 				id: "cataclysm:netherite_ministrosity_spawn_egg"
 			}
-			id: "2A00000000000058"
+			id: "2A00000000000052"
 			tasks: [{
-				id: "3A00000000000058"
 				advancement: "quest_triggers:tame/netherite_ministrosity"
 				criterion: ""
+				id: "3A00000000000052"
 				type: "advancement"
 			}]
 			x: 8.05d

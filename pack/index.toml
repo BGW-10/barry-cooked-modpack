@@ -110,15 +110,15 @@ hash = "61e98ab71d853b951a2f94479a6ca2f405c1fb481c02c9c1f3b4555b3679ca62"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/land_and_sky_safari.snbt"
-hash = "982d674e9c170984c116e6e9ac75f104d7639927826fd6c195775463f5b5bed0"
+hash = "14ee15b8847708351f0d8ed9eb8f586e8062d713ff28a7f916078ef58391cd73"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/menagerie_and_wildlife.snbt"
-hash = "ac68a24855adce08f6b8a720964055d540d24c155ae71688cd0b856407c0ce9f"
+hash = "aae1630c869399192b38c8466b0658b92787344cf653ab3aa4433e9b3de9348e"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ocean_and_reef_encyclopedia.snbt"
-hash = "b701d594576c257b38a145d87359066c80514642904daba08ffda7d10d3fbf89"
+hash = "70444516037337da110034955d14e3657216d78b1836e6b2cae4b03f0839c50e"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -126,7 +126,7 @@ hash = "79c8dddc440c060e18657374b41a132b3ed4b5431051f4781b0b26549e6476c2"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "aa5341db3218526a45fc8373409847c05f5bcacbebb36518b94e0fd7f4f71bc8"
+hash = "5c32b7fa19d4d94314ca1275a990e306f6bf86f233533e5703b76476d8566057"
 
 [[files]]
 file = "config/geo_mod/geo_mod.json"
@@ -4346,6 +4346,86 @@ metafile = true
 file = "resourcepacks/3d-ladders.pw.toml"
 hash = "04fbbc9ee41dc046b5e66f88dd4bbcc12e2adaca3b03d24d7f5c47f03592983f"
 metafile = true
+
+[[files]]
+file = "resourcepacks/barry_cooked_resources/assets/barry_cooked/textures/quests/banners/ch1_birds_mounts.png"
+hash = "117260326a26f4ab7c0099c7c43a3ae345b0b5293f5f71f6bbbd3e35a05e6557"
+
+[[files]]
+file = "resourcepacks/barry_cooked_resources/assets/barry_cooked/textures/quests/banners/ch1_bugs_critters.png"
+hash = "e080179c312807ee8b34564641ecddb1c21b393b334436ada90b32f4f0a0768a"
+
+[[files]]
+file = "resourcepacks/barry_cooked_resources/assets/barry_cooked/textures/quests/banners/ch1_doggy_talents.png"
+hash = "f89325b9e1576e1902dc62a931443ce338bf64007a7e98f25beefd30a10852fd"
+
+[[files]]
+file = "resourcepacks/barry_cooked_resources/assets/barry_cooked/textures/quests/banners/ch1_land_pets.png"
+hash = "23d1a4af7e5b0f7875df80973087824a9c8460ac75a66b3b51b8f3a45fd9daa0"
+
+[[files]]
+file = "resourcepacks/barry_cooked_resources/assets/barry_cooked/textures/quests/banners/ch1_mythical_pets.png"
+hash = "95fc555317078581b47430bda46f320dcbdfba04ac81b51c46e8e0a13f227f0a"
+
+[[files]]
+file = "resourcepacks/barry_cooked_resources/assets/barry_cooked/textures/quests/banners/ch1_pet_gear.png"
+hash = "8d83eccb5ece8f7a8027a3122cd2cbb4eb553c9105f081c59033105a0154b595"
+
+[[files]]
+file = "resourcepacks/barry_cooked_resources/assets/barry_cooked/textures/quests/banners/ch2_exotic_dim.png"
+hash = "a33f3db2330fc2cc8e903dc8f22157993934f508811a19a60be5b711c61a83e1"
+
+[[files]]
+file = "resourcepacks/barry_cooked_resources/assets/barry_cooked/textures/quests/banners/ch2_mod_mammals.png"
+hash = "eeaefc17f99a93090b34e4f0b40e1c3f57532cde47220137ec46577e4650cc49"
+
+[[files]]
+file = "resourcepacks/barry_cooked_resources/assets/barry_cooked/textures/quests/banners/ch2_reptiles_bugs.png"
+hash = "7fa0d9b95a3be3ca9deb99661fade31cbb7df042adec7756d187743fb6b7275d"
+
+[[files]]
+file = "resourcepacks/barry_cooked_resources/assets/barry_cooked/textures/quests/banners/ch2_safari_gear.png"
+hash = "87b9c1209d2df513e2eaca9448270afc302958ede920dc4d4e0248f234657b03"
+
+[[files]]
+file = "resourcepacks/barry_cooked_resources/assets/barry_cooked/textures/quests/banners/ch2_vanilla_land.png"
+hash = "be5adddc0b4ff03a0a348109c31d443934d90d8df195140c24ebc1860e7201c4"
+
+[[files]]
+file = "resourcepacks/barry_cooked_resources/assets/barry_cooked/textures/quests/banners/ch2_wild_birds.png"
+hash = "37daf8df96f34937ad854700de77146e2d86b43a891bd9365b6e524ba2d51760"
+
+[[files]]
+file = "resourcepacks/barry_cooked_resources/assets/barry_cooked/textures/quests/banners/ch3_axolotl_buckets.png"
+hash = "d9103fce8cbe770a58496c2f9158d5d6ce6989dc5f7878adf727dab11f3c712e"
+
+[[files]]
+file = "resourcepacks/barry_cooked_resources/assets/barry_cooked/textures/quests/banners/ch3_crabs_critters.png"
+hash = "a256cc1e9cbcd85fd12b5799fa066f26ed38551810766bea68d56d0735fc17f5"
+
+[[files]]
+file = "resourcepacks/barry_cooked_resources/assets/barry_cooked/textures/quests/banners/ch3_rays_jellies.png"
+hash = "d8e3d8261253e962b538b29f7f6e7e07dd59c279e855d0972c773145ca3769b5"
+
+[[files]]
+file = "resourcepacks/barry_cooked_resources/assets/barry_cooked/textures/quests/banners/ch3_reef_fish.png"
+hash = "0a4870fac6150378e0ea57a272d995716ef5b0197bdb7bacba9c68b446ac4109"
+
+[[files]]
+file = "resourcepacks/barry_cooked_resources/assets/barry_cooked/textures/quests/banners/ch3_reef_gear.png"
+hash = "68c1460966a318f487d7dbe2412680dbcfe8b8484345ddf144aed69def44e9b6"
+
+[[files]]
+file = "resourcepacks/barry_cooked_resources/assets/barry_cooked/textures/quests/banners/ch3_shark_plushies.png"
+hash = "62887acbb4f00d9bd8e810f2da073d77d13973c107af72c10503baed9593096e"
+
+[[files]]
+file = "resourcepacks/barry_cooked_resources/assets/barry_cooked/textures/quests/banners/ch3_sharks.png"
+hash = "8622008dd98416b0f3117f7f5f17ae6520616f3e62e97a759b80fb3248186a41"
+
+[[files]]
+file = "resourcepacks/barry_cooked_resources/assets/barry_cooked/textures/quests/banners/ch3_vanilla_aquatic.png"
+hash = "a472d989f23fd02d193d287402002da155affb9681ca4b7f4b72910e994b02dd"
 
 [[files]]
 file = "resourcepacks/barry_cooked_resources/assets/emi/recipe/filters/barry_cooked_filters.json"

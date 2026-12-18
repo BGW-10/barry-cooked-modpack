@@ -144,7 +144,11 @@ def load_datapacks_and_guides(pack_root: Path) -> list[tuple[str, str, str, str]
             book_json = sub / "book.json"
             if sub.is_dir() and book_json.is_file():
                 book = json.loads(book_json.read_text(encoding="utf-8-sig"))
-                entry_count = len(list((sub / "en_us" / "entries").rglob("*.json"))) if (sub / "en_us" / "entries").is_dir() else 0
+                entry_count = (
+                    len(list((sub / "en_us" / "entries").rglob("*.json")))
+                    if (sub / "en_us" / "entries").is_dir()
+                    else 0
+                )
                 title = str(book.get("name") or sub.name)
                 subtitle = str(book.get("subtitle") or "")
                 detail = f"{entry_count} entries" + (f" — {subtitle}" if subtitle else "")
@@ -176,7 +180,9 @@ def generate_modlist(instance_root: Path, pack_root: Path) -> Path:
     pw_rps = load_pw_entries(pack_root / "resourcepacks", "resourcepack")
     local_rps = load_local_resourcepacks(pack_root / "resourcepacks")
     resourcepacks = sorted(pw_rps + local_rps, key=lambda e: (e.name.lower(), e.filename.lower()))
-    shaderpacks = sorted(load_pw_entries(pack_root / "shaderpacks", "shader"), key=lambda e: (e.name.lower(), e.filename.lower()))
+    shaderpacks = sorted(
+        load_pw_entries(pack_root / "shaderpacks", "shader"), key=lambda e: (e.name.lower(), e.filename.lower())
+    )
     extras = load_datapacks_and_guides(pack_root)
 
     datapack_count = sum(1 for r in extras if r[0] == "Global Datapack")
@@ -224,8 +230,7 @@ def generate_modlist(instance_root: Path, pack_root: Path) -> Path:
 
     for kind, name, rel_path, details in extras:
         lines.append(
-            f"| {escape_cell(kind)} | {escape_cell(name)} | "
-            f"{escape_code_cell(rel_path)} | {escape_cell(details)} |"
+            f"| {escape_cell(kind)} | {escape_cell(name)} | {escape_code_cell(rel_path)} | {escape_cell(details)} |"
         )
 
     lines.append("")

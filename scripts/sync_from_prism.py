@@ -15,9 +15,7 @@ from pathlib import Path
 
 from generate_modlist import generate_modlist
 
-PACKWIZ_URL = (
-    "https://raw.githubusercontent.com/BGW-10/barry-cooked-modpack/main/pack/pack.toml"
-)
+PACKWIZ_URL = "https://raw.githubusercontent.com/BGW-10/barry-cooked-modpack/main/pack/pack.toml"
 INSTANCE_CFG_TEMPLATE = (
     "[General]\n"
     "ConfigVersion=1.3\n"
@@ -94,9 +92,7 @@ def sync_pw_category(
     if payload_dir.is_dir():
         for payload in sorted(payload_dir.glob(f"*{warn_ext}")):
             if payload.is_file() and payload.name.lower() not in indexed_names:
-                print(
-                    f"WARNING: [{category}] Unindexed {warn_ext} in Prism (not tracked): {payload.name}"
-                )
+                print(f"WARNING: [{category}] Unindexed {warn_ext} in Prism (not tracked): {payload.name}")
 
     return synced, skipped
 
@@ -205,9 +201,7 @@ def run_git_publish(instance_root: Path) -> int:
         print(f"  {line}")
 
     default_msg = f"Update modpack ({datetime.now():%Y-%m-%d %H:%M})"
-    msg = input(
-        f"\nEnter commit message (press Enter for '{default_msg}', or 'q' to cancel): "
-    ).strip()
+    msg = input(f"\nEnter commit message (press Enter for '{default_msg}', or 'q' to cancel): ").strip()
     if msg.lower() == "q":
         print("Publish cancelled before committing.")
         return 0
