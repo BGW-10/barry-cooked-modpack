@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "BDB",
+    "CGM",
+    " C "
+  ],
+  "key": {
+    "B": {
+      "tag": "c:plates/brass"
+    },
+    "D": {
+      "item": "minecraft:dispenser"
+    },
+    "C": {
+      "tag": "c:plates/copper"
+    },
+    "G": {
+      "item": "immersive_aircraft:industrial_gears"
+    },
+    "M": {
+      "item": "create:precision_mechanism"
+    }
+  },
+  "result": {
+    "id": "immersive_aircraft:rotary_cannon",
+    "count": 1
+  }
+}

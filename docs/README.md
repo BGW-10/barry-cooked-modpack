@@ -23,8 +23,8 @@ A cohesive multiplayer **Vanilla+ Exploration, Create 6 Engineering, Cozy Agricu
 | Document | Covers |
 | :--- | :--- |
 | [**`AGENTS.md`**](../AGENTS.md) | Pack conventions, datapack rules, Eccentric Tome/dedup/AlmostUnified checklists, and validation workflow for AI agents. |
-| [**`MODLIST.md`**](MODLIST.md) | Auto-generated content table of all **299 mods**, **16 resource packs** (+ local pack resources), **3 shader packs**, global datapacks, and field guide. |
-| [**`CUSTOMIZATIONS.md`**](CUSTOMIZATIONS.md) | Master registry of all **70 tracked config/datapack paths**, YOSBR/JVM defaults, and all 13 Moonlight global datapacks. |
+| [**`MODLIST.md`**](MODLIST.md) | Auto-generated content table of all **305 mods**, **16 resource packs** (+ local pack resources), **3 shader packs**, global datapacks, and field guide. |
+| [**`CUSTOMIZATIONS.md`**](CUSTOMIZATIONS.md) | Master registry of all **76 tracked config/datapack paths**, YOSBR/JVM defaults, and all 15 Moonlight global datapacks. |
 | [**`BALANCE_AND_UNIFICATION.md`**](BALANCE_AND_UNIFICATION.md) | Waystones, 21-heart cap, Create↔RS2/Aircraft/Mob Lassos progression, tool/tome QoL, vanilla anti-grind loot, AlmostUnified/Copycats+, food/fuel/season bridges. |
 | [**`WORLDGEN_AND_CLIENT_DEFAULTS.md`**](WORLDGEN_AND_CLIENT_DEFAULTS.md) | Terrain/structure spacing, Terralith toast fix, Complementary `LOW`, keybinds, ZGC, Xaero/IPN/Tooltips defaults, and particle deduplication. |
 | [**`ANIMAL_DEDUPLICATION_REPORT.md`**](ANIMAL_DEDUPLICATION_REPORT.md) | Species deduplication matrix (17 animal/aquatic mods), ServerCore caps, farm-animal & hide/fur rebalance, Tide/Hybrid/Upgrade Aquatic overrides, bridges, and 22 loot upgrades. |

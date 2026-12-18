@@ -1,0 +1,72 @@
+{
+  "criteria": {
+    "tamed": {
+      "trigger": "minecraft:tame_animal",
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "alexsmobs:flutter"
+            }
+          }
+        ]
+      }
+    },
+    "sit_pet": {
+      "trigger": "minecraft:player_interacted_with_entity",
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "alexsmobs:flutter",
+              "nbt": "{Sitting:1b}"
+            }
+          }
+        ]
+      }
+    },
+    "cmd_stay": {
+      "trigger": "minecraft:player_interacted_with_entity",
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "alexsmobs:flutter",
+              "nbt": "{Command:1}"
+            }
+          }
+        ]
+      }
+    },
+    "cmd_follow": {
+      "trigger": "minecraft:player_interacted_with_entity",
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "alexsmobs:flutter",
+              "nbt": "{Command:2}"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "tamed",
+      "sit_pet",
+      "cmd_stay",
+      "cmd_follow"
+    ]
+  ],
+  "sends_telemetry_event": false
+}

@@ -1,0 +1,88 @@
+{
+  "criteria": {
+    "tamed": {
+      "trigger": "minecraft:tame_animal",
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "alexsmobs:caiman"
+            }
+          }
+        ]
+      }
+    },
+    "sit_pet": {
+      "trigger": "minecraft:player_interacted_with_entity",
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "alexsmobs:caiman",
+              "nbt": "{Sitting:1b}"
+            }
+          }
+        ]
+      }
+    },
+    "caiman_sit": {
+      "trigger": "minecraft:player_interacted_with_entity",
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "alexsmobs:caiman",
+              "nbt": "{CaimanSitting:1b}"
+            }
+          }
+        ]
+      }
+    },
+    "caiman_cmd1": {
+      "trigger": "minecraft:player_interacted_with_entity",
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "alexsmobs:caiman",
+              "nbt": "{CaimanCommand:1}"
+            }
+          }
+        ]
+      }
+    },
+    "caiman_cmd2": {
+      "trigger": "minecraft:player_interacted_with_entity",
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "alexsmobs:caiman",
+              "nbt": "{CaimanCommand:2}"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "tamed",
+      "sit_pet",
+      "caiman_sit",
+      "caiman_cmd1",
+      "caiman_cmd2"
+    ]
+  ],
+  "sends_telemetry_event": false
+}

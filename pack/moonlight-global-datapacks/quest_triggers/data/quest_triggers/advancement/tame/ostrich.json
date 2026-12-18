@@ -1,0 +1,58 @@
+{
+  "criteria": {
+    "tamed": {
+      "trigger": "minecraft:tame_animal",
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "naturalist:ostrich"
+            }
+          }
+        ]
+      }
+    },
+    "sit_pet": {
+      "trigger": "minecraft:player_interacted_with_entity",
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "naturalist:ostrich",
+              "nbt": "{Sitting:1b}"
+            }
+          }
+        ]
+      }
+    },
+    "ride_saddled": {
+      "trigger": "minecraft:started_riding",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "vehicle": {
+                "type": "naturalist:ostrich",
+                "nbt": "{Saddled:1b}"
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "tamed",
+      "sit_pet",
+      "ride_saddled"
+    ]
+  ],
+  "sends_telemetry_event": false
+}

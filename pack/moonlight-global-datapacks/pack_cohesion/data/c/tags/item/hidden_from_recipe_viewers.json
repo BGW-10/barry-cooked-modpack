@@ -664,6 +664,10 @@
     {
       "id": "createdieselgenerators:hammer",
       "required": false
+    },
+    {
+      "id": "createdieselgenerators:wire_cutters",
+      "required": false
     }
   ]
 }

@@ -1,0 +1,29 @@
+{
+  "criteria": {
+    "feed_glow_berries": {
+      "trigger": "minecraft:player_interacted_with_entity",
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "alexsmobs:blue_jay"
+            }
+          }
+        ],
+        "item": {
+          "items": [
+            "minecraft:glow_berries"
+          ]
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "feed_glow_berries"
+    ]
+  ],
+  "sends_telemetry_event": false
+}

@@ -1,6 +1,11 @@
 {
     "components": [
         {
+            "cachedConflicts": [
+                {
+                    "uid": "org.lwjgl"
+                }
+            ],
             "cachedName": "LWJGL 3",
             "cachedVersion": "3.3.3",
             "cachedVolatile": true,
@@ -24,8 +29,16 @@
         {
             "cachedConflicts": [
                 {
-                    "equals": "1.21.1",
-                    "uid": "net.minecraft"
+                    "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "net.fabricmc.fabric-loader"
+                },
+                {
+                    "uid": "net.minecraftforge"
+                },
+                {
+                    "uid": "org.quiltmc.quilt-loader"
                 }
             ],
             "cachedName": "NeoForge",

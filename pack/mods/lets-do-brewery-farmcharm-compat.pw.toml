@@ -1,20 +1,21 @@
-filename = 'letsdo-brewery-neoforge-2.1.14.jar'
-name = "[Let's Do] Brewery - Farm&Charm Compat"
+filename = 'letsdo-brewery-neoforge-2.1.15.jar'
+name = "[Let's Do] Brewery"
 side = 'both'
 x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
 x-prismlauncher-mc-versions = [ '1.21.1' ]
-x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = '2.1.14'
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '2.1.15'
 
 [download]
-hash = 'd4a82f29d107c64eac3efadd8d604f4d388ff0b18102bb4d3ebd49745cc4765be21f74550071d01c97568a87f0574ea348655f74faba7feaf5a8a497520d3bb9'
+hash = '1a3bc29595084aa77dbca274f944cf80ffb07bf3a858278b290f5afb256375e74af7844c0fafd4a1cae191cda7de1dc1cdbdb4a4e86a88c659e5bbc2bb943858'
 hash-format = 'sha512'
 mode = 'url'
-url = 'https://cdn.modrinth.com/data/b7NV2plI/versions/fPV9Ioh1/letsdo-brewery-neoforge-2.1.14.jar'
+url = 'https://cdn.modrinth.com/data/b7NV2plI/versions/8lqtVCng/letsdo-brewery-neoforge-2.1.15.jar'
 
 [update.modrinth]
 mod-id = 'b7NV2plI'
-version = 'fPV9Ioh1'
+version = '8lqtVCng'
 
 [[x-prismlauncher-dependencies]]
 addonId = 'HJetCzWo'

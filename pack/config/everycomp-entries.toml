@@ -343,6 +343,7 @@
 			highley_gate = true
 			stockade_fence = true
 			horse_fence = true
+			curved_gate = true
 
 		[entries.wood_type.mcwlights]
 			soul_tiki_torch = true

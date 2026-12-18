@@ -35,6 +35,12 @@
                         "count": 1
                       }
                     ],
+                    "ftbquests": [
+                      {
+                        "id": "ftbquests:book",
+                        "count": 1
+                      }
+                    ],
                     "patchouli": [
                       {
                         "id": "patchouli:guide_book",

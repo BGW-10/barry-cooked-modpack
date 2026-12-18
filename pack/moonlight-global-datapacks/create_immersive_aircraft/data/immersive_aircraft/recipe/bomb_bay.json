@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ITI",
+    "ACA"
+  ],
+  "key": {
+    "I": {
+      "tag": "c:plates/iron"
+    },
+    "T": {
+      "item": "minecraft:tnt"
+    },
+    "A": {
+      "item": "create:andesite_alloy"
+    },
+    "C": {
+      "item": "create:chute"
+    }
+  },
+  "result": {
+    "id": "immersive_aircraft:bomb_bay",
+    "count": 1
+  }
+}

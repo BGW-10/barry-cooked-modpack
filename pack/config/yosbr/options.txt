@@ -54,3 +54,4 @@ key_key.ars_additions.open_lectern:key.keyboard.o:ALT
 key_keybinds.bettercombat.feint:key.keyboard.r:ALT
 key_keybinds.bettercombat.toggle_mine_with_weapons:key.keyboard.semicolon
 key_key.jetpack.activate_elytra.description:key.keyboard.g:ALT
+key_key.ftbquests.quests:key.keyboard.l:ALT

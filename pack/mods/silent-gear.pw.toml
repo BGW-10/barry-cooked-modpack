@@ -1,21 +1,30 @@
-filename = 'silent-gear-1.21.1-neoforge-4.2.2.jar'
+filename = 'silent-gear-1.21.1-neoforge-4.2.7.jar'
 name = 'Silent Gear'
 side = 'both'
 x-prismlauncher-loaders = [ 'neoforge' ]
-x-prismlauncher-mc-versions = [ '1.21', '1.21.1' ]
-x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = '4.2.2'
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'Beta'
+x-prismlauncher-version-number = '1.21.1-4.2.7'
 
 [download]
-hash = '314613f337a309f3faefc487724d38b7e107f01e00b4b8a6e80df40b1c3f2ebcfd5bc961d0fe12a61b191d91fa018d3244504d8b36ed64630c84949bd51502e1'
+hash = '41668babf9bab025ba62eb2290b17dbf655da76e94334f1cbb8c1cc2d48677349fc657a7d635d02ee5332e578c06725ed359fbcb2b866b9ba6a1cf12b5574109'
 hash-format = 'sha512'
 mode = 'url'
-url = 'https://cdn.modrinth.com/data/73mSSnCf/versions/Q604ANWy/silent-gear-1.21.1-neoforge-4.2.2.jar'
+url = 'https://cdn.modrinth.com/data/73mSSnCf/versions/wahfTeHJ/silent-gear-1.21.1-neoforge-4.2.7.jar'
 
 [update.modrinth]
 mod-id = '73mSSnCf'
-version = 'Q604ANWy'
+version = 'wahfTeHJ'
 
 [[x-prismlauncher-dependencies]]
 addonId = 'BQhuHQo4'
 type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'vvuO3ImH'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'u6dRKJwZ'
+type = 'OPTIONAL'

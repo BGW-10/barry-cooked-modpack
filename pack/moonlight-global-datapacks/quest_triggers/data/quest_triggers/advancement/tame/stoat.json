@@ -1,0 +1,56 @@
+{
+  "criteria": {
+    "tamed": {
+      "trigger": "minecraft:tame_animal",
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "clutterbestiary:stoat"
+            }
+          }
+        ]
+      }
+    },
+    "sit_pet": {
+      "trigger": "minecraft:player_interacted_with_entity",
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "clutterbestiary:stoat",
+              "nbt": "{Sitting:1b}"
+            }
+          }
+        ]
+      }
+    },
+    "sit_pet_alt": {
+      "trigger": "minecraft:player_interacted_with_entity",
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "clutterbestiary:stoat",
+              "nbt": "{IsSitting:1b}"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "tamed",
+      "sit_pet",
+      "sit_pet_alt"
+    ]
+  ],
+  "sends_telemetry_event": false
+}

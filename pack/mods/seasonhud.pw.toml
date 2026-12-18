@@ -1,0 +1,54 @@
+filename = 'seasonhud-neoforge-1.21.1-2.0.12.jar'
+name = 'SeasonHud'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.21', '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '1.21.1-2.0.12'
+
+[download]
+hash = '00d5c44f814483c73374af43e42b6613277683ad4c7f914775e830db2c8e1287be77d57d75f5d851e5881116a3b5201023ef2ca0eda61d49352f63623facbae3'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/VNjUn3NA/versions/re5UdGel/seasonhud-neoforge-1.21.1-2.0.12.jar'
+
+[update.modrinth]
+mod-id = 'VNjUn3NA'
+version = 're5UdGel'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'lfHFW1mp'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'TfCsmTLI'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'vvuO3ImH'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '4hwXMFif'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'JkSi2Fzx'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'e0bNACJD'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '1bokaNcj'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'JaCEZUhg'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'jtmvUHXj'
+type = 'OPTIONAL'

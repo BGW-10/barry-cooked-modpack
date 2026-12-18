@@ -1,6 +1,6 @@
 # Barry Cooked — Pack Customizations
 
-Master registry for **Barry Cooked** (`Minecraft 1.21.1` / `NeoForge 21.1.268`). Only the **70 paths** in [`tracked-configs.txt`](../tracked-configs.txt) are synced into `pack/` and tracked in Git.
+Master registry for **Barry Cooked** (`Minecraft 1.21.1` / `NeoForge 21.1.268`). Only the **74 paths** in [`tracked-configs.txt`](../tracked-configs.txt) are synced into `pack/` and tracked in Git.
 
 ---
 
@@ -36,7 +36,7 @@ Master registry for **Barry Cooked** (`Minecraft 1.21.1` / `NeoForge 21.1.268`).
 | `create_mobile_packages-server.toml` | Logistics balance | Capped `beeMaxDistance = 256` to keep trains/hypertubes relevant. |
 | `artifacts/general.toml` | Loot pacing | `artifactRarity = 1.35`, underground `campsiteCount = 24`. |
 | `Veinminer/settings.json` | QoL | `mergeItemDrops: true`; update checker suppressed. |
-| `eccentrictome-common.toml` | Guidebook unif. | Whitelisted 9 extra pack manuals (incl. `silentgear:material_book`) + Ars Nouveau addon aliases. |
+| `eccentrictome-common.toml` | Guidebook unif. | Whitelisted 10 extra pack manuals (incl. `ftbquests:book` & `silentgear:material_book`) + Ars Nouveau addon aliases. |
 | `ars_nouveau-common.toml` | Starter book & worldgen | Disabled loose login `spawnBook = false` *(pre-loaded in starter Tome)* and lowered `archwoodForest = 1` *(from `2`)*. |
 | `ars_elemental-common.toml` | Worldgen pacing | Sets `extra_biomes = 0` to disable the 5 extra single-color Archwood forests (preserving `archwood_forest` + scattered Overworld Archwood trees). |
 | `silentgear-common.toml` | Starter book cleanup | Disabled loose `spawn_with_material_book = false` *(pre-loaded in starter Tome; `spawn_with_starter_blueprints = true` kept)*. |
@@ -57,12 +57,16 @@ Master registry for **Barry Cooked** (`Minecraft 1.21.1` / `NeoForge 21.1.268`).
 | `immersive_aircraft.json` | Aircraft fuel & safety | Sets `fuelConsumption = 1.25`, keeps crashes/weapons non-destructive, and registers Create Diesel Generators & C&A liquid fuels (`plant_oil`/`seed_oil`, `ethanol`/`bioethanol`, `biodiesel`, `diesel`, `gasoline`) in `fluidFuelList`. |
 | `apotheosis/apothic_attributes.cfg` | UI overlap fix | Moves the Apothic Attributes inventory button to `top_left` (`x = 3, y = 3`) inside the player preview box so it doesn't overlap the Accessories button (`top_right`). |
 | `moblassos-server.toml` | Mob Lassos balance | Sets Golden, Aqua, Hostile, and Emerald lasso hold timers to `300s` (5 min) while keeping Diamond Lasso unlimited (`-1`). |
+| `streamsreflowing.properties` | River current balance | Lowers `playerPush` (`1.2 → 0.55`) and `itemDriftSpeed` (`1.5 → 0.7`) so rivers still flow while staying comfortable for wading and bridge building (`boatPush=2.0` kept). |
 | `streamsreflowing-client.properties` | Particle dedup & perf | Sets `waterfallFoam=1` (Particular owns waterfall foam), `particlesOnVanillaWater=false`, `streamParticleScanRadius=64`, and `maxStreamParticlesPerTick=150`. |
 | `dynamic_fps.json` | Background GPU/FPS | Sets `invisible` to `0` FPS (prevents minimized 100% GPU spike), `unfocused` to `15` FPS, `hovered` to `60` FPS, `run_garbage_collector: false`, and disables `battery_tracker` / `download_natives`. |
 | `travelerstitles-neoforge-1_21.toml` | HUD layout | Raises Biome & Waystone transition `Text Y Offset` from `-33` to `-48` (cleanly above crosshair, clear of Jade). |
 | `friendsandfoes.json` | Spawn balance | Lowers Mauler weights in Savanna (`32 → 8`) and Badlands (`16 → 8`) so savannas stay diverse under ServerCore caps. |
 | `mowziesmobs-common.toml` | Spawn balance | Trims Foliaath (`70 → 30`) and Naga (`20 → 12`) spawn rates. |
 | `meadow-common.toml` | Nether spawn balance | Lowers `warpedCowSpawnWeight` (`60 → 15`) in Warped Forests. |
+| `seasonhud-client.toml` | Season HUD | Integrates under Xaero's Minimap (`enable_minimap_integration = true`, `enable_show_sub_season = true`, `enable_show_day = "SHOW_DAY"`; server `need_calendar` defaults to `false`). |
+| `ftblibrary-client.snbt` | Sidebar cleanup | Trims inventory sidebar to Quests + My Team icons; hides OP/clutter buttons. |
+| `ftbquests/quests/` | Questbook data | `minecraft/config/ftbquests/quests/` → `pack/config/ftbquests/quests/` (`data.snbt`, `chapter_groups.snbt`, `chapters/*.snbt`, `lang/en_us.snbt`; edited in-game via `/ftbquests editing_mode`, flexible progression, non-consuming tasks, `drop_book_on_death: false`; **Wildlife & Menagerie** group with `3` chapters / `437` quests covering every Canonical tameable [auto-tracked via `67` silent `quest_triggers:tame/*` advancements], land/sky, and ocean/reef creature, pet gear, field tools, `8` Shark Plushies, and `15` Axolotl Bucket variants). |
 | `patchouli_books/barry_cooked_guide/` | Controls & pack guide | Custom Patchouli **Barry Cooked Field Guide** (`4` categories, `7` entries) with live `$(k:...)` keybind macros covering pack hotkeys and rules, pre-loaded in the starter Eccentric Tome. |
 
 ---
@@ -73,7 +77,7 @@ Applied once on first launch via **YOSBR** so personal player tweaks persist acr
 - **`options.txt`:** Locks bottom-to-top load order for all **16 resource packs + `barry_cooked_resources`**, `enableVsync:false`, `maxFps:260`, format-warning suppressions, and curated conflict-free keybinds.
 - **`config/emi.css`:** Binds `view-stack-tree = "key.keyboard.t"` (`T` opens EMI Recipe Tree on hover).
 - **`config/iris.properties` + `shaderpacks/ComplementaryReimagined_r5.10.zip.txt`:** Enables `ComplementaryReimagined_r5.10.zip` at a performance-tuned **`LOW` preset** (shadows `OFF`).
-- **`config/DistantHorizons.toml`:** `128`-chunk LOD radius, `TWO_BLOCKS` / `LOW` quality, `SINGLE_PASS` fade, `4` threads.
+- **`config/DistantHorizons.toml`:** `128`-chunk LOD radius, `TWO_BLOCKS` / `LOW` quality, `SINGLE_PASS` fade, `4` threads, `enableAutoUpdater = false`.
 - **`config/inventoryprofilesnext/inventoryprofiles.json`:** Disables Profiles/corner buttons/hover highlights/tool-swap alerts, hides Auto-Refill arrows, and sets slot locking to `LEFT_CONTROL`.
 - **`config/jade/jade.json`:** Sets `"fluidMode": "FALLBACK"` so Jade looks through water to identify underwater blocks/mobs.
 - **`config/xaero/`:** Sets player head radar icons (`"icons": 2.0`), purple World Map player arrow (`arrow_color = 4`), cave maps, and Vanilla map colors.
@@ -88,9 +92,11 @@ Applied once on first launch via **YOSBR** so personal player tweaks persist acr
 | **`animal_deduplication/`** | `157` | Canonical vs. Retired wildlife across 17 mods (Tide, Naturalist, Primal, Hybrid/Upgrade Aquatic, Hybrid Birds, Fish of Thieves), farm-animal boost, `#c:leathers`/`#c:feathers`/`#c:strings`, 18 drop bridges, 3 guild commissions, 22 wildlife + 3 bounty loot upgrades. | [`ANIMAL_DEDUPLICATION_REPORT.md`](ANIMAL_DEDUPLICATION_REPORT.md) |
 | **`food_unification/`** | `195` | Canonical vs. Retired crops (8 pairs) & DTN culinary foods (5 dishes + 3 rice intermediates), `#c:` food/dairy/salt/seafood/meat tags, `#doggytalents:whitelist_food`, Overworld `tall_grass` seed pool, 14 block loot tables, 17 conversions + starter Koji. | [`BALANCE_AND_UNIFICATION.md`](BALANCE_AND_UNIFICATION.md) |
 | **`waystones_balance/`** | `26` | Disables from-scratch crafting (`neoforge:false`) for all 10 Waystones and 15 Sharestones (Scrolls, Warp Stones, Warp Plates, and Portstones stay craftable). | [`BALANCE_AND_UNIFICATION.md`](BALANCE_AND_UNIFICATION.md) |
-| **`pack_cohesion/`** | `36` | Biofuel/fermentable & Serene Seasons crop tags, 7 vanilla anti-grind loot tables, 6-book starter Eccentric Tome + Field Guide recipe, `playersSleepingPercentage 50`, `#hapi:net_catchable`, disabled `createdieselgenerators:hammer` (+ 6 hammering recipes), `166` hidden EMI items (`#c:hidden_from_recipe_viewers`), and `terralith:toast` fix. | [`BALANCE_AND_UNIFICATION.md`](BALANCE_AND_UNIFICATION.md) |
+| **`pack_cohesion/`** | `29` | Biofuel/fermentable & Serene Seasons crop tags, 7 vanilla anti-grind loot tables, 7-book starter Eccentric Tome + Field Guide recipe, `playersSleepingPercentage 50`, `#hapi:net_catchable`, `167` hidden EMI items (`#c:hidden_from_recipe_viewers`), and `terralith:toast` fix. | [`BALANCE_AND_UNIFICATION.md`](BALANCE_AND_UNIFICATION.md) |
+| **`quest_triggers/`** | `68` | Silent hidden FTB Quests advancement triggers (`67` `quest_triggers:tame/*` taming & retroactive-credit advancements for Chapter 1). | [`CUSTOMIZATIONS.md`](CUSTOMIZATIONS.md#2-keybinds-progression--visual-polish) |
+| **`create_balance/`** | `22` | Disabled `createdieselgenerators:hammer` (+ 6 hammering), `wire_cutters` (+ 10 wire cutting), & `silentgear:iron_rod`, and shaped `create:{,red_}sand_paper` (`["SS", "PP"] → 2×`) collision fixes. | [`BALANCE_AND_UNIFICATION.md`](BALANCE_AND_UNIFICATION.md) |
 | **`create_refined_storage/`** | `30` | Create 6 progression for **Refined Storage 2** (`28` recipes) & **ExtraStorage** (`1`): `silicon` Milling, Heated Mixing alloys, Compacting `processor_binding`, Sequenced Assembly processors (`Redstone → Polished Rose Quartz → Electron Tube`) & `machine_casing` & `raw_neural_processor`, Deploying cores, Brass/Vault/Display/Crafter/Redstone Link machines, Mechanical Crafting `controller`, and `2× #c:plates/brass` `upgrade`. | [`BALANCE_AND_UNIFICATION.md`](BALANCE_AND_UNIFICATION.md) |
-| **`create_immersive_aircraft/`** | `23` | `22` Create-integrated aircraft recipes (`20` `immersive_aircraft` adapted from `nicky__21` with `bamboo_hopper` balanced to Hulls, plus `2` Mechanical Crafting recipes for `man_of_many_planes`). | [`BALANCE_AND_UNIFICATION.md`](BALANCE_AND_UNIFICATION.md) |
+| **`create_immersive_aircraft/`** | `30` | All `29` Create-integrated aircraft/upgrade recipes (`27` `immersive_aircraft` covering airframes, engines, gyroscopes, and weapons/utilities + `2` Mechanical Crafting recipes for `man_of_many_planes`). | [`BALANCE_AND_UNIFICATION.md`](BALANCE_AND_UNIFICATION.md) |
 | **`create_mob_lassos/`** | `6` | `5` Create-tiered 3×3 `moblassos` crafting overrides (`golden_sheet`, `copper_sheet`, `brass_sheet` + `electron_tube`, `sturdy_sheet` + `precision_mechanism`). | [`BALANCE_AND_UNIFICATION.md`](BALANCE_AND_UNIFICATION.md) |
 | **`create_modular_routers/`** | `7` | Gates `modularrouters` behind Create 6 Brass Age (`modular_router` & `blank_{module,upgrade}` Sequenced Assembly, `augment_core` Deploying, `redstone_link`/`electron_tube` high-tier modules). | [`BALANCE_AND_UNIFICATION.md`](BALANCE_AND_UNIFICATION.md) |
 | **`create_compasses/`** | `3` | Gates `naturescompass` (Brass + Polished Rose Quartz) and `explorerscompass` (Mechanical Crafting + Precision Mechanism) behind Create progression. | [`BALANCE_AND_UNIFICATION.md`](BALANCE_AND_UNIFICATION.md) |

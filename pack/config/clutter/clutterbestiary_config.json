@@ -377,7 +377,7 @@
   },
   "woodpecker_spawn_enabled": {
     "comment": "Enable woodpecker spawning?",
-    "value": false
+    "value": true
   },
   "coati_spawn_weight": {
     "comment": "Spawn weight for coati.",
@@ -401,6 +401,10 @@
   },
   "red_panda_min_group_size": {
     "comment": "Minimum group size for red_panda.",
+    "value": 2
+  },
+  "config_version": {
+    "comment": "Used to update older config files. Do not change.",
     "value": 2
   },
   "chameleon_max_group_size": {

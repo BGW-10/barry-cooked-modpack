@@ -1,0 +1,36 @@
+{
+  "criteria": {
+    "incubate": {
+      "trigger": "aether:incubation_trigger",
+      "conditions": {
+        "item": {
+          "items": "#aether:moa_eggs"
+        }
+      }
+    },
+    "ride_grown": {
+      "trigger": "minecraft:started_riding",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "vehicle": {
+                "type": "aether:moa",
+                "nbt": "{PlayerGrown:1b}"
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "incubate",
+      "ride_grown"
+    ]
+  ],
+  "sends_telemetry_event": false
+}

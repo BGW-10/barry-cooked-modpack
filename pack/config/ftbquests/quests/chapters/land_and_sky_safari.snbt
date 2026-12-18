@@ -1,0 +1,2275 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "land_and_sky_safari"
+	group: "1900000000000001"
+	icon: {
+		id: "minecraft:spyglass"
+	}
+	id: "1A00000000000002"
+	images: [ ]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "minecraft:spyglass"
+			}
+			id: "2A00000000000059"
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				id: "3A00000000000059"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "minecraft:spyglass"
+			}
+			id: "2A0000000000005A"
+			tasks: [{
+				id: "3A0000000000005A"
+				item: {
+					count: 1
+					id: "minecraft:spyglass"
+				}
+				type: "item"
+			}]
+			x: 0.0d
+			y: 1.25d
+		}
+		{
+			icon: {
+				id: "exposure:camera"
+			}
+			id: "2A0000000000005B"
+			tasks: [{
+				id: "3A0000000000005B"
+				item: {
+					count: 1
+					id: "exposure:camera"
+				}
+				type: "item"
+			}]
+			x: 1.15d
+			y: 1.25d
+		}
+		{
+			icon: {
+				id: "wildernature:bounty_board"
+			}
+			id: "2A0000000000005C"
+			tasks: [{
+				id: "3A0000000000005C"
+				item: {
+					count: 1
+					id: "wildernature:bounty_board"
+				}
+				type: "item"
+			}]
+			x: 2.3d
+			y: 1.25d
+		}
+		{
+			icon: {
+				id: "clutterbestiary:butterfly_elytra_smithing_template"
+			}
+			id: "2A0000000000005D"
+			tasks: [{
+				id: "3A0000000000005D"
+				item: {
+					count: 1
+					id: "clutterbestiary:butterfly_elytra_smithing_template"
+				}
+				type: "item"
+			}]
+			x: 3.45d
+			y: 1.25d
+		}
+		{
+			icon: {
+				id: "minecraft:grass_block"
+			}
+			id: "2A0000000000005E"
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				id: "3A0000000000005E"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			icon: {
+				id: "minecraft:cow_spawn_egg"
+			}
+			id: "2A0000000000005F"
+			tasks: [{
+				id: "3A0000000000005F"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "minecraft:cow"
+				type: "observation"
+			}]
+			x: 0.0d
+			y: 4.25d
+		}
+		{
+			icon: {
+				id: "minecraft:mooshroom_spawn_egg"
+			}
+			id: "2A00000000000060"
+			tasks: [{
+				id: "3A00000000000060"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "minecraft:mooshroom"
+				type: "observation"
+			}]
+			x: 1.15d
+			y: 4.25d
+		}
+		{
+			icon: {
+				id: "minecraft:pig_spawn_egg"
+			}
+			id: "2A00000000000061"
+			tasks: [{
+				id: "3A00000000000061"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "minecraft:pig"
+				type: "observation"
+			}]
+			x: 2.3d
+			y: 4.25d
+		}
+		{
+			icon: {
+				id: "minecraft:sheep_spawn_egg"
+			}
+			id: "2A00000000000062"
+			tasks: [{
+				id: "3A00000000000062"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "minecraft:sheep"
+				type: "observation"
+			}]
+			x: 3.45d
+			y: 4.25d
+		}
+		{
+			icon: {
+				id: "minecraft:chicken_spawn_egg"
+			}
+			id: "2A00000000000063"
+			tasks: [{
+				id: "3A00000000000063"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "minecraft:chicken"
+				type: "observation"
+			}]
+			x: 4.6d
+			y: 4.25d
+		}
+		{
+			icon: {
+				id: "minecraft:rabbit_spawn_egg"
+			}
+			id: "2A00000000000064"
+			tasks: [{
+				id: "3A00000000000064"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "minecraft:rabbit"
+				type: "observation"
+			}]
+			x: 5.75d
+			y: 4.25d
+		}
+		{
+			icon: {
+				id: "minecraft:fox_spawn_egg"
+			}
+			id: "2A00000000000065"
+			tasks: [{
+				id: "3A00000000000065"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "minecraft:fox"
+				type: "observation"
+			}]
+			x: 6.9d
+			y: 4.25d
+		}
+		{
+			icon: {
+				id: "minecraft:ocelot_spawn_egg"
+			}
+			id: "2A00000000000066"
+			tasks: [{
+				id: "3A00000000000066"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "minecraft:ocelot"
+				type: "observation"
+			}]
+			x: 8.05d
+			y: 4.25d
+		}
+		{
+			icon: {
+				id: "minecraft:panda_spawn_egg"
+			}
+			id: "2A00000000000067"
+			tasks: [{
+				id: "3A00000000000067"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "minecraft:panda"
+				type: "observation"
+			}]
+			x: 9.2d
+			y: 4.25d
+		}
+		{
+			icon: {
+				id: "minecraft:polar_bear_spawn_egg"
+			}
+			id: "2A00000000000068"
+			tasks: [{
+				id: "3A00000000000068"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "minecraft:polar_bear"
+				type: "observation"
+			}]
+			x: 10.35d
+			y: 4.25d
+		}
+		{
+			icon: {
+				id: "minecraft:goat_spawn_egg"
+			}
+			id: "2A00000000000069"
+			tasks: [{
+				id: "3A00000000000069"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "minecraft:goat"
+				type: "observation"
+			}]
+			x: 0.0d
+			y: 5.5d
+		}
+		{
+			icon: {
+				id: "minecraft:bee_spawn_egg"
+			}
+			id: "2A0000000000006A"
+			tasks: [{
+				id: "3A0000000000006A"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "minecraft:bee"
+				type: "observation"
+			}]
+			x: 1.15d
+			y: 5.5d
+		}
+		{
+			icon: {
+				id: "minecraft:bat_spawn_egg"
+			}
+			id: "2A0000000000006B"
+			tasks: [{
+				id: "3A0000000000006B"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "minecraft:bat"
+				type: "observation"
+			}]
+			x: 2.3d
+			y: 5.5d
+		}
+		{
+			icon: {
+				id: "minecraft:armadillo_spawn_egg"
+			}
+			id: "2A0000000000006C"
+			tasks: [{
+				id: "3A0000000000006C"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "minecraft:armadillo"
+				type: "observation"
+			}]
+			x: 3.45d
+			y: 5.5d
+		}
+		{
+			icon: {
+				id: "minecraft:sniffer_spawn_egg"
+			}
+			id: "2A0000000000006D"
+			tasks: [{
+				id: "3A0000000000006D"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "minecraft:sniffer"
+				type: "observation"
+			}]
+			x: 4.6d
+			y: 5.5d
+		}
+		{
+			icon: {
+				id: "minecraft:frog_spawn_egg"
+			}
+			id: "2A0000000000006E"
+			tasks: [{
+				id: "3A0000000000006E"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "minecraft:frog"
+				type: "observation"
+			}]
+			x: 5.75d
+			y: 5.5d
+		}
+		{
+			icon: {
+				id: "minecraft:tadpole_spawn_egg"
+			}
+			id: "2A0000000000006F"
+			tasks: [{
+				id: "3A0000000000006F"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "minecraft:tadpole"
+				type: "observation"
+			}]
+			x: 6.9d
+			y: 5.5d
+		}
+		{
+			icon: {
+				id: "minecraft:turtle_spawn_egg"
+			}
+			id: "2A00000000000070"
+			tasks: [{
+				id: "3A00000000000070"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "minecraft:turtle"
+				type: "observation"
+			}]
+			x: 8.05d
+			y: 5.5d
+		}
+		{
+			icon: {
+				id: "minecraft:allay_spawn_egg"
+			}
+			id: "2A00000000000071"
+			tasks: [{
+				id: "3A00000000000071"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "minecraft:allay"
+				type: "observation"
+			}]
+			x: 9.2d
+			y: 5.5d
+		}
+		{
+			icon: {
+				id: "minecraft:strider_spawn_egg"
+			}
+			id: "2A00000000000072"
+			tasks: [{
+				id: "3A00000000000072"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "minecraft:strider"
+				type: "observation"
+			}]
+			x: 10.35d
+			y: 5.5d
+		}
+		{
+			icon: {
+				id: "minecraft:spyglass"
+			}
+			id: "2A00000000000073"
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				id: "3A00000000000073"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 7.25d
+		}
+		{
+			icon: {
+				id: "primal:deer_spawn_egg"
+			}
+			id: "2A00000000000074"
+			tasks: [{
+				id: "3A00000000000074"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "primal:deer"
+				type: "observation"
+			}]
+			x: 0.0d
+			y: 8.5d
+		}
+		{
+			icon: {
+				id: "naturalist:black_bear_spawn_egg"
+			}
+			id: "2A00000000000075"
+			tasks: [{
+				id: "3A00000000000075"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "naturalist:black_bear"
+				type: "observation"
+			}]
+			x: 1.15d
+			y: 8.5d
+		}
+		{
+			icon: {
+				id: "naturalist:boar_spawn_egg"
+			}
+			id: "2A00000000000076"
+			tasks: [{
+				id: "3A00000000000076"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "naturalist:boar"
+				type: "observation"
+			}]
+			x: 2.3d
+			y: 8.5d
+		}
+		{
+			icon: {
+				id: "naturalist:hippo_spawn_egg"
+			}
+			id: "2A00000000000077"
+			tasks: [{
+				id: "3A00000000000077"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "naturalist:hippo"
+				type: "observation"
+			}]
+			x: 3.45d
+			y: 8.5d
+		}
+		{
+			icon: {
+				id: "naturalist:mammoth_spawn_egg"
+			}
+			id: "2A00000000000078"
+			tasks: [{
+				id: "3A00000000000078"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "naturalist:mammoth"
+				type: "observation"
+			}]
+			x: 4.6d
+			y: 8.5d
+		}
+		{
+			icon: {
+				id: "naturalist:mole_spawn_egg"
+			}
+			id: "2A00000000000079"
+			tasks: [{
+				id: "3A00000000000079"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "naturalist:mole"
+				type: "observation"
+			}]
+			x: 5.75d
+			y: 8.5d
+		}
+		{
+			icon: {
+				id: "naturalist:ant_spawn_egg"
+			}
+			id: "2A0000000000007A"
+			tasks: [{
+				id: "3A0000000000007A"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "naturalist:ant"
+				type: "observation"
+			}]
+			x: 6.9d
+			y: 8.5d
+		}
+		{
+			icon: {
+				id: "alexsmobs:spawn_egg_anteater"
+			}
+			id: "2A0000000000007B"
+			tasks: [{
+				id: "3A0000000000007B"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "alexsmobs:anteater"
+				type: "observation"
+			}]
+			x: 8.05d
+			y: 8.5d
+		}
+		{
+			icon: {
+				id: "alexsmobs:spawn_egg_bison"
+			}
+			id: "2A0000000000007C"
+			tasks: [{
+				id: "3A0000000000007C"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "alexsmobs:bison"
+				type: "observation"
+			}]
+			x: 9.2d
+			y: 8.5d
+		}
+		{
+			icon: {
+				id: "alexsmobs:spawn_egg_gazelle"
+			}
+			id: "2A0000000000007D"
+			tasks: [{
+				id: "3A0000000000007D"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "alexsmobs:gazelle"
+				type: "observation"
+			}]
+			x: 10.35d
+			y: 8.5d
+		}
+		{
+			icon: {
+				id: "alexsmobs:spawn_egg_gelada_monkey"
+			}
+			id: "2A0000000000007E"
+			tasks: [{
+				id: "3A0000000000007E"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "alexsmobs:gelada_monkey"
+				type: "observation"
+			}]
+			x: 0.0d
+			y: 9.75d
+		}
+		{
+			icon: {
+				id: "alexsmobs:spawn_egg_jerboa"
+			}
+			id: "2A0000000000007F"
+			tasks: [{
+				id: "3A0000000000007F"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "alexsmobs:jerboa"
+				type: "observation"
+			}]
+			x: 1.15d
+			y: 9.75d
+		}
+		{
+			icon: {
+				id: "alexsmobs:spawn_egg_maned_wolf"
+			}
+			id: "2A00000000000080"
+			tasks: [{
+				id: "3A00000000000080"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "alexsmobs:maned_wolf"
+				type: "observation"
+			}]
+			x: 2.3d
+			y: 9.75d
+		}
+		{
+			icon: {
+				id: "alexsmobs:spawn_egg_moose"
+			}
+			id: "2A00000000000081"
+			tasks: [{
+				id: "3A00000000000081"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "alexsmobs:moose"
+				type: "observation"
+			}]
+			x: 3.45d
+			y: 9.75d
+		}
+		{
+			icon: {
+				id: "alexsmobs:spawn_egg_platypus"
+			}
+			id: "2A00000000000082"
+			tasks: [{
+				id: "3A00000000000082"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "alexsmobs:platypus"
+				type: "observation"
+			}]
+			x: 4.6d
+			y: 9.75d
+		}
+		{
+			icon: {
+				id: "alexsmobs:spawn_egg_rhinoceros"
+			}
+			id: "2A00000000000083"
+			tasks: [{
+				id: "3A00000000000083"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "alexsmobs:rhinoceros"
+				type: "observation"
+			}]
+			x: 5.75d
+			y: 9.75d
+		}
+		{
+			icon: {
+				id: "alexsmobs:spawn_egg_seal"
+			}
+			id: "2A00000000000084"
+			tasks: [{
+				id: "3A00000000000084"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "alexsmobs:seal"
+				type: "observation"
+			}]
+			x: 6.9d
+			y: 9.75d
+		}
+		{
+			icon: {
+				id: "alexsmobs:spawn_egg_skunk"
+			}
+			id: "2A00000000000085"
+			tasks: [{
+				id: "3A00000000000085"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "alexsmobs:skunk"
+				type: "observation"
+			}]
+			x: 8.05d
+			y: 9.75d
+		}
+		{
+			icon: {
+				id: "alexsmobs:spawn_egg_snow_leopard"
+			}
+			id: "2A00000000000086"
+			tasks: [{
+				id: "3A00000000000086"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "alexsmobs:snow_leopard"
+				type: "observation"
+			}]
+			x: 9.2d
+			y: 9.75d
+		}
+		{
+			icon: {
+				id: "alexsmobs:spawn_egg_tasmanian_devil"
+			}
+			id: "2A00000000000087"
+			tasks: [{
+				id: "3A00000000000087"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "alexsmobs:tasmanian_devil"
+				type: "observation"
+			}]
+			x: 10.35d
+			y: 9.75d
+		}
+		{
+			icon: {
+				id: "alexsmobs:spawn_egg_tiger"
+			}
+			id: "2A00000000000088"
+			tasks: [{
+				id: "3A00000000000088"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "alexsmobs:tiger"
+				type: "observation"
+			}]
+			x: 0.0d
+			y: 11.0d
+		}
+		{
+			icon: {
+				id: "wildernature:beaver_spawn_egg"
+			}
+			id: "2A00000000000089"
+			tasks: [{
+				id: "3A00000000000089"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "wildernature:beaver"
+				type: "observation"
+			}]
+			x: 1.15d
+			y: 11.0d
+		}
+		{
+			icon: {
+				id: "wildernature:minisheep_spawn_egg"
+			}
+			id: "2A0000000000008A"
+			tasks: [{
+				id: "3A0000000000008A"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "wildernature:minisheep"
+				type: "observation"
+			}]
+			x: 2.3d
+			y: 11.0d
+		}
+		{
+			icon: {
+				id: "wildernature:squirrel_spawn_egg"
+			}
+			id: "2A0000000000008B"
+			tasks: [{
+				id: "3A0000000000008B"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "wildernature:squirrel"
+				type: "observation"
+			}]
+			x: 3.45d
+			y: 11.0d
+		}
+		{
+			icon: {
+				id: "wildernature:swift_fox_spawn_egg"
+			}
+			id: "2A0000000000008C"
+			tasks: [{
+				id: "3A0000000000008C"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "wildernature:swift_fox"
+				type: "observation"
+			}]
+			x: 4.6d
+			y: 11.0d
+		}
+		{
+			icon: {
+				id: "crittersandcompanions:otter_spawn_egg"
+			}
+			id: "2A0000000000008D"
+			tasks: [{
+				id: "3A0000000000008D"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "crittersandcompanions:otter"
+				type: "observation"
+			}]
+			x: 5.75d
+			y: 11.0d
+		}
+		{
+			icon: {
+				id: "meadow:highland_wooly_cow_spawn_egg"
+			}
+			id: "2A0000000000008E"
+			tasks: [{
+				id: "3A0000000000008E"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "meadow:wooly_cow"
+				type: "observation"
+			}]
+			x: 6.9d
+			y: 11.0d
+		}
+		{
+			icon: {
+				id: "meadow:umbra_wooly_cow_spawn_egg"
+			}
+			id: "2A0000000000008F"
+			tasks: [{
+				id: "3A0000000000008F"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "meadow:umbra_cow"
+				type: "observation"
+			}]
+			x: 8.05d
+			y: 11.0d
+		}
+		{
+			icon: {
+				id: "meadow:warped_wooly_cow_spawn_egg"
+			}
+			id: "2A00000000000090"
+			tasks: [{
+				id: "3A00000000000090"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "meadow:warped_cow"
+				type: "observation"
+			}]
+			x: 9.2d
+			y: 11.0d
+		}
+		{
+			icon: {
+				id: "meadow:water_buffalo_spawn_egg"
+			}
+			id: "2A00000000000091"
+			tasks: [{
+				id: "3A00000000000091"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "meadow:water_buffalo"
+				type: "observation"
+			}]
+			x: 10.35d
+			y: 11.0d
+		}
+		{
+			icon: {
+				id: "friendsandfoes:glare_spawn_egg"
+			}
+			id: "2A00000000000092"
+			tasks: [{
+				id: "3A00000000000092"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "friendsandfoes:glare"
+				type: "observation"
+			}]
+			x: 0.0d
+			y: 12.25d
+		}
+		{
+			icon: {
+				id: "friendsandfoes:moobloom_spawn_egg"
+			}
+			id: "2A00000000000093"
+			tasks: [{
+				id: "3A00000000000093"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "friendsandfoes:moobloom"
+				type: "observation"
+			}]
+			x: 1.15d
+			y: 12.25d
+		}
+		{
+			icon: {
+				id: "friendsandfoes:mauler_spawn_egg"
+			}
+			id: "2A00000000000094"
+			tasks: [{
+				id: "3A00000000000094"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "friendsandfoes:mauler"
+				type: "observation"
+			}]
+			x: 2.3d
+			y: 12.25d
+		}
+		{
+			icon: {
+				id: "ribbits:ribbit_fisherman_spawn_egg"
+			}
+			id: "2A00000000000095"
+			tasks: [{
+				id: "3A00000000000095"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "ribbits:ribbit"
+				type: "observation"
+			}]
+			x: 3.45d
+			y: 12.25d
+		}
+		{
+			icon: {
+				id: "primal:crocodile_spawn_egg"
+			}
+			id: "2A00000000000096"
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				id: "3A00000000000096"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 14.0d
+		}
+		{
+			icon: {
+				id: "primal:crocodile_spawn_egg"
+			}
+			id: "2A00000000000097"
+			tasks: [{
+				id: "3A00000000000097"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "primal:crocodile"
+				type: "observation"
+			}]
+			x: 0.0d
+			y: 15.25d
+		}
+		{
+			icon: {
+				id: "naturalist:alligator_spawn_egg"
+			}
+			id: "2A00000000000098"
+			tasks: [{
+				id: "3A00000000000098"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "naturalist:alligator"
+				type: "observation"
+			}]
+			x: 1.15d
+			y: 15.25d
+		}
+		{
+			icon: {
+				id: "naturalist:desert_scorpion_spawn_egg"
+			}
+			id: "2A00000000000099"
+			tasks: [{
+				id: "3A00000000000099"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "naturalist:desert_scorpion"
+				type: "observation"
+			}]
+			x: 2.3d
+			y: 15.25d
+		}
+		{
+			icon: {
+				id: "naturalist:jungle_scorpion_spawn_egg"
+			}
+			id: "2A0000000000009A"
+			tasks: [{
+				id: "3A0000000000009A"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "naturalist:jungle_scorpion"
+				type: "observation"
+			}]
+			x: 3.45d
+			y: 15.25d
+		}
+		{
+			icon: {
+				id: "naturalist:firefly_spawn_egg"
+			}
+			id: "2A0000000000009B"
+			tasks: [{
+				id: "3A0000000000009B"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "naturalist:firefly"
+				type: "observation"
+			}]
+			x: 4.6d
+			y: 15.25d
+		}
+		{
+			icon: {
+				id: "naturalist:snail_spawn_egg"
+			}
+			id: "2A0000000000009C"
+			tasks: [{
+				id: "3A0000000000009C"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "naturalist:snail"
+				type: "observation"
+			}]
+			x: 5.75d
+			y: 15.25d
+		}
+		{
+			icon: {
+				id: "alexsmobs:spawn_egg_alligator_snapping_turtle"
+			}
+			id: "2A0000000000009D"
+			tasks: [{
+				id: "3A0000000000009D"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "alexsmobs:alligator_snapping_turtle"
+				type: "observation"
+			}]
+			x: 6.9d
+			y: 15.25d
+		}
+		{
+			icon: {
+				id: "alexsmobs:spawn_egg_anaconda"
+			}
+			id: "2A0000000000009E"
+			tasks: [{
+				id: "3A0000000000009E"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "alexsmobs:anaconda"
+				type: "observation"
+			}]
+			x: 8.05d
+			y: 15.25d
+		}
+		{
+			icon: {
+				id: "alexsmobs:spawn_egg_banana_slug"
+			}
+			id: "2A0000000000009F"
+			tasks: [{
+				id: "3A0000000000009F"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "alexsmobs:banana_slug"
+				type: "observation"
+			}]
+			x: 9.2d
+			y: 15.25d
+		}
+		{
+			icon: {
+				id: "alexsmobs:spawn_egg_cockroach"
+			}
+			id: "2A000000000000A0"
+			tasks: [{
+				id: "3A000000000000A0"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "alexsmobs:cockroach"
+				type: "observation"
+			}]
+			x: 10.35d
+			y: 15.25d
+		}
+		{
+			icon: {
+				id: "alexsmobs:spawn_egg_fly"
+			}
+			id: "2A000000000000A1"
+			tasks: [{
+				id: "3A000000000000A1"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "alexsmobs:fly"
+				type: "observation"
+			}]
+			x: 0.0d
+			y: 16.5d
+		}
+		{
+			icon: {
+				id: "alexsmobs:spawn_egg_leafcutter_ant"
+			}
+			id: "2A000000000000A2"
+			tasks: [{
+				id: "3A000000000000A2"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "alexsmobs:leafcutter_ant"
+				type: "observation"
+			}]
+			x: 1.15d
+			y: 16.5d
+		}
+		{
+			icon: {
+				id: "alexsmobs:spawn_egg_rain_frog"
+			}
+			id: "2A000000000000A3"
+			tasks: [{
+				id: "3A000000000000A3"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "alexsmobs:rain_frog"
+				type: "observation"
+			}]
+			x: 2.3d
+			y: 16.5d
+		}
+		{
+			icon: {
+				id: "alexsmobs:spawn_egg_rattlesnake"
+			}
+			id: "2A000000000000A4"
+			tasks: [{
+				id: "3A000000000000A4"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "alexsmobs:rattlesnake"
+				type: "observation"
+			}]
+			x: 3.45d
+			y: 16.5d
+		}
+		{
+			icon: {
+				id: "alexsmobs:spawn_egg_terrapin"
+			}
+			id: "2A000000000000A5"
+			tasks: [{
+				id: "3A000000000000A5"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "alexsmobs:terrapin"
+				type: "observation"
+			}]
+			x: 4.6d
+			y: 16.5d
+		}
+		{
+			icon: {
+				id: "wildernature:termite_spawn_egg"
+			}
+			id: "2A000000000000A6"
+			tasks: [{
+				id: "3A000000000000A6"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "wildernature:termite"
+				type: "observation"
+			}]
+			x: 5.75d
+			y: 16.5d
+		}
+		{
+			icon: {
+				id: "crittersandcompanions:leaf_insect_spawn_egg"
+			}
+			id: "2A000000000000A7"
+			tasks: [{
+				id: "3A000000000000A7"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "crittersandcompanions:leaf_insect"
+				type: "observation"
+			}]
+			x: 6.9d
+			y: 16.5d
+		}
+		{
+			icon: {
+				id: "clutterbestiary:butterfly_spawn_egg"
+			}
+			id: "2A000000000000A8"
+			tasks: [{
+				id: "3A000000000000A8"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "clutterbestiary:butterfly"
+				type: "observation"
+			}]
+			x: 8.05d
+			y: 16.5d
+		}
+		{
+			icon: {
+				id: "clutterbestiary:river_turtle_spawn_egg"
+			}
+			id: "2A000000000000A9"
+			tasks: [{
+				id: "3A000000000000A9"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "clutterbestiary:river_turtle"
+				type: "observation"
+			}]
+			x: 9.2d
+			y: 16.5d
+		}
+		{
+			icon: {
+				id: "fowlplay:cardinal_spawn_egg"
+			}
+			id: "2A000000000000AA"
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				id: "3A000000000000AA"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 18.25d
+		}
+		{
+			icon: {
+				id: "primal:cassowary_spawn_egg"
+			}
+			id: "2A000000000000AB"
+			tasks: [{
+				id: "3A000000000000AB"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "primal:cassowary"
+				type: "observation"
+			}]
+			x: 0.0d
+			y: 19.5d
+		}
+		{
+			icon: {
+				id: "naturalist:duck_spawn_egg"
+			}
+			id: "2A000000000000AC"
+			tasks: [{
+				id: "3A000000000000AC"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "naturalist:duck"
+				type: "observation"
+			}]
+			x: 1.15d
+			y: 19.5d
+		}
+		{
+			icon: {
+				id: "naturalist:turkey_spawn_egg"
+			}
+			id: "2A000000000000AD"
+			tasks: [{
+				id: "3A000000000000AD"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "naturalist:turkey"
+				type: "observation"
+			}]
+			x: 2.3d
+			y: 19.5d
+		}
+		{
+			icon: {
+				id: "naturalist:vulture_spawn_egg"
+			}
+			id: "2A000000000000AE"
+			tasks: [{
+				id: "3A000000000000AE"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "naturalist:vulture"
+				type: "observation"
+			}]
+			x: 3.45d
+			y: 19.5d
+		}
+		{
+			icon: {
+				id: "fowlplay:cardinal_spawn_egg"
+			}
+			id: "2A000000000000AF"
+			tasks: [{
+				id: "3A000000000000AF"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "fowlplay:cardinal"
+				type: "observation"
+			}]
+			x: 4.6d
+			y: 19.5d
+		}
+		{
+			icon: {
+				id: "fowlplay:chickadee_spawn_egg"
+			}
+			id: "2A000000000000B0"
+			tasks: [{
+				id: "3A000000000000B0"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "fowlplay:chickadee"
+				type: "observation"
+			}]
+			x: 5.75d
+			y: 19.5d
+		}
+		{
+			icon: {
+				id: "fowlplay:goose_spawn_egg"
+			}
+			id: "2A000000000000B1"
+			tasks: [{
+				id: "3A000000000000B1"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "fowlplay:goose"
+				type: "observation"
+			}]
+			x: 6.9d
+			y: 19.5d
+		}
+		{
+			icon: {
+				id: "fowlplay:hawk_spawn_egg"
+			}
+			id: "2A000000000000B2"
+			tasks: [{
+				id: "3A000000000000B2"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "fowlplay:hawk"
+				type: "observation"
+			}]
+			x: 8.05d
+			y: 19.5d
+		}
+		{
+			icon: {
+				id: "fowlplay:robin_spawn_egg"
+			}
+			id: "2A000000000000B3"
+			tasks: [{
+				id: "3A000000000000B3"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "fowlplay:robin"
+				type: "observation"
+			}]
+			x: 9.2d
+			y: 19.5d
+		}
+		{
+			icon: {
+				id: "fowlplay:sparrow_spawn_egg"
+			}
+			id: "2A000000000000B4"
+			tasks: [{
+				id: "3A000000000000B4"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "fowlplay:sparrow"
+				type: "observation"
+			}]
+			x: 10.35d
+			y: 19.5d
+		}
+		{
+			icon: {
+				id: "hybrid_birds:albatross_spawn_egg"
+			}
+			id: "2A000000000000B5"
+			tasks: [{
+				id: "3A000000000000B5"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_birds:albatross"
+				type: "observation"
+			}]
+			x: 0.0d
+			y: 20.75d
+		}
+		{
+			icon: {
+				id: "hybrid_birds:guinea_fowl_spawn_egg"
+			}
+			id: "2A000000000000B6"
+			tasks: [{
+				id: "3A000000000000B6"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_birds:guinea_fowl"
+				type: "observation"
+			}]
+			x: 1.15d
+			y: 20.75d
+		}
+		{
+			icon: {
+				id: "hybrid_birds:peacock_spawn_egg"
+			}
+			id: "2A000000000000B7"
+			tasks: [{
+				id: "3A000000000000B7"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_birds:peacock"
+				type: "observation"
+			}]
+			x: 2.3d
+			y: 20.75d
+		}
+		{
+			icon: {
+				id: "hybrid_birds:pelican_spawn_egg"
+			}
+			id: "2A000000000000B8"
+			tasks: [{
+				id: "3A000000000000B8"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_birds:pelican"
+				type: "observation"
+			}]
+			x: 3.45d
+			y: 20.75d
+		}
+		{
+			icon: {
+				id: "hybrid_birds:puffin_spawn_egg"
+			}
+			id: "2A000000000000B9"
+			tasks: [{
+				id: "3A000000000000B9"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_birds:puffin"
+				type: "observation"
+			}]
+			x: 4.6d
+			y: 20.75d
+		}
+		{
+			icon: {
+				id: "hybrid_birds:rooster_spawn_egg"
+			}
+			id: "2A000000000000BA"
+			tasks: [{
+				id: "3A000000000000BA"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_birds:rooster"
+				type: "observation"
+			}]
+			x: 5.75d
+			y: 20.75d
+		}
+		{
+			icon: {
+				id: "hybrid_birds:swan_spawn_egg"
+			}
+			id: "2A000000000000BB"
+			tasks: [{
+				id: "3A000000000000BB"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_birds:swan"
+				type: "observation"
+			}]
+			x: 6.9d
+			y: 20.75d
+		}
+		{
+			icon: {
+				id: "alexsmobs:spawn_egg_emu"
+			}
+			id: "2A000000000000BC"
+			tasks: [{
+				id: "3A000000000000BC"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "alexsmobs:emu"
+				type: "observation"
+			}]
+			x: 8.05d
+			y: 20.75d
+		}
+		{
+			icon: {
+				id: "alexsmobs:spawn_egg_hummingbird"
+			}
+			id: "2A000000000000BD"
+			tasks: [{
+				id: "3A000000000000BD"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "alexsmobs:hummingbird"
+				type: "observation"
+			}]
+			x: 9.2d
+			y: 20.75d
+		}
+		{
+			icon: {
+				id: "alexsmobs:spawn_egg_potoo"
+			}
+			id: "2A000000000000BE"
+			tasks: [{
+				id: "3A000000000000BE"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "alexsmobs:potoo"
+				type: "observation"
+			}]
+			x: 10.35d
+			y: 20.75d
+		}
+		{
+			icon: {
+				id: "alexsmobs:spawn_egg_roadrunner"
+			}
+			id: "2A000000000000BF"
+			tasks: [{
+				id: "3A000000000000BF"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "alexsmobs:roadrunner"
+				type: "observation"
+			}]
+			x: 0.0d
+			y: 22.0d
+		}
+		{
+			icon: {
+				id: "alexsmobs:spawn_egg_seagull"
+			}
+			id: "2A000000000000C0"
+			tasks: [{
+				id: "3A000000000000C0"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "alexsmobs:seagull"
+				type: "observation"
+			}]
+			x: 1.15d
+			y: 22.0d
+		}
+		{
+			icon: {
+				id: "alexsmobs:spawn_egg_shoebill"
+			}
+			id: "2A000000000000C1"
+			tasks: [{
+				id: "3A000000000000C1"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "alexsmobs:shoebill"
+				type: "observation"
+			}]
+			x: 2.3d
+			y: 22.0d
+		}
+		{
+			icon: {
+				id: "alexsmobs:spawn_egg_toucan"
+			}
+			id: "2A000000000000C2"
+			tasks: [{
+				id: "3A000000000000C2"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "alexsmobs:toucan"
+				type: "observation"
+			}]
+			x: 3.45d
+			y: 22.0d
+		}
+		{
+			icon: {
+				id: "clutterbestiary:kiwi_bird_spawn_egg"
+			}
+			id: "2A000000000000C3"
+			tasks: [{
+				id: "3A000000000000C3"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "clutterbestiary:kiwi_bird"
+				type: "observation"
+			}]
+			x: 4.6d
+			y: 22.0d
+		}
+		{
+			icon: {
+				id: "clutterbestiary:woodpecker_spawn_egg"
+			}
+			id: "2A000000000000C4"
+			tasks: [{
+				id: "3A000000000000C4"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "clutterbestiary:woodpecker"
+				type: "observation"
+			}]
+			x: 5.75d
+			y: 22.0d
+		}
+		{
+			icon: {
+				id: "friendsandfoes:penguin_spawn_egg"
+			}
+			id: "2A000000000000C5"
+			tasks: [{
+				id: "3A000000000000C5"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "friendsandfoes:penguin"
+				type: "observation"
+			}]
+			x: 6.9d
+			y: 22.0d
+		}
+		{
+			icon: {
+				id: "aether:aerwhale_spawn_egg"
+			}
+			id: "2A000000000000C6"
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				id: "3A000000000000C6"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 23.75d
+		}
+		{
+			icon: {
+				id: "aether:aerwhale_spawn_egg"
+			}
+			id: "2A000000000000C7"
+			tasks: [{
+				id: "3A000000000000C7"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "aether:aerwhale"
+				type: "observation"
+			}]
+			x: 0.0d
+			y: 25.0d
+		}
+		{
+			icon: {
+				id: "aether:sheepuff_spawn_egg"
+			}
+			id: "2A000000000000C8"
+			tasks: [{
+				id: "3A000000000000C8"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "aether:sheepuff"
+				type: "observation"
+			}]
+			x: 1.15d
+			y: 25.0d
+		}
+		{
+			icon: {
+				id: "clutterbestiary:ember_tortoise_spawn_egg"
+			}
+			id: "2A000000000000C9"
+			tasks: [{
+				id: "3A000000000000C9"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "clutterbestiary:ember_tortoise"
+				type: "observation"
+			}]
+			x: 2.3d
+			y: 25.0d
+		}
+		{
+			icon: {
+				id: "clutterbestiary:chorus_beetle_spawn_egg"
+			}
+			id: "2A000000000000CA"
+			tasks: [{
+				id: "3A000000000000CA"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "clutterbestiary:chorus_beetle"
+				type: "observation"
+			}]
+			x: 3.45d
+			y: 25.0d
+		}
+		{
+			icon: {
+				id: "clutterbestiary:echofin_spawn_egg"
+			}
+			id: "2A000000000000CB"
+			tasks: [{
+				id: "3A000000000000CB"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "clutterbestiary:echofin"
+				type: "observation"
+			}]
+			x: 4.6d
+			y: 25.0d
+		}
+		{
+			icon: {
+				id: "clutterbestiary:booplet_spawn_egg"
+			}
+			id: "2A000000000000CC"
+			tasks: [{
+				id: "3A000000000000CC"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "clutterbestiary:booplet"
+				type: "observation"
+			}]
+			x: 5.75d
+			y: 25.0d
+		}
+		{
+			icon: {
+				id: "clutterbestiary:potion_wasp_spawn_egg"
+			}
+			id: "2A000000000000CD"
+			tasks: [{
+				id: "3A000000000000CD"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "clutterbestiary:potion_wasp"
+				type: "observation"
+			}]
+			x: 6.9d
+			y: 25.0d
+		}
+		{
+			icon: {
+				id: "alexsmobs:spawn_egg_bunfungus"
+			}
+			id: "2A000000000000CE"
+			tasks: [{
+				id: "3A000000000000CE"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "alexsmobs:bunfungus"
+				type: "observation"
+			}]
+			x: 8.05d
+			y: 25.0d
+		}
+		{
+			icon: {
+				id: "alexsmobs:spawn_egg_bone_serpent"
+			}
+			id: "2A000000000000CF"
+			tasks: [{
+				id: "3A000000000000CF"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "alexsmobs:bone_serpent"
+				type: "observation"
+			}]
+			x: 9.2d
+			y: 25.0d
+		}
+		{
+			icon: {
+				id: "alexsmobs:spawn_egg_centipede"
+			}
+			id: "2A000000000000D0"
+			tasks: [{
+				id: "3A000000000000D0"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "alexsmobs:centipede_head"
+				type: "observation"
+			}]
+			x: 10.35d
+			y: 25.0d
+		}
+		{
+			icon: {
+				id: "alexsmobs:spawn_egg_crimson_mosquito"
+			}
+			id: "2A000000000000D1"
+			tasks: [{
+				id: "3A000000000000D1"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "alexsmobs:crimson_mosquito"
+				type: "observation"
+			}]
+			x: 0.0d
+			y: 26.25d
+		}
+		{
+			icon: {
+				id: "alexsmobs:spawn_egg_dropbear"
+			}
+			id: "2A000000000000D2"
+			tasks: [{
+				id: "3A000000000000D2"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "alexsmobs:dropbear"
+				type: "observation"
+			}]
+			x: 1.15d
+			y: 26.25d
+		}
+		{
+			icon: {
+				id: "alexsmobs:spawn_egg_endergrade"
+			}
+			id: "2A000000000000D3"
+			tasks: [{
+				id: "3A000000000000D3"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "alexsmobs:endergrade"
+				type: "observation"
+			}]
+			x: 2.3d
+			y: 26.25d
+		}
+		{
+			icon: {
+				id: "alexsmobs:spawn_egg_enderiophage"
+			}
+			id: "2A000000000000D4"
+			tasks: [{
+				id: "3A000000000000D4"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "alexsmobs:enderiophage"
+				type: "observation"
+			}]
+			x: 3.45d
+			y: 26.25d
+		}
+		{
+			icon: {
+				id: "alexsmobs:spawn_egg_farseer"
+			}
+			id: "2A000000000000D5"
+			tasks: [{
+				id: "3A000000000000D5"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "alexsmobs:farseer"
+				type: "observation"
+			}]
+			x: 4.6d
+			y: 26.25d
+		}
+		{
+			icon: {
+				id: "alexsmobs:spawn_egg_froststalker"
+			}
+			id: "2A000000000000D6"
+			tasks: [{
+				id: "3A000000000000D6"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "alexsmobs:froststalker"
+				type: "observation"
+			}]
+			x: 5.75d
+			y: 26.25d
+		}
+		{
+			icon: {
+				id: "alexsmobs:spawn_egg_guster"
+			}
+			id: "2A000000000000D7"
+			tasks: [{
+				id: "3A000000000000D7"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "alexsmobs:guster"
+				type: "observation"
+			}]
+			x: 6.9d
+			y: 26.25d
+		}
+		{
+			icon: {
+				id: "alexsmobs:spawn_egg_laviathan"
+			}
+			id: "2A000000000000D8"
+			tasks: [{
+				id: "3A000000000000D8"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "alexsmobs:laviathan"
+				type: "observation"
+			}]
+			x: 8.05d
+			y: 26.25d
+		}
+		{
+			icon: {
+				id: "alexsmobs:spawn_egg_mimicube"
+			}
+			id: "2A000000000000D9"
+			tasks: [{
+				id: "3A000000000000D9"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "alexsmobs:mimicube"
+				type: "observation"
+			}]
+			x: 9.2d
+			y: 26.25d
+		}
+		{
+			icon: {
+				id: "alexsmobs:spawn_egg_mungus"
+			}
+			id: "2A000000000000DA"
+			tasks: [{
+				id: "3A000000000000DA"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "alexsmobs:mungus"
+				type: "observation"
+			}]
+			x: 10.35d
+			y: 26.25d
+		}
+		{
+			icon: {
+				id: "alexsmobs:spawn_egg_murmur"
+			}
+			id: "2A000000000000DB"
+			tasks: [{
+				id: "3A000000000000DB"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "alexsmobs:murmur"
+				type: "observation"
+			}]
+			x: 0.0d
+			y: 27.5d
+		}
+		{
+			icon: {
+				id: "alexsmobs:spawn_egg_rocky_roller"
+			}
+			id: "2A000000000000DC"
+			tasks: [{
+				id: "3A000000000000DC"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "alexsmobs:rocky_roller"
+				type: "observation"
+			}]
+			x: 1.15d
+			y: 27.5d
+		}
+		{
+			icon: {
+				id: "alexsmobs:spawn_egg_skreecher"
+			}
+			id: "2A000000000000DD"
+			tasks: [{
+				id: "3A000000000000DD"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "alexsmobs:skreecher"
+				type: "observation"
+			}]
+			x: 2.3d
+			y: 27.5d
+		}
+		{
+			icon: {
+				id: "alexsmobs:spawn_egg_soul_vulture"
+			}
+			id: "2A000000000000DE"
+			tasks: [{
+				id: "3A000000000000DE"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "alexsmobs:soul_vulture"
+				type: "observation"
+			}]
+			x: 3.45d
+			y: 27.5d
+		}
+		{
+			icon: {
+				id: "alexsmobs:spawn_egg_spectre"
+			}
+			id: "2A000000000000DF"
+			tasks: [{
+				id: "3A000000000000DF"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "alexsmobs:spectre"
+				type: "observation"
+			}]
+			x: 4.6d
+			y: 27.5d
+		}
+		{
+			icon: {
+				id: "alexsmobs:spawn_egg_straddler"
+			}
+			id: "2A000000000000E0"
+			tasks: [{
+				id: "3A000000000000E0"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "alexsmobs:straddler"
+				type: "observation"
+			}]
+			x: 5.75d
+			y: 27.5d
+		}
+		{
+			icon: {
+				id: "alexsmobs:spawn_egg_stradpole"
+			}
+			id: "2A000000000000E1"
+			tasks: [{
+				id: "3A000000000000E1"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "alexsmobs:stradpole"
+				type: "observation"
+			}]
+			x: 6.9d
+			y: 27.5d
+		}
+		{
+			icon: {
+				id: "alexsmobs:spawn_egg_sunbird"
+			}
+			id: "2A000000000000E2"
+			tasks: [{
+				id: "3A000000000000E2"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "alexsmobs:sunbird"
+				type: "observation"
+			}]
+			x: 8.05d
+			y: 27.5d
+		}
+		{
+			icon: {
+				id: "alexsmobs:spawn_egg_tusklin"
+			}
+			id: "2A000000000000E3"
+			tasks: [{
+				id: "3A000000000000E3"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "alexsmobs:tusklin"
+				type: "observation"
+			}]
+			x: 9.2d
+			y: 27.5d
+		}
+		{
+			icon: {
+				id: "alexsmobs:spawn_egg_underminer"
+			}
+			id: "2A000000000000E4"
+			tasks: [{
+				id: "3A000000000000E4"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "alexsmobs:underminer"
+				type: "observation"
+			}]
+			x: 10.35d
+			y: 27.5d
+		}
+		{
+			icon: {
+				id: "alexsmobs:spawn_egg_void_worm"
+			}
+			id: "2A000000000000E5"
+			tasks: [{
+				id: "3A000000000000E5"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "alexsmobs:void_worm"
+				type: "observation"
+			}]
+			x: 0.0d
+			y: 28.75d
+		}
+		{
+			icon: {
+				id: "alexsmobs:spawn_egg_warped_mosco"
+			}
+			id: "2A000000000000E6"
+			tasks: [{
+				id: "3A000000000000E6"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "alexsmobs:warped_mosco"
+				type: "observation"
+			}]
+			x: 1.15d
+			y: 28.75d
+		}
+	]
+}

@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SMS",
+    "BGA"
+  ],
+  "key": {
+    "S": {
+      "item": "create:speedometer"
+    },
+    "M": {
+      "item": "create:precision_mechanism"
+    },
+    "B": {
+      "tag": "c:plates/brass"
+    },
+    "G": {
+      "item": "immersive_aircraft:gyroscope"
+    },
+    "A": {
+      "item": "create:analog_lever"
+    }
+  },
+  "result": {
+    "id": "immersive_aircraft:gyroscope_dials",
+    "count": 1
+  }
+}

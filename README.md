@@ -1,16 +1,16 @@
 # Barry Cooked Modpack
 
-A curated **Minecraft 1.21.1 (NeoForge 21.1.268)** vanilla+, adventure, and Create 6 modpack managed directly inside **PrismLauncher** and published via Packwiz (`pack/`) so friends receive automatic updates from GitHub without storing `.jar` or `.zip` binaries in Git.
+A curated **Minecraft 1.21.1 (NeoForge 21.1.268)** vanilla+, adventure, and Create 6 modpack managed directly inside **PrismLauncher** and published via Packwiz (`pack/`) so players receive automatic updates from GitHub without storing `.jar` or `.zip` binaries in Git.
 
-- **299 Mods** · **16 Resource Packs** (+ local pack resources) · **3 Shader Packs** (`ComplementaryReimagined_r5.10.zip` defaulting to a performance-tuned **LOW** preset with shadows `OFF`)
+- **305 Mods** · **16 Resource Packs** (+ local pack resources) · **3 Shader Packs** (`ComplementaryReimagined_r5.10.zip` defaulting to a performance-tuned **LOW** preset with shadows `OFF`)
 - **Out-of-the-Box Performance Defaults:** Generational ZGC (`-XX:+UseZGC -XX:+ZGenerational`), `2–8 GB` Prism memory allocation (`10 GB` recommended on 32 GB hosts), VSync OFF, Unlimited FPS (`260`), Distant Horizons (`128` chunks / `LOW` quality), EMF animation LODs, Xaero Vanilla map colors, and ordered resource packs applied via **YOSBR** on first launch.
-- **Cohesive World & Progression:** Cross-mod animal, particle, metal, food, biofuel, and seasonal crop unification, discovery-only Waystones, and full documentation in [`docs/`](docs/README.md).
+- **Cohesive World & Progression:** Cross-mod animal, particle, metal, food, biofuel, and seasonal crop unification, discovery-only Waystones, a built-in **FTB Quests** quest book (bundled in the starter Eccentric Tome), and full documentation in [`docs/`](docs/README.md).
 
 ---
 
-## For Friends / Playing (1-Time Install & Automatic Updates)
+## 1-Time Install & Automatic Updates
 
-1. Download **`Barry-Cooked-Prism-Import.zip`** (from Barry or Releases).
+1. Download **`Barry-Cooked-Prism-Import.zip`**.
 2. Open **PrismLauncher** → **Add Instance** → **Import** → select `Barry-Cooked-Prism-Import.zip` → **OK**.
    - The import template pre-configures Java **Generational ZGC** (`-XX:+UseZGC -XX:+ZGenerational`) and `2–8 GB` (`2048–8192 MB`) memory allocation.
 3. *(Optional on 32 GB+ PCs)* Open **Edit Instance → Settings → Java → Memory** and raise Maximum memory to **`10240 MB` (`10 GB`)** (`8192 MB` is the safe default for `16 GB` PCs running Distant Horizons + ZGC).
@@ -25,11 +25,11 @@ A curated **Minecraft 1.21.1 (NeoForge 21.1.268)** vanilla+, adventure, and Crea
 
 ---
 
-## For Barry (Managing & Publishing from PrismLauncher)
+## Managing & Publishing from PrismLauncher
 
 Everything lives in this single PrismLauncher instance folder:
 
-1. Manage mods, resource packs, shaders, and settings directly inside **PrismLauncher's GUI**, or edit configs/datapacks inside `minecraft/`.
+1. Manage mods, resource packs, shaders, and settings directly inside **PrismLauncher's GUI**, or edit configs/datapacks inside `minecraft/` (FTB Quests definitions live in `minecraft/config/ftbquests/quests/`, editable in-game via `/ftbquests editing_mode` and synced automatically to `pack/config/ftbquests/quests/`).
 2. *(Only if you customize a new config file)* Add its relative path under `minecraft/` to [`tracked-configs.txt`](tracked-configs.txt).
 3. Double-click **`Publish-Pack.bat`**.
    - Runs [`scripts/sync_from_prism.py`](scripts/sync_from_prism.py) (Python 3 + Packwiz), updates `pack/`, refreshes `pack/index.toml`, regenerates [`docs/MODLIST.md`](docs/MODLIST.md), rebuilds `dist/Barry-Cooked-Prism-Import.zip`, and prompts to commit and push to GitHub.

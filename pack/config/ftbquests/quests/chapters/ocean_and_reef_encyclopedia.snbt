@@ -1,0 +1,3431 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "ocean_and_reef_encyclopedia"
+	group: "1900000000000001"
+	icon: {
+		id: "hapi:creature_net"
+	}
+	id: "1A00000000000003"
+	images: [ ]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "hapi:creature_net"
+			}
+			id: "2A000000000000E7"
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				id: "3A000000000000E7"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "hapi:creature_net"
+			}
+			id: "2A000000000000E8"
+			tasks: [{
+				id: "3A000000000000E8"
+				item: {
+					count: 1
+					id: "hapi:creature_net"
+				}
+				type: "item"
+			}]
+			x: 0.0d
+			y: 1.25d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:whale_shark_plushie"
+			}
+			id: "2A000000000000E9"
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				id: "3A000000000000E9"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:basking_shark_plushie"
+			}
+			id: "2A000000000000EA"
+			tasks: [{
+				id: "3A000000000000EA"
+				item: {
+					count: 1
+					id: "hybrid_aquatic:basking_shark_plushie"
+				}
+				type: "item"
+			}]
+			x: 0.0d
+			y: 4.25d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:bull_shark_plushie"
+			}
+			id: "2A000000000000EB"
+			tasks: [{
+				id: "3A000000000000EB"
+				item: {
+					count: 1
+					id: "hybrid_aquatic:bull_shark_plushie"
+				}
+				type: "item"
+			}]
+			x: 1.15d
+			y: 4.25d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:frilled_shark_plushie"
+			}
+			id: "2A000000000000EC"
+			tasks: [{
+				id: "3A000000000000EC"
+				item: {
+					count: 1
+					id: "hybrid_aquatic:frilled_shark_plushie"
+				}
+				type: "item"
+			}]
+			x: 2.3d
+			y: 4.25d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:great_white_shark_plushie"
+			}
+			id: "2A000000000000ED"
+			tasks: [{
+				id: "3A000000000000ED"
+				item: {
+					count: 1
+					id: "hybrid_aquatic:great_white_shark_plushie"
+				}
+				type: "item"
+			}]
+			x: 3.45d
+			y: 4.25d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:hammerhead_shark_plushie"
+			}
+			id: "2A000000000000EE"
+			tasks: [{
+				id: "3A000000000000EE"
+				item: {
+					count: 1
+					id: "hybrid_aquatic:hammerhead_shark_plushie"
+				}
+				type: "item"
+			}]
+			x: 4.6d
+			y: 4.25d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:thresher_shark_plushie"
+			}
+			id: "2A000000000000EF"
+			tasks: [{
+				id: "3A000000000000EF"
+				item: {
+					count: 1
+					id: "hybrid_aquatic:thresher_shark_plushie"
+				}
+				type: "item"
+			}]
+			x: 5.75d
+			y: 4.25d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:tiger_shark_plushie"
+			}
+			id: "2A000000000000F0"
+			tasks: [{
+				id: "3A000000000000F0"
+				item: {
+					count: 1
+					id: "hybrid_aquatic:tiger_shark_plushie"
+				}
+				type: "item"
+			}]
+			x: 6.9d
+			y: 4.25d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:whale_shark_plushie"
+			}
+			id: "2A000000000000F1"
+			tasks: [{
+				id: "3A000000000000F1"
+				item: {
+					count: 1
+					id: "hybrid_aquatic:whale_shark_plushie"
+				}
+				type: "item"
+			}]
+			x: 8.05d
+			y: 4.25d
+		}
+		{
+			icon: {
+				id: "minecraft:axolotl_bucket"
+			}
+			id: "2A000000000000F2"
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				id: "3A000000000000F2"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			icon: {
+				components: {
+					"mavapi:axolotl/variant": "minecraft:lucy"
+				}
+				count: 1
+				id: "minecraft:axolotl_bucket"
+			}
+			id: "2A000000000000F3"
+			tasks: [{
+				id: "3A000000000000F3"
+				item: {
+					components: {
+						"mavapi:axolotl/variant": "minecraft:lucy"
+					}
+					count: 1
+					id: "minecraft:axolotl_bucket"
+				}
+				match_components: "fuzzy"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 7.25d
+		}
+		{
+			icon: {
+				components: {
+					"mavapi:axolotl/variant": "minecraft:wild"
+				}
+				count: 1
+				id: "minecraft:axolotl_bucket"
+			}
+			id: "2A000000000000F4"
+			tasks: [{
+				id: "3A000000000000F4"
+				item: {
+					components: {
+						"mavapi:axolotl/variant": "minecraft:wild"
+					}
+					count: 1
+					id: "minecraft:axolotl_bucket"
+				}
+				match_components: "fuzzy"
+				type: "item"
+			}]
+			x: 1.15d
+			y: 7.25d
+		}
+		{
+			icon: {
+				components: {
+					"mavapi:axolotl/variant": "minecraft:gold"
+				}
+				count: 1
+				id: "minecraft:axolotl_bucket"
+			}
+			id: "2A000000000000F5"
+			tasks: [{
+				id: "3A000000000000F5"
+				item: {
+					components: {
+						"mavapi:axolotl/variant": "minecraft:gold"
+					}
+					count: 1
+					id: "minecraft:axolotl_bucket"
+				}
+				match_components: "fuzzy"
+				type: "item"
+			}]
+			x: 2.3d
+			y: 7.25d
+		}
+		{
+			icon: {
+				components: {
+					"mavapi:axolotl/variant": "minecraft:cyan"
+				}
+				count: 1
+				id: "minecraft:axolotl_bucket"
+			}
+			id: "2A000000000000F6"
+			tasks: [{
+				id: "3A000000000000F6"
+				item: {
+					components: {
+						"mavapi:axolotl/variant": "minecraft:cyan"
+					}
+					count: 1
+					id: "minecraft:axolotl_bucket"
+				}
+				match_components: "fuzzy"
+				type: "item"
+			}]
+			x: 3.45d
+			y: 7.25d
+		}
+		{
+			icon: {
+				components: {
+					"mavapi:axolotl/variant": "minecraft:blue"
+				}
+				count: 1
+				id: "minecraft:axolotl_bucket"
+			}
+			id: "2A000000000000F7"
+			tasks: [{
+				id: "3A000000000000F7"
+				item: {
+					components: {
+						"mavapi:axolotl/variant": "minecraft:blue"
+					}
+					count: 1
+					id: "minecraft:axolotl_bucket"
+				}
+				match_components: "fuzzy"
+				type: "item"
+			}]
+			x: 4.6d
+			y: 7.25d
+		}
+		{
+			icon: {
+				components: {
+					"mavapi:axolotl/variant": "mavm:lucia"
+				}
+				count: 1
+				id: "minecraft:axolotl_bucket"
+			}
+			id: "2A000000000000F8"
+			tasks: [{
+				id: "3A000000000000F8"
+				item: {
+					components: {
+						"mavapi:axolotl/variant": "mavm:lucia"
+					}
+					count: 1
+					id: "minecraft:axolotl_bucket"
+				}
+				match_components: "fuzzy"
+				type: "item"
+			}]
+			x: 5.75d
+			y: 7.25d
+		}
+		{
+			icon: {
+				components: {
+					"mavapi:axolotl/variant": "mavm:wilder"
+				}
+				count: 1
+				id: "minecraft:axolotl_bucket"
+			}
+			id: "2A000000000000F9"
+			tasks: [{
+				id: "3A000000000000F9"
+				item: {
+					components: {
+						"mavapi:axolotl/variant": "mavm:wilder"
+					}
+					count: 1
+					id: "minecraft:axolotl_bucket"
+				}
+				match_components: "fuzzy"
+				type: "item"
+			}]
+			x: 6.9d
+			y: 7.25d
+		}
+		{
+			icon: {
+				components: {
+					"mavapi:axolotl/variant": "mavm:golden"
+				}
+				count: 1
+				id: "minecraft:axolotl_bucket"
+			}
+			id: "2A000000000000FA"
+			tasks: [{
+				id: "3A000000000000FA"
+				item: {
+					components: {
+						"mavapi:axolotl/variant": "mavm:golden"
+					}
+					count: 1
+					id: "minecraft:axolotl_bucket"
+				}
+				match_components: "fuzzy"
+				type: "item"
+			}]
+			x: 8.05d
+			y: 7.25d
+		}
+		{
+			icon: {
+				components: {
+					"mavapi:axolotl/variant": "mavm:green"
+				}
+				count: 1
+				id: "minecraft:axolotl_bucket"
+			}
+			id: "2A000000000000FB"
+			tasks: [{
+				id: "3A000000000000FB"
+				item: {
+					components: {
+						"mavapi:axolotl/variant": "mavm:green"
+					}
+					count: 1
+					id: "minecraft:axolotl_bucket"
+				}
+				match_components: "fuzzy"
+				type: "item"
+			}]
+			x: 9.2d
+			y: 7.25d
+		}
+		{
+			icon: {
+				components: {
+					"mavapi:axolotl/variant": "mavm:black"
+				}
+				count: 1
+				id: "minecraft:axolotl_bucket"
+			}
+			id: "2A000000000000FC"
+			tasks: [{
+				id: "3A000000000000FC"
+				item: {
+					components: {
+						"mavapi:axolotl/variant": "mavm:black"
+					}
+					count: 1
+					id: "minecraft:axolotl_bucket"
+				}
+				match_components: "fuzzy"
+				type: "item"
+			}]
+			x: 10.35d
+			y: 7.25d
+		}
+		{
+			icon: {
+				components: {
+					"mavapi:axolotl/variant": "mavm:red"
+				}
+				count: 1
+				id: "minecraft:axolotl_bucket"
+			}
+			id: "2A000000000000FD"
+			tasks: [{
+				id: "3A000000000000FD"
+				item: {
+					components: {
+						"mavapi:axolotl/variant": "mavm:red"
+					}
+					count: 1
+					id: "minecraft:axolotl_bucket"
+				}
+				match_components: "fuzzy"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 8.5d
+		}
+		{
+			icon: {
+				components: {
+					"mavapi:axolotl/variant": "mavm:white"
+				}
+				count: 1
+				id: "minecraft:axolotl_bucket"
+			}
+			id: "2A000000000000FE"
+			tasks: [{
+				id: "3A000000000000FE"
+				item: {
+					components: {
+						"mavapi:axolotl/variant": "mavm:white"
+					}
+					count: 1
+					id: "minecraft:axolotl_bucket"
+				}
+				match_components: "fuzzy"
+				type: "item"
+			}]
+			x: 1.15d
+			y: 8.5d
+		}
+		{
+			icon: {
+				components: {
+					"mavapi:axolotl/variant": "mavm:cyanide"
+				}
+				count: 1
+				id: "minecraft:axolotl_bucket"
+			}
+			id: "2A000000000000FF"
+			tasks: [{
+				id: "3A000000000000FF"
+				item: {
+					components: {
+						"mavapi:axolotl/variant": "mavm:cyanide"
+					}
+					count: 1
+					id: "minecraft:axolotl_bucket"
+				}
+				match_components: "fuzzy"
+				type: "item"
+			}]
+			x: 2.3d
+			y: 8.5d
+		}
+		{
+			icon: {
+				components: {
+					"mavapi:axolotl/variant": "mavm:glowxolotl"
+				}
+				count: 1
+				id: "minecraft:axolotl_bucket"
+			}
+			id: "2A00000000000100"
+			tasks: [{
+				id: "3A00000000000100"
+				item: {
+					components: {
+						"mavapi:axolotl/variant": "mavm:glowxolotl"
+					}
+					count: 1
+					id: "minecraft:axolotl_bucket"
+				}
+				match_components: "fuzzy"
+				type: "item"
+			}]
+			x: 3.45d
+			y: 8.5d
+		}
+		{
+			icon: {
+				components: {
+					"mavapi:axolotl/variant": "mavm:sculk"
+				}
+				count: 1
+				id: "minecraft:axolotl_bucket"
+			}
+			id: "2A00000000000101"
+			tasks: [{
+				id: "3A00000000000101"
+				item: {
+					components: {
+						"mavapi:axolotl/variant": "mavm:sculk"
+					}
+					count: 1
+					id: "minecraft:axolotl_bucket"
+				}
+				match_components: "fuzzy"
+				type: "item"
+			}]
+			x: 4.6d
+			y: 8.5d
+		}
+		{
+			icon: {
+				id: "minecraft:dolphin_spawn_egg"
+			}
+			id: "2A00000000000102"
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				id: "3A00000000000102"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 10.25d
+		}
+		{
+			icon: {
+				id: "minecraft:squid_spawn_egg"
+			}
+			id: "2A00000000000103"
+			tasks: [{
+				id: "3A00000000000103"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "minecraft:squid"
+				type: "observation"
+			}]
+			x: 0.0d
+			y: 11.5d
+		}
+		{
+			icon: {
+				id: "minecraft:glow_squid_spawn_egg"
+			}
+			id: "2A00000000000104"
+			tasks: [{
+				id: "3A00000000000104"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "minecraft:glow_squid"
+				type: "observation"
+			}]
+			x: 1.15d
+			y: 11.5d
+		}
+		{
+			icon: {
+				id: "minecraft:dolphin_spawn_egg"
+			}
+			id: "2A00000000000105"
+			tasks: [{
+				id: "3A00000000000105"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "minecraft:dolphin"
+				type: "observation"
+			}]
+			x: 2.3d
+			y: 11.5d
+		}
+		{
+			icon: {
+				id: "minecraft:axolotl_spawn_egg"
+			}
+			id: "2A00000000000106"
+			tasks: [{
+				id: "3A00000000000106"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "minecraft:axolotl"
+				type: "observation"
+			}]
+			x: 3.45d
+			y: 11.5d
+		}
+		{
+			icon: {
+				id: "minecraft:cod_spawn_egg"
+			}
+			id: "2A00000000000107"
+			tasks: [{
+				id: "3A00000000000107"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "minecraft:cod"
+				type: "observation"
+			}]
+			x: 4.6d
+			y: 11.5d
+		}
+		{
+			icon: {
+				id: "minecraft:salmon_spawn_egg"
+			}
+			id: "2A00000000000108"
+			tasks: [{
+				id: "3A00000000000108"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "minecraft:salmon"
+				type: "observation"
+			}]
+			x: 5.75d
+			y: 11.5d
+		}
+		{
+			icon: {
+				id: "minecraft:pufferfish_spawn_egg"
+			}
+			id: "2A00000000000109"
+			tasks: [{
+				id: "3A00000000000109"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "minecraft:pufferfish"
+				type: "observation"
+			}]
+			x: 6.9d
+			y: 11.5d
+		}
+		{
+			icon: {
+				id: "minecraft:tropical_fish_spawn_egg"
+			}
+			id: "2A0000000000010A"
+			tasks: [{
+				id: "3A0000000000010A"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "minecraft:tropical_fish"
+				type: "observation"
+			}]
+			x: 8.05d
+			y: 11.5d
+		}
+		{
+			icon: {
+				id: "naturalist:whale_spawn_egg"
+			}
+			id: "2A0000000000010B"
+			tasks: [{
+				id: "3A0000000000010B"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "naturalist:whale"
+				type: "observation"
+			}]
+			x: 9.2d
+			y: 11.5d
+		}
+		{
+			icon: {
+				id: "naturalist:bass_spawn_egg"
+			}
+			id: "2A0000000000010C"
+			tasks: [{
+				id: "3A0000000000010C"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "naturalist:bass"
+				type: "observation"
+			}]
+			x: 10.35d
+			y: 11.5d
+		}
+		{
+			icon: {
+				id: "naturalist:clam_spawn_egg"
+			}
+			id: "2A0000000000010D"
+			tasks: [{
+				id: "3A0000000000010D"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "naturalist:clam"
+				type: "observation"
+			}]
+			x: 0.0d
+			y: 12.75d
+		}
+		{
+			icon: {
+				id: "alexsmobs:spawn_egg_orca"
+			}
+			id: "2A0000000000010E"
+			tasks: [{
+				id: "3A0000000000010E"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "alexsmobs:orca"
+				type: "observation"
+			}]
+			x: 1.15d
+			y: 12.75d
+		}
+		{
+			icon: {
+				id: "alexsmobs:spawn_egg_cachalot_whale"
+			}
+			id: "2A0000000000010F"
+			tasks: [{
+				id: "3A0000000000010F"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "alexsmobs:cachalot_whale"
+				type: "observation"
+			}]
+			x: 2.3d
+			y: 12.75d
+		}
+		{
+			icon: {
+				id: "alexsmobs:spawn_egg_giant_squid"
+			}
+			id: "2A00000000000110"
+			tasks: [{
+				id: "3A00000000000110"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "alexsmobs:giant_squid"
+				type: "observation"
+			}]
+			x: 3.45d
+			y: 12.75d
+		}
+		{
+			icon: {
+				id: "alexsmobs:spawn_egg_blobfish"
+			}
+			id: "2A00000000000111"
+			tasks: [{
+				id: "3A00000000000111"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "alexsmobs:blobfish"
+				type: "observation"
+			}]
+			x: 4.6d
+			y: 12.75d
+		}
+		{
+			icon: {
+				id: "alexsmobs:spawn_egg_catfish"
+			}
+			id: "2A00000000000112"
+			tasks: [{
+				id: "3A00000000000112"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "alexsmobs:catfish"
+				type: "observation"
+			}]
+			x: 5.75d
+			y: 12.75d
+		}
+		{
+			icon: {
+				id: "alexsmobs:spawn_egg_comb_jelly"
+			}
+			id: "2A00000000000113"
+			tasks: [{
+				id: "3A00000000000113"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "alexsmobs:comb_jelly"
+				type: "observation"
+			}]
+			x: 6.9d
+			y: 12.75d
+		}
+		{
+			icon: {
+				id: "alexsmobs:spawn_egg_cosmic_cod"
+			}
+			id: "2A00000000000114"
+			tasks: [{
+				id: "3A00000000000114"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "alexsmobs:cosmic_cod"
+				type: "observation"
+			}]
+			x: 8.05d
+			y: 12.75d
+		}
+		{
+			icon: {
+				id: "alexsmobs:spawn_egg_devils_hole_pupfish"
+			}
+			id: "2A00000000000115"
+			tasks: [{
+				id: "3A00000000000115"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "alexsmobs:devils_hole_pupfish"
+				type: "observation"
+			}]
+			x: 9.2d
+			y: 12.75d
+		}
+		{
+			icon: {
+				id: "alexsmobs:spawn_egg_flying_fish"
+			}
+			id: "2A00000000000116"
+			tasks: [{
+				id: "3A00000000000116"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "alexsmobs:flying_fish"
+				type: "observation"
+			}]
+			x: 10.35d
+			y: 12.75d
+		}
+		{
+			icon: {
+				id: "alexsmobs:spawn_egg_frilled_shark"
+			}
+			id: "2A00000000000117"
+			tasks: [{
+				id: "3A00000000000117"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "alexsmobs:frilled_shark"
+				type: "observation"
+			}]
+			x: 0.0d
+			y: 14.0d
+		}
+		{
+			icon: {
+				id: "alexsmobs:spawn_egg_hammerhead_shark"
+			}
+			id: "2A00000000000118"
+			tasks: [{
+				id: "3A00000000000118"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "alexsmobs:hammerhead_shark"
+				type: "observation"
+			}]
+			x: 1.15d
+			y: 14.0d
+		}
+		{
+			icon: {
+				id: "alexsmobs:spawn_egg_lobster"
+			}
+			id: "2A00000000000119"
+			tasks: [{
+				id: "3A00000000000119"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "alexsmobs:lobster"
+				type: "observation"
+			}]
+			x: 2.3d
+			y: 14.0d
+		}
+		{
+			icon: {
+				id: "alexsmobs:spawn_egg_skelewag"
+			}
+			id: "2A0000000000011A"
+			tasks: [{
+				id: "3A0000000000011A"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "alexsmobs:skelewag"
+				type: "observation"
+			}]
+			x: 3.45d
+			y: 14.0d
+		}
+		{
+			icon: {
+				id: "alexsmobs:spawn_egg_triops"
+			}
+			id: "2A0000000000011B"
+			tasks: [{
+				id: "3A0000000000011B"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "alexsmobs:triops"
+				type: "observation"
+			}]
+			x: 4.6d
+			y: 14.0d
+		}
+		{
+			icon: {
+				id: "crittersandcompanions:dumbo_octopus_spawn_egg"
+			}
+			id: "2A0000000000011C"
+			tasks: [{
+				id: "3A0000000000011C"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "crittersandcompanions:dumbo_octopus"
+				type: "observation"
+			}]
+			x: 5.75d
+			y: 14.0d
+		}
+		{
+			icon: {
+				id: "crittersandcompanions:koi_fish_spawn_egg"
+			}
+			id: "2A0000000000011D"
+			tasks: [{
+				id: "3A0000000000011D"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "crittersandcompanions:koi_fish"
+				type: "observation"
+			}]
+			x: 6.9d
+			y: 14.0d
+		}
+		{
+			icon: {
+				id: "crittersandcompanions:sea_bunny_spawn_egg"
+			}
+			id: "2A0000000000011E"
+			tasks: [{
+				id: "3A0000000000011E"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "crittersandcompanions:sea_bunny"
+				type: "observation"
+			}]
+			x: 8.05d
+			y: 14.0d
+		}
+		{
+			icon: {
+				id: "upgrade_aquatic:nautilus_spawn_egg"
+			}
+			id: "2A0000000000011F"
+			tasks: [{
+				id: "3A0000000000011F"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "upgrade_aquatic:nautilus"
+				type: "observation"
+			}]
+			x: 9.2d
+			y: 14.0d
+		}
+		{
+			icon: {
+				id: "upgrade_aquatic:perch_spawn_egg"
+			}
+			id: "2A00000000000120"
+			tasks: [{
+				id: "3A00000000000120"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "upgrade_aquatic:perch"
+				type: "observation"
+			}]
+			x: 10.35d
+			y: 14.0d
+		}
+		{
+			icon: {
+				id: "upgrade_aquatic:pike_spawn_egg"
+			}
+			id: "2A00000000000121"
+			tasks: [{
+				id: "3A00000000000121"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "upgrade_aquatic:pike"
+				type: "observation"
+			}]
+			x: 0.0d
+			y: 15.25d
+		}
+		{
+			icon: {
+				id: "upgrade_aquatic:thrasher_spawn_egg"
+			}
+			id: "2A00000000000122"
+			tasks: [{
+				id: "3A00000000000122"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "upgrade_aquatic:thrasher"
+				type: "observation"
+			}]
+			x: 1.15d
+			y: 15.25d
+		}
+		{
+			icon: {
+				id: "upgrade_aquatic:great_thrasher_spawn_egg"
+			}
+			id: "2A00000000000123"
+			tasks: [{
+				id: "3A00000000000123"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "upgrade_aquatic:great_thrasher"
+				type: "observation"
+			}]
+			x: 2.3d
+			y: 15.25d
+		}
+		{
+			icon: {
+				id: "friendsandfoes:crab_spawn_egg"
+			}
+			id: "2A00000000000124"
+			tasks: [{
+				id: "3A00000000000124"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "friendsandfoes:crab"
+				type: "observation"
+			}]
+			x: 3.45d
+			y: 15.25d
+		}
+		{
+			icon: {
+				id: "clutterbestiary:arrowfish_spawn_egg"
+			}
+			id: "2A00000000000125"
+			tasks: [{
+				id: "3A00000000000125"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "clutterbestiary:arrowfish"
+				type: "observation"
+			}]
+			x: 4.6d
+			y: 15.25d
+		}
+		{
+			icon: {
+				id: "benssharks:greatwhiteshark_spawn_egg"
+			}
+			id: "2A00000000000126"
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				id: "3A00000000000126"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 17.0d
+		}
+		{
+			icon: {
+				id: "benssharks:greatwhiteshark_spawn_egg"
+			}
+			id: "2A00000000000127"
+			tasks: [{
+				id: "3A00000000000127"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "benssharks:greatwhiteshark"
+				type: "observation"
+			}]
+			x: 0.0d
+			y: 18.25d
+		}
+		{
+			icon: {
+				id: "benssharks:whale_shark_spawn_egg"
+			}
+			id: "2A00000000000128"
+			tasks: [{
+				id: "3A00000000000128"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "benssharks:whale_shark"
+				type: "observation"
+			}]
+			x: 1.15d
+			y: 18.25d
+		}
+		{
+			icon: {
+				id: "benssharks:basking_shark_spawn_egg"
+			}
+			id: "2A00000000000129"
+			tasks: [{
+				id: "3A00000000000129"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "benssharks:basking_shark"
+				type: "observation"
+			}]
+			x: 2.3d
+			y: 18.25d
+		}
+		{
+			icon: {
+				id: "benssharks:blacktip_reef_shark_spawn_egg"
+			}
+			id: "2A0000000000012A"
+			tasks: [{
+				id: "3A0000000000012A"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "benssharks:blacktip_reef_shark"
+				type: "observation"
+			}]
+			x: 3.45d
+			y: 18.25d
+		}
+		{
+			icon: {
+				id: "benssharks:blue_shark_spawn_egg"
+			}
+			id: "2A0000000000012B"
+			tasks: [{
+				id: "3A0000000000012B"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "benssharks:blue_shark"
+				type: "observation"
+			}]
+			x: 4.6d
+			y: 18.25d
+		}
+		{
+			icon: {
+				id: "benssharks:bonnethead_shark_spawn_egg"
+			}
+			id: "2A0000000000012C"
+			tasks: [{
+				id: "3A0000000000012C"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "benssharks:bonnethead_shark"
+				type: "observation"
+			}]
+			x: 5.75d
+			y: 18.25d
+		}
+		{
+			icon: {
+				id: "benssharks:bull_shark_spawn_egg"
+			}
+			id: "2A0000000000012D"
+			tasks: [{
+				id: "3A0000000000012D"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "benssharks:bull_shark"
+				type: "observation"
+			}]
+			x: 6.9d
+			y: 18.25d
+		}
+		{
+			icon: {
+				id: "benssharks:cookiecutter_shark_spawn_egg"
+			}
+			id: "2A0000000000012E"
+			tasks: [{
+				id: "3A0000000000012E"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "benssharks:cookiecutter_shark"
+				type: "observation"
+			}]
+			x: 8.05d
+			y: 18.25d
+		}
+		{
+			icon: {
+				id: "benssharks:greenland_shark_spawn_egg"
+			}
+			id: "2A0000000000012F"
+			tasks: [{
+				id: "3A0000000000012F"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "benssharks:greenland_shark"
+				type: "observation"
+			}]
+			x: 9.2d
+			y: 18.25d
+		}
+		{
+			icon: {
+				id: "benssharks:lemon_shark_spawn_egg"
+			}
+			id: "2A00000000000130"
+			tasks: [{
+				id: "3A00000000000130"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "benssharks:lemon_shark"
+				type: "observation"
+			}]
+			x: 10.35d
+			y: 18.25d
+		}
+		{
+			icon: {
+				id: "benssharks:mako_shark_spawn_egg"
+			}
+			id: "2A00000000000131"
+			tasks: [{
+				id: "3A00000000000131"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "benssharks:mako_shark"
+				type: "observation"
+			}]
+			x: 0.0d
+			y: 19.5d
+		}
+		{
+			icon: {
+				id: "benssharks:megalodon_spawn_egg"
+			}
+			id: "2A00000000000132"
+			tasks: [{
+				id: "3A00000000000132"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "benssharks:megalodon"
+				type: "observation"
+			}]
+			x: 1.15d
+			y: 19.5d
+		}
+		{
+			icon: {
+				id: "benssharks:tiger_shark_spawn_egg"
+			}
+			id: "2A00000000000133"
+			tasks: [{
+				id: "3A00000000000133"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "benssharks:tiger_shark"
+				type: "observation"
+			}]
+			x: 2.3d
+			y: 19.5d
+		}
+		{
+			icon: {
+				id: "benssharks:whitetip_shark_spawn_egg"
+			}
+			id: "2A00000000000134"
+			tasks: [{
+				id: "3A00000000000134"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "benssharks:whitetip_shark"
+				type: "observation"
+			}]
+			x: 3.45d
+			y: 19.5d
+		}
+		{
+			icon: {
+				id: "benssharks:barracuda_spawn_egg"
+			}
+			id: "2A00000000000135"
+			tasks: [{
+				id: "3A00000000000135"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "benssharks:barracuda"
+				type: "observation"
+			}]
+			x: 4.6d
+			y: 19.5d
+		}
+		{
+			icon: {
+				id: "benssharks:axodile_spawn_egg"
+			}
+			id: "2A00000000000136"
+			tasks: [{
+				id: "3A00000000000136"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "benssharks:axodile"
+				type: "observation"
+			}]
+			x: 5.75d
+			y: 19.5d
+		}
+		{
+			icon: {
+				id: "benssharks:greater_axodile_spawn_egg"
+			}
+			id: "2A00000000000137"
+			tasks: [{
+				id: "3A00000000000137"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "benssharks:greater_axodile"
+				type: "observation"
+			}]
+			x: 6.9d
+			y: 19.5d
+		}
+		{
+			icon: {
+				id: "benssharks:pilot_fish_spawn_egg"
+			}
+			id: "2A00000000000138"
+			tasks: [{
+				id: "3A00000000000138"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "benssharks:pilot_fish"
+				type: "observation"
+			}]
+			x: 8.05d
+			y: 19.5d
+		}
+		{
+			icon: {
+				id: "benssharks:remora_spawn_egg"
+			}
+			id: "2A00000000000139"
+			tasks: [{
+				id: "3A00000000000139"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "benssharks:remora"
+				type: "observation"
+			}]
+			x: 9.2d
+			y: 19.5d
+		}
+		{
+			icon: {
+				id: "benssharks:krill_spawn_egg"
+			}
+			id: "2A0000000000013A"
+			tasks: [{
+				id: "3A0000000000013A"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "benssharks:krill"
+				type: "observation"
+			}]
+			x: 10.35d
+			y: 19.5d
+		}
+		{
+			icon: {
+				id: "benssharks:thalassoger_spawn_egg"
+			}
+			id: "2A0000000000013B"
+			tasks: [{
+				id: "3A0000000000013B"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "benssharks:thalassoger"
+				type: "observation"
+			}]
+			x: 0.0d
+			y: 20.75d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:goblin_shark_spawn_egg"
+			}
+			id: "2A0000000000013C"
+			tasks: [{
+				id: "3A0000000000013C"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_aquatic:goblin_shark"
+				type: "observation"
+			}]
+			x: 1.15d
+			y: 20.75d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:hound_shark_spawn_egg"
+			}
+			id: "2A0000000000013D"
+			tasks: [{
+				id: "3A0000000000013D"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_aquatic:hound_shark"
+				type: "observation"
+			}]
+			x: 2.3d
+			y: 20.75d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:lantern_shark_spawn_egg"
+			}
+			id: "2A0000000000013E"
+			tasks: [{
+				id: "3A0000000000013E"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_aquatic:lantern_shark"
+				type: "observation"
+			}]
+			x: 3.45d
+			y: 20.75d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:sand_tiger_shark_spawn_egg"
+			}
+			id: "2A0000000000013F"
+			tasks: [{
+				id: "3A0000000000013F"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_aquatic:sand_tiger_shark"
+				type: "observation"
+			}]
+			x: 4.6d
+			y: 20.75d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:sixgill_shark_spawn_egg"
+			}
+			id: "2A00000000000140"
+			tasks: [{
+				id: "3A00000000000140"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_aquatic:sixgill_shark"
+				type: "observation"
+			}]
+			x: 5.75d
+			y: 20.75d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:sleeper_shark_spawn_egg"
+			}
+			id: "2A00000000000141"
+			tasks: [{
+				id: "3A00000000000141"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_aquatic:sleeper_shark"
+				type: "observation"
+			}]
+			x: 6.9d
+			y: 20.75d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:thresher_shark_spawn_egg"
+			}
+			id: "2A00000000000142"
+			tasks: [{
+				id: "3A00000000000142"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_aquatic:thresher_shark"
+				type: "observation"
+			}]
+			x: 8.05d
+			y: 20.75d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:manta_ray_spawn_egg"
+			}
+			id: "2A00000000000143"
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				id: "3A00000000000143"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 22.5d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:arrow_squid_spawn_egg"
+			}
+			id: "2A00000000000144"
+			tasks: [{
+				id: "3A00000000000144"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_aquatic:arrow_squid"
+				type: "observation"
+			}]
+			x: 0.0d
+			y: 23.75d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:barrel_jellyfish_spawn_egg"
+			}
+			id: "2A00000000000145"
+			tasks: [{
+				id: "3A00000000000145"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_aquatic:barrel_jellyfish"
+				type: "observation"
+			}]
+			x: 1.15d
+			y: 23.75d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:big_red_jellyfish_spawn_egg"
+			}
+			id: "2A00000000000146"
+			tasks: [{
+				id: "3A00000000000146"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_aquatic:big_red_jellyfish"
+				type: "observation"
+			}]
+			x: 2.3d
+			y: 23.75d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:blue_jellyfish_spawn_egg"
+			}
+			id: "2A00000000000147"
+			tasks: [{
+				id: "3A00000000000147"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_aquatic:blue_jellyfish"
+				type: "observation"
+			}]
+			x: 3.45d
+			y: 23.75d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:box_jellyfish_spawn_egg"
+			}
+			id: "2A00000000000148"
+			tasks: [{
+				id: "3A00000000000148"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_aquatic:box_jellyfish"
+				type: "observation"
+			}]
+			x: 4.6d
+			y: 23.75d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:cepheidae_jellyfish_spawn_egg"
+			}
+			id: "2A00000000000149"
+			tasks: [{
+				id: "3A00000000000149"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_aquatic:cepheidae_jellyfish"
+				type: "observation"
+			}]
+			x: 5.75d
+			y: 23.75d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:colossal_squid_spawn_egg"
+			}
+			id: "2A0000000000014A"
+			tasks: [{
+				id: "3A0000000000014A"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_aquatic:colossal_squid"
+				type: "observation"
+			}]
+			x: 6.9d
+			y: 23.75d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:comb_jelly_spawn_egg"
+			}
+			id: "2A0000000000014B"
+			tasks: [{
+				id: "3A0000000000014B"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_aquatic:comb_jelly"
+				type: "observation"
+			}]
+			x: 8.05d
+			y: 23.75d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:cosmic_jellyfish_spawn_egg"
+			}
+			id: "2A0000000000014C"
+			tasks: [{
+				id: "3A0000000000014C"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_aquatic:cosmic_jellyfish"
+				type: "observation"
+			}]
+			x: 9.2d
+			y: 23.75d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:crown_jellyfish_spawn_egg"
+			}
+			id: "2A0000000000014D"
+			tasks: [{
+				id: "3A0000000000014D"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_aquatic:crown_jellyfish"
+				type: "observation"
+			}]
+			x: 10.35d
+			y: 23.75d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:cuttlefish_spawn_egg"
+			}
+			id: "2A0000000000014E"
+			tasks: [{
+				id: "3A0000000000014E"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_aquatic:cuttlefish"
+				type: "observation"
+			}]
+			x: 0.0d
+			y: 25.0d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:dugong_spawn_egg"
+			}
+			id: "2A0000000000014F"
+			tasks: [{
+				id: "3A0000000000014F"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_aquatic:dugong"
+				type: "observation"
+			}]
+			x: 1.15d
+			y: 25.0d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:firefly_squid_spawn_egg"
+			}
+			id: "2A00000000000150"
+			tasks: [{
+				id: "3A00000000000150"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_aquatic:firefly_squid"
+				type: "observation"
+			}]
+			x: 2.3d
+			y: 25.0d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:firework_jellyfish_spawn_egg"
+			}
+			id: "2A00000000000151"
+			tasks: [{
+				id: "3A00000000000151"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_aquatic:firework_jellyfish"
+				type: "observation"
+			}]
+			x: 3.45d
+			y: 25.0d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:lions_mane_jellyfish_spawn_egg"
+			}
+			id: "2A00000000000152"
+			tasks: [{
+				id: "3A00000000000152"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_aquatic:lions_mane_jellyfish"
+				type: "observation"
+			}]
+			x: 4.6d
+			y: 25.0d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:manatee_spawn_egg"
+			}
+			id: "2A00000000000153"
+			tasks: [{
+				id: "3A00000000000153"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_aquatic:manatee"
+				type: "observation"
+			}]
+			x: 5.75d
+			y: 25.0d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:manta_ray_spawn_egg"
+			}
+			id: "2A00000000000154"
+			tasks: [{
+				id: "3A00000000000154"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_aquatic:manta_ray"
+				type: "observation"
+			}]
+			x: 6.9d
+			y: 25.0d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:mauve_stinger_spawn_egg"
+			}
+			id: "2A00000000000155"
+			tasks: [{
+				id: "3A00000000000155"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_aquatic:mauve_stinger"
+				type: "observation"
+			}]
+			x: 8.05d
+			y: 25.0d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:moon_jellyfish_spawn_egg"
+			}
+			id: "2A00000000000156"
+			tasks: [{
+				id: "3A00000000000156"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_aquatic:moon_jellyfish"
+				type: "observation"
+			}]
+			x: 9.2d
+			y: 25.0d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:nomura_jellyfish_spawn_egg"
+			}
+			id: "2A00000000000157"
+			tasks: [{
+				id: "3A00000000000157"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_aquatic:nomura_jellyfish"
+				type: "observation"
+			}]
+			x: 10.35d
+			y: 25.0d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:octopus_spawn_egg"
+			}
+			id: "2A00000000000158"
+			tasks: [{
+				id: "3A00000000000158"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_aquatic:octopus"
+				type: "observation"
+			}]
+			x: 0.0d
+			y: 26.25d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:sea_nettle_spawn_egg"
+			}
+			id: "2A00000000000159"
+			tasks: [{
+				id: "3A00000000000159"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_aquatic:sea_nettle"
+				type: "observation"
+			}]
+			x: 1.15d
+			y: 26.25d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:stingray_spawn_egg"
+			}
+			id: "2A0000000000015A"
+			tasks: [{
+				id: "3A0000000000015A"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_aquatic:stingray"
+				type: "observation"
+			}]
+			x: 2.3d
+			y: 26.25d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:umbrella_octopus_spawn_egg"
+			}
+			id: "2A0000000000015B"
+			tasks: [{
+				id: "3A0000000000015B"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_aquatic:umbrella_octopus"
+				type: "observation"
+			}]
+			x: 3.45d
+			y: 26.25d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:vampire_squid_spawn_egg"
+			}
+			id: "2A0000000000015C"
+			tasks: [{
+				id: "3A0000000000015C"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_aquatic:vampire_squid"
+				type: "observation"
+			}]
+			x: 4.6d
+			y: 26.25d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:seahorse_spawn_egg"
+			}
+			id: "2A0000000000015D"
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				id: "3A0000000000015D"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 28.0d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:argonaut_spawn_egg"
+			}
+			id: "2A0000000000015E"
+			tasks: [{
+				id: "3A0000000000015E"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_aquatic:argonaut"
+				type: "observation"
+			}]
+			x: 0.0d
+			y: 29.25d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:beakling_spawn_egg"
+			}
+			id: "2A0000000000015F"
+			tasks: [{
+				id: "3A0000000000015F"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_aquatic:beakling"
+				type: "observation"
+			}]
+			x: 1.15d
+			y: 29.25d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:coconut_crab_spawn_egg"
+			}
+			id: "2A00000000000160"
+			tasks: [{
+				id: "3A00000000000160"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_aquatic:coconut_crab"
+				type: "observation"
+			}]
+			x: 2.3d
+			y: 29.25d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:crayfish_spawn_egg"
+			}
+			id: "2A00000000000161"
+			tasks: [{
+				id: "3A00000000000161"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_aquatic:crayfish"
+				type: "observation"
+			}]
+			x: 3.45d
+			y: 29.25d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:decorator_crab_spawn_egg"
+			}
+			id: "2A00000000000162"
+			tasks: [{
+				id: "3A00000000000162"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_aquatic:decorator_crab"
+				type: "observation"
+			}]
+			x: 4.6d
+			y: 29.25d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:dungeness_crab_spawn_egg"
+			}
+			id: "2A00000000000163"
+			tasks: [{
+				id: "3A00000000000163"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_aquatic:dungeness_crab"
+				type: "observation"
+			}]
+			x: 5.75d
+			y: 29.25d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:fiddler_crab_spawn_egg"
+			}
+			id: "2A00000000000164"
+			tasks: [{
+				id: "3A00000000000164"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_aquatic:fiddler_crab"
+				type: "observation"
+			}]
+			x: 6.9d
+			y: 29.25d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:flower_crab_spawn_egg"
+			}
+			id: "2A00000000000165"
+			tasks: [{
+				id: "3A00000000000165"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_aquatic:flower_crab"
+				type: "observation"
+			}]
+			x: 8.05d
+			y: 29.25d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:ghost_crab_spawn_egg"
+			}
+			id: "2A00000000000166"
+			tasks: [{
+				id: "3A00000000000166"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_aquatic:ghost_crab"
+				type: "observation"
+			}]
+			x: 9.2d
+			y: 29.25d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:giant_isopod_spawn_egg"
+			}
+			id: "2A00000000000167"
+			tasks: [{
+				id: "3A00000000000167"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_aquatic:giant_isopod"
+				type: "observation"
+			}]
+			x: 10.35d
+			y: 29.25d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:hermit_crab_spawn_egg"
+			}
+			id: "2A00000000000168"
+			tasks: [{
+				id: "3A00000000000168"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_aquatic:hermit_crab"
+				type: "observation"
+			}]
+			x: 0.0d
+			y: 30.5d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:horseshoe_crab_spawn_egg"
+			}
+			id: "2A00000000000169"
+			tasks: [{
+				id: "3A00000000000169"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_aquatic:horseshoe_crab"
+				type: "observation"
+			}]
+			x: 1.15d
+			y: 30.5d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:karcinogen_spawn_egg"
+			}
+			id: "2A0000000000016A"
+			tasks: [{
+				id: "3A0000000000016A"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_aquatic:karcinogen"
+				type: "observation"
+			}]
+			x: 2.3d
+			y: 30.5d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:karcinoma_spawn_egg"
+			}
+			id: "2A0000000000016B"
+			tasks: [{
+				id: "3A0000000000016B"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_aquatic:karcinoma"
+				type: "observation"
+			}]
+			x: 3.45d
+			y: 30.5d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:karkinos_spawn_egg"
+			}
+			id: "2A0000000000016C"
+			tasks: [{
+				id: "3A0000000000016C"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_aquatic:karkinos"
+				type: "observation"
+			}]
+			x: 4.6d
+			y: 30.5d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:lightfoot_crab_spawn_egg"
+			}
+			id: "2A0000000000016D"
+			tasks: [{
+				id: "3A0000000000016D"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_aquatic:lightfoot_crab"
+				type: "observation"
+			}]
+			x: 5.75d
+			y: 30.5d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:nautilus_spawn_egg"
+			}
+			id: "2A0000000000016E"
+			tasks: [{
+				id: "3A0000000000016E"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_aquatic:nautilus"
+				type: "observation"
+			}]
+			x: 6.9d
+			y: 30.5d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:scalyfoot_snail_spawn_egg"
+			}
+			id: "2A0000000000016F"
+			tasks: [{
+				id: "3A0000000000016F"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_aquatic:scalyfoot_snail"
+				type: "observation"
+			}]
+			x: 8.05d
+			y: 30.5d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:sea_angel_spawn_egg"
+			}
+			id: "2A00000000000170"
+			tasks: [{
+				id: "3A00000000000170"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_aquatic:sea_angel"
+				type: "observation"
+			}]
+			x: 9.2d
+			y: 30.5d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:sea_cucumber_spawn_egg"
+			}
+			id: "2A00000000000171"
+			tasks: [{
+				id: "3A00000000000171"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_aquatic:sea_cucumber"
+				type: "observation"
+			}]
+			x: 10.35d
+			y: 30.5d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:sea_slug_spawn_egg"
+			}
+			id: "2A00000000000172"
+			tasks: [{
+				id: "3A00000000000172"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_aquatic:sea_slug"
+				type: "observation"
+			}]
+			x: 0.0d
+			y: 31.75d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:sea_urchin_spawn_egg"
+			}
+			id: "2A00000000000173"
+			tasks: [{
+				id: "3A00000000000173"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_aquatic:sea_urchin"
+				type: "observation"
+			}]
+			x: 1.15d
+			y: 31.75d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:seadragon_spawn_egg"
+			}
+			id: "2A00000000000174"
+			tasks: [{
+				id: "3A00000000000174"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_aquatic:seadragon"
+				type: "observation"
+			}]
+			x: 2.3d
+			y: 31.75d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:seahorse_spawn_egg"
+			}
+			id: "2A00000000000175"
+			tasks: [{
+				id: "3A00000000000175"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_aquatic:seahorse"
+				type: "observation"
+			}]
+			x: 3.45d
+			y: 31.75d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:shell_beast_spawn_egg"
+			}
+			id: "2A00000000000176"
+			tasks: [{
+				id: "3A00000000000176"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_aquatic:shell_beast"
+				type: "observation"
+			}]
+			x: 4.6d
+			y: 31.75d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:shrimp_spawn_egg"
+			}
+			id: "2A00000000000177"
+			tasks: [{
+				id: "3A00000000000177"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_aquatic:shrimp"
+				type: "observation"
+			}]
+			x: 5.75d
+			y: 31.75d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:snailfish_spawn_egg"
+			}
+			id: "2A00000000000178"
+			tasks: [{
+				id: "3A00000000000178"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_aquatic:snailfish"
+				type: "observation"
+			}]
+			x: 6.9d
+			y: 31.75d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:spider_crab_spawn_egg"
+			}
+			id: "2A00000000000179"
+			tasks: [{
+				id: "3A00000000000179"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_aquatic:spider_crab"
+				type: "observation"
+			}]
+			x: 8.05d
+			y: 31.75d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:starfish_spawn_egg"
+			}
+			id: "2A0000000000017A"
+			tasks: [{
+				id: "3A0000000000017A"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_aquatic:starfish"
+				type: "observation"
+			}]
+			x: 9.2d
+			y: 31.75d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:vampire_crab_spawn_egg"
+			}
+			id: "2A0000000000017B"
+			tasks: [{
+				id: "3A0000000000017B"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_aquatic:vampire_crab"
+				type: "observation"
+			}]
+			x: 10.35d
+			y: 31.75d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:yeti_crab_spawn_egg"
+			}
+			id: "2A0000000000017C"
+			tasks: [{
+				id: "3A0000000000017C"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_aquatic:yeti_crab"
+				type: "observation"
+			}]
+			x: 0.0d
+			y: 33.0d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:clownfish_spawn_egg"
+			}
+			id: "2A0000000000017D"
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				id: "3A0000000000017D"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 34.75d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:african_butterflyfish_spawn_egg"
+			}
+			id: "2A0000000000017E"
+			tasks: [{
+				id: "3A0000000000017E"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_aquatic:african_butterflyfish"
+				type: "observation"
+			}]
+			x: 0.0d
+			y: 36.0d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:anglerfish_spawn_egg"
+			}
+			id: "2A0000000000017F"
+			tasks: [{
+				id: "3A0000000000017F"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_aquatic:anglerfish"
+				type: "observation"
+			}]
+			x: 1.15d
+			y: 36.0d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:barreleye_spawn_egg"
+			}
+			id: "2A00000000000180"
+			tasks: [{
+				id: "3A00000000000180"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_aquatic:barreleye"
+				type: "observation"
+			}]
+			x: 2.3d
+			y: 36.0d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:betta_spawn_egg"
+			}
+			id: "2A00000000000181"
+			tasks: [{
+				id: "3A00000000000181"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_aquatic:betta"
+				type: "observation"
+			}]
+			x: 3.45d
+			y: 36.0d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:blowfish_spawn_egg"
+			}
+			id: "2A00000000000182"
+			tasks: [{
+				id: "3A00000000000182"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_aquatic:blowfish"
+				type: "observation"
+			}]
+			x: 4.6d
+			y: 36.0d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:boxfish_spawn_egg"
+			}
+			id: "2A00000000000183"
+			tasks: [{
+				id: "3A00000000000183"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_aquatic:boxfish"
+				type: "observation"
+			}]
+			x: 5.75d
+			y: 36.0d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:carp_spawn_egg"
+			}
+			id: "2A00000000000184"
+			tasks: [{
+				id: "3A00000000000184"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_aquatic:carp"
+				type: "observation"
+			}]
+			x: 6.9d
+			y: 36.0d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:cichlid_spawn_egg"
+			}
+			id: "2A00000000000185"
+			tasks: [{
+				id: "3A00000000000185"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_aquatic:cichlid"
+				type: "observation"
+			}]
+			x: 8.05d
+			y: 36.0d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:clownfish_spawn_egg"
+			}
+			id: "2A00000000000186"
+			tasks: [{
+				id: "3A00000000000186"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_aquatic:clownfish"
+				type: "observation"
+			}]
+			x: 9.2d
+			y: 36.0d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:coelacanth_spawn_egg"
+			}
+			id: "2A00000000000187"
+			tasks: [{
+				id: "3A00000000000187"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_aquatic:coelacanth"
+				type: "observation"
+			}]
+			x: 10.35d
+			y: 36.0d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:corydora_spawn_egg"
+			}
+			id: "2A00000000000188"
+			tasks: [{
+				id: "3A00000000000188"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_aquatic:corydora"
+				type: "observation"
+			}]
+			x: 0.0d
+			y: 37.25d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:damselfish_spawn_egg"
+			}
+			id: "2A00000000000189"
+			tasks: [{
+				id: "3A00000000000189"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_aquatic:damselfish"
+				type: "observation"
+			}]
+			x: 1.15d
+			y: 37.25d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:danio_spawn_egg"
+			}
+			id: "2A0000000000018A"
+			tasks: [{
+				id: "3A0000000000018A"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_aquatic:danio"
+				type: "observation"
+			}]
+			x: 2.3d
+			y: 37.25d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:discus_spawn_egg"
+			}
+			id: "2A0000000000018B"
+			tasks: [{
+				id: "3A0000000000018B"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_aquatic:discus"
+				type: "observation"
+			}]
+			x: 3.45d
+			y: 37.25d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:dragonfish_spawn_egg"
+			}
+			id: "2A0000000000018C"
+			tasks: [{
+				id: "3A0000000000018C"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_aquatic:dragonfish"
+				type: "observation"
+			}]
+			x: 4.6d
+			y: 37.25d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:fangtooth_spawn_egg"
+			}
+			id: "2A0000000000018D"
+			tasks: [{
+				id: "3A0000000000018D"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_aquatic:fangtooth"
+				type: "observation"
+			}]
+			x: 5.75d
+			y: 37.25d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:flashlight_fish_spawn_egg"
+			}
+			id: "2A0000000000018E"
+			tasks: [{
+				id: "3A0000000000018E"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_aquatic:flashlight_fish"
+				type: "observation"
+			}]
+			x: 6.9d
+			y: 37.25d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:garden_eel_spawn_egg"
+			}
+			id: "2A0000000000018F"
+			tasks: [{
+				id: "3A0000000000018F"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_aquatic:garden_eel"
+				type: "observation"
+			}]
+			x: 8.05d
+			y: 37.25d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:golden_dorado_spawn_egg"
+			}
+			id: "2A00000000000190"
+			tasks: [{
+				id: "3A00000000000190"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_aquatic:golden_dorado"
+				type: "observation"
+			}]
+			x: 9.2d
+			y: 37.25d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:goldfish_spawn_egg"
+			}
+			id: "2A00000000000191"
+			tasks: [{
+				id: "3A00000000000191"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_aquatic:goldfish"
+				type: "observation"
+			}]
+			x: 10.35d
+			y: 37.25d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:gourami_spawn_egg"
+			}
+			id: "2A00000000000192"
+			tasks: [{
+				id: "3A00000000000192"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_aquatic:gourami"
+				type: "observation"
+			}]
+			x: 0.0d
+			y: 38.5d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:hagfish_spawn_egg"
+			}
+			id: "2A00000000000193"
+			tasks: [{
+				id: "3A00000000000193"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_aquatic:hagfish"
+				type: "observation"
+			}]
+			x: 1.15d
+			y: 38.5d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:hatchetfish_spawn_egg"
+			}
+			id: "2A00000000000194"
+			tasks: [{
+				id: "3A00000000000194"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_aquatic:hatchetfish"
+				type: "observation"
+			}]
+			x: 2.3d
+			y: 38.5d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:herring_spawn_egg"
+			}
+			id: "2A00000000000195"
+			tasks: [{
+				id: "3A00000000000195"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_aquatic:herring"
+				type: "observation"
+			}]
+			x: 3.45d
+			y: 38.5d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:john_dory_spawn_egg"
+			}
+			id: "2A00000000000196"
+			tasks: [{
+				id: "3A00000000000196"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_aquatic:john_dory"
+				type: "observation"
+			}]
+			x: 4.6d
+			y: 38.5d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:lionfish_spawn_egg"
+			}
+			id: "2A00000000000197"
+			tasks: [{
+				id: "3A00000000000197"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_aquatic:lionfish"
+				type: "observation"
+			}]
+			x: 5.75d
+			y: 38.5d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:mackerel_spawn_egg"
+			}
+			id: "2A00000000000198"
+			tasks: [{
+				id: "3A00000000000198"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_aquatic:mackerel"
+				type: "observation"
+			}]
+			x: 6.9d
+			y: 38.5d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:mahi_spawn_egg"
+			}
+			id: "2A00000000000199"
+			tasks: [{
+				id: "3A00000000000199"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_aquatic:mahi"
+				type: "observation"
+			}]
+			x: 8.05d
+			y: 38.5d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:moray_eel_spawn_egg"
+			}
+			id: "2A0000000000019A"
+			tasks: [{
+				id: "3A0000000000019A"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_aquatic:moray_eel"
+				type: "observation"
+			}]
+			x: 9.2d
+			y: 38.5d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:needlefish_spawn_egg"
+			}
+			id: "2A0000000000019B"
+			tasks: [{
+				id: "3A0000000000019B"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_aquatic:needlefish"
+				type: "observation"
+			}]
+			x: 10.35d
+			y: 38.5d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:oarfish_spawn_egg"
+			}
+			id: "2A0000000000019C"
+			tasks: [{
+				id: "3A0000000000019C"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_aquatic:oarfish"
+				type: "observation"
+			}]
+			x: 0.0d
+			y: 39.75d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:ocean_sunfish_spawn_egg"
+			}
+			id: "2A0000000000019D"
+			tasks: [{
+				id: "3A0000000000019D"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_aquatic:ocean_sunfish"
+				type: "observation"
+			}]
+			x: 1.15d
+			y: 39.75d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:opah_spawn_egg"
+			}
+			id: "2A0000000000019E"
+			tasks: [{
+				id: "3A0000000000019E"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_aquatic:opah"
+				type: "observation"
+			}]
+			x: 2.3d
+			y: 39.75d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:parrotfish_spawn_egg"
+			}
+			id: "2A0000000000019F"
+			tasks: [{
+				id: "3A0000000000019F"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_aquatic:parrotfish"
+				type: "observation"
+			}]
+			x: 3.45d
+			y: 39.75d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:pearlfish_spawn_egg"
+			}
+			id: "2A000000000001A0"
+			tasks: [{
+				id: "3A000000000001A0"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_aquatic:pearlfish"
+				type: "observation"
+			}]
+			x: 4.6d
+			y: 39.75d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:piranha_spawn_egg"
+			}
+			id: "2A000000000001A1"
+			tasks: [{
+				id: "3A000000000001A1"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_aquatic:piranha"
+				type: "observation"
+			}]
+			x: 5.75d
+			y: 39.75d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:pleco_spawn_egg"
+			}
+			id: "2A000000000001A2"
+			tasks: [{
+				id: "3A000000000001A2"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_aquatic:pleco"
+				type: "observation"
+			}]
+			x: 6.9d
+			y: 39.75d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:pupfish_spawn_egg"
+			}
+			id: "2A000000000001A3"
+			tasks: [{
+				id: "3A000000000001A3"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_aquatic:pupfish"
+				type: "observation"
+			}]
+			x: 8.05d
+			y: 39.75d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:ratfish_spawn_egg"
+			}
+			id: "2A000000000001A4"
+			tasks: [{
+				id: "3A000000000001A4"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_aquatic:ratfish"
+				type: "observation"
+			}]
+			x: 9.2d
+			y: 39.75d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:rockfish_spawn_egg"
+			}
+			id: "2A000000000001A5"
+			tasks: [{
+				id: "3A000000000001A5"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_aquatic:rockfish"
+				type: "observation"
+			}]
+			x: 10.35d
+			y: 39.75d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:sea_bass_spawn_egg"
+			}
+			id: "2A000000000001A6"
+			tasks: [{
+				id: "3A000000000001A6"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_aquatic:sea_bass"
+				type: "observation"
+			}]
+			x: 0.0d
+			y: 41.0d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:shiner_spawn_egg"
+			}
+			id: "2A000000000001A7"
+			tasks: [{
+				id: "3A000000000001A7"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_aquatic:shiner"
+				type: "observation"
+			}]
+			x: 1.15d
+			y: 41.0d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:slickhead_spawn_egg"
+			}
+			id: "2A000000000001A8"
+			tasks: [{
+				id: "3A000000000001A8"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_aquatic:slickhead"
+				type: "observation"
+			}]
+			x: 2.3d
+			y: 41.0d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:squirrelfish_spawn_egg"
+			}
+			id: "2A000000000001A9"
+			tasks: [{
+				id: "3A000000000001A9"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_aquatic:squirrelfish"
+				type: "observation"
+			}]
+			x: 3.45d
+			y: 41.0d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:stonefish_spawn_egg"
+			}
+			id: "2A000000000001AA"
+			tasks: [{
+				id: "3A000000000001AA"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_aquatic:stonefish"
+				type: "observation"
+			}]
+			x: 4.6d
+			y: 41.0d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:sunfish_spawn_egg"
+			}
+			id: "2A000000000001AB"
+			tasks: [{
+				id: "3A000000000001AB"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_aquatic:sunfish"
+				type: "observation"
+			}]
+			x: 5.75d
+			y: 41.0d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:surgeonfish_spawn_egg"
+			}
+			id: "2A000000000001AC"
+			tasks: [{
+				id: "3A000000000001AC"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_aquatic:surgeonfish"
+				type: "observation"
+			}]
+			x: 6.9d
+			y: 41.0d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:tetra_spawn_egg"
+			}
+			id: "2A000000000001AD"
+			tasks: [{
+				id: "3A000000000001AD"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_aquatic:tetra"
+				type: "observation"
+			}]
+			x: 8.05d
+			y: 41.0d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:tiger_barb_spawn_egg"
+			}
+			id: "2A000000000001AE"
+			tasks: [{
+				id: "3A000000000001AE"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_aquatic:tiger_barb"
+				type: "observation"
+			}]
+			x: 9.2d
+			y: 41.0d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:trevally_spawn_egg"
+			}
+			id: "2A000000000001AF"
+			tasks: [{
+				id: "3A000000000001AF"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_aquatic:trevally"
+				type: "observation"
+			}]
+			x: 10.35d
+			y: 41.0d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:triggerfish_spawn_egg"
+			}
+			id: "2A000000000001B0"
+			tasks: [{
+				id: "3A000000000001B0"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_aquatic:triggerfish"
+				type: "observation"
+			}]
+			x: 0.0d
+			y: 42.25d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:tripod_fish_spawn_egg"
+			}
+			id: "2A000000000001B1"
+			tasks: [{
+				id: "3A000000000001B1"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_aquatic:tripod_fish"
+				type: "observation"
+			}]
+			x: 1.15d
+			y: 42.25d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:trout_spawn_egg"
+			}
+			id: "2A000000000001B2"
+			tasks: [{
+				id: "3A000000000001B2"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_aquatic:trout"
+				type: "observation"
+			}]
+			x: 2.3d
+			y: 42.25d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:tuna_spawn_egg"
+			}
+			id: "2A000000000001B3"
+			tasks: [{
+				id: "3A000000000001B3"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_aquatic:tuna"
+				type: "observation"
+			}]
+			x: 3.45d
+			y: 42.25d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:viperfish_spawn_egg"
+			}
+			id: "2A000000000001B4"
+			tasks: [{
+				id: "3A000000000001B4"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_aquatic:viperfish"
+				type: "observation"
+			}]
+			x: 4.6d
+			y: 42.25d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:wrasse_spawn_egg"
+			}
+			id: "2A000000000001B5"
+			tasks: [{
+				id: "3A000000000001B5"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "hybrid_aquatic:wrasse"
+				type: "observation"
+			}]
+			x: 5.75d
+			y: 42.25d
+		}
+	]
+}

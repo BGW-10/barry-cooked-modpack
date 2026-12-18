@@ -1,8 +1,9 @@
-filename = 'GEODE-v1.0.4-RP1.117.0-mc1.18-26.3.jar'
-name = 'Glowing Emissive Ores Definitive Edition'
-side = 'client'
+filename = 'GEODE-v1.0.5-RP1.118.0-mc1.18-26.4.jar'
+name = 'GEODE Universal Compatibility Loader'
+side = 'both'
 x-prismlauncher-dependencies = []
 x-prismlauncher-loaders = [ 'neoforge', 'forge', 'fabric' ]
+x-prismlauncher-lock-update = false
 x-prismlauncher-mc-versions = [
     '1.18',
     '1.18.1',
@@ -35,17 +36,18 @@ x-prismlauncher-mc-versions = [
     '26.1.1',
     '26.1.2',
     '26.2',
-    '26.3'
+    '26.3',
+    '26.4'
 ]
-x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = '1.0.4-rp1.117.0'
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '1.0.5-rp1.118.0'
 
 [download]
-hash = '3d38263fc94b4f5737519b1953fe0f35964cd0bf91a75b95cd4912520993f0725c432dce48212575718d3e28e6d309b47f22bf4e253a07883293ddf5b4f402c0'
+hash = '32218b0cbb0350c53b75c739ccde20934482f362f34657530a0be1b4664e6f75bef3348de4e857ba002e97f529f5ca6ef6a9dfca15a805041b69fc565c42e5b7'
 hash-format = 'sha512'
 mode = 'url'
-url = 'https://cdn.modrinth.com/data/U8Iw4AfP/versions/Kc5khGR3/GEODE-v1.0.4-RP1.117.0-mc1.18-26.3.jar'
+url = 'https://cdn.modrinth.com/data/U8Iw4AfP/versions/XfDUG6iQ/GEODE-v1.0.5-RP1.118.0-mc1.18-26.4.jar'
 
 [update.modrinth]
 mod-id = 'U8Iw4AfP'
-version = 'Kc5khGR3'
+version = 'XfDUG6iQ'

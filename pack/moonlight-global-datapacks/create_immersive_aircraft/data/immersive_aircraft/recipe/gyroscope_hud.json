@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "BPB",
+    "EDE",
+    "BGB"
+  ],
+  "key": {
+    "B": {
+      "tag": "c:plates/brass"
+    },
+    "P": {
+      "item": "create:framed_glass_pane"
+    },
+    "E": {
+      "item": "create:electron_tube"
+    },
+    "D": {
+      "item": "create:display_board"
+    },
+    "G": {
+      "item": "immersive_aircraft:gyroscope_dials"
+    }
+  },
+  "result": {
+    "id": "immersive_aircraft:gyroscope_hud",
+    "count": 1
+  }
+}
