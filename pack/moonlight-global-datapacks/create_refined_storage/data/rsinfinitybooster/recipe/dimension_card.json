@@ -1,0 +1,37 @@
+{
+  "type": "create:mechanical_crafting",
+  "accept_mirrored": false,
+  "category": "misc",
+  "pattern": [
+    "MQIQM",
+    "QRNRQ",
+    "INENI",
+    "QRNRQ",
+    "MQIQM"
+  ],
+  "key": {
+    "M": {
+      "item": "create_new_age:netherite_magnet"
+    },
+    "Q": {
+      "item": "refinedstorage:quartz_enriched_iron"
+    },
+    "I": {
+      "item": "rsinfinitybooster:infinity_card"
+    },
+    "R": {
+      "item": "extrastorage:neural_processor"
+    },
+    "N": {
+      "item": "minecraft:nether_star"
+    },
+    "E": {
+      "item": "minecraft:ender_eye"
+    }
+  },
+  "result": {
+    "id": "rsinfinitybooster:dimension_card",
+    "count": 1
+  },
+  "show_notification": false
+}

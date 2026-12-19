@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "BMB",
+    "MAM",
+    "BEB"
+  ],
+  "key": {
+    "B": {
+      "tag": "c:plates/brass"
+    },
+    "E": {
+      "item": "create:electron_tube"
+    },
+    "A": {
+      "item": "refinedstorage:advanced_processor"
+    },
+    "M": {
+      "item": "refinedstorage:destructor"
+    }
+  },
+  "result": {
+    "id": "cabletiers:elite_destructor",
+    "count": 1
+  }
+}

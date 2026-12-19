@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SMS",
+    "MAM",
+    "SNS"
+  ],
+  "key": {
+    "S": {
+      "item": "create:sturdy_sheet"
+    },
+    "N": {
+      "item": "minecraft:netherite_ingot"
+    },
+    "A": {
+      "item": "extrastorage:neural_processor"
+    },
+    "M": {
+      "item": "cabletiers:ultra_disk_interface"
+    }
+  },
+  "result": {
+    "id": "cabletiers:mega_disk_interface",
+    "count": 1
+  }
+}

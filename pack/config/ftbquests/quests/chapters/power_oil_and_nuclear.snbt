@@ -1,0 +1,1160 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "power_oil_and_nuclear"
+	group: "1900000000000002"
+	icon: {
+		id: "create_new_age:nuclear_fuel"
+	}
+	id: "1B00000000000002"
+	images: [
+		{
+			alpha: 255
+			corner: true
+			height: 0.95d
+			hover: [
+				"Convert rotational SU into Forge Energy (FE) to power Refined Storage 2, chargers, and induction coils."
+			]
+			image: "barry_cooked:textures/quests/banners/ind_ch2_kinetic_fe.png"
+			order: 0
+			rotation: 0.0d
+			width: 9.92d
+			x: 3.82d
+			y: 0.05d
+		}
+		{
+			alpha: 255
+			corner: true
+			height: 0.95d
+			hover: [
+				"Ferment crops into biodiesel, locate underground crude oil veins, refine Diesel \\& Gasoline, and run Huge Diesel Engines."
+			]
+			image: "barry_cooked:textures/quests/banners/ind_ch2_oil_diesel.png"
+			order: 0
+			rotation: 0.0d
+			width: 8.81d
+			x: 3.34d
+			y: 4.05d
+		}
+		{
+			alpha: 255
+			corner: true
+			height: 0.95d
+			hover: [
+				"Energise metals, upgrade Magnet arrays to Netherite, and build a Thorium Nuclear Reactor."
+			]
+			image: "barry_cooked:textures/quests/banners/ind_ch2_nuclear.png"
+			order: 0
+			rotation: 0.0d
+			width: 10.45d
+			x: 4.04d
+			y: 8.05d
+		}
+	]
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"2B00000000000004"
+			]
+			icon: {
+				id: "createaddition:copper_spool"
+			}
+			id: "2B00000000000035"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B00000000000035"
+					item: {
+						count: 1
+						id: "createaddition:copper_spool"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 1.25d
+		}
+		{
+			dependencies: [
+				"2B00000000000035"
+			]
+			icon: {
+				id: "createaddition:connector"
+			}
+			id: "2B00000000000036"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B00000000000036"
+					item: {
+						count: 1
+						id: "createaddition:connector"
+					}
+					type: "item"
+				}
+			]
+			x: 1.45d
+			y: 1.25d
+		}
+		{
+			dependencies: [
+				"2B00000000000036"
+			]
+			icon: {
+				id: "createaddition:alternator"
+			}
+			id: "2B00000000000037"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B00000000000037"
+					item: {
+						count: 1
+						id: "createaddition:alternator"
+					}
+					type: "item"
+				}
+			]
+			x: 2.9d
+			y: 1.25d
+		}
+		{
+			dependencies: [
+				"2B00000000000037"
+			]
+			icon: {
+				id: "createaddition:modular_accumulator"
+			}
+			id: "2B00000000000038"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B00000000000038"
+					item: {
+						count: 1
+						id: "createaddition:modular_accumulator"
+					}
+					type: "item"
+				}
+			]
+			x: 4.35d
+			y: 1.25d
+		}
+		{
+			dependencies: [
+				"2B00000000000038"
+			]
+			icon: {
+				id: "createaddition:electric_motor"
+			}
+			id: "2B00000000000039"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B00000000000039"
+					item: {
+						count: 1
+						id: "createaddition:electric_motor"
+					}
+					type: "item"
+				}
+			]
+			x: 5.8d
+			y: 1.25d
+		}
+		{
+			dependencies: [
+				"2B00000000000038"
+			]
+			icon: {
+				id: "createaddition:tesla_coil"
+			}
+			id: "2B0000000000003A"
+			tasks: [
+				{
+					id: "3B0000000000003A"
+					item: {
+						count: 1
+						id: "createaddition:tesla_coil"
+					}
+					type: "item"
+				}
+			]
+			x: 7.25d
+			y: 1.25d
+		}
+		{
+			dependencies: [
+				"2B00000000000035"
+			]
+			icon: {
+				id: "createaddition:gold_spool"
+			}
+			id: "2B0000000000003B"
+			tasks: [
+				{
+					id: "3B0000000000003B"
+					item: {
+						count: 1
+						id: "createaddition:gold_spool"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"2B0000000000003B"
+			]
+			icon: {
+				id: "createaddition:electrum_spool"
+			}
+			id: "2B0000000000003C"
+			tasks: [
+				{
+					id: "3B0000000000003C"
+					item: {
+						count: 1
+						id: "createaddition:electrum_spool"
+					}
+					type: "item"
+				}
+			]
+			x: 1.45d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"2B00000000000036"
+			]
+			icon: {
+				id: "createaddition:large_connector"
+			}
+			id: "2B0000000000003D"
+			tasks: [
+				{
+					id: "3B0000000000003D"
+					item: {
+						count: 1
+						id: "createaddition:large_connector"
+					}
+					type: "item"
+				}
+			]
+			x: 2.9d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"2B00000000000003"
+			]
+			icon: {
+				id: "create_new_age:magnetite_block"
+			}
+			id: "2B0000000000003E"
+			tasks: [
+				{
+					id: "3B0000000000003E"
+					item: {
+						count: 1
+						id: "create_new_age:magnetite_block"
+					}
+					type: "item"
+				}
+			]
+			x: 4.35d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"2B0000000000003E"
+			]
+			icon: {
+				id: "create_new_age:carbon_brushes"
+			}
+			id: "2B0000000000003F"
+			tasks: [
+				{
+					id: "3B0000000000003F"
+					item: {
+						count: 1
+						id: "create_new_age:carbon_brushes"
+					}
+					type: "item"
+				}
+			]
+			x: 5.8d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"2B0000000000003F"
+			]
+			icon: {
+				id: "create_new_age:generator_coil"
+			}
+			id: "2B00000000000040"
+			tasks: [
+				{
+					id: "3B00000000000040"
+					item: {
+						count: 1
+						id: "create_new_age:generator_coil"
+					}
+					type: "item"
+				}
+			]
+			x: 7.25d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"2B00000000000005"
+			]
+			icon: {
+				id: "createdieselgenerators:basin_lid"
+			}
+			id: "2B00000000000041"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B00000000000041"
+					item: {
+						count: 1
+						id: "createdieselgenerators:basin_lid"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 5.25d
+		}
+		{
+			dependencies: [
+				"2B00000000000041"
+			]
+			icon: {
+				id: "createdieselgenerators:plant_oil_bucket"
+			}
+			id: "2B00000000000042"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B00000000000042"
+					item: {
+						count: 1
+						id: "createdieselgenerators:plant_oil_bucket"
+					}
+					type: "item"
+				}
+			]
+			x: 1.45d
+			y: 5.25d
+		}
+		{
+			dependencies: [
+				"2B00000000000041"
+			]
+			icon: {
+				id: "createdieselgenerators:ethanol_bucket"
+			}
+			id: "2B00000000000043"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B00000000000043"
+					item: {
+						count: 1
+						id: "createdieselgenerators:ethanol_bucket"
+					}
+					type: "item"
+				}
+			]
+			x: 2.9d
+			y: 5.25d
+		}
+		{
+			dependencies: [
+				"2B00000000000043"
+			]
+			icon: {
+				id: "createdieselgenerators:bulk_fermenter"
+			}
+			id: "2B00000000000044"
+			tasks: [
+				{
+					id: "3B00000000000044"
+					item: {
+						count: 1
+						id: "createdieselgenerators:bulk_fermenter"
+					}
+					type: "item"
+				}
+			]
+			x: 4.35d
+			y: 5.25d
+		}
+		{
+			dependencies: [
+				"2B00000000000011"
+			]
+			icon: {
+				id: "createdieselgenerators:canister"
+			}
+			id: "2B00000000000045"
+			tasks: [
+				{
+					id: "3B00000000000045"
+					item: {
+						count: 1
+						id: "createdieselgenerators:canister"
+					}
+					type: "item"
+				}
+			]
+			x: 5.8d
+			y: 5.25d
+		}
+		{
+			dependencies: [
+				"2B0000000000001A"
+			]
+			icon: {
+				id: "createdieselgenerators:burner"
+			}
+			id: "2B00000000000046"
+			tasks: [
+				{
+					id: "3B00000000000046"
+					item: {
+						count: 1
+						id: "createdieselgenerators:burner"
+					}
+					type: "item"
+				}
+			]
+			x: 7.25d
+			y: 5.25d
+		}
+		{
+			dependencies: [
+				"2B0000000000001C"
+			]
+			icon: {
+				id: "createdieselgenerators:oil_scanner"
+			}
+			id: "2B00000000000047"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B00000000000047"
+					item: {
+						count: 1
+						id: "createdieselgenerators:oil_scanner"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 6.5d
+		}
+		{
+			dependencies: [
+				"2B00000000000047"
+			]
+			icon: {
+				id: "createdieselgenerators:pumpjack_bearing"
+			}
+			id: "2B00000000000048"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B00000000000048"
+					item: {
+						count: 1
+						id: "createdieselgenerators:pumpjack_bearing"
+					}
+					type: "item"
+				}
+			]
+			x: 1.45d
+			y: 6.5d
+		}
+		{
+			dependencies: [
+				"2B00000000000048"
+			]
+			icon: {
+				id: "createdieselgenerators:pumpjack_head"
+			}
+			id: "2B00000000000049"
+			tasks: [
+				{
+					id: "3B00000000000049"
+					item: {
+						count: 1
+						id: "createdieselgenerators:pumpjack_head"
+					}
+					type: "item"
+				}
+			]
+			x: 2.9d
+			y: 6.5d
+		}
+		{
+			dependencies: [
+				"2B00000000000048"
+			]
+			icon: {
+				id: "createdieselgenerators:pumpjack_crank"
+			}
+			id: "2B0000000000004A"
+			tasks: [
+				{
+					id: "3B0000000000004A"
+					item: {
+						count: 1
+						id: "createdieselgenerators:pumpjack_crank"
+					}
+					type: "item"
+				}
+			]
+			x: 4.35d
+			y: 6.5d
+		}
+		{
+			dependencies: [
+				"2B00000000000048"
+			]
+			icon: {
+				id: "createdieselgenerators:crude_oil_bucket"
+			}
+			id: "2B0000000000004B"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B0000000000004B"
+					item: {
+						count: 1
+						id: "createdieselgenerators:crude_oil_bucket"
+					}
+					type: "item"
+				}
+			]
+			x: 5.8d
+			y: 6.5d
+		}
+		{
+			dependencies: [
+				"2B0000000000004B"
+			]
+			icon: {
+				id: "createdieselgenerators:distillation_controller"
+			}
+			id: "2B0000000000004C"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B0000000000004C"
+					item: {
+						count: 1
+						id: "createdieselgenerators:distillation_controller"
+					}
+					type: "item"
+				}
+			]
+			x: 7.25d
+			y: 6.5d
+		}
+		{
+			dependencies: [
+				"2B0000000000004C"
+			]
+			icon: {
+				id: "createdieselgenerators:diesel_bucket"
+			}
+			id: "2B0000000000004D"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B0000000000004D"
+					item: {
+						count: 1
+						id: "createdieselgenerators:diesel_bucket"
+					}
+					type: "item"
+				}
+			]
+			x: 8.7d
+			y: 6.5d
+		}
+		{
+			dependencies: [
+				"2B0000000000004C"
+			]
+			icon: {
+				id: "createdieselgenerators:gasoline_bucket"
+			}
+			id: "2B0000000000004E"
+			tasks: [
+				{
+					id: "3B0000000000004E"
+					item: {
+						count: 1
+						id: "createdieselgenerators:gasoline_bucket"
+					}
+					type: "item"
+				}
+			]
+			x: 8.7d
+			y: 5.25d
+		}
+		{
+			dependencies: [
+				"2B0000000000004D"
+			]
+			icon: {
+				id: "createdieselgenerators:diesel_engine"
+			}
+			id: "2B0000000000004F"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B0000000000004F"
+					item: {
+						count: 1
+						id: "createdieselgenerators:diesel_engine"
+					}
+					type: "item"
+				}
+			]
+			x: 10.15d
+			y: 6.5d
+		}
+		{
+			dependencies: [
+				"2B0000000000004F"
+			]
+			icon: {
+				id: "createdieselgenerators:large_diesel_engine"
+			}
+			id: "2B00000000000050"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B00000000000050"
+					item: {
+						count: 1
+						id: "createdieselgenerators:large_diesel_engine"
+					}
+					type: "item"
+				}
+			]
+			x: 11.6d
+			y: 6.5d
+		}
+		{
+			dependencies: [
+				"2B00000000000050"
+			]
+			icon: {
+				id: "createdieselgenerators:huge_diesel_engine"
+			}
+			id: "2B00000000000051"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B00000000000051"
+					item: {
+						count: 1
+						id: "createdieselgenerators:huge_diesel_engine"
+					}
+					type: "item"
+				}
+			]
+			x: 13.05d
+			y: 6.5d
+		}
+		{
+			dependencies: [
+				"2B00000000000040"
+			]
+			icon: {
+				id: "create_new_age:basic_energiser"
+			}
+			id: "2B00000000000052"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B00000000000052"
+					item: {
+						count: 1
+						id: "create_new_age:basic_energiser"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 9.25d
+		}
+		{
+			dependencies: [
+				"2B00000000000052"
+			]
+			icon: {
+				id: "create_new_age:advanced_energiser"
+			}
+			id: "2B00000000000053"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B00000000000053"
+					item: {
+						count: 1
+						id: "create_new_age:advanced_energiser"
+					}
+					type: "item"
+				}
+			]
+			x: 1.45d
+			y: 9.25d
+		}
+		{
+			dependencies: [
+				"2B00000000000053"
+			]
+			icon: {
+				id: "create_new_age:reinforced_energiser"
+			}
+			id: "2B00000000000054"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B00000000000054"
+					item: {
+						count: 1
+						id: "create_new_age:reinforced_energiser"
+					}
+					type: "item"
+				}
+			]
+			x: 2.9d
+			y: 9.25d
+		}
+		{
+			dependencies: [
+				"2B00000000000052"
+			]
+			icon: {
+				id: "create_new_age:redstone_magnet"
+			}
+			id: "2B00000000000055"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B00000000000055"
+					item: {
+						count: 1
+						id: "create_new_age:redstone_magnet"
+					}
+					type: "item"
+				}
+			]
+			x: 4.35d
+			y: 9.25d
+		}
+		{
+			dependencies: [
+				"2B00000000000055"
+			]
+			icon: {
+				id: "create_new_age:layered_magnet"
+			}
+			id: "2B00000000000056"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B00000000000056"
+					item: {
+						count: 1
+						id: "create_new_age:layered_magnet"
+					}
+					type: "item"
+				}
+			]
+			x: 5.8d
+			y: 9.25d
+		}
+		{
+			dependencies: [
+				"2B00000000000056"
+			]
+			icon: {
+				id: "create_new_age:fluxuated_magnetite"
+			}
+			id: "2B00000000000057"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B00000000000057"
+					item: {
+						count: 1
+						id: "create_new_age:fluxuated_magnetite"
+					}
+					type: "item"
+				}
+			]
+			x: 7.25d
+			y: 9.25d
+		}
+		{
+			dependencies: [
+				"2B00000000000057"
+			]
+			icon: {
+				id: "create_new_age:netherite_magnet"
+			}
+			id: "2B00000000000058"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B00000000000058"
+					item: {
+						count: 1
+						id: "create_new_age:netherite_magnet"
+					}
+					type: "item"
+				}
+			]
+			x: 8.7d
+			y: 9.25d
+		}
+		{
+			dependencies: [
+				"2B00000000000052"
+			]
+			icon: {
+				id: "create_new_age:basic_motor"
+			}
+			id: "2B00000000000059"
+			tasks: [
+				{
+					id: "3B00000000000059"
+					item: {
+						count: 1
+						id: "create_new_age:basic_motor"
+					}
+					type: "item"
+				}
+			]
+			x: 10.15d
+			y: 9.25d
+		}
+		{
+			dependencies: [
+				"2B00000000000059"
+			]
+			icon: {
+				id: "create_new_age:advanced_motor"
+			}
+			id: "2B0000000000005A"
+			tasks: [
+				{
+					id: "3B0000000000005A"
+					item: {
+						count: 1
+						id: "create_new_age:advanced_motor"
+					}
+					type: "item"
+				}
+			]
+			x: 11.6d
+			y: 9.25d
+		}
+		{
+			dependencies: [
+				"2B0000000000005A"
+			]
+			icon: {
+				id: "create_new_age:reinforced_motor"
+			}
+			id: "2B0000000000005B"
+			tasks: [
+				{
+					id: "3B0000000000005B"
+					item: {
+						count: 1
+						id: "create_new_age:reinforced_motor"
+					}
+					type: "item"
+				}
+			]
+			x: 13.05d
+			y: 9.25d
+		}
+		{
+			dependencies: [
+				"2B00000000000052"
+			]
+			icon: {
+				id: "create_new_age:thorium"
+			}
+			id: "2B0000000000005C"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B0000000000005C"
+					item: {
+						count: 1
+						id: "create_new_age:thorium"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 10.5d
+		}
+		{
+			dependencies: [
+				"2B0000000000005C"
+			]
+			icon: {
+				id: "create_new_age:nuclear_fuel"
+			}
+			id: "2B0000000000005D"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B0000000000005D"
+					item: {
+						count: 1
+						id: "create_new_age:nuclear_fuel"
+					}
+					type: "item"
+				}
+			]
+			x: 1.45d
+			y: 10.5d
+		}
+		{
+			dependencies: [
+				"2B0000000000005D"
+			]
+			icon: {
+				id: "create_new_age:reactor_casing"
+			}
+			id: "2B0000000000005E"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B0000000000005E"
+					item: {
+						count: 1
+						id: "create_new_age:reactor_casing"
+					}
+					type: "item"
+				}
+			]
+			x: 2.9d
+			y: 10.5d
+		}
+		{
+			dependencies: [
+				"2B0000000000005E"
+			]
+			icon: {
+				id: "create_new_age:reactor_glass"
+			}
+			id: "2B0000000000005F"
+			tasks: [
+				{
+					id: "3B0000000000005F"
+					item: {
+						count: 1
+						id: "create_new_age:reactor_glass"
+					}
+					type: "item"
+				}
+			]
+			x: 4.35d
+			y: 10.5d
+		}
+		{
+			dependencies: [
+				"2B0000000000005E"
+			]
+			icon: {
+				id: "create_new_age:reactor_rod"
+			}
+			id: "2B00000000000060"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B00000000000060"
+					item: {
+						count: 1
+						id: "create_new_age:reactor_rod"
+					}
+					type: "item"
+				}
+			]
+			x: 5.8d
+			y: 10.5d
+		}
+		{
+			dependencies: [
+				"2B00000000000060"
+			]
+			icon: {
+				id: "create_new_age:reactor_fuel_acceptor"
+			}
+			id: "2B00000000000061"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B00000000000061"
+					item: {
+						count: 1
+						id: "create_new_age:reactor_fuel_acceptor"
+					}
+					type: "item"
+				}
+			]
+			x: 7.25d
+			y: 10.5d
+		}
+		{
+			dependencies: [
+				"2B00000000000060"
+			]
+			icon: {
+				id: "create_new_age:reactor_heat_vent"
+			}
+			id: "2B00000000000062"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B00000000000062"
+					item: {
+						count: 1
+						id: "create_new_age:reactor_heat_vent"
+					}
+					type: "item"
+				}
+			]
+			x: 8.7d
+			y: 10.5d
+		}
+		{
+			dependencies: [
+				"2B00000000000062"
+			]
+			icon: {
+				id: "create_new_age:heat_pipe"
+			}
+			id: "2B00000000000063"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B00000000000063"
+					item: {
+						count: 1
+						id: "create_new_age:heat_pipe"
+					}
+					type: "item"
+				}
+			]
+			x: 10.15d
+			y: 10.5d
+		}
+		{
+			dependencies: [
+				"2B00000000000063"
+			]
+			icon: {
+				id: "create_new_age:heat_pump"
+			}
+			id: "2B00000000000064"
+			tasks: [
+				{
+					id: "3B00000000000064"
+					item: {
+						count: 1
+						id: "create_new_age:heat_pump"
+					}
+					type: "item"
+				}
+			]
+			x: 11.6d
+			y: 10.5d
+		}
+		{
+			dependencies: [
+				"2B00000000000063"
+			]
+			icon: {
+				id: "create_new_age:heater"
+			}
+			id: "2B00000000000065"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B00000000000065"
+					item: {
+						count: 1
+						id: "create_new_age:heater"
+					}
+					type: "item"
+				}
+			]
+			x: 13.05d
+			y: 10.5d
+		}
+		{
+			dependencies: [
+				"2B00000000000063"
+			]
+			icon: {
+				id: "create_new_age:basic_solar_heating_plate"
+			}
+			id: "2B00000000000066"
+			tasks: [
+				{
+					id: "3B00000000000066"
+					item: {
+						count: 1
+						id: "create_new_age:basic_solar_heating_plate"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 11.75d
+		}
+		{
+			dependencies: [
+				"2B00000000000066"
+			]
+			icon: {
+				id: "create_new_age:advanced_solar_heating_plate"
+			}
+			id: "2B00000000000067"
+			tasks: [
+				{
+					id: "3B00000000000067"
+					item: {
+						count: 1
+						id: "create_new_age:advanced_solar_heating_plate"
+					}
+					type: "item"
+				}
+			]
+			x: 1.45d
+			y: 11.75d
+		}
+	]
+}

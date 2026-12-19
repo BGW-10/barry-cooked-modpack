@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "PMP",
+    "MAM",
+    "PMP"
+  ],
+  "key": {
+    "P": {
+      "item": "create:precision_mechanism"
+    },
+    "A": {
+      "item": "refinedstorage:advanced_processor"
+    },
+    "M": {
+      "item": "cabletiers:elite_exporter"
+    }
+  },
+  "result": {
+    "id": "cabletiers:ultra_exporter",
+    "count": 1
+  }
+}

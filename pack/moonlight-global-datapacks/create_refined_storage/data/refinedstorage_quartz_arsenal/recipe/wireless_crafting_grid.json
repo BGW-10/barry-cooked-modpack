@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ELE",
+    "TGT",
+    "EAE"
+  ],
+  "key": {
+    "E": {
+      "item": "refinedstorage:quartz_enriched_iron"
+    },
+    "L": {
+      "item": "create:redstone_link"
+    },
+    "T": {
+      "item": "create:electron_tube"
+    },
+    "G": {
+      "tag": "refinedstorage:crafting_grids"
+    },
+    "A": {
+      "item": "refinedstorage:advanced_processor"
+    }
+  },
+  "result": {
+    "id": "refinedstorage_quartz_arsenal:wireless_crafting_grid",
+    "count": 1
+  }
+}

@@ -1,0 +1,1051 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "skies_seas_and_master_engineering"
+	group: "1900000000000002"
+	icon: {
+		id: "immersive_aircraft:warship"
+	}
+	id: "1B00000000000005"
+	images: [
+		{
+			alpha: 255
+			corner: true
+			height: 0.95d
+			hover: [
+				"Upgrade your Copper Backtank into a Netherite Jetpack, glide on an Ornithopter, and craft Create-gated Compasses."
+			]
+			image: "barry_cooked:textures/quests/banners/ind_ch5_mobility.png"
+			order: 0
+			rotation: 0.0d
+			width: 9.61d
+			x: 3.68d
+			y: 0.05d
+		}
+		{
+			alpha: 255
+			corner: true
+			height: 0.95d
+			hover: [
+				"Build your fleet through our create_small_ships/ recipes: cotton sails, copper plating, iron scantlings \\& cannons."
+			]
+			image: "barry_cooked:textures/quests/banners/ind_ch5_ships.png"
+			order: 0
+			rotation: 0.0d
+			width: 9.76d
+			x: 3.75d
+			y: 2.8d
+		}
+		{
+			alpha: 255
+			corner: true
+			height: 0.95d
+			hover: [
+				"Construct all-Create aircraft from airframes and engines up to the Scarlet Biplane and flying Warship."
+			]
+			image: "barry_cooked:textures/quests/banners/ind_ch5_aviation.png"
+			order: 0
+			rotation: 0.0d
+			width: 9.61d
+			x: 3.68d
+			y: 5.55d
+		}
+		{
+			alpha: 255
+			corner: true
+			height: 0.95d
+			hover: [
+				"Six cross-chapter endgame trophies proving total mastery of Create 6, power, storage, logistics, and transit."
+			]
+			image: "barry_cooked:textures/quests/banners/ind_ch5_mastery.png"
+			order: 0
+			rotation: 0.0d
+			width: 8.81d
+			x: 3.34d
+			y: 9.55d
+		}
+	]
+	order_index: 7
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"2B00000000000019"
+				"2B0000000000001F"
+			]
+			icon: {
+				id: "create_jetpack:jetpack"
+			}
+			id: "2B000000000000DE"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B000000000000DE"
+					item: {
+						count: 1
+						id: "create_jetpack:jetpack"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 1.25d
+		}
+		{
+			dependencies: [
+				"2B000000000000DE"
+			]
+			icon: {
+				id: "create_jetpack:netherite_jetpack"
+			}
+			id: "2B000000000000DF"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B000000000000DF"
+					item: {
+						count: 1
+						id: "create_jetpack:netherite_jetpack"
+					}
+					type: "item"
+				}
+			]
+			x: 1.45d
+			y: 1.25d
+		}
+		{
+			dependencies: [
+				"2B0000000000001F"
+			]
+			icon: {
+				id: "createornithopterglider:ornithopterglider"
+			}
+			id: "2B000000000000E0"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B000000000000E0"
+					item: {
+						count: 1
+						id: "createornithopterglider:ornithopterglider"
+					}
+					type: "item"
+				}
+			]
+			x: 2.9d
+			y: 1.25d
+		}
+		{
+			dependencies: [
+				"2B0000000000001D"
+				"2B0000000000001C"
+			]
+			icon: {
+				id: "naturescompass:naturescompass"
+			}
+			id: "2B000000000000E1"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B000000000000E1"
+					item: {
+						count: 1
+						id: "naturescompass:naturescompass"
+					}
+					type: "item"
+				}
+			]
+			x: 4.35d
+			y: 1.25d
+		}
+		{
+			dependencies: [
+				"2B000000000000E1"
+				"2B00000000000021"
+			]
+			icon: {
+				id: "explorerscompass:explorerscompass"
+			}
+			id: "2B000000000000E2"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B000000000000E2"
+					item: {
+						count: 1
+						id: "explorerscompass:explorerscompass"
+					}
+					type: "item"
+				}
+			]
+			x: 5.8d
+			y: 1.25d
+		}
+		{
+			dependencies: [
+				"2B00000000000001"
+			]
+			icon: {
+				id: "smallships:sail"
+			}
+			id: "2B000000000000E3"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B000000000000E3"
+					item: {
+						count: 1
+						id: "smallships:sail"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"2B000000000000E3"
+			]
+			icon: {
+				id: "smallships:oak_cog"
+			}
+			id: "2B000000000000E4"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B000000000000E4"
+					item: {
+						count: 1
+						id: "smallships:oak_cog"
+					}
+					type: "item"
+				}
+			]
+			x: 1.45d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"2B000000000000E4"
+			]
+			icon: {
+				id: "smallships:oak_galley"
+			}
+			id: "2B000000000000E5"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B000000000000E5"
+					item: {
+						count: 1
+						id: "smallships:oak_galley"
+					}
+					type: "item"
+				}
+			]
+			x: 2.9d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"2B000000000000E5"
+			]
+			icon: {
+				id: "smallships:oak_brigg"
+			}
+			id: "2B000000000000E6"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B000000000000E6"
+					item: {
+						count: 1
+						id: "smallships:oak_brigg"
+					}
+					type: "item"
+				}
+			]
+			x: 4.35d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"2B000000000000E5"
+			]
+			icon: {
+				id: "smallships:oak_drakkar"
+			}
+			id: "2B000000000000E7"
+			tasks: [
+				{
+					id: "3B000000000000E7"
+					item: {
+						count: 1
+						id: "smallships:oak_drakkar"
+					}
+					type: "item"
+				}
+			]
+			x: 5.8d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"2B00000000000003"
+			]
+			icon: {
+				id: "smallships:cannon"
+			}
+			id: "2B000000000000E8"
+			tasks: [
+				{
+					id: "3B000000000000E8"
+					item: {
+						count: 1
+						id: "smallships:cannon"
+					}
+					type: "item"
+				}
+			]
+			x: 7.25d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"2B000000000000E8"
+			]
+			icon: {
+				id: "smallships:cannon_ball"
+			}
+			id: "2B000000000000E9"
+			tasks: [
+				{
+					id: "3B000000000000E9"
+					item: {
+						count: 1
+						id: "smallships:cannon_ball"
+					}
+					type: "item"
+				}
+			]
+			x: 8.7d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"2B00000000000003"
+			]
+			icon: {
+				id: "immersive_aircraft:hull"
+			}
+			id: "2B000000000000EA"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B000000000000EA"
+					item: {
+						count: 1
+						id: "immersive_aircraft:hull"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 6.75d
+		}
+		{
+			dependencies: [
+				"2B000000000000EA"
+			]
+			icon: {
+				id: "immersive_aircraft:sail"
+			}
+			id: "2B000000000000EB"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B000000000000EB"
+					item: {
+						count: 1
+						id: "immersive_aircraft:sail"
+					}
+					type: "item"
+				}
+			]
+			x: 1.45d
+			y: 6.75d
+		}
+		{
+			dependencies: [
+				"2B000000000000EA"
+			]
+			icon: {
+				id: "immersive_aircraft:propeller"
+			}
+			id: "2B000000000000EC"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B000000000000EC"
+					item: {
+						count: 1
+						id: "immersive_aircraft:propeller"
+					}
+					type: "item"
+				}
+			]
+			x: 2.9d
+			y: 6.75d
+		}
+		{
+			dependencies: [
+				"2B000000000000EC"
+				"2B0000000000001A"
+			]
+			icon: {
+				id: "immersive_aircraft:engine"
+			}
+			id: "2B000000000000ED"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B000000000000ED"
+					item: {
+						count: 1
+						id: "immersive_aircraft:engine"
+					}
+					type: "item"
+				}
+			]
+			x: 4.35d
+			y: 6.75d
+		}
+		{
+			dependencies: [
+				"2B000000000000EB"
+			]
+			icon: {
+				id: "immersive_aircraft:gyrodyne"
+			}
+			id: "2B000000000000EE"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B000000000000EE"
+					item: {
+						count: 1
+						id: "immersive_aircraft:gyrodyne"
+					}
+					type: "item"
+				}
+			]
+			x: 5.8d
+			y: 6.75d
+		}
+		{
+			dependencies: [
+				"2B000000000000ED"
+				"2B000000000000EE"
+			]
+			icon: {
+				id: "immersive_aircraft:airship"
+			}
+			id: "2B000000000000EF"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B000000000000EF"
+					item: {
+						count: 1
+						id: "immersive_aircraft:airship"
+					}
+					type: "item"
+				}
+			]
+			x: 7.25d
+			y: 6.75d
+		}
+		{
+			dependencies: [
+				"2B000000000000EF"
+			]
+			icon: {
+				id: "immersive_aircraft:cargo_airship"
+			}
+			id: "2B000000000000F0"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B000000000000F0"
+					item: {
+						count: 1
+						id: "immersive_aircraft:cargo_airship"
+					}
+					type: "item"
+				}
+			]
+			x: 8.7d
+			y: 6.75d
+		}
+		{
+			dependencies: [
+				"2B000000000000F0"
+				"2B00000000000021"
+			]
+			icon: {
+				id: "immersive_aircraft:warship"
+			}
+			id: "2B000000000000F1"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B000000000000F1"
+					item: {
+						count: 1
+						id: "immersive_aircraft:warship"
+					}
+					type: "item"
+				}
+			]
+			x: 10.15d
+			y: 6.75d
+		}
+		{
+			dependencies: [
+				"2B000000000000ED"
+			]
+			icon: {
+				id: "immersive_aircraft:biplane"
+			}
+			id: "2B000000000000F2"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B000000000000F2"
+					item: {
+						count: 1
+						id: "immersive_aircraft:biplane"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"2B000000000000ED"
+			]
+			icon: {
+				id: "immersive_aircraft:quadrocopter"
+			}
+			id: "2B000000000000F3"
+			tasks: [
+				{
+					id: "3B000000000000F3"
+					item: {
+						count: 1
+						id: "immersive_aircraft:quadrocopter"
+					}
+					type: "item"
+				}
+			]
+			x: 1.45d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"2B000000000000F2"
+			]
+			icon: {
+				id: "immersive_aircraft:bamboo_hopper"
+			}
+			id: "2B000000000000F4"
+			tasks: [
+				{
+					id: "3B000000000000F4"
+					item: {
+						count: 1
+						id: "immersive_aircraft:bamboo_hopper"
+					}
+					type: "item"
+				}
+			]
+			x: 2.9d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"2B000000000000F2"
+				"2B00000000000021"
+			]
+			icon: {
+				id: "man_of_many_planes:scarlet_biplane"
+			}
+			id: "2B000000000000F5"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B000000000000F5"
+					item: {
+						count: 1
+						id: "man_of_many_planes:scarlet_biplane"
+					}
+					type: "item"
+				}
+			]
+			x: 4.35d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"2B000000000000ED"
+			]
+			icon: {
+				id: "immersive_aircraft:eco_engine"
+			}
+			id: "2B000000000000F6"
+			tasks: [
+				{
+					id: "3B000000000000F6"
+					item: {
+						count: 1
+						id: "immersive_aircraft:eco_engine"
+					}
+					type: "item"
+				}
+			]
+			x: 5.8d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"2B000000000000ED"
+			]
+			icon: {
+				id: "immersive_aircraft:nether_engine"
+			}
+			id: "2B000000000000F7"
+			tasks: [
+				{
+					id: "3B000000000000F7"
+					item: {
+						count: 1
+						id: "immersive_aircraft:nether_engine"
+					}
+					type: "item"
+				}
+			]
+			x: 7.25d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"2B0000000000001F"
+			]
+			icon: {
+				id: "immersive_aircraft:gyroscope_dials"
+			}
+			id: "2B000000000000F8"
+			tasks: [
+				{
+					id: "3B000000000000F8"
+					item: {
+						count: 1
+						id: "immersive_aircraft:gyroscope_dials"
+					}
+					type: "item"
+				}
+			]
+			x: 8.7d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"2B000000000000F8"
+			]
+			icon: {
+				id: "immersive_aircraft:gyroscope_hud"
+			}
+			id: "2B000000000000F9"
+			tasks: [
+				{
+					id: "3B000000000000F9"
+					item: {
+						count: 1
+						id: "immersive_aircraft:gyroscope_hud"
+					}
+					type: "item"
+				}
+			]
+			x: 10.15d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"2B000000000000F2"
+			]
+			icon: {
+				id: "immersive_aircraft:rotary_cannon"
+			}
+			id: "2B000000000000FA"
+			tasks: [
+				{
+					id: "3B000000000000FA"
+					item: {
+						count: 1
+						id: "immersive_aircraft:rotary_cannon"
+					}
+					type: "item"
+				}
+			]
+			x: 11.6d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"2B000000000000F1"
+			]
+			icon: {
+				id: "immersive_aircraft:bomb_bay"
+			}
+			id: "2B000000000000FB"
+			tasks: [
+				{
+					id: "3B000000000000FB"
+					item: {
+						count: 1
+						id: "immersive_aircraft:bomb_bay"
+					}
+					type: "item"
+				}
+			]
+			x: 13.05d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"2B000000000000A3"
+				"2B00000000000096"
+				"2B0000000000009D"
+			]
+			icon: {
+				id: "rsinfinitybooster:dimension_card"
+			}
+			id: "2B000000000000FC"
+			shape: "gear"
+			size: 1.25d
+			tasks: [
+				{
+					id: "3B000000000000FC"
+					item: {
+						count: 1
+						id: "rsinfinitybooster:dimension_card"
+					}
+					type: "item"
+				}
+				{
+					id: "3B000000000000FD"
+					item: {
+						count: 1
+						id: "universalgrid:wireless_universal_grid"
+					}
+					type: "item"
+				}
+				{
+					id: "3B000000000000FE"
+					item: {
+						count: 1
+						id: "extrastorage:disk_16384k"
+					}
+					type: "item"
+				}
+				{
+					id: "3B000000000000FF"
+					item: {
+						count: 1
+						id: "cabletiers:mega_autocrafter"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 11.0d
+		}
+		{
+			dependencies: [
+				"2B00000000000051"
+				"2B00000000000058"
+				"2B00000000000065"
+			]
+			icon: {
+				id: "create_new_age:nuclear_fuel"
+			}
+			id: "2B000000000000FD"
+			shape: "gear"
+			size: 1.25d
+			tasks: [
+				{
+					id: "3B00000000000100"
+					item: {
+						count: 1
+						id: "createdieselgenerators:huge_diesel_engine"
+					}
+					type: "item"
+				}
+				{
+					id: "3B00000000000101"
+					item: {
+						count: 4
+						id: "create_new_age:reactor_rod"
+					}
+					type: "item"
+				}
+				{
+					id: "3B00000000000102"
+					item: {
+						count: 4
+						id: "create_new_age:netherite_magnet"
+					}
+					type: "item"
+				}
+				{
+					id: "3B00000000000103"
+					item: {
+						count: 4
+						id: "createaddition:modular_accumulator"
+					}
+					type: "item"
+				}
+			]
+			x: 2.17d
+			y: 11.0d
+		}
+		{
+			dependencies: [
+				"2B000000000000AE"
+				"2B00000000000034"
+				"2B000000000000B3"
+				"2B00000000000022"
+			]
+			icon: {
+				id: "create:factory_gauge"
+			}
+			id: "2B000000000000FE"
+			shape: "gear"
+			size: 1.25d
+			tasks: [
+				{
+					id: "3B00000000000104"
+					item: {
+						count: 21
+						id: "create:mechanical_crafter"
+					}
+					type: "item"
+				}
+				{
+					id: "3B00000000000105"
+					item: {
+						count: 2
+						id: "create:crushing_wheel"
+					}
+					type: "item"
+				}
+				{
+					id: "3B00000000000106"
+					item: {
+						count: 4
+						id: "create:factory_gauge"
+					}
+					type: "item"
+				}
+				{
+					id: "3B00000000000107"
+					item: {
+						count: 1
+						id: "create_power_loader:brass_chunk_loader"
+					}
+					type: "item"
+				}
+				{
+					id: "3B00000000000108"
+					item: {
+						count: 1
+						id: "create_mobile_packages:bee_port"
+					}
+					type: "item"
+				}
+			]
+			x: 4.35d
+			y: 11.0d
+		}
+		{
+			dependencies: [
+				"2B000000000000DF"
+				"2B000000000000E0"
+				"2B000000000000F1"
+				"2B000000000000F5"
+				"2B000000000000E6"
+			]
+			icon: {
+				id: "immersive_aircraft:warship"
+			}
+			id: "2B000000000000FF"
+			shape: "gear"
+			size: 1.25d
+			tasks: [
+				{
+					id: "3B00000000000109"
+					item: {
+						count: 1
+						id: "create_jetpack:netherite_jetpack"
+					}
+					type: "item"
+				}
+				{
+					id: "3B0000000000010A"
+					item: {
+						count: 1
+						id: "createornithopterglider:ornithopterglider"
+					}
+					type: "item"
+				}
+				{
+					id: "3B0000000000010B"
+					item: {
+						count: 1
+						id: "immersive_aircraft:warship"
+					}
+					type: "item"
+				}
+				{
+					id: "3B0000000000010C"
+					item: {
+						count: 1
+						id: "man_of_many_planes:scarlet_biplane"
+					}
+					type: "item"
+				}
+				{
+					id: "3B0000000000010D"
+					item: {
+						count: 1
+						id: "smallships:oak_brigg"
+					}
+					type: "item"
+				}
+			]
+			x: 6.52d
+			y: 11.0d
+		}
+		{
+			dependencies: [
+				"2B000000000000D6"
+				"2B000000000000DC"
+				"2B000000000000A7"
+			]
+			icon: {
+				id: "silentgear:tyrian_steel_ingot"
+			}
+			id: "2B00000000000100"
+			shape: "gear"
+			size: 1.25d
+			tasks: [
+				{
+					id: "3B0000000000010E"
+					item: {
+						count: 1
+						id: "create_enchantment_industry:blaze_enchanter"
+					}
+					type: "item"
+				}
+				{
+					id: "3B0000000000010F"
+					item: {
+						count: 1
+						id: "create_enchantment_industry:blaze_forger"
+					}
+					type: "item"
+				}
+				{
+					id: "3B00000000000110"
+					item: {
+						count: 1
+						id: "create_enchantment_industry:super_experience_block"
+					}
+					type: "item"
+				}
+				{
+					id: "3B00000000000111"
+					item: {
+						count: 4
+						id: "silentgear:tyrian_steel_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3B00000000000112"
+					item: {
+						count: 1
+						id: "refinedtypes:1024b_source_storage_disk"
+					}
+					type: "item"
+				}
+			]
+			x: 8.7d
+			y: 11.0d
+		}
+		{
+			dependencies: [
+				"2B000000000000FC"
+				"2B000000000000FD"
+				"2B000000000000FE"
+				"2B000000000000FF"
+				"2B00000000000100"
+			]
+			icon: {
+				id: "minecraft:nether_star"
+			}
+			id: "2B00000000000101"
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "3B00000000000113"
+					item: {
+						count: 16
+						id: "create:precision_mechanism"
+					}
+					type: "item"
+				}
+				{
+					id: "3B00000000000114"
+					item: {
+						count: 4
+						id: "extrastorage:neural_processor"
+					}
+					type: "item"
+				}
+				{
+					id: "3B00000000000115"
+					item: {
+						count: 4
+						id: "create_new_age:nuclear_fuel"
+					}
+					type: "item"
+				}
+				{
+					id: "3B00000000000116"
+					item: {
+						count: 4
+						id: "modularrouters:modular_router"
+					}
+					type: "item"
+				}
+			]
+			x: 4.35d
+			y: 12.6d
+		}
+	]
+}

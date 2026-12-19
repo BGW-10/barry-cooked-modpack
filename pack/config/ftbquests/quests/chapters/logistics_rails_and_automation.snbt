@@ -1,0 +1,1223 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "logistics_rails_and_automation"
+	group: "1900000000000002"
+	icon: {
+		id: "create:factory_gauge"
+	}
+	id: "1B00000000000004"
+	images: [
+		{
+			alpha: 255
+			corner: true
+			height: 0.95d
+			hover: [
+				"Automate physical item \\& fluid routing with Create 6 Packagers, Frogports, Factory Gauges, and Robo-Bees."
+			]
+			image: "barry_cooked:textures/quests/banners/ind_ch4_packages.png"
+			order: 0
+			rotation: 0.0d
+			width: 9.82d
+			x: 3.77d
+			y: 0.05d
+		}
+		{
+			alpha: 255
+			corner: true
+			height: 0.95d
+			hover: [
+				"Lay automated freight trains with Steam 'n' Rails signals and zip across bases via Hypertubes."
+			]
+			image: "barry_cooked:textures/quests/banners/ind_ch4_rails.png"
+			order: 0
+			rotation: 0.0d
+			width: 11.14d
+			x: 4.34d
+			y: 4.05d
+		}
+		{
+			alpha: 255
+			corner: true
+			height: 0.95d
+			hover: [
+				"Compact, Brass-Age wireless item manipulation via our create_modular_routers/ Sequenced Assembly recipes."
+			]
+			image: "barry_cooked:textures/quests/banners/ind_ch4_routers.png"
+			order: 0
+			rotation: 0.0d
+			width: 9.34d
+			x: 3.57d
+			y: 8.05d
+		}
+		{
+			alpha: 255
+			corner: true
+			height: 0.95d
+			hover: [
+				"Light cross-mod bridges: automated villager trading, Slice \\& Dice farming, Enchantment Industry, and Silent Gear alloys."
+			]
+			image: "barry_cooked:textures/quests/banners/ind_ch4_crossmod.png"
+			order: 0
+			rotation: 0.0d
+			width: 10.92d
+			x: 4.25d
+			y: 10.8d
+		}
+	]
+	order_index: 6
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"2B0000000000001C"
+			]
+			icon: {
+				id: "create:packager"
+			}
+			id: "2B000000000000A9"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B000000000000A9"
+					item: {
+						count: 1
+						id: "create:packager"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 1.25d
+		}
+		{
+			dependencies: [
+				"2B000000000000A9"
+			]
+			icon: {
+				id: "create:package_frogport"
+			}
+			id: "2B000000000000AA"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B000000000000AA"
+					item: {
+						count: 1
+						id: "create:package_frogport"
+					}
+					type: "item"
+				}
+			]
+			x: 1.45d
+			y: 1.25d
+		}
+		{
+			dependencies: [
+				"2B000000000000AA"
+			]
+			icon: {
+				id: "create:chain_conveyor"
+			}
+			id: "2B000000000000AB"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B000000000000AB"
+					item: {
+						count: 1
+						id: "create:chain_conveyor"
+					}
+					type: "item"
+				}
+			]
+			x: 2.9d
+			y: 1.25d
+		}
+		{
+			dependencies: [
+				"2B000000000000AB"
+			]
+			icon: {
+				id: "create:stock_link"
+			}
+			id: "2B000000000000AC"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B000000000000AC"
+					item: {
+						count: 1
+						id: "create:stock_link"
+					}
+					type: "item"
+				}
+			]
+			x: 4.35d
+			y: 1.25d
+		}
+		{
+			dependencies: [
+				"2B000000000000AC"
+			]
+			icon: {
+				id: "create:stock_ticker"
+			}
+			id: "2B000000000000AD"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B000000000000AD"
+					item: {
+						count: 1
+						id: "create:stock_ticker"
+					}
+					type: "item"
+				}
+			]
+			x: 5.8d
+			y: 1.25d
+		}
+		{
+			dependencies: [
+				"2B000000000000AD"
+			]
+			icon: {
+				id: "create:factory_gauge"
+			}
+			id: "2B000000000000AE"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B000000000000AE"
+					item: {
+						count: 1
+						id: "create:factory_gauge"
+					}
+					type: "item"
+				}
+			]
+			x: 7.25d
+			y: 1.25d
+		}
+		{
+			dependencies: [
+				"2B0000000000001F"
+			]
+			icon: {
+				id: "create_factory_logistics:fluid_mechanism"
+			}
+			id: "2B000000000000AF"
+			tasks: [
+				{
+					id: "3B000000000000AF"
+					item: {
+						count: 1
+						id: "create_factory_logistics:fluid_mechanism"
+					}
+					type: "item"
+				}
+			]
+			x: 8.7d
+			y: 1.25d
+		}
+		{
+			dependencies: [
+				"2B000000000000AF"
+			]
+			icon: {
+				id: "create_factory_logistics:jar_packager"
+			}
+			id: "2B000000000000B0"
+			tasks: [
+				{
+					id: "3B000000000000B0"
+					item: {
+						count: 1
+						id: "create_factory_logistics:jar_packager"
+					}
+					type: "item"
+				}
+			]
+			x: 10.15d
+			y: 1.25d
+		}
+		{
+			dependencies: [
+				"2B000000000000B0"
+			]
+			icon: {
+				id: "create_factory_logistics:factory_fluid_gauge"
+			}
+			id: "2B000000000000B1"
+			tasks: [
+				{
+					id: "3B000000000000B1"
+					item: {
+						count: 1
+						id: "create_factory_logistics:factory_fluid_gauge"
+					}
+					type: "item"
+				}
+			]
+			x: 11.6d
+			y: 1.25d
+		}
+		{
+			dependencies: [
+				"2B000000000000A9"
+			]
+			icon: {
+				id: "create_mobile_packages:robo_bee"
+			}
+			id: "2B000000000000B2"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B000000000000B2"
+					item: {
+						count: 1
+						id: "create_mobile_packages:robo_bee"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"2B000000000000B2"
+			]
+			icon: {
+				id: "create_mobile_packages:bee_port"
+			}
+			id: "2B000000000000B3"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B000000000000B3"
+					item: {
+						count: 1
+						id: "create_mobile_packages:bee_port"
+					}
+					type: "item"
+				}
+			]
+			x: 1.45d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"2B000000000000B3"
+			]
+			icon: {
+				id: "create_mobile_packages:mobile_packager"
+			}
+			id: "2B000000000000B4"
+			tasks: [
+				{
+					id: "3B000000000000B4"
+					item: {
+						count: 1
+						id: "create_mobile_packages:mobile_packager"
+					}
+					type: "item"
+				}
+			]
+			x: 2.9d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"2B000000000000B3"
+				"2B000000000000AD"
+			]
+			icon: {
+				id: "create_mobile_packages:portable_stock_ticker"
+			}
+			id: "2B000000000000B5"
+			tasks: [
+				{
+					id: "3B000000000000B5"
+					item: {
+						count: 1
+						id: "create_mobile_packages:portable_stock_ticker"
+					}
+					type: "item"
+				}
+			]
+			x: 4.35d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"2B0000000000001C"
+			]
+			icon: {
+				id: "create:railway_casing"
+			}
+			id: "2B000000000000B6"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B000000000000B6"
+					item: {
+						count: 1
+						id: "create:railway_casing"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 5.25d
+		}
+		{
+			dependencies: [
+				"2B000000000000B6"
+			]
+			icon: {
+				id: "create:track"
+			}
+			id: "2B000000000000B7"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B000000000000B7"
+					item: {
+						count: 1
+						id: "create:track"
+					}
+					type: "item"
+				}
+			]
+			x: 1.45d
+			y: 5.25d
+		}
+		{
+			dependencies: [
+				"2B000000000000B7"
+			]
+			icon: {
+				id: "create:track_station"
+			}
+			id: "2B000000000000B8"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B000000000000B8"
+					item: {
+						count: 1
+						id: "create:track_station"
+					}
+					type: "item"
+				}
+			]
+			x: 2.9d
+			y: 5.25d
+		}
+		{
+			dependencies: [
+				"2B000000000000B8"
+			]
+			icon: {
+				id: "create:controls"
+			}
+			id: "2B000000000000B9"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B000000000000B9"
+					item: {
+						count: 1
+						id: "create:controls"
+					}
+					type: "item"
+				}
+			]
+			x: 4.35d
+			y: 5.25d
+		}
+		{
+			dependencies: [
+				"2B000000000000B9"
+			]
+			icon: {
+				id: "create:schedule"
+			}
+			id: "2B000000000000BA"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B000000000000BA"
+					item: {
+						count: 1
+						id: "create:schedule"
+					}
+					type: "item"
+				}
+			]
+			x: 5.8d
+			y: 5.25d
+		}
+		{
+			dependencies: [
+				"2B000000000000B8"
+			]
+			icon: {
+				id: "railways:white_conductor_cap"
+			}
+			id: "2B000000000000BB"
+			tasks: [
+				{
+					id: "3B000000000000BB"
+					item: {
+						count: 1
+						id: "railways:white_conductor_cap"
+					}
+					type: "item"
+				}
+			]
+			x: 7.25d
+			y: 5.25d
+		}
+		{
+			dependencies: [
+				"2B000000000000B7"
+			]
+			icon: {
+				id: "railways:track_coupler"
+			}
+			id: "2B000000000000BC"
+			tasks: [
+				{
+					id: "3B000000000000BC"
+					item: {
+						count: 1
+						id: "railways:track_coupler"
+					}
+					type: "item"
+				}
+			]
+			x: 8.7d
+			y: 5.25d
+		}
+		{
+			dependencies: [
+				"2B000000000000B7"
+			]
+			icon: {
+				id: "railways:semaphore"
+			}
+			id: "2B000000000000BD"
+			tasks: [
+				{
+					id: "3B000000000000BD"
+					item: {
+						count: 1
+						id: "railways:semaphore"
+					}
+					type: "item"
+				}
+			]
+			x: 10.15d
+			y: 5.25d
+		}
+		{
+			dependencies: [
+				"2B000000000000B7"
+			]
+			icon: {
+				id: "railways:track_monorail"
+			}
+			id: "2B000000000000BE"
+			tasks: [
+				{
+					id: "3B000000000000BE"
+					item: {
+						count: 1
+						id: "railways:track_monorail"
+					}
+					type: "item"
+				}
+			]
+			x: 11.6d
+			y: 5.25d
+		}
+		{
+			dependencies: [
+				"2B000000000000B8"
+			]
+			icon: {
+				id: "bellsandwhistles:brass_pilot"
+			}
+			id: "2B000000000000BF"
+			tasks: [
+				{
+					id: "3B000000000000BF"
+					item: {
+						count: 1
+						id: "bellsandwhistles:brass_pilot"
+					}
+					type: "item"
+				}
+			]
+			x: 13.05d
+			y: 5.25d
+		}
+		{
+			dependencies: [
+				"2B0000000000001C"
+			]
+			icon: {
+				id: "create_hypertube:hypertube"
+			}
+			id: "2B000000000000C0"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B000000000000C0"
+					item: {
+						count: 1
+						id: "create_hypertube:hypertube"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 6.5d
+		}
+		{
+			dependencies: [
+				"2B000000000000C0"
+			]
+			icon: {
+				id: "create_hypertube:hypertube_entrance"
+			}
+			id: "2B000000000000C1"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B000000000000C1"
+					item: {
+						count: 1
+						id: "create_hypertube:hypertube_entrance"
+					}
+					type: "item"
+				}
+			]
+			x: 1.45d
+			y: 6.5d
+		}
+		{
+			dependencies: [
+				"2B000000000000C1"
+			]
+			icon: {
+				id: "create_hypertube:hypertube_accelerator"
+			}
+			id: "2B000000000000C2"
+			tasks: [
+				{
+					id: "3B000000000000C2"
+					item: {
+						count: 1
+						id: "create_hypertube:hypertube_accelerator"
+					}
+					type: "item"
+				}
+			]
+			x: 2.9d
+			y: 6.5d
+		}
+		{
+			dependencies: [
+				"2B000000000000C1"
+			]
+			icon: {
+				id: "create_hypertube:hypertube_junction"
+			}
+			id: "2B000000000000C3"
+			tasks: [
+				{
+					id: "3B000000000000C3"
+					item: {
+						count: 1
+						id: "create_hypertube:hypertube_junction"
+					}
+					type: "item"
+				}
+			]
+			x: 4.35d
+			y: 6.5d
+		}
+		{
+			dependencies: [
+				"2B0000000000001D"
+			]
+			icon: {
+				id: "modularrouters:blank_module"
+			}
+			id: "2B000000000000C4"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B000000000000C4"
+					item: {
+						count: 1
+						id: "modularrouters:blank_module"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 9.25d
+		}
+		{
+			dependencies: [
+				"2B0000000000001C"
+			]
+			icon: {
+				id: "modularrouters:blank_upgrade"
+			}
+			id: "2B000000000000C5"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B000000000000C5"
+					item: {
+						count: 1
+						id: "modularrouters:blank_upgrade"
+					}
+					type: "item"
+				}
+			]
+			x: 1.45d
+			y: 9.25d
+		}
+		{
+			dependencies: [
+				"2B00000000000020"
+				"2B000000000000C4"
+			]
+			icon: {
+				id: "modularrouters:augment_core"
+			}
+			id: "2B000000000000C6"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B000000000000C6"
+					item: {
+						count: 1
+						id: "modularrouters:augment_core"
+					}
+					type: "item"
+				}
+			]
+			x: 2.9d
+			y: 9.25d
+		}
+		{
+			dependencies: [
+				"2B000000000000C6"
+				"2B0000000000001F"
+			]
+			icon: {
+				id: "modularrouters:modular_router"
+			}
+			id: "2B000000000000C7"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B000000000000C7"
+					item: {
+						count: 1
+						id: "modularrouters:modular_router"
+					}
+					type: "item"
+				}
+			]
+			x: 4.35d
+			y: 9.25d
+		}
+		{
+			dependencies: [
+				"2B000000000000C7"
+			]
+			icon: {
+				id: "modularrouters:puller_module_2"
+			}
+			id: "2B000000000000C8"
+			tasks: [
+				{
+					id: "3B000000000000C8"
+					item: {
+						count: 1
+						id: "modularrouters:puller_module_2"
+					}
+					type: "item"
+				}
+			]
+			x: 5.8d
+			y: 9.25d
+		}
+		{
+			dependencies: [
+				"2B000000000000C7"
+			]
+			icon: {
+				id: "modularrouters:sender_module_2"
+			}
+			id: "2B000000000000C9"
+			tasks: [
+				{
+					id: "3B000000000000C9"
+					item: {
+						count: 1
+						id: "modularrouters:sender_module_2"
+					}
+					type: "item"
+				}
+			]
+			x: 7.25d
+			y: 9.25d
+		}
+		{
+			dependencies: [
+				"2B000000000000C9"
+			]
+			icon: {
+				id: "modularrouters:sender_module_3"
+			}
+			id: "2B000000000000CA"
+			tasks: [
+				{
+					id: "3B000000000000CA"
+					item: {
+						count: 1
+						id: "modularrouters:sender_module_3"
+					}
+					type: "item"
+				}
+			]
+			x: 8.7d
+			y: 9.25d
+		}
+		{
+			dependencies: [
+				"2B000000000000C7"
+			]
+			icon: {
+				id: "modularrouters:distributor_module"
+			}
+			id: "2B000000000000CB"
+			tasks: [
+				{
+					id: "3B000000000000CB"
+					item: {
+						count: 1
+						id: "modularrouters:distributor_module"
+					}
+					type: "item"
+				}
+			]
+			x: 10.15d
+			y: 9.25d
+		}
+		{
+			dependencies: [
+				"2B000000000000C7"
+			]
+			icon: {
+				id: "modularrouters:vacuum_module"
+			}
+			id: "2B000000000000CC"
+			tasks: [
+				{
+					id: "3B000000000000CC"
+					item: {
+						count: 1
+						id: "modularrouters:vacuum_module"
+					}
+					type: "item"
+				}
+			]
+			x: 11.6d
+			y: 9.25d
+		}
+		{
+			dependencies: [
+				"2B000000000000C5"
+			]
+			icon: {
+				id: "modularrouters:speed_upgrade"
+			}
+			id: "2B000000000000CD"
+			tasks: [
+				{
+					id: "3B000000000000CD"
+					item: {
+						count: 1
+						id: "modularrouters:speed_upgrade"
+					}
+					type: "item"
+				}
+			]
+			x: 13.05d
+			y: 9.25d
+		}
+		{
+			dependencies: [
+				"2B0000000000001C"
+			]
+			icon: {
+				id: "trading_floor:trading_depot"
+			}
+			id: "2B000000000000CE"
+			tasks: [
+				{
+					id: "3B000000000000CE"
+					item: {
+						count: 1
+						id: "trading_floor:trading_depot"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 12.0d
+		}
+		{
+			dependencies: [
+				"2B00000000000009"
+			]
+			icon: {
+				id: "sliceanddice:slicer"
+			}
+			id: "2B000000000000CF"
+			tasks: [
+				{
+					id: "3B000000000000CF"
+					item: {
+						count: 1
+						id: "sliceanddice:slicer"
+					}
+					type: "item"
+				}
+			]
+			x: 1.45d
+			y: 12.0d
+		}
+		{
+			dependencies: [
+				"2B000000000000CF"
+				"2B00000000000012"
+			]
+			icon: {
+				id: "sliceanddice:sprinkler"
+			}
+			id: "2B000000000000D0"
+			tasks: [
+				{
+					id: "3B000000000000D0"
+					item: {
+						count: 1
+						id: "sliceanddice:sprinkler"
+					}
+					type: "item"
+				}
+			]
+			x: 2.9d
+			y: 12.0d
+		}
+		{
+			dependencies: [
+				"2B00000000000011"
+			]
+			icon: {
+				id: "create_enchantment_industry:mechanical_grindstone"
+			}
+			id: "2B000000000000D1"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B000000000000D1"
+					item: {
+						count: 1
+						id: "create_enchantment_industry:mechanical_grindstone"
+					}
+					type: "item"
+				}
+			]
+			x: 4.35d
+			y: 12.0d
+		}
+		{
+			dependencies: [
+				"2B000000000000D1"
+			]
+			icon: {
+				id: "create_enchantment_industry:experience_hatch"
+			}
+			id: "2B000000000000D2"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B000000000000D2"
+					item: {
+						count: 1
+						id: "create_enchantment_industry:experience_hatch"
+					}
+					type: "item"
+				}
+			]
+			x: 5.8d
+			y: 12.0d
+		}
+		{
+			dependencies: [
+				"2B000000000000D2"
+			]
+			icon: {
+				id: "create_enchantment_industry:printer"
+			}
+			id: "2B000000000000D3"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B000000000000D3"
+					item: {
+						count: 1
+						id: "create_enchantment_industry:printer"
+					}
+					type: "item"
+				}
+			]
+			x: 7.25d
+			y: 12.0d
+		}
+		{
+			dependencies: [
+				"2B000000000000D3"
+				"2B0000000000001A"
+			]
+			icon: {
+				id: "create_enchantment_industry:blaze_enchanter"
+			}
+			id: "2B000000000000D4"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B000000000000D4"
+					item: {
+						count: 1
+						id: "create_enchantment_industry:blaze_enchanter"
+					}
+					type: "item"
+				}
+			]
+			x: 8.7d
+			y: 12.0d
+		}
+		{
+			dependencies: [
+				"2B000000000000D4"
+			]
+			icon: {
+				id: "create_enchantment_industry:blaze_forger"
+			}
+			id: "2B000000000000D5"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B000000000000D5"
+					item: {
+						count: 1
+						id: "create_enchantment_industry:blaze_forger"
+					}
+					type: "item"
+				}
+			]
+			x: 10.15d
+			y: 12.0d
+		}
+		{
+			dependencies: [
+				"2B000000000000D5"
+			]
+			icon: {
+				id: "create_enchantment_industry:super_experience_block"
+			}
+			id: "2B000000000000D6"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B000000000000D6"
+					item: {
+						count: 1
+						id: "create_enchantment_industry:super_experience_block"
+					}
+					type: "item"
+				}
+			]
+			x: 11.6d
+			y: 12.0d
+		}
+		{
+			dependencies: [
+				"2B00000000000022"
+			]
+			icon: {
+				id: "silentgear:crimson_iron_ingot"
+			}
+			id: "2B000000000000D7"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B000000000000D7"
+					item: {
+						count: 1
+						id: "silentgear:crimson_iron_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 13.25d
+		}
+		{
+			dependencies: [
+				"2B00000000000022"
+			]
+			icon: {
+				id: "silentgear:azure_silver_ingot"
+			}
+			id: "2B000000000000D8"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B000000000000D8"
+					item: {
+						count: 1
+						id: "silentgear:azure_silver_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: 1.45d
+			y: 13.25d
+		}
+		{
+			dependencies: [
+				"2B0000000000001A"
+			]
+			icon: {
+				id: "silentgear:blaze_gold_ingot"
+			}
+			id: "2B000000000000D9"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B000000000000D9"
+					item: {
+						count: 1
+						id: "silentgear:blaze_gold_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: 2.9d
+			y: 13.25d
+		}
+		{
+			dependencies: [
+				"2B000000000000D7"
+				"2B000000000000D9"
+			]
+			icon: {
+				id: "silentgear:crimson_steel_ingot"
+			}
+			id: "2B000000000000DA"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B000000000000DA"
+					item: {
+						count: 1
+						id: "silentgear:crimson_steel_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: 4.35d
+			y: 13.25d
+		}
+		{
+			dependencies: [
+				"2B000000000000D8"
+			]
+			icon: {
+				id: "silentgear:azure_electrum_ingot"
+			}
+			id: "2B000000000000DB"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B000000000000DB"
+					item: {
+						count: 1
+						id: "silentgear:azure_electrum_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: 5.8d
+			y: 13.25d
+		}
+		{
+			dependencies: [
+				"2B000000000000DA"
+				"2B000000000000DB"
+			]
+			icon: {
+				id: "silentgear:tyrian_steel_ingot"
+			}
+			id: "2B000000000000DC"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B000000000000DC"
+					item: {
+						count: 1
+						id: "silentgear:tyrian_steel_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: 7.25d
+			y: 13.25d
+		}
+		{
+			dependencies: [
+				"2B00000000000011"
+			]
+			icon: {
+				id: "create_dragons_plus:fluid_hatch"
+			}
+			id: "2B000000000000DD"
+			tasks: [
+				{
+					id: "3B000000000000DD"
+					item: {
+						count: 1
+						id: "create_dragons_plus:fluid_hatch"
+					}
+					type: "item"
+				}
+			]
+			x: 8.7d
+			y: 13.25d
+		}
+	]
+}

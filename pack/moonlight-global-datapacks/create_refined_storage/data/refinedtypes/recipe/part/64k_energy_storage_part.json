@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SCS",
+    "GEG",
+    "SGS"
+  ],
+  "key": {
+    "S": {
+      "tag": "c:silicon"
+    },
+    "C": {
+      "item": "createaddition:copper_spool"
+    },
+    "G": {
+      "tag": "c:glass_blocks"
+    },
+    "E": {
+      "item": "create:electron_tube"
+    }
+  },
+  "result": {
+    "id": "refinedtypes:64k_energy_storage_part",
+    "count": 1
+  }
+}

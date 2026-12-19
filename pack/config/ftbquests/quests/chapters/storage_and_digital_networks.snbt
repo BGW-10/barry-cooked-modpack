@@ -1,0 +1,1481 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "storage_and_digital_networks"
+	group: "1900000000000002"
+	icon: {
+		id: "refinedstorage:controller"
+	}
+	id: "1B00000000000003"
+	images: [
+		{
+			alpha: 255
+			corner: true
+			height: 0.95d
+			hover: [
+				"Upgrade physical barrels \\& backpacks first, then link them to Create via the Brass Storage Controller."
+			]
+			image: "barry_cooked:textures/quests/banners/ind_ch3_physical.png"
+			order: 0
+			rotation: 0.0d
+			width: 10.87d
+			x: 4.22d
+			y: 0.05d
+		}
+		{
+			alpha: 255
+			corner: true
+			height: 0.95d
+			hover: [
+				"Progress through our custom Create 6 Refined Storage 2 recipes: Milling, Heated Mixing, Compacting \\& Sequenced Assembly!"
+			]
+			image: "barry_cooked:textures/quests/banners/ind_ch3_rs_core.png"
+			order: 0
+			rotation: 0.0d
+			width: 10.03d
+			x: 3.86d
+			y: 4.05d
+		}
+		{
+			alpha: 255
+			corner: true
+			height: 0.95d
+			hover: [
+				"Automate crafting recipes, maintain stock levels with RSRequestify, and scale to 16,384k disks \\& Mega Cable Tiers."
+			]
+			image: "barry_cooked:textures/quests/banners/ind_ch3_autocraft.png"
+			order: 0
+			rotation: 0.0d
+			width: 10.92d
+			x: 4.25d
+			y: 8.05d
+		}
+		{
+			alpha: 255
+			corner: true
+			height: 0.95d
+			hover: [
+				"Go fully wireless across dimensions, store FE \\& Ars Nouveau Source on RS2 disks, and cook straight from storage."
+			]
+			image: "barry_cooked:textures/quests/banners/ind_ch3_wireless.png"
+			order: 0
+			rotation: 0.0d
+			width: 10.87d
+			x: 4.22d
+			y: 12.05d
+		}
+	]
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "sophisticatedstorage:copper_barrel"
+			}
+			id: "2B00000000000068"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B00000000000068"
+					item: {
+						count: 1
+						id: "sophisticatedstorage:copper_barrel"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 1.25d
+		}
+		{
+			dependencies: [
+				"2B00000000000068"
+			]
+			icon: {
+				id: "sophisticatedstorage:iron_barrel"
+			}
+			id: "2B00000000000069"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B00000000000069"
+					item: {
+						count: 1
+						id: "sophisticatedstorage:iron_barrel"
+					}
+					type: "item"
+				}
+			]
+			x: 1.45d
+			y: 1.25d
+		}
+		{
+			dependencies: [
+				"2B00000000000069"
+			]
+			icon: {
+				id: "sophisticatedstorage:gold_barrel"
+			}
+			id: "2B0000000000006A"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B0000000000006A"
+					item: {
+						count: 1
+						id: "sophisticatedstorage:gold_barrel"
+					}
+					type: "item"
+				}
+			]
+			x: 2.9d
+			y: 1.25d
+		}
+		{
+			dependencies: [
+				"2B0000000000006A"
+			]
+			icon: {
+				id: "sophisticatedstorage:diamond_barrel"
+			}
+			id: "2B0000000000006B"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B0000000000006B"
+					item: {
+						count: 1
+						id: "sophisticatedstorage:diamond_barrel"
+					}
+					type: "item"
+				}
+			]
+			x: 4.35d
+			y: 1.25d
+		}
+		{
+			dependencies: [
+				"2B0000000000006B"
+			]
+			icon: {
+				id: "sophisticatedstorage:netherite_barrel"
+			}
+			id: "2B0000000000006C"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B0000000000006C"
+					item: {
+						count: 1
+						id: "sophisticatedstorage:netherite_barrel"
+					}
+					type: "item"
+				}
+			]
+			x: 5.8d
+			y: 1.25d
+		}
+		{
+			dependencies: [
+				"2B00000000000003"
+			]
+			icon: {
+				id: "sophisticatedstorage:upgrade_base"
+			}
+			id: "2B0000000000006D"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B0000000000006D"
+					item: {
+						count: 1
+						id: "sophisticatedstorage:upgrade_base"
+					}
+					type: "item"
+				}
+			]
+			x: 7.25d
+			y: 1.25d
+		}
+		{
+			dependencies: [
+				"2B0000000000006D"
+				"2B0000000000001C"
+			]
+			icon: {
+				id: "sophisticatedstorage:controller"
+			}
+			id: "2B0000000000006E"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B0000000000006E"
+					item: {
+						count: 1
+						id: "sophisticatedstorage:controller"
+					}
+					type: "item"
+				}
+			]
+			x: 8.7d
+			y: 1.25d
+		}
+		{
+			dependencies: [
+				"2B0000000000006E"
+			]
+			icon: {
+				id: "sophisticatedstorage:storage_link"
+			}
+			id: "2B0000000000006F"
+			tasks: [
+				{
+					id: "3B0000000000006F"
+					item: {
+						count: 1
+						id: "sophisticatedstorage:storage_link"
+					}
+					type: "item"
+				}
+			]
+			x: 10.15d
+			y: 1.25d
+		}
+		{
+			dependencies: [
+				"2B0000000000006F"
+			]
+			icon: {
+				id: "sophisticatedstorage:storage_io"
+			}
+			id: "2B00000000000070"
+			tasks: [
+				{
+					id: "3B00000000000070"
+					item: {
+						count: 1
+						id: "sophisticatedstorage:storage_io"
+					}
+					type: "item"
+				}
+			]
+			x: 11.6d
+			y: 1.25d
+		}
+		{
+			icon: {
+				id: "sophisticatedbackpacks:backpack"
+			}
+			id: "2B00000000000071"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B00000000000071"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:backpack"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"2B00000000000071"
+			]
+			icon: {
+				id: "sophisticatedbackpacks:iron_backpack"
+			}
+			id: "2B00000000000072"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B00000000000072"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:iron_backpack"
+					}
+					type: "item"
+				}
+			]
+			x: 1.45d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"2B00000000000072"
+			]
+			icon: {
+				id: "sophisticatedbackpacks:diamond_backpack"
+			}
+			id: "2B00000000000073"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B00000000000073"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:diamond_backpack"
+					}
+					type: "item"
+				}
+			]
+			x: 2.9d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"2B00000000000073"
+			]
+			icon: {
+				id: "sophisticatedbackpacks:netherite_backpack"
+			}
+			id: "2B00000000000074"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B00000000000074"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:netherite_backpack"
+					}
+					type: "item"
+				}
+			]
+			x: 4.35d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"2B0000000000006D"
+			]
+			icon: {
+				id: "sophisticatedstorage:stack_upgrade_tier_1"
+			}
+			id: "2B00000000000075"
+			tasks: [
+				{
+					id: "3B00000000000075"
+					item: {
+						count: 1
+						id: "sophisticatedstorage:stack_upgrade_tier_1"
+					}
+					type: "item"
+				}
+			]
+			x: 7.25d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"2B00000000000075"
+			]
+			icon: {
+				id: "sophisticatedstorage:stack_upgrade_tier_5"
+			}
+			id: "2B00000000000076"
+			tasks: [
+				{
+					id: "3B00000000000076"
+					item: {
+						count: 1
+						id: "sophisticatedstorage:stack_upgrade_tier_5"
+					}
+					type: "item"
+				}
+			]
+			x: 8.7d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"2B0000000000006D"
+				"2B0000000000001E"
+			]
+			icon: {
+				id: "sophisticatedstorage:advanced_pickup_upgrade"
+			}
+			id: "2B00000000000077"
+			tasks: [
+				{
+					id: "3B00000000000077"
+					item: {
+						count: 1
+						id: "sophisticatedstorage:advanced_pickup_upgrade"
+					}
+					type: "item"
+				}
+			]
+			x: 10.15d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"2B0000000000006D"
+				"2B0000000000001E"
+			]
+			icon: {
+				id: "sophisticatedstorage:advanced_magnet_upgrade"
+			}
+			id: "2B00000000000078"
+			tasks: [
+				{
+					id: "3B00000000000078"
+					item: {
+						count: 1
+						id: "sophisticatedstorage:advanced_magnet_upgrade"
+					}
+					type: "item"
+				}
+			]
+			x: 11.6d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"2B00000000000008"
+			]
+			icon: {
+				id: "refinedstorage:silicon"
+			}
+			id: "2B00000000000079"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B00000000000079"
+					item: {
+						count: 1
+						id: "refinedstorage:silicon"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 5.25d
+		}
+		{
+			dependencies: [
+				"2B0000000000001A"
+			]
+			icon: {
+				id: "refinedstorage:quartz_enriched_iron"
+			}
+			id: "2B0000000000007A"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B0000000000007A"
+					item: {
+						count: 1
+						id: "refinedstorage:quartz_enriched_iron"
+					}
+					type: "item"
+				}
+			]
+			x: 1.45d
+			y: 5.25d
+		}
+		{
+			dependencies: [
+				"2B00000000000003"
+			]
+			icon: {
+				id: "refinedstorage:processor_binding"
+			}
+			id: "2B0000000000007B"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B0000000000007B"
+					item: {
+						count: 1
+						id: "refinedstorage:processor_binding"
+					}
+					type: "item"
+				}
+			]
+			x: 2.9d
+			y: 5.25d
+		}
+		{
+			dependencies: [
+				"2B00000000000079"
+				"2B0000000000007B"
+				"2B0000000000001E"
+			]
+			icon: {
+				id: "refinedstorage:basic_processor"
+			}
+			id: "2B0000000000007C"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B0000000000007C"
+					item: {
+						count: 1
+						id: "refinedstorage:basic_processor"
+					}
+					type: "item"
+				}
+			]
+			x: 4.35d
+			y: 5.25d
+		}
+		{
+			dependencies: [
+				"2B0000000000007C"
+			]
+			icon: {
+				id: "refinedstorage:improved_processor"
+			}
+			id: "2B0000000000007D"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B0000000000007D"
+					item: {
+						count: 1
+						id: "refinedstorage:improved_processor"
+					}
+					type: "item"
+				}
+			]
+			x: 5.8d
+			y: 5.25d
+		}
+		{
+			dependencies: [
+				"2B0000000000007D"
+			]
+			icon: {
+				id: "refinedstorage:advanced_processor"
+			}
+			id: "2B0000000000007E"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B0000000000007E"
+					item: {
+						count: 1
+						id: "refinedstorage:advanced_processor"
+					}
+					type: "item"
+				}
+			]
+			x: 7.25d
+			y: 5.25d
+		}
+		{
+			dependencies: [
+				"2B0000000000001C"
+				"2B0000000000007A"
+			]
+			icon: {
+				id: "refinedstorage:machine_casing"
+			}
+			id: "2B0000000000007F"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B0000000000007F"
+					item: {
+						count: 1
+						id: "refinedstorage:machine_casing"
+					}
+					type: "item"
+				}
+			]
+			x: 8.7d
+			y: 5.25d
+		}
+		{
+			dependencies: [
+				"2B0000000000007F"
+				"2B0000000000007E"
+				"2B00000000000021"
+				"2B00000000000038"
+			]
+			icon: {
+				id: "refinedstorage:controller"
+			}
+			id: "2B00000000000080"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B00000000000080"
+					item: {
+						count: 1
+						id: "refinedstorage:controller"
+					}
+					type: "item"
+				}
+			]
+			x: 10.15d
+			y: 5.25d
+		}
+		{
+			dependencies: [
+				"2B00000000000080"
+			]
+			icon: {
+				id: "refinedstorage:disk_drive"
+			}
+			id: "2B00000000000081"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B00000000000081"
+					item: {
+						count: 1
+						id: "refinedstorage:disk_drive"
+					}
+					type: "item"
+				}
+			]
+			x: 11.6d
+			y: 5.25d
+		}
+		{
+			dependencies: [
+				"2B00000000000020"
+				"2B0000000000007C"
+			]
+			icon: {
+				id: "refinedstorage:construction_core"
+			}
+			id: "2B00000000000082"
+			tasks: [
+				{
+					id: "3B00000000000082"
+					item: {
+						count: 1
+						id: "refinedstorage:construction_core"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 6.5d
+		}
+		{
+			dependencies: [
+				"2B00000000000020"
+				"2B0000000000007C"
+			]
+			icon: {
+				id: "refinedstorage:destruction_core"
+			}
+			id: "2B00000000000083"
+			tasks: [
+				{
+					id: "3B00000000000083"
+					item: {
+						count: 1
+						id: "refinedstorage:destruction_core"
+					}
+					type: "item"
+				}
+			]
+			x: 1.45d
+			y: 6.5d
+		}
+		{
+			dependencies: [
+				"2B00000000000081"
+			]
+			icon: {
+				id: "refinedstorage:1k_storage_disk"
+			}
+			id: "2B00000000000084"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B00000000000084"
+					item: {
+						count: 1
+						id: "refinedstorage:1k_storage_disk"
+					}
+					type: "item"
+				}
+			]
+			x: 2.9d
+			y: 6.5d
+		}
+		{
+			dependencies: [
+				"2B00000000000084"
+			]
+			icon: {
+				id: "refinedstorage:64k_storage_disk"
+			}
+			id: "2B00000000000085"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B00000000000085"
+					item: {
+						count: 1
+						id: "refinedstorage:64k_storage_disk"
+					}
+					type: "item"
+				}
+			]
+			x: 4.35d
+			y: 6.5d
+		}
+		{
+			dependencies: [
+				"2B00000000000081"
+			]
+			icon: {
+				id: "refinedstorage:64b_fluid_storage_disk"
+			}
+			id: "2B00000000000086"
+			tasks: [
+				{
+					id: "3B00000000000086"
+					item: {
+						count: 1
+						id: "refinedstorage:64b_fluid_storage_disk"
+					}
+					type: "item"
+				}
+			]
+			x: 5.8d
+			y: 6.5d
+		}
+		{
+			dependencies: [
+				"2B00000000000080"
+			]
+			icon: {
+				id: "refinedstorage:crafting_grid"
+			}
+			id: "2B00000000000087"
+			tasks: [
+				{
+					id: "3B00000000000087"
+					item: {
+						count: 1
+						id: "refinedstorage:crafting_grid"
+					}
+					type: "item"
+				}
+			]
+			x: 7.25d
+			y: 6.5d
+		}
+		{
+			dependencies: [
+				"2B00000000000080"
+			]
+			icon: {
+				id: "refinedstorage:importer"
+			}
+			id: "2B00000000000088"
+			tasks: [
+				{
+					id: "3B00000000000088"
+					item: {
+						count: 1
+						id: "refinedstorage:importer"
+					}
+					type: "item"
+				}
+			]
+			x: 8.7d
+			y: 6.5d
+		}
+		{
+			dependencies: [
+				"2B00000000000080"
+			]
+			icon: {
+				id: "refinedstorage:exporter"
+			}
+			id: "2B00000000000089"
+			tasks: [
+				{
+					id: "3B00000000000089"
+					item: {
+						count: 1
+						id: "refinedstorage:exporter"
+					}
+					type: "item"
+				}
+			]
+			x: 10.15d
+			y: 6.5d
+		}
+		{
+			dependencies: [
+				"2B00000000000080"
+			]
+			icon: {
+				id: "refinedstorage:external_storage"
+			}
+			id: "2B0000000000008A"
+			tasks: [
+				{
+					id: "3B0000000000008A"
+					item: {
+						count: 1
+						id: "refinedstorage:external_storage"
+					}
+					type: "item"
+				}
+			]
+			x: 11.6d
+			y: 6.5d
+		}
+		{
+			dependencies: [
+				"2B0000000000007D"
+			]
+			icon: {
+				id: "refinedstorage:upgrade"
+			}
+			id: "2B0000000000008B"
+			tasks: [
+				{
+					id: "3B0000000000008B"
+					item: {
+						count: 1
+						id: "refinedstorage:upgrade"
+					}
+					type: "item"
+				}
+			]
+			x: 13.05d
+			y: 5.25d
+		}
+		{
+			dependencies: [
+				"2B0000000000008B"
+			]
+			icon: {
+				id: "refinedstorage:speed_upgrade"
+			}
+			id: "2B0000000000008C"
+			tasks: [
+				{
+					id: "3B0000000000008C"
+					item: {
+						count: 1
+						id: "refinedstorage:speed_upgrade"
+					}
+					type: "item"
+				}
+			]
+			x: 13.05d
+			y: 6.5d
+		}
+		{
+			dependencies: [
+				"2B00000000000080"
+			]
+			icon: {
+				id: "refinedstorage:pattern_grid"
+			}
+			id: "2B0000000000008D"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B0000000000008D"
+					item: {
+						count: 1
+						id: "refinedstorage:pattern_grid"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 9.25d
+		}
+		{
+			dependencies: [
+				"2B0000000000008D"
+			]
+			icon: {
+				id: "refinedstorage:autocrafter"
+			}
+			id: "2B0000000000008E"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B0000000000008E"
+					item: {
+						count: 1
+						id: "refinedstorage:autocrafter"
+					}
+					type: "item"
+				}
+			]
+			x: 1.45d
+			y: 9.25d
+		}
+		{
+			dependencies: [
+				"2B0000000000008E"
+			]
+			icon: {
+				id: "refinedstorage:autocrafter_manager"
+			}
+			id: "2B0000000000008F"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B0000000000008F"
+					item: {
+						count: 1
+						id: "refinedstorage:autocrafter_manager"
+					}
+					type: "item"
+				}
+			]
+			x: 2.9d
+			y: 9.25d
+		}
+		{
+			dependencies: [
+				"2B0000000000008E"
+			]
+			icon: {
+				id: "rsrequestify:requester"
+			}
+			id: "2B00000000000090"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B00000000000090"
+					item: {
+						count: 1
+						id: "rsrequestify:requester"
+					}
+					type: "item"
+				}
+			]
+			x: 4.35d
+			y: 9.25d
+		}
+		{
+			dependencies: [
+				"2B00000000000090"
+			]
+			icon: {
+				id: "rsrequestify:crafting_emitter"
+			}
+			id: "2B00000000000091"
+			tasks: [
+				{
+					id: "3B00000000000091"
+					item: {
+						count: 1
+						id: "rsrequestify:crafting_emitter"
+					}
+					type: "item"
+				}
+			]
+			x: 5.8d
+			y: 9.25d
+		}
+		{
+			dependencies: [
+				"2B0000000000007E"
+				"2B0000000000001F"
+			]
+			icon: {
+				id: "extrastorage:neural_processor"
+			}
+			id: "2B00000000000092"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B00000000000092"
+					item: {
+						count: 1
+						id: "extrastorage:neural_processor"
+					}
+					type: "item"
+				}
+			]
+			x: 7.25d
+			y: 9.25d
+		}
+		{
+			dependencies: [
+				"2B00000000000092"
+			]
+			icon: {
+				id: "extrastorage:disk_256k"
+			}
+			id: "2B00000000000093"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B00000000000093"
+					item: {
+						count: 1
+						id: "extrastorage:disk_256k"
+					}
+					type: "item"
+				}
+			]
+			x: 8.7d
+			y: 9.25d
+		}
+		{
+			dependencies: [
+				"2B00000000000093"
+			]
+			icon: {
+				id: "extrastorage:disk_1024k"
+			}
+			id: "2B00000000000094"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B00000000000094"
+					item: {
+						count: 1
+						id: "extrastorage:disk_1024k"
+					}
+					type: "item"
+				}
+			]
+			x: 10.15d
+			y: 9.25d
+		}
+		{
+			dependencies: [
+				"2B00000000000094"
+			]
+			icon: {
+				id: "extrastorage:disk_4096k"
+			}
+			id: "2B00000000000095"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B00000000000095"
+					item: {
+						count: 1
+						id: "extrastorage:disk_4096k"
+					}
+					type: "item"
+				}
+			]
+			x: 11.6d
+			y: 9.25d
+		}
+		{
+			dependencies: [
+				"2B00000000000095"
+			]
+			icon: {
+				id: "extrastorage:disk_16384k"
+			}
+			id: "2B00000000000096"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B00000000000096"
+					item: {
+						count: 1
+						id: "extrastorage:disk_16384k"
+					}
+					type: "item"
+				}
+			]
+			x: 13.05d
+			y: 9.25d
+		}
+		{
+			dependencies: [
+				"2B00000000000092"
+			]
+			icon: {
+				id: "extrastorage:diamond_crafter"
+			}
+			id: "2B00000000000097"
+			tasks: [
+				{
+					id: "3B00000000000097"
+					item: {
+						count: 1
+						id: "extrastorage:diamond_crafter"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 10.5d
+		}
+		{
+			dependencies: [
+				"2B00000000000097"
+			]
+			icon: {
+				id: "extrastorage:netherite_crafter"
+			}
+			id: "2B00000000000098"
+			tasks: [
+				{
+					id: "3B00000000000098"
+					item: {
+						count: 1
+						id: "extrastorage:netherite_crafter"
+					}
+					type: "item"
+				}
+			]
+			x: 1.45d
+			y: 10.5d
+		}
+		{
+			dependencies: [
+				"2B0000000000008E"
+			]
+			icon: {
+				id: "cabletiers:elite_importer"
+			}
+			id: "2B00000000000099"
+			tasks: [
+				{
+					id: "3B00000000000099"
+					item: {
+						count: 1
+						id: "cabletiers:elite_importer"
+					}
+					type: "item"
+				}
+			]
+			x: 4.35d
+			y: 10.5d
+		}
+		{
+			dependencies: [
+				"2B00000000000099"
+			]
+			icon: {
+				id: "cabletiers:ultra_importer"
+			}
+			id: "2B0000000000009A"
+			tasks: [
+				{
+					id: "3B0000000000009A"
+					item: {
+						count: 1
+						id: "cabletiers:ultra_importer"
+					}
+					type: "item"
+				}
+			]
+			x: 5.8d
+			y: 10.5d
+		}
+		{
+			dependencies: [
+				"2B0000000000009A"
+			]
+			icon: {
+				id: "cabletiers:mega_importer"
+			}
+			id: "2B0000000000009B"
+			tasks: [
+				{
+					id: "3B0000000000009B"
+					item: {
+						count: 1
+						id: "cabletiers:mega_importer"
+					}
+					type: "item"
+				}
+			]
+			x: 7.25d
+			y: 10.5d
+		}
+		{
+			dependencies: [
+				"2B0000000000008E"
+			]
+			icon: {
+				id: "cabletiers:elite_autocrafter"
+			}
+			id: "2B0000000000009C"
+			tasks: [
+				{
+					id: "3B0000000000009C"
+					item: {
+						count: 1
+						id: "cabletiers:elite_autocrafter"
+					}
+					type: "item"
+				}
+			]
+			x: 8.7d
+			y: 10.5d
+		}
+		{
+			dependencies: [
+				"2B0000000000009C"
+			]
+			icon: {
+				id: "cabletiers:mega_autocrafter"
+			}
+			id: "2B0000000000009D"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B0000000000009D"
+					item: {
+						count: 1
+						id: "cabletiers:mega_autocrafter"
+					}
+					type: "item"
+				}
+			]
+			x: 10.15d
+			y: 10.5d
+		}
+		{
+			dependencies: [
+				"2B00000000000080"
+			]
+			icon: {
+				id: "refinedstorage:wireless_transmitter"
+			}
+			id: "2B0000000000009E"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B0000000000009E"
+					item: {
+						count: 1
+						id: "refinedstorage:wireless_transmitter"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 13.25d
+		}
+		{
+			dependencies: [
+				"2B0000000000009E"
+			]
+			icon: {
+				id: "refinedstorage:wireless_grid"
+			}
+			id: "2B0000000000009F"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B0000000000009F"
+					item: {
+						count: 1
+						id: "refinedstorage:wireless_grid"
+					}
+					type: "item"
+				}
+			]
+			x: 1.45d
+			y: 13.25d
+		}
+		{
+			dependencies: [
+				"2B0000000000009F"
+			]
+			icon: {
+				id: "refinedstorage_quartz_arsenal:wireless_crafting_grid"
+			}
+			id: "2B000000000000A0"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B000000000000A0"
+					item: {
+						count: 1
+						id: "refinedstorage_quartz_arsenal:wireless_crafting_grid"
+					}
+					type: "item"
+				}
+			]
+			x: 2.9d
+			y: 13.25d
+		}
+		{
+			dependencies: [
+				"2B000000000000A0"
+			]
+			icon: {
+				id: "universalgrid:wireless_universal_grid"
+			}
+			id: "2B000000000000A1"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B000000000000A1"
+					item: {
+						count: 1
+						id: "universalgrid:wireless_universal_grid"
+					}
+					type: "item"
+				}
+			]
+			x: 4.35d
+			y: 13.25d
+		}
+		{
+			dependencies: [
+				"2B000000000000A1"
+			]
+			icon: {
+				id: "rsinfinitybooster:infinity_card"
+			}
+			id: "2B000000000000A2"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B000000000000A2"
+					item: {
+						count: 1
+						id: "rsinfinitybooster:infinity_card"
+					}
+					type: "item"
+				}
+			]
+			x: 5.8d
+			y: 13.25d
+		}
+		{
+			dependencies: [
+				"2B000000000000A2"
+			]
+			icon: {
+				id: "rsinfinitybooster:dimension_card"
+			}
+			id: "2B000000000000A3"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B000000000000A3"
+					item: {
+						count: 1
+						id: "rsinfinitybooster:dimension_card"
+					}
+					type: "item"
+				}
+			]
+			x: 7.25d
+			y: 13.25d
+		}
+		{
+			dependencies: [
+				"2B00000000000081"
+			]
+			icon: {
+				id: "refinedtypes:64k_energy_storage_disk"
+			}
+			id: "2B000000000000A4"
+			tasks: [
+				{
+					id: "3B000000000000A4"
+					item: {
+						count: 1
+						id: "refinedtypes:64k_energy_storage_disk"
+					}
+					type: "item"
+				}
+			]
+			x: 8.7d
+			y: 13.25d
+		}
+		{
+			dependencies: [
+				"2B000000000000A4"
+			]
+			icon: {
+				id: "refinedtypes:1024k_energy_storage_disk"
+			}
+			id: "2B000000000000A5"
+			tasks: [
+				{
+					id: "3B000000000000A5"
+					item: {
+						count: 1
+						id: "refinedtypes:1024k_energy_storage_disk"
+					}
+					type: "item"
+				}
+			]
+			x: 10.15d
+			y: 13.25d
+		}
+		{
+			dependencies: [
+				"2B00000000000081"
+			]
+			icon: {
+				id: "refinedtypes:64b_source_storage_disk"
+			}
+			id: "2B000000000000A6"
+			tasks: [
+				{
+					id: "3B000000000000A6"
+					item: {
+						count: 1
+						id: "refinedtypes:64b_source_storage_disk"
+					}
+					type: "item"
+				}
+			]
+			x: 11.6d
+			y: 13.25d
+		}
+		{
+			dependencies: [
+				"2B000000000000A6"
+			]
+			icon: {
+				id: "refinedtypes:1024b_source_storage_disk"
+			}
+			id: "2B000000000000A7"
+			tasks: [
+				{
+					id: "3B000000000000A7"
+					item: {
+						count: 1
+						id: "refinedtypes:1024b_source_storage_disk"
+					}
+					type: "item"
+				}
+			]
+			x: 13.05d
+			y: 13.25d
+		}
+		{
+			dependencies: [
+				"2B0000000000009E"
+			]
+			icon: {
+				id: "refineddelight:wireless_cooking_pot"
+			}
+			id: "2B000000000000A8"
+			tasks: [
+				{
+					id: "3B000000000000A8"
+					item: {
+						count: 1
+						id: "refineddelight:wireless_cooking_pot"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 14.5d
+		}
+	]
+}

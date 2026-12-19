@@ -9,60 +9,84 @@
 	id: "1A00000000000002"
 	images: [
 		{
-			corner: 1b
+			alpha: 255
+			corner: true
 			height: 0.95d
-			id: "048F95212FB2ED0A"
+			hover: [
+				"Equip yourself with field tools for spotting wildlife, snapping photos, and tracking bounties."
+			]
 			image: "barry_cooked:textures/quests/banners/ch2_safari_gear.png"
+			order: 0
 			rotation: 0.0d
 			width: 7.18d
 			x: 2.63d
 			y: 0.05d
 		}
 		{
-			corner: 1b
+			alpha: 255
+			corner: true
 			height: 0.95d
-			id: "44FA2F205C53ECCF"
+			hover: [
+				"Look directly at each Vanilla animal in the wild to log it."
+			]
 			image: "barry_cooked:textures/quests/banners/ch2_vanilla_land.png"
+			order: 0
 			rotation: 0.0d
 			width: 10.82d
 			x: 4.2d
 			y: 3.05d
 		}
 		{
-			corner: 1b
+			alpha: 255
+			corner: true
 			height: 0.95d
-			id: "17E0D6357802516D"
+			hover: [
+				"Spot every Canonical modded land mammal, livestock breed, and Ribbit villager."
+			]
 			image: "barry_cooked:textures/quests/banners/ch2_mod_mammals.png"
+			order: 0
 			rotation: 0.0d
 			width: 10.5d
 			x: 4.07d
 			y: 7.3d
 		}
 		{
-			corner: 1b
+			alpha: 255
+			corner: true
 			height: 0.95d
-			id: "353A3D138A85C5EA"
+			hover: [
+				"Spot every Canonical wild reptile, amphibian, and bug."
+			]
 			image: "barry_cooked:textures/quests/banners/ch2_reptiles_bugs.png"
+			order: 0
 			rotation: 0.0d
 			width: 9.87d
 			x: 3.79d
 			y: 14.05d
 		}
 		{
-			corner: 1b
+			alpha: 255
+			corner: true
 			height: 0.95d
-			id: "24A0E117B484FBF7"
+			hover: [
+				"Spot every Canonical wild bird across Fowl Play, Hybrid Birds, Alex's Mobs, Primal, Naturalist, Clutter, and Friends\\&Foes."
+			]
 			image: "barry_cooked:textures/quests/banners/ch2_wild_birds.png"
+			order: 0
 			rotation: 0.0d
 			width: 5.7d
 			x: 2.0d
 			y: 18.3d
 		}
 		{
-			corner: 1b
+			alpha: 255
+			corner: true
 			height: 0.95d
-			id: "08EEB7CA7D9C2620"
+			hover: [
+				"Spot every remaining exotic and cross-dimensional creature."
+			]
 			image: "barry_cooked:textures/quests/banners/ch2_exotic_dim.png"
+			order: 0
 			rotation: 0.0d
 			width: 11.03d
 			x: 4.29d
@@ -79,7 +103,10 @@
 			id: "2A00000000000053"
 			tasks: [{
 				id: "3A00000000000053"
-				item: { count: 1, id: "minecraft:spyglass" }
+				item: {
+					count: 1
+					id: "minecraft:spyglass"
+				}
 				type: "item"
 			}]
 			x: 0.0d
@@ -92,7 +119,10 @@
 			id: "2A00000000000054"
 			tasks: [{
 				id: "3A00000000000054"
-				item: { count: 1, id: "exposure:camera" }
+				item: {
+					count: 1
+					id: "exposure:camera"
+				}
 				type: "item"
 			}]
 			x: 1.15d
@@ -105,7 +135,10 @@
 			id: "2A00000000000055"
 			tasks: [{
 				id: "3A00000000000055"
-				item: { count: 1, id: "wildernature:bounty_board" }
+				item: {
+					count: 1
+					id: "wildernature:bounty_board"
+				}
 				type: "item"
 			}]
 			x: 2.3d
@@ -118,7 +151,10 @@
 			id: "2A00000000000056"
 			tasks: [{
 				id: "3A00000000000056"
-				item: { count: 1, id: "clutterbestiary:butterfly_elytra_smithing_template" }
+				item: {
+					count: 1
+					id: "clutterbestiary:butterfly_elytra_smithing_template"
+				}
 				type: "item"
 			}]
 			x: 3.45d

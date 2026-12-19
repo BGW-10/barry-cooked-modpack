@@ -365,7 +365,7 @@ Jump to: [Mods](#mods) · [Resource Packs](#resource-packs) · [Shader Packs](#s
 | Global Datapack | create_mob_lassos | `pack/moonlight-global-datapacks/create_mob_lassos/` | 6 files — Barry Cooked - Create 6 tiered progression recipes for Mob Lassos |
 | Global Datapack | create_modular_routers | `pack/moonlight-global-datapacks/create_modular_routers/` | 7 files — Barry Cooked - Create 6 Brass-Age recipe progression for Modular Routers |
 | Global Datapack | create_ore_compat | `pack/moonlight-global-datapacks/create_ore_compat/` | 10 files — Barry Cooked - Create 6 Crushing Wheel compatibility for Meadow Alpine Ores |
-| Global Datapack | create_refined_storage | `pack/moonlight-global-datapacks/create_refined_storage/` | 30 files — Barry Cooked - Create 6 recipe progression for Refined Storage 2 and ExtraStorage |
+| Global Datapack | create_refined_storage | `pack/moonlight-global-datapacks/create_refined_storage/` | 60 files — Barry Cooked - Create 6 recipe progression for Refined Storage 2 and ExtraStorage |
 | Global Datapack | create_silent_gear | `pack/moonlight-global-datapacks/create_silent_gear/` | 12 files — Barry Cooked - Create 6 Crushing Wheel & Mechanical Mixer compatibility for Silent Gear |
 | Global Datapack | create_small_ships | `pack/moonlight-global-datapacks/create_small_ships/` | 6 files — Barry Cooked - Create 6 ship fittings and naval ordnance recipes for Small Ships |
 | Global Datapack | create_sophisticated | `pack/moonlight-global-datapacks/create_sophisticated/` | 12 files — Barry Cooked - Create 6 automation & upgrade tier integration for Sophisticated Storage and Backpacks |

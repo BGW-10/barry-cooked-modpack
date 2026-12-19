@@ -106,19 +106,39 @@ hash = "70dc756dafa47f940e0f52d2ac2c848ac2db153b0a49344cba3f67a33d0e1311"
 
 [[files]]
 file = "config/ftbquests/quests/chapter_groups.snbt"
-hash = "61e98ab71d853b951a2f94479a6ca2f405c1fb481c02c9c1f3b4555b3679ca62"
+hash = "62b8f2c3cbd28ac313bcdc4d0ab20acf65ff84051fb7105cac494719d4926226"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/land_and_sky_safari.snbt"
-hash = "14ee15b8847708351f0d8ed9eb8f586e8062d713ff28a7f916078ef58391cd73"
+hash = "3450a4a540a6c173d7003c6ab903cee4cbfb07f77f87a190721138c4390efd4e"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/logistics_rails_and_automation.snbt"
+hash = "02523e282c73f17146b1efcb9ffcf7a01bb36381ada5506d0f4b2dc89fd618e2"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/mechanical_foundations.snbt"
+hash = "16e529f97695e999321aa30ac8fc6611836c9bb2f1fe3b7e6774198d77029364"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/menagerie_and_wildlife.snbt"
-hash = "aae1630c869399192b38c8466b0658b92787344cf653ab3aa4433e9b3de9348e"
+hash = "802215ee3fdf5c4cf854bd456df47a28621491c7466fa9ed6fa7f29c0baec4cd"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ocean_and_reef_encyclopedia.snbt"
-hash = "70444516037337da110034955d14e3657216d78b1836e6b2cae4b03f0839c50e"
+hash = "414b92eb90ef1e68e161bc5e274cb3987b063fa9b24443a557bd9fee909ee4f9"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/power_oil_and_nuclear.snbt"
+hash = "a873be6174a83032fbde40df4703f60ed301444e1440c7e7da622542c74e9b4a"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/skies_seas_and_master_engineering.snbt"
+hash = "da76c5578323d9bf6d32f8192ad26e43b5ded330348fb87c47baa0d592ac68f5"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/storage_and_digital_networks.snbt"
+hash = "b0baf2b3eec296830219b7a348197107029bf49b72f86d18e9a204522e7635fc"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -126,7 +146,7 @@ hash = "79c8dddc440c060e18657374b41a132b3ed4b5431051f4781b0b26549e6476c2"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "5c32b7fa19d4d94314ca1275a990e306f6bf86f233533e5703b76476d8566057"
+hash = "9334addfa0e1b0a14a47eff6a4f103bf79be4daf66269de692f6a207340dd8c3"
 
 [[files]]
 file = "config/geo_mod/geo_mod.json"
@@ -2778,8 +2798,96 @@ file = "moonlight-global-datapacks/create_ore_compat/pack.mcmeta"
 hash = "8ab77e05aae247188692a6e0623efe9b9080ac043e5dc91311ccfd3fb1000a07"
 
 [[files]]
+file = "moonlight-global-datapacks/create_refined_storage/data/cabletiers/recipe/elite_autocrafter.json"
+hash = "a9db75cb15b87f0b374686451f5b4e2536f0b42bb4bd238096c00258cffdaddf"
+
+[[files]]
+file = "moonlight-global-datapacks/create_refined_storage/data/cabletiers/recipe/elite_constructor.json"
+hash = "e070c9ebb4759ab4128408716c13e3ab24eca5f7d1347b20a00313dbc564e848"
+
+[[files]]
+file = "moonlight-global-datapacks/create_refined_storage/data/cabletiers/recipe/elite_destructor.json"
+hash = "fb3e78835a1a1e0444b76b21e5d0933e13c0e2acfdfaa2224d559d1d301b9ccb"
+
+[[files]]
+file = "moonlight-global-datapacks/create_refined_storage/data/cabletiers/recipe/elite_disk_interface.json"
+hash = "278c7ba48f0d7a6676a50f5b2cc35bed08cfa967a6a9d4351831b0241ff42919"
+
+[[files]]
+file = "moonlight-global-datapacks/create_refined_storage/data/cabletiers/recipe/elite_exporter.json"
+hash = "0546814abd18be8ad93affc251726476e27fe0c7ff330b1540466c53fbb8bfad"
+
+[[files]]
+file = "moonlight-global-datapacks/create_refined_storage/data/cabletiers/recipe/elite_importer.json"
+hash = "a6ffb3983028a514737afdea6784f5ccd370a7161434083e92d757865b437870"
+
+[[files]]
+file = "moonlight-global-datapacks/create_refined_storage/data/cabletiers/recipe/elite_interface.json"
+hash = "87c3f518aa222b55fee145e5d7d08ccc1985de7e87de048452c86f63ec96fe0d"
+
+[[files]]
+file = "moonlight-global-datapacks/create_refined_storage/data/cabletiers/recipe/mega_autocrafter.json"
+hash = "6026449c987e41738bc577d2191d89e15c08694c85a14c83d89ad337060911e9"
+
+[[files]]
+file = "moonlight-global-datapacks/create_refined_storage/data/cabletiers/recipe/mega_constructor.json"
+hash = "174ac6ba810f6340cee5bbab073f149a8a9c17ede778ff0e5ad6f1cef405d6ed"
+
+[[files]]
+file = "moonlight-global-datapacks/create_refined_storage/data/cabletiers/recipe/mega_destructor.json"
+hash = "20d6cd72c1cc278d6ab117b590083d0a4cb13fe52e8ea4bde961432d04c5ab6e"
+
+[[files]]
+file = "moonlight-global-datapacks/create_refined_storage/data/cabletiers/recipe/mega_disk_interface.json"
+hash = "7d70f6c994c79855e7f42c805e57e3b00598edc1fabf0da3218fea12a0c89cae"
+
+[[files]]
+file = "moonlight-global-datapacks/create_refined_storage/data/cabletiers/recipe/mega_exporter.json"
+hash = "43eceabcfc0cd48789e75d4577326ff8fd3ff2099229b387508ed7289ef2f735"
+
+[[files]]
+file = "moonlight-global-datapacks/create_refined_storage/data/cabletiers/recipe/mega_importer.json"
+hash = "c9d04dbf752fb286d43ba6f44be22b3bf1dbf67e943b6a5d2c3bb658dc1f0a06"
+
+[[files]]
+file = "moonlight-global-datapacks/create_refined_storage/data/cabletiers/recipe/mega_interface.json"
+hash = "58c10f160abc3669b03ecc89241febf1d41d643c77a14d07ec054b3f9edf2624"
+
+[[files]]
+file = "moonlight-global-datapacks/create_refined_storage/data/cabletiers/recipe/ultra_autocrafter.json"
+hash = "886787fc52e8783cf45dd89f5ffd8a3c6261ed986959aa748cd120103eb3dfcd"
+
+[[files]]
+file = "moonlight-global-datapacks/create_refined_storage/data/cabletiers/recipe/ultra_constructor.json"
+hash = "d6f1dcf80020dbdd43d49c11372ecb8a0bdd1fced3607f127c42836d04b82e8d"
+
+[[files]]
+file = "moonlight-global-datapacks/create_refined_storage/data/cabletiers/recipe/ultra_destructor.json"
+hash = "eea34dc4b57d9868d8460aba199be93a225d563e1631df0f759ac1366fe36735"
+
+[[files]]
+file = "moonlight-global-datapacks/create_refined_storage/data/cabletiers/recipe/ultra_disk_interface.json"
+hash = "30576d7aa9f5e05ddf89332630c1dda1ccb1ce597c7158de34e96aa2034896d0"
+
+[[files]]
+file = "moonlight-global-datapacks/create_refined_storage/data/cabletiers/recipe/ultra_exporter.json"
+hash = "878446cb2f32cab3c6ba389038c86f1a5f2965887823cc0948413d47e3b09926"
+
+[[files]]
+file = "moonlight-global-datapacks/create_refined_storage/data/cabletiers/recipe/ultra_importer.json"
+hash = "bb72e4c562f1c7c9fb1e095e4d84434c727c247a21755dfe11287230ae7169b0"
+
+[[files]]
+file = "moonlight-global-datapacks/create_refined_storage/data/cabletiers/recipe/ultra_interface.json"
+hash = "295f52f234947435fb4391171ae5b99c8be60dfe4f5c2d8f650f36bfdbbc08f9"
+
+[[files]]
 file = "moonlight-global-datapacks/create_refined_storage/data/extrastorage/recipe/raw_neural_processor.json"
 hash = "24ca4fdd092ac8ea8647597e520d7a00a2ae75f79f5ffccf7496d6c8d51e4b59"
+
+[[files]]
+file = "moonlight-global-datapacks/create_refined_storage/data/refineddelight/recipe/wireless_cooking_pot.json"
+hash = "018b0b2a8ee16358a82cebf5ac67eb8e9af0df944a79f44818e0eea932bfcd90"
 
 [[files]]
 file = "moonlight-global-datapacks/create_refined_storage/data/refinedstorage/recipe/autocrafter.json"
@@ -2892,6 +3000,38 @@ hash = "31d4f759736e619b66a18efc19794b74637b8b6db50cff068101b4b730cc9858"
 [[files]]
 file = "moonlight-global-datapacks/create_refined_storage/data/refinedstorage/recipe/wireless_transmitter.json"
 hash = "0594a14c539888b0799c6d9a0c5ee48f8dce144d8ea3f8f34ced3f2dc4d69cbd"
+
+[[files]]
+file = "moonlight-global-datapacks/create_refined_storage/data/refinedstorage_quartz_arsenal/recipe/wireless_crafting_grid.json"
+hash = "cd7d63b7c0ac3519722effbea99218ea1502be699a5954fc19ca7f28a397b9ab"
+
+[[files]]
+file = "moonlight-global-datapacks/create_refined_storage/data/refinedtypes/recipe/part/64b_source_storage_part.json"
+hash = "a0bc4fcb7e8d961aef892a74182de7006b2abef03fa5c74fe133c58bc2900c04"
+
+[[files]]
+file = "moonlight-global-datapacks/create_refined_storage/data/refinedtypes/recipe/part/64k_energy_storage_part.json"
+hash = "6000cb4f99565d52df3808079b0be28a9ee5dfb1dc5db0d37d5cfc19b73d2843"
+
+[[files]]
+file = "moonlight-global-datapacks/create_refined_storage/data/rsinfinitybooster/recipe/dimension_card.json"
+hash = "81e030fde44019bf7c1727f896213454eeb9f190a05cb8db43011c9af2cf6b97"
+
+[[files]]
+file = "moonlight-global-datapacks/create_refined_storage/data/rsinfinitybooster/recipe/infinity_card.json"
+hash = "87a4e51519954f31e8dce660420edb2db54e737b06b2ff6a79ad106f99e8d5b7"
+
+[[files]]
+file = "moonlight-global-datapacks/create_refined_storage/data/rsrequestify/recipe/crafting_emitter.json"
+hash = "dd710311bd7fdc7e81a26401d07ffa749b0d49963e9bdb36242cc6bb56972ff8"
+
+[[files]]
+file = "moonlight-global-datapacks/create_refined_storage/data/rsrequestify/recipe/requester.json"
+hash = "0bc3f161cdea4aab083ed7f3c8bdcfbf6211e44b8effa143ec436297abc97041"
+
+[[files]]
+file = "moonlight-global-datapacks/create_refined_storage/data/universalgrid/recipe/wireless_universal_grid.json"
+hash = "2146f40151dd1f23576274a46467e2915fa4f00cf67d51a6b1d5415a65a42918"
 
 [[files]]
 file = "moonlight-global-datapacks/create_refined_storage/pack.mcmeta"
@@ -4426,6 +4566,82 @@ hash = "8622008dd98416b0f3117f7f5f17ae6520616f3e62e97a759b80fb3248186a41"
 [[files]]
 file = "resourcepacks/barry_cooked_resources/assets/barry_cooked/textures/quests/banners/ch3_vanilla_aquatic.png"
 hash = "a472d989f23fd02d193d287402002da155affb9681ca4b7f4b72910e994b02dd"
+
+[[files]]
+file = "resourcepacks/barry_cooked_resources/assets/barry_cooked/textures/quests/banners/ind_ch1_andesite.png"
+hash = "d4fadd95447079c75975405a1410ced8a7f13fd0954102ddb1a5b5f04d21a1c9"
+
+[[files]]
+file = "resourcepacks/barry_cooked_resources/assets/barry_cooked/textures/quests/banners/ind_ch1_brass.png"
+hash = "35d7e830de1f61d6c1155460a67a2c6ea89a7600a4aaeecdf5b8596b6582b07f"
+
+[[files]]
+file = "resourcepacks/barry_cooked_resources/assets/barry_cooked/textures/quests/banners/ind_ch1_copper.png"
+hash = "dddac8d6d3296d10b86b3a8c8cb21e29083338ed68b74853eb6ae5c20db165e8"
+
+[[files]]
+file = "resourcepacks/barry_cooked_resources/assets/barry_cooked/textures/quests/banners/ind_ch1_workshop.png"
+hash = "977eb3d468975d4b71bc8ed081937affd2a8142b0fcbdb1e1b5904b1a66f84ba"
+
+[[files]]
+file = "resourcepacks/barry_cooked_resources/assets/barry_cooked/textures/quests/banners/ind_ch2_kinetic_fe.png"
+hash = "5922b01f9d2c1a5ff4381bee21079b58ff649024f58907ced53c5ead08fb3f60"
+
+[[files]]
+file = "resourcepacks/barry_cooked_resources/assets/barry_cooked/textures/quests/banners/ind_ch2_nuclear.png"
+hash = "b663b66324025d98ff3835813540fcc9fa76d934aa399645ad9240ee5031a3e6"
+
+[[files]]
+file = "resourcepacks/barry_cooked_resources/assets/barry_cooked/textures/quests/banners/ind_ch2_oil_diesel.png"
+hash = "86c2ba1c1cd92b47e0ffecbd91d4753067b5462ae5a1d914aec9a1a129e087b2"
+
+[[files]]
+file = "resourcepacks/barry_cooked_resources/assets/barry_cooked/textures/quests/banners/ind_ch3_autocraft.png"
+hash = "ec2bfa547e8c9c141bf1aed669bcb1bba346aad1d44e88e6d1d4c2eed32f6b06"
+
+[[files]]
+file = "resourcepacks/barry_cooked_resources/assets/barry_cooked/textures/quests/banners/ind_ch3_physical.png"
+hash = "5183fe57f753caa368d87b1826c27ec2038adaa7b96b7f3353b44539fb2e261a"
+
+[[files]]
+file = "resourcepacks/barry_cooked_resources/assets/barry_cooked/textures/quests/banners/ind_ch3_rs_core.png"
+hash = "858eb29bf0e6dbe93104b24e72bfe1b7fd586e4a813d1b48edf4c495acb4247b"
+
+[[files]]
+file = "resourcepacks/barry_cooked_resources/assets/barry_cooked/textures/quests/banners/ind_ch3_wireless.png"
+hash = "85166a26386b77d23b96e2673f751d39efc376434a407f4fbe213c6d211d548c"
+
+[[files]]
+file = "resourcepacks/barry_cooked_resources/assets/barry_cooked/textures/quests/banners/ind_ch4_crossmod.png"
+hash = "df9a83bbb057c4f5b3ec411316547a51b01e47ac3cadea22acf30390b0aaaf0f"
+
+[[files]]
+file = "resourcepacks/barry_cooked_resources/assets/barry_cooked/textures/quests/banners/ind_ch4_packages.png"
+hash = "e8511a54fe9c3bceba30225983187fd2fe0fc5fda95a7c6efa340351b9ac0645"
+
+[[files]]
+file = "resourcepacks/barry_cooked_resources/assets/barry_cooked/textures/quests/banners/ind_ch4_rails.png"
+hash = "b9122bf35ae30ccc3c526cbda3de2e774fbaf69af9496b5eceee13a113f55788"
+
+[[files]]
+file = "resourcepacks/barry_cooked_resources/assets/barry_cooked/textures/quests/banners/ind_ch4_routers.png"
+hash = "20235bc0a611a8082659ecb2c308e8d5e31042bec3faea8582de8dc575039fa1"
+
+[[files]]
+file = "resourcepacks/barry_cooked_resources/assets/barry_cooked/textures/quests/banners/ind_ch5_aviation.png"
+hash = "8da495a7c2f8985fb5b7ee3656e58991bcf5a4859b173e22b61806e16bb538c2"
+
+[[files]]
+file = "resourcepacks/barry_cooked_resources/assets/barry_cooked/textures/quests/banners/ind_ch5_mastery.png"
+hash = "d21f110bbb13ccf24c6f8c3c2bc233d3853bf0714a9fdb9f2416df0caba5f7bf"
+
+[[files]]
+file = "resourcepacks/barry_cooked_resources/assets/barry_cooked/textures/quests/banners/ind_ch5_mobility.png"
+hash = "551aef391076b4e1751b79b808b8ebccf27aa0f9f5b4c1f6b9e68ecccd373924"
+
+[[files]]
+file = "resourcepacks/barry_cooked_resources/assets/barry_cooked/textures/quests/banners/ind_ch5_ships.png"
+hash = "3925dbd8dfbeda5d47951e97b4b9978865bbb7ea965a6acd9da699d5694b0e98"
 
 [[files]]
 file = "resourcepacks/barry_cooked_resources/assets/emi/recipe/filters/barry_cooked_filters.json"

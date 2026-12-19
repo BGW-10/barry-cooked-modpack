@@ -1,0 +1,33 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "ars_nouveau"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SES",
+    "BTB",
+    "SBS"
+  ],
+  "key": {
+    "S": {
+      "tag": "c:silicon"
+    },
+    "E": {
+      "item": "ars_nouveau:magebloom_fiber"
+    },
+    "B": {
+      "tag": "c:plates/brass"
+    },
+    "T": {
+      "item": "create:fluid_tank"
+    }
+  },
+  "result": {
+    "id": "refinedtypes:64b_source_storage_part",
+    "count": 1
+  }
+}

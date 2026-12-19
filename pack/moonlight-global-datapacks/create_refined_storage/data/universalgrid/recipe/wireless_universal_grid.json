@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "PFP",
+    "LGL",
+    "PCP"
+  ],
+  "key": {
+    "P": {
+      "item": "create:precision_mechanism"
+    },
+    "L": {
+      "item": "create:redstone_link"
+    },
+    "F": {
+      "item": "refinedstorage:wireless_autocrafting_monitor"
+    },
+    "G": {
+      "item": "refinedstorage:wireless_grid"
+    },
+    "C": {
+      "item": "refinedstorage_quartz_arsenal:wireless_crafting_grid"
+    }
+  },
+  "result": {
+    "id": "universalgrid:wireless_universal_grid",
+    "count": 1
+  }
+}

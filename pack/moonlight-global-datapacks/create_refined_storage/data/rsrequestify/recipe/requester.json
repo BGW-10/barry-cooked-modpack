@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "BDB",
+    "CFC",
+    "LPL"
+  ],
+  "key": {
+    "B": {
+      "tag": "c:plates/brass"
+    },
+    "D": {
+      "item": "refinedstorage:detector"
+    },
+    "C": {
+      "item": "refinedstorage:autocrafter"
+    },
+    "F": {
+      "item": "refinedstorage:machine_casing"
+    },
+    "L": {
+      "item": "create:redstone_link"
+    },
+    "P": {
+      "item": "refinedstorage:advanced_processor"
+    }
+  },
+  "result": {
+    "id": "rsrequestify:requester",
+    "count": 1
+  }
+}

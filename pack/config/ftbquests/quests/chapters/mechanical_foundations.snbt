@@ -1,0 +1,1183 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "mechanical_foundations"
+	group: "1900000000000002"
+	icon: {
+		id: "create:precision_mechanism"
+	}
+	id: "1B00000000000001"
+	images: [
+		{
+			alpha: 255
+			corner: true
+			height: 0.95d
+			hover: [
+				"Start Create 6: craft Andesite Alloy, generate rotation, and unlock the Mechanical Press \\& Rolling Mill (manual hammers/wire cutters are disabled)."
+			]
+			image: "barry_cooked:textures/quests/banners/ind_ch1_andesite.png"
+			order: 0
+			rotation: 0.0d
+			width: 8.29d
+			x: 3.11d
+			y: 0.05d
+		}
+		{
+			alpha: 255
+			corner: true
+			height: 0.95d
+			hover: [
+				"Move fluids, build high-output Steam Engines, and equip your first Copper Backtank."
+			]
+			image: "barry_cooked:textures/quests/banners/ind_ch1_copper.png"
+			order: 0
+			rotation: 0.0d
+			width: 8.97d
+			x: 3.41d
+			y: 4.05d
+		}
+		{
+			alpha: 255
+			corner: true
+			height: 0.95d
+			hover: [
+				"Capture a Blaze, mix Brass, and build Precision Mechanisms, Deployers, Crafters \\& Crushing Wheels."
+			]
+			image: "barry_cooked:textures/quests/banners/ind_ch1_brass.png"
+			order: 0
+			rotation: 0.0d
+			width: 7.49d
+			x: 2.77d
+			y: 6.8d
+		}
+		{
+			alpha: 255
+			corner: true
+			height: 0.95d
+			hover: [
+				"Optional quality-of-life addons, architectural building blocks, escalators, pipe organs, and chunk loaders."
+			]
+			image: "barry_cooked:textures/quests/banners/ind_ch1_workshop.png"
+			order: 0
+			rotation: 0.0d
+			width: 8.68d
+			x: 3.28d
+			y: 10.8d
+		}
+	]
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "create:andesite_alloy"
+			}
+			id: "2B00000000000001"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B00000000000001"
+					item: {
+						count: 1
+						id: "create:andesite_alloy"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 1.25d
+		}
+		{
+			dependencies: [
+				"2B00000000000001"
+			]
+			icon: {
+				id: "create:water_wheel"
+			}
+			id: "2B00000000000002"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B00000000000002"
+					item: {
+						count: 1
+						id: "create:water_wheel"
+					}
+					type: "item"
+				}
+			]
+			x: 1.45d
+			y: 1.25d
+		}
+		{
+			dependencies: [
+				"2B00000000000002"
+			]
+			icon: {
+				id: "create:mechanical_press"
+			}
+			id: "2B00000000000003"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B00000000000003"
+					item: {
+						count: 1
+						id: "create:mechanical_press"
+					}
+					type: "item"
+				}
+			]
+			x: 2.9d
+			y: 1.25d
+		}
+		{
+			dependencies: [
+				"2B00000000000003"
+			]
+			icon: {
+				id: "createaddition:rolling_mill"
+			}
+			id: "2B00000000000004"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B00000000000004"
+					item: {
+						count: 1
+						id: "createaddition:rolling_mill"
+					}
+					type: "item"
+				}
+			]
+			x: 4.35d
+			y: 1.25d
+		}
+		{
+			dependencies: [
+				"2B00000000000003"
+			]
+			icon: {
+				id: "create:mechanical_mixer"
+			}
+			id: "2B00000000000005"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B00000000000005"
+					item: {
+						count: 1
+						id: "create:mechanical_mixer"
+					}
+					type: "item"
+				}
+			]
+			x: 5.8d
+			y: 1.25d
+		}
+		{
+			dependencies: [
+				"2B00000000000002"
+			]
+			icon: {
+				id: "create:large_water_wheel"
+			}
+			id: "2B00000000000006"
+			tasks: [
+				{
+					id: "3B00000000000006"
+					item: {
+						count: 1
+						id: "create:large_water_wheel"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"2B00000000000002"
+			]
+			icon: {
+				id: "create:windmill_bearing"
+			}
+			id: "2B00000000000007"
+			tasks: [
+				{
+					id: "3B00000000000007"
+					item: {
+						count: 1
+						id: "create:windmill_bearing"
+					}
+					type: "item"
+				}
+			]
+			x: 1.45d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"2B00000000000001"
+			]
+			icon: {
+				id: "create:millstone"
+			}
+			id: "2B00000000000008"
+			tasks: [
+				{
+					id: "3B00000000000008"
+					item: {
+						count: 1
+						id: "create:millstone"
+					}
+					type: "item"
+				}
+			]
+			x: 2.9d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"2B00000000000003"
+			]
+			icon: {
+				id: "create:mechanical_saw"
+			}
+			id: "2B00000000000009"
+			tasks: [
+				{
+					id: "3B00000000000009"
+					item: {
+						count: 1
+						id: "create:mechanical_saw"
+					}
+					type: "item"
+				}
+			]
+			x: 4.35d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"2B00000000000003"
+			]
+			icon: {
+				id: "create:mechanical_drill"
+			}
+			id: "2B0000000000000A"
+			tasks: [
+				{
+					id: "3B0000000000000A"
+					item: {
+						count: 1
+						id: "create:mechanical_drill"
+					}
+					type: "item"
+				}
+			]
+			x: 5.8d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"2B00000000000003"
+			]
+			icon: {
+				id: "create:encased_fan"
+			}
+			id: "2B0000000000000B"
+			tasks: [
+				{
+					id: "3B0000000000000B"
+					item: {
+						count: 1
+						id: "create:encased_fan"
+					}
+					type: "item"
+				}
+			]
+			x: 7.25d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"2B00000000000001"
+			]
+			icon: {
+				id: "create:belt_connector"
+			}
+			id: "2B0000000000000C"
+			tasks: [
+				{
+					id: "3B0000000000000C"
+					item: {
+						count: 1
+						id: "create:belt_connector"
+					}
+					type: "item"
+				}
+			]
+			x: 7.25d
+			y: 1.25d
+		}
+		{
+			dependencies: [
+				"2B00000000000001"
+			]
+			icon: {
+				id: "create:depot"
+			}
+			id: "2B0000000000000D"
+			tasks: [
+				{
+					id: "3B0000000000000D"
+					item: {
+						count: 1
+						id: "create:depot"
+					}
+					type: "item"
+				}
+			]
+			x: 8.7d
+			y: 1.25d
+		}
+		{
+			dependencies: [
+				"2B00000000000003"
+			]
+			icon: {
+				id: "create:chute"
+			}
+			id: "2B0000000000000E"
+			tasks: [
+				{
+					id: "3B0000000000000E"
+					item: {
+						count: 1
+						id: "create:chute"
+					}
+					type: "item"
+				}
+			]
+			x: 8.7d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"2B00000000000003"
+			]
+			icon: {
+				id: "create:wrench"
+			}
+			id: "2B0000000000000F"
+			tasks: [
+				{
+					id: "3B0000000000000F"
+					item: {
+						count: 1
+						id: "create:wrench"
+					}
+					type: "item"
+				}
+			]
+			x: 10.15d
+			y: 1.25d
+		}
+		{
+			dependencies: [
+				"2B00000000000003"
+			]
+			icon: {
+				id: "create:goggles"
+			}
+			id: "2B00000000000010"
+			tasks: [
+				{
+					id: "3B00000000000010"
+					item: {
+						count: 1
+						id: "create:goggles"
+					}
+					type: "item"
+				}
+			]
+			x: 10.15d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"2B00000000000003"
+			]
+			icon: {
+				id: "create:copper_casing"
+			}
+			id: "2B00000000000011"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B00000000000011"
+					item: {
+						count: 1
+						id: "create:copper_casing"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 5.25d
+		}
+		{
+			dependencies: [
+				"2B00000000000011"
+			]
+			icon: {
+				id: "create:fluid_pipe"
+			}
+			id: "2B00000000000012"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B00000000000012"
+					item: {
+						count: 1
+						id: "create:fluid_pipe"
+					}
+					type: "item"
+				}
+			]
+			x: 1.45d
+			y: 5.25d
+		}
+		{
+			dependencies: [
+				"2B00000000000012"
+			]
+			icon: {
+				id: "create:mechanical_pump"
+			}
+			id: "2B00000000000013"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B00000000000013"
+					item: {
+						count: 1
+						id: "create:mechanical_pump"
+					}
+					type: "item"
+				}
+			]
+			x: 2.9d
+			y: 5.25d
+		}
+		{
+			dependencies: [
+				"2B00000000000013"
+			]
+			icon: {
+				id: "create:fluid_tank"
+			}
+			id: "2B00000000000014"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B00000000000014"
+					item: {
+						count: 1
+						id: "create:fluid_tank"
+					}
+					type: "item"
+				}
+			]
+			x: 4.35d
+			y: 5.25d
+		}
+		{
+			dependencies: [
+				"2B00000000000014"
+			]
+			icon: {
+				id: "create:steam_engine"
+			}
+			id: "2B00000000000015"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B00000000000015"
+					item: {
+						count: 1
+						id: "create:steam_engine"
+					}
+					type: "item"
+				}
+			]
+			x: 5.8d
+			y: 5.25d
+		}
+		{
+			dependencies: [
+				"2B00000000000014"
+			]
+			icon: {
+				id: "create:spout"
+			}
+			id: "2B00000000000016"
+			tasks: [
+				{
+					id: "3B00000000000016"
+					item: {
+						count: 1
+						id: "create:spout"
+					}
+					type: "item"
+				}
+			]
+			x: 7.25d
+			y: 5.25d
+		}
+		{
+			dependencies: [
+				"2B00000000000012"
+			]
+			icon: {
+				id: "create:item_drain"
+			}
+			id: "2B00000000000017"
+			tasks: [
+				{
+					id: "3B00000000000017"
+					item: {
+						count: 1
+						id: "create:item_drain"
+					}
+					type: "item"
+				}
+			]
+			x: 8.7d
+			y: 5.25d
+		}
+		{
+			dependencies: [
+				"2B00000000000013"
+			]
+			icon: {
+				id: "create:hose_pulley"
+			}
+			id: "2B00000000000018"
+			tasks: [
+				{
+					id: "3B00000000000018"
+					item: {
+						count: 1
+						id: "create:hose_pulley"
+					}
+					type: "item"
+				}
+			]
+			x: 10.15d
+			y: 5.25d
+		}
+		{
+			dependencies: [
+				"2B00000000000011"
+			]
+			icon: {
+				id: "create:copper_backtank"
+			}
+			id: "2B00000000000019"
+			tasks: [
+				{
+					id: "3B00000000000019"
+					item: {
+						count: 1
+						id: "create:copper_backtank"
+					}
+					type: "item"
+				}
+			]
+			x: 11.6d
+			y: 5.25d
+		}
+		{
+			dependencies: [
+				"2B00000000000005"
+			]
+			icon: {
+				id: "create:blaze_burner"
+			}
+			id: "2B0000000000001A"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B0000000000001A"
+					item: {
+						count: 1
+						id: "create:blaze_burner"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"2B0000000000001A"
+			]
+			icon: {
+				id: "create:brass_ingot"
+			}
+			id: "2B0000000000001B"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B0000000000001B"
+					item: {
+						count: 1
+						id: "create:brass_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: 1.45d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"2B0000000000001B"
+			]
+			icon: {
+				id: "create:brass_casing"
+			}
+			id: "2B0000000000001C"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B0000000000001C"
+					item: {
+						count: 1
+						id: "create:brass_casing"
+					}
+					type: "item"
+				}
+			]
+			x: 2.9d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"2B0000000000001B"
+			]
+			icon: {
+				id: "create:polished_rose_quartz"
+			}
+			id: "2B0000000000001D"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B0000000000001D"
+					item: {
+						count: 1
+						id: "create:polished_rose_quartz"
+					}
+					type: "item"
+				}
+			]
+			x: 4.35d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"2B0000000000001D"
+			]
+			icon: {
+				id: "create:electron_tube"
+			}
+			id: "2B0000000000001E"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B0000000000001E"
+					item: {
+						count: 1
+						id: "create:electron_tube"
+					}
+					type: "item"
+				}
+			]
+			x: 5.8d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"2B0000000000001E"
+			]
+			icon: {
+				id: "create:precision_mechanism"
+			}
+			id: "2B0000000000001F"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B0000000000001F"
+					item: {
+						count: 1
+						id: "create:precision_mechanism"
+					}
+					type: "item"
+				}
+			]
+			x: 7.25d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"2B0000000000001E"
+			]
+			icon: {
+				id: "create:deployer"
+			}
+			id: "2B00000000000020"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B00000000000020"
+					item: {
+						count: 1
+						id: "create:deployer"
+					}
+					type: "item"
+				}
+			]
+			x: 8.7d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"2B0000000000001F"
+			]
+			icon: {
+				id: "create:mechanical_crafter"
+			}
+			id: "2B00000000000021"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B00000000000021"
+					item: {
+						count: 1
+						id: "create:mechanical_crafter"
+					}
+					type: "item"
+				}
+			]
+			x: 10.15d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"2B00000000000021"
+			]
+			icon: {
+				id: "create:crushing_wheel"
+			}
+			id: "2B00000000000022"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B00000000000022"
+					item: {
+						count: 1
+						id: "create:crushing_wheel"
+					}
+					type: "item"
+				}
+			]
+			x: 11.6d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"2B0000000000001F"
+			]
+			icon: {
+				id: "create:mechanical_arm"
+			}
+			id: "2B00000000000023"
+			tasks: [
+				{
+					id: "3B00000000000023"
+					item: {
+						count: 1
+						id: "create:mechanical_arm"
+					}
+					type: "item"
+				}
+			]
+			x: 7.25d
+			y: 9.25d
+		}
+		{
+			dependencies: [
+				"2B0000000000001C"
+			]
+			icon: {
+				id: "create:brass_funnel"
+			}
+			id: "2B00000000000024"
+			tasks: [
+				{
+					id: "3B00000000000024"
+					item: {
+						count: 1
+						id: "create:brass_funnel"
+					}
+					type: "item"
+				}
+			]
+			x: 8.7d
+			y: 9.25d
+		}
+		{
+			dependencies: [
+				"2B0000000000001C"
+			]
+			icon: {
+				id: "create:smart_chute"
+			}
+			id: "2B00000000000025"
+			tasks: [
+				{
+					id: "3B00000000000025"
+					item: {
+						count: 1
+						id: "create:smart_chute"
+					}
+					type: "item"
+				}
+			]
+			x: 10.15d
+			y: 9.25d
+		}
+		{
+			dependencies: [
+				"2B0000000000001C"
+			]
+			icon: {
+				id: "create:redstone_link"
+			}
+			id: "2B00000000000026"
+			tasks: [
+				{
+					id: "3B00000000000026"
+					item: {
+						count: 1
+						id: "create:redstone_link"
+					}
+					type: "item"
+				}
+			]
+			x: 11.6d
+			y: 9.25d
+		}
+		{
+			dependencies: [
+				"2B00000000000001"
+			]
+			icon: {
+				id: "create_connected:six_way_gearbox"
+			}
+			id: "2B00000000000027"
+			tasks: [
+				{
+					id: "3B00000000000027"
+					item: {
+						count: 1
+						id: "create_connected:six_way_gearbox"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 12.0d
+		}
+		{
+			dependencies: [
+				"2B0000000000001C"
+			]
+			icon: {
+				id: "create_connected:overstress_clutch"
+			}
+			id: "2B00000000000028"
+			tasks: [
+				{
+					id: "3B00000000000028"
+					item: {
+						count: 1
+						id: "create_connected:overstress_clutch"
+					}
+					type: "item"
+				}
+			]
+			x: 1.45d
+			y: 12.0d
+		}
+		{
+			dependencies: [
+				"2B00000000000003"
+			]
+			icon: {
+				id: "create_connected:item_silo"
+			}
+			id: "2B00000000000029"
+			tasks: [
+				{
+					id: "3B00000000000029"
+					item: {
+						count: 1
+						id: "create_connected:item_silo"
+					}
+					type: "item"
+				}
+			]
+			x: 2.9d
+			y: 12.0d
+		}
+		{
+			dependencies: [
+				"2B00000000000014"
+			]
+			icon: {
+				id: "create_connected:fluid_vessel"
+			}
+			id: "2B0000000000002A"
+			tasks: [
+				{
+					id: "3B0000000000002A"
+					item: {
+						count: 1
+						id: "create_connected:fluid_vessel"
+					}
+					type: "item"
+				}
+			]
+			x: 4.35d
+			y: 12.0d
+		}
+		{
+			dependencies: [
+				"2B0000000000001C"
+			]
+			icon: {
+				id: "createcasing:brass_configurable_gearbox"
+			}
+			id: "2B0000000000002B"
+			tasks: [
+				{
+					id: "3B0000000000002B"
+					item: {
+						count: 1
+						id: "createcasing:brass_configurable_gearbox"
+					}
+					type: "item"
+				}
+			]
+			x: 5.8d
+			y: 12.0d
+		}
+		{
+			dependencies: [
+				"2B00000000000001"
+			]
+			icon: {
+				id: "copycats:copycat_block"
+			}
+			id: "2B0000000000002C"
+			tasks: [
+				{
+					id: "3B0000000000002C"
+					item: {
+						count: 1
+						id: "copycats:copycat_block"
+					}
+					type: "item"
+				}
+			]
+			x: 7.25d
+			y: 12.0d
+		}
+		{
+			dependencies: [
+				"2B00000000000003"
+			]
+			icon: {
+				id: "createdeco:andesite_catwalk"
+			}
+			id: "2B0000000000002D"
+			tasks: [
+				{
+					id: "3B0000000000002D"
+					item: {
+						count: 1
+						id: "createdeco:andesite_catwalk"
+					}
+					type: "item"
+				}
+			]
+			x: 8.7d
+			y: 12.0d
+		}
+		{
+			dependencies: [
+				"2B0000000000001E"
+			]
+			icon: {
+				id: "bits_n_bobs:black_nixie_board"
+			}
+			id: "2B0000000000002E"
+			tasks: [
+				{
+					id: "3B0000000000002E"
+					item: {
+						count: 1
+						id: "bits_n_bobs:black_nixie_board"
+					}
+					type: "item"
+				}
+			]
+			x: 10.15d
+			y: 12.0d
+		}
+		{
+			dependencies: [
+				"2B00000000000001"
+			]
+			icon: {
+				id: "interiors:black_chair"
+			}
+			id: "2B0000000000002F"
+			tasks: [
+				{
+					id: "3B0000000000002F"
+					item: {
+						count: 1
+						id: "interiors:black_chair"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 13.25d
+		}
+		{
+			dependencies: [
+				"2B00000000000003"
+			]
+			icon: {
+				id: "escalated:metal_walkway_steps"
+			}
+			id: "2B00000000000030"
+			tasks: [
+				{
+					id: "3B00000000000030"
+					item: {
+						count: 1
+						id: "escalated:metal_walkway_steps"
+					}
+					type: "item"
+				}
+			]
+			x: 1.45d
+			y: 13.25d
+		}
+		{
+			dependencies: [
+				"2B00000000000015"
+			]
+			icon: {
+				id: "pipeorgans:windchest"
+			}
+			id: "2B00000000000031"
+			tasks: [
+				{
+					id: "3B00000000000031"
+					item: {
+						count: 1
+						id: "pipeorgans:windchest"
+					}
+					type: "item"
+				}
+			]
+			x: 2.9d
+			y: 13.25d
+		}
+		{
+			dependencies: [
+				"2B00000000000001"
+			]
+			icon: {
+				id: "create_pattern_schematics:pattern_schematic_and_quill"
+			}
+			id: "2B00000000000032"
+			tasks: [
+				{
+					id: "3B00000000000032"
+					item: {
+						count: 1
+						id: "create_pattern_schematics:pattern_schematic_and_quill"
+					}
+					type: "item"
+				}
+			]
+			x: 4.35d
+			y: 13.25d
+		}
+		{
+			dependencies: [
+				"2B00000000000001"
+			]
+			icon: {
+				id: "create_power_loader:andesite_chunk_loader"
+			}
+			id: "2B00000000000033"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B00000000000033"
+					item: {
+						count: 1
+						id: "create_power_loader:andesite_chunk_loader"
+					}
+					type: "item"
+				}
+			]
+			x: 5.8d
+			y: 13.25d
+		}
+		{
+			dependencies: [
+				"2B00000000000033"
+				"2B0000000000001C"
+			]
+			icon: {
+				id: "create_power_loader:brass_chunk_loader"
+			}
+			id: "2B00000000000034"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B00000000000034"
+					item: {
+						count: 1
+						id: "create_power_loader:brass_chunk_loader"
+					}
+					type: "item"
+				}
+			]
+			x: 7.25d
+			y: 13.25d
+		}
+	]
+}

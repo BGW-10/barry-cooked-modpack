@@ -84,10 +84,8 @@ def main():
             assert int(mid, 16) < 0x7FFFFFFFFFFFFFFF, f"{p}: ID >= 2^63-1: {mid}"
             assert mid not in all_ids, f"{p}: duplicate ID {mid}"
             all_ids.add(mid)
-        for qid in re.findall(r'\t\t\{\n(?:.|\n)*?\tid:\s*"([0-9A-F]{16})"', txt):
-            quest_ids.add(qid)
-        # Collect quest titles for quest IDs that are not task IDs (tasks are nested under tasks: [{...}])
-        for m in re.finditer(r'^\t\tid:\s*"([0-9A-F]{16})"', txt, re.M):
+        # Collect quest IDs (3-tab indent inside quests: [...]) and verify lang titles exist
+        for m in re.finditer(r'^\t\t\tid:\s*"([0-9A-F]{16})"', txt, re.M):
             qid = m.group(1)
             quest_ids.add(qid)
             assert f"quest.{qid}.title" in lang_keys, f"{p}: missing lang title for {qid}"
