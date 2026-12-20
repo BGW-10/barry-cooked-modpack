@@ -300,7 +300,7 @@ BANNERS = [
         "quartz",
         "Sophisticated Storage & Backpacks",
         "Tiered Barrels, Controllers & Stack Upgrades",
-        "sophisticatedstorage:upgrade_base",
+        "sophisticatedbackpacks:upgrade_base",
     ),
     (
         "ind_ch3_rs_core",
@@ -459,17 +459,26 @@ def find_vanilla_jar() -> Path:
 
 def load_assets() -> tuple[BitmapFont, dict[str, Image.Image]]:
     vanilla_jar = find_vanilla_jar()
-    all_jars = [vanilla_jar, *[Path(p) for p in sorted(glob.glob(str(REPO_ROOT / "minecraft" / "mods" / "*.jar")))]]
+    # ReCreated / Create-style resource packs take priority so banners match in-game item art.
+    rp_keywords = ("refined", "rs addons", "createsoph", "create immersive")
+    style_packs = [
+        Path(p)
+        for p in sorted(glob.glob(str(REPO_ROOT / "minecraft" / "resourcepacks" / "*.zip")))
+        if any(k in Path(p).name.lower() for k in rp_keywords)
+    ]
+    mod_jars = [Path(p) for p in sorted(glob.glob(str(REPO_ROOT / "minecraft" / "mods" / "*.jar")))]
+    all_jars = [*style_packs, vanilla_jar, *mod_jars]
     ascii_img: Image.Image | None = None
     needed_icons = {icon for _, _, _, _, icon in BANNERS}
     icons: dict[str, Image.Image] = {}
+    from_packs: list[str] = []
 
     for jp in all_jars:
         if not jp.is_file():
             continue
         with zipfile.ZipFile(jp) as z:
             for name in z.namelist():
-                if name == "assets/minecraft/textures/font/ascii.png" and ascii_img is None:
+                if name == "assets/minecraft/textures/font/ascii.png" and ascii_img is None and jp == vanilla_jar:
                     ascii_img = Image.open(io.BytesIO(z.read(name)))
                 elif name.startswith("assets/") and "/textures/item/" in name and name.endswith(".png"):
                     parts = name.split("/")
@@ -481,12 +490,16 @@ def load_assets() -> tuple[BitmapFont, dict[str, Image.Image]]:
                                 (16, 16), Image.Resampling.NEAREST
                             )
                         icons[key] = img
+                        if jp in style_packs:
+                            from_packs.append(f"{key} <- {jp.name}")
 
     if ascii_img is None:
         raise RuntimeError("assets/minecraft/textures/font/ascii.png not found in vanilla jar")
     missing = sorted(needed_icons - icons.keys())
     if missing:
         raise RuntimeError(f"Missing icon textures in jars: {missing}")
+    for line in from_packs:
+        print(f"  resource pack icon: {line}")
     return BitmapFont(ascii_img), icons
 
 

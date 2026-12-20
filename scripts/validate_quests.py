@@ -84,8 +84,10 @@ def main():
             assert int(mid, 16) < 0x7FFFFFFFFFFFFFFF, f"{p}: ID >= 2^63-1: {mid}"
             assert mid not in all_ids, f"{p}: duplicate ID {mid}"
             all_ids.add(mid)
-        # Collect quest IDs (3-tab indent inside quests: [...]) and verify lang titles exist
-        for m in re.finditer(r'^\t\t\tid:\s*"([0-9A-F]{16})"', txt, re.M):
+        # Collect quest IDs strictly inside quests: [...] (ignoring images: [...] IDs added by in-game saves)
+        q_start = txt.find("\tquests: [")
+        q_section = txt[q_start:] if q_start != -1 else txt
+        for m in re.finditer(r'^\t\t\tid:\s*"([0-9A-F]{16})"', q_section, re.M):
             qid = m.group(1)
             quest_ids.add(qid)
             assert f"quest.{qid}.title" in lang_keys, f"{p}: missing lang title for {qid}"

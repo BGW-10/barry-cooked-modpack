@@ -9,112 +9,80 @@
 	id: "1A00000000000003"
 	images: [
 		{
-			alpha: 255
-			corner: true
+			corner: 1b
 			height: 0.95d
-			hover: [
-				"Craft a Hybrid API Creature Net to safely scoop up small aquatic, bird, and critter mobs."
-			]
+			id: "7B7D9F217842A8D3"
 			image: "barry_cooked:textures/quests/banners/ch3_reef_gear.png"
-			order: 0
 			rotation: 0.0d
 			width: 6.49d
 			x: 2.34d
 			y: 0.05d
 		}
 		{
-			alpha: 255
-			corner: true
+			corner: 1b
 			height: 0.95d
-			hover: [
-				"Find and hold each of the 8 Hybrid Aquatic Shark Plushies (you can even wear them as hats!)."
-			]
+			id: "6284E9BFE622C545"
 			image: "barry_cooked:textures/quests/banners/ch3_shark_plushies.png"
-			order: 0
 			rotation: 0.0d
 			width: 7.76d
 			x: 2.88d
 			y: 3.05d
 		}
 		{
-			alpha: 255
-			corner: true
+			corner: 1b
 			height: 0.95d
-			hover: [
-				"Bucket all 5 Vanilla axolotls and all 10 More Axolotl Variants morphs in Lush Caves and oceans."
-			]
+			id: "0A0FD6BF897E9918"
 			image: "barry_cooked:textures/quests/banners/ch3_axolotl_buckets.png"
-			order: 0
 			rotation: 0.0d
 			width: 7.92d
 			x: 2.95d
 			y: 6.05d
 		}
 		{
-			alpha: 255
-			corner: true
+			corner: 1b
 			height: 0.95d
-			hover: [
-				"Spot every Canonical non-shark aquatic creature outside Hybrid Aquatic."
-			]
+			id: "3EA2D074D4DE7D7A"
 			image: "barry_cooked:textures/quests/banners/ch3_vanilla_aquatic.png"
-			order: 0
 			rotation: 0.0d
 			width: 9.76d
 			x: 3.75d
 			y: 10.3d
 		}
 		{
-			alpha: 255
-			corner: true
+			corner: 1b
 			height: 0.95d
-			hover: [
-				"Spot every Canonical wild shark and ocean companion."
-			]
+			id: "48ADEBDE1596952C"
 			image: "barry_cooked:textures/quests/banners/ch3_sharks.png"
-			order: 0
 			rotation: 0.0d
 			width: 9.24d
 			x: 3.52d
 			y: 17.05d
 		}
 		{
-			alpha: 255
-			corner: true
+			corner: 1b
 			height: 0.95d
-			hover: [
-				"25 Species — Spot every Canonical ray, sea cow, octopus, squid, and jellyfish in Hybrid Aquatic."
-			]
+			id: "24AFA94D6A1A0A61"
 			image: "barry_cooked:textures/quests/banners/ch3_rays_jellies.png"
-			order: 0
 			rotation: 0.0d
 			width: 11.88d
 			x: 4.66d
 			y: 22.55d
 		}
 		{
-			alpha: 255
-			corner: true
+			corner: 1b
 			height: 0.95d
-			hover: [
-				"31 Species — Spot every Canonical crab, crustacean, seahorse, starfish, and seafloor critter in Hybrid Aquatic."
-			]
+			id: "126BFE73268CB279"
 			image: "barry_cooked:textures/quests/banners/ch3_crabs_critters.png"
-			order: 0
 			rotation: 0.0d
 			width: 11.66d
 			x: 4.57d
 			y: 28.05d
 		}
 		{
-			alpha: 255
-			corner: true
+			corner: 1b
 			height: 0.95d
-			hover: [
-				"56 Species — Spot every Canonical reef, river, and deep-trench fish in Hybrid Aquatic."
-			]
+			id: "4C0026E75CC26C3E"
 			image: "barry_cooked:textures/quests/banners/ch3_reef_fish.png"
-			order: 0
 			rotation: 0.0d
 			width: 12.03d
 			x: 4.72d
@@ -131,10 +99,7 @@
 			id: "2A000000000000DB"
 			tasks: [{
 				id: "3A000000000000DB"
-				item: {
-					count: 1
-					id: "hapi:creature_net"
-				}
+				item: { count: 1, id: "hapi:creature_net" }
 				type: "item"
 			}]
 			x: 0.0d
@@ -147,10 +112,7 @@
 			id: "2A000000000000DC"
 			tasks: [{
 				id: "3A000000000000DC"
-				item: {
-					count: 1
-					id: "hybrid_aquatic:basking_shark_plushie"
-				}
+				item: { count: 1, id: "hybrid_aquatic:basking_shark_plushie" }
 				type: "item"
 			}]
 			x: 0.0d
@@ -163,10 +125,7 @@
 			id: "2A000000000000DD"
 			tasks: [{
 				id: "3A000000000000DD"
-				item: {
-					count: 1
-					id: "hybrid_aquatic:bull_shark_plushie"
-				}
+				item: { count: 1, id: "hybrid_aquatic:bull_shark_plushie" }
 				type: "item"
 			}]
 			x: 1.15d
@@ -179,10 +138,7 @@
 			id: "2A000000000000DE"
 			tasks: [{
 				id: "3A000000000000DE"
-				item: {
-					count: 1
-					id: "hybrid_aquatic:frilled_shark_plushie"
-				}
+				item: { count: 1, id: "hybrid_aquatic:frilled_shark_plushie" }
 				type: "item"
 			}]
 			x: 2.3d
@@ -195,10 +151,7 @@
 			id: "2A000000000000DF"
 			tasks: [{
 				id: "3A000000000000DF"
-				item: {
-					count: 1
-					id: "hybrid_aquatic:great_white_shark_plushie"
-				}
+				item: { count: 1, id: "hybrid_aquatic:great_white_shark_plushie" }
 				type: "item"
 			}]
 			x: 3.45d
@@ -211,10 +164,7 @@
 			id: "2A000000000000E0"
 			tasks: [{
 				id: "3A000000000000E0"
-				item: {
-					count: 1
-					id: "hybrid_aquatic:hammerhead_shark_plushie"
-				}
+				item: { count: 1, id: "hybrid_aquatic:hammerhead_shark_plushie" }
 				type: "item"
 			}]
 			x: 4.6d
@@ -227,10 +177,7 @@
 			id: "2A000000000000E1"
 			tasks: [{
 				id: "3A000000000000E1"
-				item: {
-					count: 1
-					id: "hybrid_aquatic:thresher_shark_plushie"
-				}
+				item: { count: 1, id: "hybrid_aquatic:thresher_shark_plushie" }
 				type: "item"
 			}]
 			x: 5.75d
@@ -243,10 +190,7 @@
 			id: "2A000000000000E2"
 			tasks: [{
 				id: "3A000000000000E2"
-				item: {
-					count: 1
-					id: "hybrid_aquatic:tiger_shark_plushie"
-				}
+				item: { count: 1, id: "hybrid_aquatic:tiger_shark_plushie" }
 				type: "item"
 			}]
 			x: 6.9d
@@ -259,10 +203,7 @@
 			id: "2A000000000000E3"
 			tasks: [{
 				id: "3A000000000000E3"
-				item: {
-					count: 1
-					id: "hybrid_aquatic:whale_shark_plushie"
-				}
+				item: { count: 1, id: "hybrid_aquatic:whale_shark_plushie" }
 				type: "item"
 			}]
 			x: 8.05d
@@ -273,19 +214,12 @@
 				components: {
 					"mavapi:axolotl/variant": "minecraft:lucy"
 				}
-				count: 1
 				id: "minecraft:axolotl_bucket"
 			}
 			id: "2A000000000000E4"
 			tasks: [{
 				id: "3A000000000000E4"
-				item: {
-					components: {
-						"mavapi:axolotl/variant": "minecraft:lucy"
-					}
-					count: 1
-					id: "minecraft:axolotl_bucket"
-				}
+				item: { components: { "mavapi:axolotl/variant": "minecraft:lucy" }, count: 1, id: "minecraft:axolotl_bucket" }
 				match_components: "fuzzy"
 				type: "item"
 			}]
@@ -297,19 +231,12 @@
 				components: {
 					"mavapi:axolotl/variant": "minecraft:wild"
 				}
-				count: 1
 				id: "minecraft:axolotl_bucket"
 			}
 			id: "2A000000000000E5"
 			tasks: [{
 				id: "3A000000000000E5"
-				item: {
-					components: {
-						"mavapi:axolotl/variant": "minecraft:wild"
-					}
-					count: 1
-					id: "minecraft:axolotl_bucket"
-				}
+				item: { components: { "mavapi:axolotl/variant": "minecraft:wild" }, count: 1, id: "minecraft:axolotl_bucket" }
 				match_components: "fuzzy"
 				type: "item"
 			}]
@@ -321,19 +248,12 @@
 				components: {
 					"mavapi:axolotl/variant": "minecraft:gold"
 				}
-				count: 1
 				id: "minecraft:axolotl_bucket"
 			}
 			id: "2A000000000000E6"
 			tasks: [{
 				id: "3A000000000000E6"
-				item: {
-					components: {
-						"mavapi:axolotl/variant": "minecraft:gold"
-					}
-					count: 1
-					id: "minecraft:axolotl_bucket"
-				}
+				item: { components: { "mavapi:axolotl/variant": "minecraft:gold" }, count: 1, id: "minecraft:axolotl_bucket" }
 				match_components: "fuzzy"
 				type: "item"
 			}]
@@ -345,19 +265,12 @@
 				components: {
 					"mavapi:axolotl/variant": "minecraft:cyan"
 				}
-				count: 1
 				id: "minecraft:axolotl_bucket"
 			}
 			id: "2A000000000000E7"
 			tasks: [{
 				id: "3A000000000000E7"
-				item: {
-					components: {
-						"mavapi:axolotl/variant": "minecraft:cyan"
-					}
-					count: 1
-					id: "minecraft:axolotl_bucket"
-				}
+				item: { components: { "mavapi:axolotl/variant": "minecraft:cyan" }, count: 1, id: "minecraft:axolotl_bucket" }
 				match_components: "fuzzy"
 				type: "item"
 			}]
@@ -369,19 +282,12 @@
 				components: {
 					"mavapi:axolotl/variant": "minecraft:blue"
 				}
-				count: 1
 				id: "minecraft:axolotl_bucket"
 			}
 			id: "2A000000000000E8"
 			tasks: [{
 				id: "3A000000000000E8"
-				item: {
-					components: {
-						"mavapi:axolotl/variant": "minecraft:blue"
-					}
-					count: 1
-					id: "minecraft:axolotl_bucket"
-				}
+				item: { components: { "mavapi:axolotl/variant": "minecraft:blue" }, count: 1, id: "minecraft:axolotl_bucket" }
 				match_components: "fuzzy"
 				type: "item"
 			}]
@@ -393,19 +299,12 @@
 				components: {
 					"mavapi:axolotl/variant": "mavm:lucia"
 				}
-				count: 1
 				id: "minecraft:axolotl_bucket"
 			}
 			id: "2A000000000000E9"
 			tasks: [{
 				id: "3A000000000000E9"
-				item: {
-					components: {
-						"mavapi:axolotl/variant": "mavm:lucia"
-					}
-					count: 1
-					id: "minecraft:axolotl_bucket"
-				}
+				item: { components: { "mavapi:axolotl/variant": "mavm:lucia" }, count: 1, id: "minecraft:axolotl_bucket" }
 				match_components: "fuzzy"
 				type: "item"
 			}]
@@ -417,19 +316,12 @@
 				components: {
 					"mavapi:axolotl/variant": "mavm:wilder"
 				}
-				count: 1
 				id: "minecraft:axolotl_bucket"
 			}
 			id: "2A000000000000EA"
 			tasks: [{
 				id: "3A000000000000EA"
-				item: {
-					components: {
-						"mavapi:axolotl/variant": "mavm:wilder"
-					}
-					count: 1
-					id: "minecraft:axolotl_bucket"
-				}
+				item: { components: { "mavapi:axolotl/variant": "mavm:wilder" }, count: 1, id: "minecraft:axolotl_bucket" }
 				match_components: "fuzzy"
 				type: "item"
 			}]
@@ -441,19 +333,12 @@
 				components: {
 					"mavapi:axolotl/variant": "mavm:golden"
 				}
-				count: 1
 				id: "minecraft:axolotl_bucket"
 			}
 			id: "2A000000000000EB"
 			tasks: [{
 				id: "3A000000000000EB"
-				item: {
-					components: {
-						"mavapi:axolotl/variant": "mavm:golden"
-					}
-					count: 1
-					id: "minecraft:axolotl_bucket"
-				}
+				item: { components: { "mavapi:axolotl/variant": "mavm:golden" }, count: 1, id: "minecraft:axolotl_bucket" }
 				match_components: "fuzzy"
 				type: "item"
 			}]
@@ -465,19 +350,12 @@
 				components: {
 					"mavapi:axolotl/variant": "mavm:green"
 				}
-				count: 1
 				id: "minecraft:axolotl_bucket"
 			}
 			id: "2A000000000000EC"
 			tasks: [{
 				id: "3A000000000000EC"
-				item: {
-					components: {
-						"mavapi:axolotl/variant": "mavm:green"
-					}
-					count: 1
-					id: "minecraft:axolotl_bucket"
-				}
+				item: { components: { "mavapi:axolotl/variant": "mavm:green" }, count: 1, id: "minecraft:axolotl_bucket" }
 				match_components: "fuzzy"
 				type: "item"
 			}]
@@ -489,19 +367,12 @@
 				components: {
 					"mavapi:axolotl/variant": "mavm:black"
 				}
-				count: 1
 				id: "minecraft:axolotl_bucket"
 			}
 			id: "2A000000000000ED"
 			tasks: [{
 				id: "3A000000000000ED"
-				item: {
-					components: {
-						"mavapi:axolotl/variant": "mavm:black"
-					}
-					count: 1
-					id: "minecraft:axolotl_bucket"
-				}
+				item: { components: { "mavapi:axolotl/variant": "mavm:black" }, count: 1, id: "minecraft:axolotl_bucket" }
 				match_components: "fuzzy"
 				type: "item"
 			}]
@@ -513,19 +384,12 @@
 				components: {
 					"mavapi:axolotl/variant": "mavm:red"
 				}
-				count: 1
 				id: "minecraft:axolotl_bucket"
 			}
 			id: "2A000000000000EE"
 			tasks: [{
 				id: "3A000000000000EE"
-				item: {
-					components: {
-						"mavapi:axolotl/variant": "mavm:red"
-					}
-					count: 1
-					id: "minecraft:axolotl_bucket"
-				}
+				item: { components: { "mavapi:axolotl/variant": "mavm:red" }, count: 1, id: "minecraft:axolotl_bucket" }
 				match_components: "fuzzy"
 				type: "item"
 			}]
@@ -537,19 +401,12 @@
 				components: {
 					"mavapi:axolotl/variant": "mavm:white"
 				}
-				count: 1
 				id: "minecraft:axolotl_bucket"
 			}
 			id: "2A000000000000EF"
 			tasks: [{
 				id: "3A000000000000EF"
-				item: {
-					components: {
-						"mavapi:axolotl/variant": "mavm:white"
-					}
-					count: 1
-					id: "minecraft:axolotl_bucket"
-				}
+				item: { components: { "mavapi:axolotl/variant": "mavm:white" }, count: 1, id: "minecraft:axolotl_bucket" }
 				match_components: "fuzzy"
 				type: "item"
 			}]
@@ -561,19 +418,12 @@
 				components: {
 					"mavapi:axolotl/variant": "mavm:cyanide"
 				}
-				count: 1
 				id: "minecraft:axolotl_bucket"
 			}
 			id: "2A000000000000F0"
 			tasks: [{
 				id: "3A000000000000F0"
-				item: {
-					components: {
-						"mavapi:axolotl/variant": "mavm:cyanide"
-					}
-					count: 1
-					id: "minecraft:axolotl_bucket"
-				}
+				item: { components: { "mavapi:axolotl/variant": "mavm:cyanide" }, count: 1, id: "minecraft:axolotl_bucket" }
 				match_components: "fuzzy"
 				type: "item"
 			}]
@@ -585,19 +435,12 @@
 				components: {
 					"mavapi:axolotl/variant": "mavm:glowxolotl"
 				}
-				count: 1
 				id: "minecraft:axolotl_bucket"
 			}
 			id: "2A000000000000F1"
 			tasks: [{
 				id: "3A000000000000F1"
-				item: {
-					components: {
-						"mavapi:axolotl/variant": "mavm:glowxolotl"
-					}
-					count: 1
-					id: "minecraft:axolotl_bucket"
-				}
+				item: { components: { "mavapi:axolotl/variant": "mavm:glowxolotl" }, count: 1, id: "minecraft:axolotl_bucket" }
 				match_components: "fuzzy"
 				type: "item"
 			}]
@@ -609,19 +452,12 @@
 				components: {
 					"mavapi:axolotl/variant": "mavm:sculk"
 				}
-				count: 1
 				id: "minecraft:axolotl_bucket"
 			}
 			id: "2A000000000000F2"
 			tasks: [{
 				id: "3A000000000000F2"
-				item: {
-					components: {
-						"mavapi:axolotl/variant": "mavm:sculk"
-					}
-					count: 1
-					id: "minecraft:axolotl_bucket"
-				}
+				item: { components: { "mavapi:axolotl/variant": "mavm:sculk" }, count: 1, id: "minecraft:axolotl_bucket" }
 				match_components: "fuzzy"
 				type: "item"
 			}]
@@ -2038,7 +1874,10 @@
 		}
 		{
 			icon: {
-				id: "hybrid_aquatic:argonaut_spawn_egg"
+				components: {
+					"ftbquests:missing_item": "hybrid_aquatic:argonaut_spawn_egg"
+				}
+				id: "ftbquests:missing_item"
 			}
 			id: "2A0000000000014B"
 			tasks: [{

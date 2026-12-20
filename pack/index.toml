@@ -106,39 +106,39 @@ hash = "70dc756dafa47f940e0f52d2ac2c848ac2db153b0a49344cba3f67a33d0e1311"
 
 [[files]]
 file = "config/ftbquests/quests/chapter_groups.snbt"
-hash = "62b8f2c3cbd28ac313bcdc4d0ab20acf65ff84051fb7105cac494719d4926226"
+hash = "eb6ad510e906fd3e9de5300df946485a2741f16c2f04758139383283b8be51a7"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/land_and_sky_safari.snbt"
-hash = "3450a4a540a6c173d7003c6ab903cee4cbfb07f77f87a190721138c4390efd4e"
+hash = "8c014eb72b228bdd43d9693cbd3967c7f84eb2b7d64a603885d925ce3cf4cc42"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/logistics_rails_and_automation.snbt"
-hash = "02523e282c73f17146b1efcb9ffcf7a01bb36381ada5506d0f4b2dc89fd618e2"
+hash = "4c78f9f3138407da97778c9b50db312d114e66a3654f1511261991612e5fa870"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mechanical_foundations.snbt"
-hash = "16e529f97695e999321aa30ac8fc6611836c9bb2f1fe3b7e6774198d77029364"
+hash = "3561a90e69f75cee3fbb86eee363f7dfc5fdb0b3006a32e43f09e18544df0e7f"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/menagerie_and_wildlife.snbt"
-hash = "802215ee3fdf5c4cf854bd456df47a28621491c7466fa9ed6fa7f29c0baec4cd"
+hash = "6c96e31151154c199dead02d9f4dc8ccace59c1b4a401818d17b4c050dd6e923"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ocean_and_reef_encyclopedia.snbt"
-hash = "414b92eb90ef1e68e161bc5e274cb3987b063fa9b24443a557bd9fee909ee4f9"
+hash = "d7f3d24514334766d84d84fd71b517cf1796ff8311e32a111a4c56960d7f0ab3"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/power_oil_and_nuclear.snbt"
-hash = "a873be6174a83032fbde40df4703f60ed301444e1440c7e7da622542c74e9b4a"
+hash = "e01fbd9ee3a1ddfa73142741fd71d1466ea3106ff6ea4b405d264c3120b4d6c0"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/skies_seas_and_master_engineering.snbt"
-hash = "da76c5578323d9bf6d32f8192ad26e43b5ded330348fb87c47baa0d592ac68f5"
+hash = "0e6bc8488324e17a807fb920089b950291974bf761e0373c506e1a3f10ba4dfa"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/storage_and_digital_networks.snbt"
-hash = "b0baf2b3eec296830219b7a348197107029bf49b72f86d18e9a204522e7635fc"
+hash = "64fed8d92b95a4b9ae870c83546f786a4d7053fb412e31f008582f09528e11b2"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -146,7 +146,7 @@ hash = "79c8dddc440c060e18657374b41a132b3ed4b5431051f4781b0b26549e6476c2"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "9334addfa0e1b0a14a47eff6a4f103bf79be4daf66269de692f6a207340dd8c3"
+hash = "14854aa4a8fe6972c50351c171ae3fcab7f6518bf6c6d82f169e769af9a6f3dd"
 
 [[files]]
 file = "config/geo_mod/geo_mod.json"
@@ -4597,19 +4597,19 @@ hash = "86c2ba1c1cd92b47e0ffecbd91d4753067b5462ae5a1d914aec9a1a129e087b2"
 
 [[files]]
 file = "resourcepacks/barry_cooked_resources/assets/barry_cooked/textures/quests/banners/ind_ch3_autocraft.png"
-hash = "ec2bfa547e8c9c141bf1aed669bcb1bba346aad1d44e88e6d1d4c2eed32f6b06"
+hash = "6bf3725ed29800d61804717da861ccbd281e82a7c03fb0562121f1f68230fb20"
 
 [[files]]
 file = "resourcepacks/barry_cooked_resources/assets/barry_cooked/textures/quests/banners/ind_ch3_physical.png"
-hash = "5183fe57f753caa368d87b1826c27ec2038adaa7b96b7f3353b44539fb2e261a"
+hash = "cb3b683f3a1d79ffad9c11d9c2c57234f925793d204c994d8092b609071778e2"
 
 [[files]]
 file = "resourcepacks/barry_cooked_resources/assets/barry_cooked/textures/quests/banners/ind_ch3_rs_core.png"
-hash = "858eb29bf0e6dbe93104b24e72bfe1b7fd586e4a813d1b48edf4c495acb4247b"
+hash = "3ee03256f449dde982a83775f6d576c46531f82ce97379d32976b253b7faa9ab"
 
 [[files]]
 file = "resourcepacks/barry_cooked_resources/assets/barry_cooked/textures/quests/banners/ind_ch3_wireless.png"
-hash = "85166a26386b77d23b96e2673f751d39efc376434a407f4fbe213c6d211d548c"
+hash = "7cbcb489cd839ab8e71260a22e79566c2bcc6bed19bdda2701643c404fe64139"
 
 [[files]]
 file = "resourcepacks/barry_cooked_resources/assets/barry_cooked/textures/quests/banners/ind_ch4_crossmod.png"
@@ -4629,7 +4629,7 @@ hash = "20235bc0a611a8082659ecb2c308e8d5e31042bec3faea8582de8dc575039fa1"
 
 [[files]]
 file = "resourcepacks/barry_cooked_resources/assets/barry_cooked/textures/quests/banners/ind_ch5_aviation.png"
-hash = "8da495a7c2f8985fb5b7ee3656e58991bcf5a4859b173e22b61806e16bb538c2"
+hash = "5eb1e060ef7f1c47f14a859079b1449feeb31056375c2ce59d70c58f686f8d06"
 
 [[files]]
 file = "resourcepacks/barry_cooked_resources/assets/barry_cooked/textures/quests/banners/ind_ch5_mastery.png"
