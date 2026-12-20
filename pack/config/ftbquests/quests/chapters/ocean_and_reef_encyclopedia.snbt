@@ -120,6 +120,20 @@
 			x: 4.72d
 			y: 34.8d
 		}
+		{
+			alpha: 255
+			corner: true
+			height: 0.95d
+			hover: [
+				"Collect every Canonical creature-in-a-bucket across Vanilla, Alex's Mobs, Ben's Sharks, Critters \\& Companions, Upgrade Aquatic, Clutter Bestiary, Naturalist, and Cataclysm (excluding Axolotls above and Tide rod-only fish)."
+			]
+			image: "barry_cooked:textures/quests/banners/ch3_creature_buckets.png"
+			order: 0
+			rotation: 0.0d
+			width: 7.71d
+			x: 2.86d
+			y: 44.05d
+		}
 	]
 	order_index: 2
 	quest_links: [ ]
@@ -3487,6 +3501,694 @@
 			}]
 			x: 5.75d
 			y: 42.25d
+		}
+		{
+			icon: {
+				id: "minecraft:cod_bucket"
+			}
+			id: "527937A5F6D6F28C"
+			tasks: [{
+				id: "3734391348804DBA"
+				item: {
+					count: 1
+					id: "minecraft:cod_bucket"
+				}
+				type: "item"
+			}]
+			x: 0.0d
+			y: 45.25d
+		}
+		{
+			icon: {
+				id: "minecraft:salmon_bucket"
+			}
+			id: "0A538FB63C648BB2"
+			tasks: [{
+				id: "7D6CF948CB48A722"
+				item: {
+					count: 1
+					id: "minecraft:salmon_bucket"
+				}
+				type: "item"
+			}]
+			x: 1.15d
+			y: 45.25d
+		}
+		{
+			icon: {
+				id: "minecraft:pufferfish_bucket"
+			}
+			id: "063C9D1D69B522F4"
+			tasks: [{
+				id: "013D5BB4FBCA94F6"
+				item: {
+					count: 1
+					id: "minecraft:pufferfish_bucket"
+				}
+				type: "item"
+			}]
+			x: 2.3d
+			y: 45.25d
+		}
+		{
+			icon: {
+				id: "minecraft:tropical_fish_bucket"
+			}
+			id: "37D0866637E9ADC6"
+			tasks: [{
+				id: "3697A88FA4A2AF22"
+				item: {
+					count: 1
+					id: "minecraft:tropical_fish_bucket"
+				}
+				type: "item"
+			}]
+			x: 3.45d
+			y: 45.25d
+		}
+		{
+			icon: {
+				id: "minecraft:tadpole_bucket"
+			}
+			id: "59B1456274823B4A"
+			tasks: [{
+				id: "5C2E0D4254C6DC54"
+				item: {
+					count: 1
+					id: "minecraft:tadpole_bucket"
+				}
+				type: "item"
+			}]
+			x: 4.6d
+			y: 45.25d
+		}
+		{
+			icon: {
+				id: "alexsmobs:blobfish_bucket"
+			}
+			id: "7E27E8DE315D4586"
+			tasks: [{
+				id: "6CD628207F13DE9E"
+				item: {
+					count: 1
+					id: "alexsmobs:blobfish_bucket"
+				}
+				type: "item"
+			}]
+			x: 5.75d
+			y: 45.25d
+		}
+		{
+			icon: {
+				id: "alexsmobs:comb_jelly_bucket"
+			}
+			id: "0BAAE3BF567C4F84"
+			tasks: [{
+				id: "009A6623F0F9164C"
+				item: {
+					count: 1
+					id: "alexsmobs:comb_jelly_bucket"
+				}
+				type: "item"
+			}]
+			x: 6.9d
+			y: 45.25d
+		}
+		{
+			icon: {
+				id: "alexsmobs:cosmic_cod_bucket"
+			}
+			id: "60F83677A86EA234"
+			tasks: [{
+				id: "66DF7B9EFEEA2F64"
+				item: {
+					count: 1
+					id: "alexsmobs:cosmic_cod_bucket"
+				}
+				type: "item"
+			}]
+			x: 8.05d
+			y: 45.25d
+		}
+		{
+			icon: {
+				id: "alexsmobs:devils_hole_pupfish_bucket"
+			}
+			id: "7ECA63F56359A488"
+			tasks: [{
+				id: "7E06D76FEB2A0AE2"
+				item: {
+					count: 1
+					id: "alexsmobs:devils_hole_pupfish_bucket"
+				}
+				type: "item"
+			}]
+			x: 9.2d
+			y: 45.25d
+		}
+		{
+			icon: {
+				id: "alexsmobs:flying_fish_bucket"
+			}
+			id: "5F1F716555FAFE8C"
+			tasks: [{
+				id: "1D1344C6386BBB4C"
+				item: {
+					count: 1
+					id: "alexsmobs:flying_fish_bucket"
+				}
+				type: "item"
+			}]
+			x: 10.35d
+			y: 45.25d
+		}
+		{
+			icon: {
+				id: "alexsmobs:frilled_shark_bucket"
+			}
+			id: "725E08F97F5B6E8E"
+			tasks: [{
+				id: "3E544C619495D50A"
+				item: {
+					count: 1
+					id: "alexsmobs:frilled_shark_bucket"
+				}
+				type: "item"
+			}]
+			x: 0.0d
+			y: 46.5d
+		}
+		{
+			icon: {
+				id: "alexsmobs:small_catfish_bucket"
+			}
+			id: "2A7E87CD73741BA8"
+			tasks: [{
+				id: "458D834ACF3B0984"
+				item: {
+					count: 1
+					id: "alexsmobs:small_catfish_bucket"
+				}
+				type: "item"
+			}]
+			x: 1.15d
+			y: 46.5d
+		}
+		{
+			icon: {
+				id: "alexsmobs:medium_catfish_bucket"
+			}
+			id: "36F0683B7A68E21C"
+			tasks: [{
+				id: "2D3F74F29157F160"
+				item: {
+					count: 1
+					id: "alexsmobs:medium_catfish_bucket"
+				}
+				type: "item"
+			}]
+			x: 2.3d
+			y: 46.5d
+		}
+		{
+			icon: {
+				id: "alexsmobs:large_catfish_bucket"
+			}
+			id: "213283BB3AD847B4"
+			tasks: [{
+				id: "0906763A281D348C"
+				item: {
+					count: 1
+					id: "alexsmobs:large_catfish_bucket"
+				}
+				type: "item"
+			}]
+			x: 3.45d
+			y: 46.5d
+		}
+		{
+			icon: {
+				id: "alexsmobs:lobster_bucket"
+			}
+			id: "22DA5CBDBD47993A"
+			tasks: [{
+				id: "0D2B9CDA4B62FAFA"
+				item: {
+					count: 1
+					id: "alexsmobs:lobster_bucket"
+				}
+				type: "item"
+			}]
+			x: 4.6d
+			y: 46.5d
+		}
+		{
+			icon: {
+				id: "alexsmobs:mimic_octopus_bucket"
+			}
+			id: "7AE9D202AA90BC4E"
+			tasks: [{
+				id: "21FB79686AAC4184"
+				item: {
+					count: 1
+					id: "alexsmobs:mimic_octopus_bucket"
+				}
+				type: "item"
+			}]
+			x: 5.75d
+			y: 46.5d
+		}
+		{
+			icon: {
+				id: "alexsmobs:mudskipper_bucket"
+			}
+			id: "6F34E78C5D3C5D68"
+			tasks: [{
+				id: "4AB721326580EC9A"
+				item: {
+					count: 1
+					id: "alexsmobs:mudskipper_bucket"
+				}
+				type: "item"
+			}]
+			x: 6.9d
+			y: 46.5d
+		}
+		{
+			icon: {
+				id: "alexsmobs:platypus_bucket"
+			}
+			id: "1D43B871EB7ADC8A"
+			tasks: [{
+				id: "6B8B25D6D87F4730"
+				item: {
+					count: 1
+					id: "alexsmobs:platypus_bucket"
+				}
+				type: "item"
+			}]
+			x: 8.05d
+			y: 46.5d
+		}
+		{
+			icon: {
+				id: "alexsmobs:stradpole_bucket"
+			}
+			id: "253C61DA4EE3C656"
+			tasks: [{
+				id: "260D6226721F8412"
+				item: {
+					count: 1
+					id: "alexsmobs:stradpole_bucket"
+				}
+				type: "item"
+			}]
+			x: 9.2d
+			y: 46.5d
+		}
+		{
+			icon: {
+				id: "alexsmobs:terrapin_bucket"
+			}
+			id: "60EBCC1299052BE8"
+			tasks: [{
+				id: "71DF648B703B4010"
+				item: {
+					count: 1
+					id: "alexsmobs:terrapin_bucket"
+				}
+				type: "item"
+			}]
+			x: 10.35d
+			y: 46.5d
+		}
+		{
+			icon: {
+				id: "alexsmobs:triops_bucket"
+			}
+			id: "3FD3F0CDD190A6D8"
+			tasks: [{
+				id: "7AA6677A71E43BCE"
+				item: {
+					count: 1
+					id: "alexsmobs:triops_bucket"
+				}
+				type: "item"
+			}]
+			x: 0.0d
+			y: 47.75d
+		}
+		{
+			icon: {
+				id: "benssharks:barracuda_bucket"
+			}
+			id: "62EE4A047DF3BD6A"
+			tasks: [{
+				id: "63A274DD57896050"
+				item: {
+					count: 1
+					id: "benssharks:barracuda_bucket"
+				}
+				type: "item"
+			}]
+			x: 1.15d
+			y: 47.75d
+		}
+		{
+			icon: {
+				id: "benssharks:blacktip_reef_shark_bucket"
+			}
+			id: "146AE7E89C9DC70C"
+			tasks: [{
+				id: "0F604ED4F66D186A"
+				item: {
+					count: 1
+					id: "benssharks:blacktip_reef_shark_bucket"
+				}
+				type: "item"
+			}]
+			x: 2.3d
+			y: 47.75d
+		}
+		{
+			icon: {
+				id: "benssharks:bonnethead_shark_bucket"
+			}
+			id: "4C49BBB1CDBFB362"
+			tasks: [{
+				id: "0E21A6BDBC84D46A"
+				item: {
+					count: 1
+					id: "benssharks:bonnethead_shark_bucket"
+				}
+				type: "item"
+			}]
+			x: 3.45d
+			y: 47.75d
+		}
+		{
+			icon: {
+				id: "benssharks:cookiecutter_shark_bucket"
+			}
+			id: "7BF1E33E2AD4CDA6"
+			tasks: [{
+				id: "0358CCACA62A6BF8"
+				item: {
+					count: 1
+					id: "benssharks:cookiecutter_shark_bucket"
+				}
+				type: "item"
+			}]
+			x: 4.6d
+			y: 47.75d
+		}
+		{
+			icon: {
+				id: "benssharks:krill_bucket"
+			}
+			id: "27B43394C63A9AE8"
+			tasks: [{
+				id: "16DAE3B6F267F928"
+				item: {
+					count: 1
+					id: "benssharks:krill_bucket"
+				}
+				type: "item"
+			}]
+			x: 5.75d
+			y: 47.75d
+		}
+		{
+			icon: {
+				id: "benssharks:remora_bucket"
+			}
+			id: "5D7E48B3F16072A0"
+			tasks: [{
+				id: "390290233FA65ED4"
+				item: {
+					count: 1
+					id: "benssharks:remora_bucket"
+				}
+				type: "item"
+			}]
+			x: 6.9d
+			y: 47.75d
+		}
+		{
+			icon: {
+				id: "crittersandcompanions:koi_fish_bucket"
+			}
+			id: "1959C8B785CF6062"
+			tasks: [{
+				id: "183456B80D1445C4"
+				item: {
+					count: 1
+					id: "crittersandcompanions:koi_fish_bucket"
+				}
+				type: "item"
+			}]
+			x: 8.05d
+			y: 47.75d
+		}
+		{
+			icon: {
+				id: "crittersandcompanions:dumbo_octopus_bucket"
+			}
+			id: "7AF76166148BCD18"
+			tasks: [{
+				id: "64D653EAB97DAC9C"
+				item: {
+					count: 1
+					id: "crittersandcompanions:dumbo_octopus_bucket"
+				}
+				type: "item"
+			}]
+			x: 9.2d
+			y: 47.75d
+		}
+		{
+			icon: {
+				id: "crittersandcompanions:sea_bunny_bucket"
+			}
+			id: "228295C62E3C54F2"
+			tasks: [{
+				id: "23EF24C1303A84B6"
+				item: {
+					count: 1
+					id: "crittersandcompanions:sea_bunny_bucket"
+				}
+				type: "item"
+			}]
+			x: 10.35d
+			y: 47.75d
+		}
+		{
+			icon: {
+				id: "upgrade_aquatic:squid_bucket"
+			}
+			id: "07B2FD6201EF74B4"
+			tasks: [{
+				id: "4A13F08E7EE3B524"
+				item: {
+					count: 1
+					id: "upgrade_aquatic:squid_bucket"
+				}
+				type: "item"
+			}]
+			x: 0.0d
+			y: 49.0d
+		}
+		{
+			icon: {
+				id: "upgrade_aquatic:glow_squid_bucket"
+			}
+			id: "1A4A07EC68AC3058"
+			tasks: [{
+				id: "6B79164912E1A7AA"
+				item: {
+					count: 1
+					id: "upgrade_aquatic:glow_squid_bucket"
+				}
+				type: "item"
+			}]
+			x: 1.15d
+			y: 49.0d
+		}
+		{
+			icon: {
+				id: "upgrade_aquatic:nautilus_bucket"
+			}
+			id: "15FAA7010AE11F3A"
+			tasks: [{
+				id: "0DFA3C6AF7397D14"
+				item: {
+					count: 1
+					id: "upgrade_aquatic:nautilus_bucket"
+				}
+				type: "item"
+			}]
+			x: 2.3d
+			y: 49.0d
+		}
+		{
+			icon: {
+				id: "upgrade_aquatic:perch_bucket"
+			}
+			id: "7274C8714C94BF34"
+			tasks: [{
+				id: "3C6E003E352B4808"
+				item: {
+					count: 1
+					id: "upgrade_aquatic:perch_bucket"
+				}
+				type: "item"
+			}]
+			x: 3.45d
+			y: 49.0d
+		}
+		{
+			icon: {
+				id: "upgrade_aquatic:pike_bucket"
+			}
+			id: "639E77D873E31198"
+			tasks: [{
+				id: "095E6131EE481894"
+				item: {
+					count: 1
+					id: "upgrade_aquatic:pike_bucket"
+				}
+				type: "item"
+			}]
+			x: 4.6d
+			y: 49.0d
+		}
+		{
+			icon: {
+				id: "clutterbestiary:chorus_echofin_bucket"
+			}
+			id: "597EBE9D1E55FD8A"
+			tasks: [{
+				id: "139A641664FF7158"
+				item: {
+					count: 1
+					id: "clutterbestiary:chorus_echofin_bucket"
+				}
+				type: "item"
+			}]
+			x: 5.75d
+			y: 49.0d
+		}
+		{
+			icon: {
+				id: "clutterbestiary:levitating_echofin_bucket"
+			}
+			id: "44E170A855D346EC"
+			tasks: [{
+				id: "536584880E106464"
+				item: {
+					count: 1
+					id: "clutterbestiary:levitating_echofin_bucket"
+				}
+				type: "item"
+			}]
+			x: 6.9d
+			y: 49.0d
+		}
+		{
+			icon: {
+				id: "clutterbestiary:river_turtle_bucket"
+			}
+			id: "04A5DBF1A3C79AFA"
+			tasks: [{
+				id: "44D0839B221CBF14"
+				item: {
+					count: 1
+					id: "clutterbestiary:river_turtle_bucket"
+				}
+				type: "item"
+			}]
+			x: 8.05d
+			y: 49.0d
+		}
+		{
+			icon: {
+				id: "naturalist:bass_bucket"
+			}
+			id: "32EAA93F0EEB24A2"
+			tasks: [{
+				id: "225BD9EF05A36288"
+				item: {
+					count: 1
+					id: "naturalist:bass_bucket"
+				}
+				type: "item"
+			}]
+			x: 9.2d
+			y: 49.0d
+		}
+		{
+			icon: {
+				id: "naturalist:duck_bucket"
+			}
+			id: "6D17157330DD5CB8"
+			tasks: [{
+				id: "691DBB38FE8D2A40"
+				item: {
+					count: 1
+					id: "naturalist:duck_bucket"
+				}
+				type: "item"
+			}]
+			x: 10.35d
+			y: 49.0d
+		}
+		{
+			icon: {
+				id: "cataclysm:modern_remnant_bucket"
+			}
+			id: "6E7EEB646C4D9720"
+			tasks: [{
+				id: "6E4C6310EC348154"
+				item: {
+					count: 1
+					id: "cataclysm:modern_remnant_bucket"
+				}
+				type: "item"
+			}]
+			x: 0.0d
+			y: 50.25d
+		}
+		{
+			icon: {
+				id: "cataclysm:netherite_ministrosity_bucket"
+			}
+			id: "456D120BB52D4DC2"
+			tasks: [{
+				id: "1E6B457C2BD0C47C"
+				item: {
+					count: 1
+					id: "cataclysm:netherite_ministrosity_bucket"
+				}
+				type: "item"
+			}]
+			x: 1.15d
+			y: 50.25d
+		}
+		{
+			icon: {
+				id: "cataclysm:the_baby_leviathan_bucket"
+			}
+			id: "03D6375D732E3776"
+			tasks: [{
+				id: "2C895DE71D5CCD52"
+				item: {
+					count: 1
+					id: "cataclysm:the_baby_leviathan_bucket"
+				}
+				type: "item"
+			}]
+			x: 2.3d
+			y: 50.25d
 		}
 	]
 }

@@ -126,7 +126,7 @@ hash = "5804d3617c7ddabe86426964ce83a1f0488bbc29ffe8a6fcf8428b9e8ff052fe"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ocean_and_reef_encyclopedia.snbt"
-hash = "f5f2071582a4762e4fcd4c8286b7205a95ae4e72df46152a5356b8ee0125ccbf"
+hash = "87fbf4b8acdd0526ab7a4566bfc843c27a2be0b95fca4557edf841a21177422f"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/power_oil_and_nuclear.snbt"
@@ -138,7 +138,7 @@ hash = "7a7cfa8f25e053f6e1260670417a07623dec1d6e0d363f44bfa9ee76f00e1ca9"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/storage_and_digital_networks.snbt"
-hash = "60d4f41976938e4990fbaf38050946fef37f227655ebfdf76d0f8c728b07eb74"
+hash = "6633824feda2243d03a2267ff86ad410137b252718ed85403f2bab853ea0bd09"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -146,7 +146,7 @@ hash = "79c8dddc440c060e18657374b41a132b3ed4b5431051f4781b0b26549e6476c2"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "90abea6e34ca044f169cce20f540ee33c1b8950cc534cc33414943f0926a8636"
+hash = "a1c623bddd6524af698a2a0112d6e48e582777229b05c924b3237a197e508ace"
 
 [[files]]
 file = "config/geo_mod/geo_mod.json"
@@ -4014,6 +4014,18 @@ file = "moonlight-global-datapacks/pack_cohesion/data/pack_cohesion/recipe/barry
 hash = "83f2dcd104c541ba5687b47b954534a5830f2c84beeff0d003bff2411d673b3c"
 
 [[files]]
+file = "moonlight-global-datapacks/pack_cohesion/data/pack_cohesion/recipe/rotten_flesh_to_leather_campfire.json"
+hash = "b3c88d61f77aca8d2dfab9993f3e304a44f7d6393ec58469295216a5923d9d88"
+
+[[files]]
+file = "moonlight-global-datapacks/pack_cohesion/data/pack_cohesion/recipe/rotten_flesh_to_leather_mixing.json"
+hash = "a6be9a9501ecee40ba7c699f340f1d2e3c5f40a90b403ce155810acf4b2fc070"
+
+[[files]]
+file = "moonlight-global-datapacks/pack_cohesion/data/pack_cohesion/recipe/rotten_flesh_to_leather_smoking.json"
+hash = "f4b65c4d9bbd48ad345df0fd0d232e455d5d156f54cd945d5667c0a57029523f"
+
+[[files]]
 file = "moonlight-global-datapacks/pack_cohesion/data/sereneseasons/tags/block/autumn_crops.json"
 hash = "248f03db3f039e4b6a61c815738eea50adad2d3683b40d4f64182a56327241a8"
 
@@ -4546,6 +4558,10 @@ hash = "d9103fce8cbe770a58496c2f9158d5d6ce6989dc5f7878adf727dab11f3c712e"
 [[files]]
 file = "resourcepacks/barry_cooked_resources/assets/barry_cooked/textures/quests/banners/ch3_crabs_critters.png"
 hash = "a256cc1e9cbcd85fd12b5799fa066f26ed38551810766bea68d56d0735fc17f5"
+
+[[files]]
+file = "resourcepacks/barry_cooked_resources/assets/barry_cooked/textures/quests/banners/ch3_creature_buckets.png"
+hash = "950a067cb58fc2da9bf12bf34332c1bf6978304ee1d42b21362b21a32755ea90"
 
 [[files]]
 file = "resourcepacks/barry_cooked_resources/assets/barry_cooked/textures/quests/banners/ch3_rays_jellies.png"

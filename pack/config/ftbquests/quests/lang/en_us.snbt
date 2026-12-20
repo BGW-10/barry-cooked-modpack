@@ -841,6 +841,92 @@
 	quest.2A000000000001A0.quest_desc: ["Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."]
 	quest.2A000000000001A1.title: "Wrasse"
 	quest.2A000000000001A1.quest_desc: ["Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."]
+	quest.527937A5F6D6F28C.title: "Bucket of Cod"
+	quest.527937A5F6D6F28C.quest_desc: ["Vanilla — Scoop a common ocean cod into a bucket."]
+	quest.0A538FB63C648BB2.title: "Bucket of Salmon"
+	quest.0A538FB63C648BB2.quest_desc: ["Vanilla — Scoop a river-running salmon into a bucket."]
+	quest.063C9D1D69B522F4.title: "Bucket of Pufferfish"
+	quest.063C9D1D69B522F4.quest_desc: ["Vanilla — Scoop a warm-water pufferfish into a bucket."]
+	quest.37D0866637E9ADC6.title: "Bucket of Tropical Fish"
+	quest.37D0866637E9ADC6.quest_desc: ["Vanilla — Scoop a colorful coral-reef fish into a bucket."]
+	quest.59B1456274823B4A.title: "Bucket of Tadpole"
+	quest.59B1456274823B4A.quest_desc: ["Vanilla — Scoop a tadpole from a frogspawn pond."]
+	quest.7E27E8DE315D4586.title: "Bucket of Blobfish"
+	quest.7E27E8DE315D4586.quest_desc: ["Alex's Mobs — Scoop a deep-ocean blobfish."]
+	quest.0BAAE3BF567C4F84.title: "Bucket of Comb Jelly"
+	quest.0BAAE3BF567C4F84.quest_desc: ["Alex's Mobs — Scoop a bioluminescent comb jelly."]
+	quest.60F83677A86EA234.title: "Bucket of Cosmic Cod"
+	quest.60F83677A86EA234.quest_desc: ["Alex's Mobs — Scoop a cosmic cod from The End."]
+	quest.7ECA63F56359A488.title: "Bucket of Devil's Hole Pupfish"
+	quest.7ECA63F56359A488.quest_desc: ["Alex's Mobs — Scoop a rare Devil's Hole Pupfish."]
+	quest.5F1F716555FAFE8C.title: "Bucket of Flying Fish"
+	quest.5F1F716555FAFE8C.quest_desc: ["Alex's Mobs — Scoop a mangrove flying fish."]
+	quest.725E08F97F5B6E8E.title: "Bucket of Frilled Shark"
+	quest.725E08F97F5B6E8E.quest_desc: ["Alex's Mobs — Scoop a living-fossil frilled shark."]
+	quest.2A7E87CD73741BA8.title: "Bucket of Small Catfish"
+	quest.2A7E87CD73741BA8.quest_desc: ["Alex's Mobs — Scoop a small catfish."]
+	quest.36F0683B7A68E21C.title: "Bucket of Medium Catfish"
+	quest.36F0683B7A68E21C.quest_desc: ["Alex's Mobs — Scoop a medium catfish."]
+	quest.213283BB3AD847B4.title: "Bucket of Large Catfish"
+	quest.213283BB3AD847B4.quest_desc: ["Alex's Mobs — Scoop a large catfish."]
+	quest.22DA5CBDBD47993A.title: "Bucket of Lobster"
+	quest.22DA5CBDBD47993A.quest_desc: ["Alex's Mobs — Scoop a cold-water lobster."]
+	quest.7AE9D202AA90BC4E.title: "Bucket of Mimic Octopus"
+	quest.7AE9D202AA90BC4E.quest_desc: ["Alex's Mobs — Scoop a shape-shifting mimic octopus."]
+	quest.6F34E78C5D3C5D68.title: "Bucket of Mudskipper"
+	quest.6F34E78C5D3C5D68.quest_desc: ["Alex's Mobs — Scoop a mangrove mudskipper."]
+	quest.1D43B871EB7ADC8A.title: "Bucket of Platypus"
+	quest.1D43B871EB7ADC8A.quest_desc: ["Alex's Mobs — Scoop an electric-bill platypus."]
+	quest.253C61DA4EE3C656.title: "Bucket of Stradpole"
+	quest.253C61DA4EE3C656.quest_desc: ["Alex's Mobs — Scoop a stray stradpole."]
+	quest.60EBCC1299052BE8.title: "Bucket of Terrapin"
+	quest.60EBCC1299052BE8.quest_desc: ["Alex's Mobs — Scoop a snapping terrapin."]
+	quest.3FD3F0CDD190A6D8.title: "Bucket of Triops"
+	quest.3FD3F0CDD190A6D8.quest_desc: ["Alex's Mobs — Scoop an ancient triops."]
+	quest.62EE4A047DF3BD6A.title: "Bucket of Barracuda"
+	quest.62EE4A047DF3BD6A.quest_desc: ["Ben's Sharks — Scoop a reef barracuda."]
+	quest.146AE7E89C9DC70C.title: "Bucket of Blacktip Reef Shark"
+	quest.146AE7E89C9DC70C.quest_desc: ["Ben's Sharks — Scoop a blacktip reef shark."]
+	quest.4C49BBB1CDBFB362.title: "Bucket of Bonnethead Shark"
+	quest.4C49BBB1CDBFB362.quest_desc: ["Ben's Sharks — Scoop a hammer-headed bonnethead shark."]
+	quest.7BF1E33E2AD4CDA6.title: "Bucket of Cookiecutter Shark"
+	quest.7BF1E33E2AD4CDA6.quest_desc: ["Ben's Sharks — Scoop a cookiecutter shark."]
+	quest.27B43394C63A9AE8.title: "Krill Bucket"
+	quest.27B43394C63A9AE8.quest_desc: ["Ben's Sharks — Scoop a swarm of krill."]
+	quest.5D7E48B3F16072A0.title: "Bucket of Remora"
+	quest.5D7E48B3F16072A0.quest_desc: ["Ben's Sharks — Scoop a hitchhiking remora."]
+	quest.1959C8B785CF6062.title: "Bucket of Koi Fish"
+	quest.1959C8B785CF6062.quest_desc: ["Critters \\& Companions — Scoop an ornamental koi fish."]
+	quest.7AF76166148BCD18.title: "Bucket of Dumbo Octopus"
+	quest.7AF76166148BCD18.quest_desc: ["Critters \\& Companions — Scoop a deep-sea dumbo octopus."]
+	quest.228295C62E3C54F2.title: "Bucket of Sea Bunny"
+	quest.228295C62E3C54F2.quest_desc: ["Critters \\& Companions — Scoop a sea bunny nudibranch."]
+	quest.07B2FD6201EF74B4.title: "Bucket of Squid"
+	quest.07B2FD6201EF74B4.quest_desc: ["Upgrade Aquatic — Scoop a squid."]
+	quest.1A4A07EC68AC3058.title: "Bucket of Glow Squid"
+	quest.1A4A07EC68AC3058.quest_desc: ["Upgrade Aquatic — Scoop a glow squid from deep caves."]
+	quest.15FAA7010AE11F3A.title: "Bucket of Nautilus"
+	quest.15FAA7010AE11F3A.quest_desc: ["Upgrade Aquatic — Scoop a shelled nautilus."]
+	quest.7274C8714C94BF34.title: "Bucket of Perch"
+	quest.7274C8714C94BF34.quest_desc: ["Upgrade Aquatic — Scoop a river perch."]
+	quest.639E77D873E31198.title: "Bucket of Pike"
+	quest.639E77D873E31198.quest_desc: ["Upgrade Aquatic — Scoop a freshwater pike."]
+	quest.597EBE9D1E55FD8A.title: "Bucket of Chorus Echofin"
+	quest.597EBE9D1E55FD8A.quest_desc: ["Clutter Bestiary — Scoop a chorus echofin."]
+	quest.44E170A855D346EC.title: "Bucket of Levitating Echofin"
+	quest.44E170A855D346EC.quest_desc: ["Clutter Bestiary — Scoop a levitating echofin."]
+	quest.04A5DBF1A3C79AFA.title: "Bucket of River Turtle"
+	quest.04A5DBF1A3C79AFA.quest_desc: ["Clutter Bestiary — Scoop a river turtle."]
+	quest.32EAA93F0EEB24A2.title: "Bucket of Bass"
+	quest.32EAA93F0EEB24A2.quest_desc: ["Naturalist — Scoop a river bass."]
+	quest.6D17157330DD5CB8.title: "Bucket of Duckling"
+	quest.6D17157330DD5CB8.quest_desc: ["Naturalist — Scoop a duckling."]
+	quest.6E7EEB646C4D9720.title: "Bucket of Modern Remnant"
+	quest.6E7EEB646C4D9720.quest_desc: ["Cataclysm — Scoop a modern remnant."]
+	quest.456D120BB52D4DC2.title: "Bucket of Netherite Ministrosity"
+	quest.456D120BB52D4DC2.quest_desc: ["Cataclysm — Scoop a netherite ministrosity."]
+	quest.03D6375D732E3776.title: "Bucket of the Baby Leviathan"
+	quest.03D6375D732E3776.quest_desc: ["Cataclysm — Scoop a baby leviathan."]
 	chapter.1B00000000000001.title: "Mechanical Foundations"
 	chapter.1B00000000000001.chapter_subtitle: ["Master Create 6's Andesite, Copper/Steam, and Brass Ages plus workshop addons."]
 	quest.2B00000000000001.title: "Andesite Alloy"
@@ -1211,6 +1297,16 @@
 	quest.2B000000000000B5.quest_desc: ["Core base-mod maximum item disk — plenty for mid-game before ExtraStorage!"]
 	quest.2B000000000000B6.title: "64B Fluid Disk"
 	quest.2B000000000000B6.quest_desc: ["Store water, diesel, biofuels, and liquid experience digitally."]
+	quest.3AFDB7DC6D3041C8.title: "4k Storage Disk"
+	quest.3AFDB7DC6D3041C8.quest_desc: ["Mid-early RS2 item disk holding 4,000 items."]
+	quest.2488CC3671F99E52.title: "16k Storage Disk"
+	quest.2488CC3671F99E52.quest_desc: ["Solid mid-tier RS2 item disk holding 16,000 items."]
+	quest.3BBD6B5D049ADC48.title: "256B Fluid Disk"
+	quest.3BBD6B5D049ADC48.quest_desc: ["Stores 256 buckets of fluid inside your RS2 network."]
+	quest.64DF9BD9235AB70E.title: "1024B Fluid Disk"
+	quest.64DF9BD9235AB70E.quest_desc: ["Stores 1,024 buckets of fluid — great for diesel, oil, or honey."]
+	quest.6D9043609A3D94A8.title: "4096B Fluid Disk"
+	quest.6D9043609A3D94A8.quest_desc: ["Top base-RS2 fluid disk holding 4,096 buckets."]
 	quest.2B000000000000B7.title: "Pattern Grid"
 	quest.2B000000000000B7.quest_desc: ["Encode crafting and processing patterns for automated production."]
 	quest.2B000000000000B8.title: "Autocrafter"
@@ -1245,6 +1341,14 @@
 	quest.2B000000000000C6.quest_desc: ["High-speed, high-slot autocrafter upgrade."]
 	quest.2B000000000000C7.title: "Netherite Crafter"
 	quest.2B000000000000C7.quest_desc: ["Blazing-fast endgame autocrafter with massive pattern capacity."]
+	quest.6E6F1F7E427781D0.title: "16,384B Fluid Disk"
+	quest.6E6F1F7E427781D0.quest_desc: ["ExtraStorage bulk fluid disk powered by Neural Processors."]
+	quest.380CCD37C13A77C0.title: "65,536B Fluid Disk"
+	quest.380CCD37C13A77C0.quest_desc: ["High-capacity ExtraStorage fluid disk for industrial refineries."]
+	quest.5D95A963179803A2.title: "262,144B Fluid Disk"
+	quest.5D95A963179803A2.quest_desc: ["Massive fluid storage disk for late-game fuel \\& chemical loops."]
+	quest.1DE5917DFA55F4CE.title: "1,048,576B Fluid Disk"
+	quest.1DE5917DFA55F4CE.quest_desc: ["Ultimate ExtraStorage fluid disk — over one million buckets on one drive."]
 	quest.2B000000000000C8.title: "Wireless Transmitter"
 	quest.2B000000000000C8.quest_desc: ["Broadcasts your RS2 network locally using Create Redstone Links."]
 	quest.2B000000000000C9.title: "Wireless Grid"
@@ -1267,6 +1371,30 @@
 	quest.2B000000000000D1.quest_desc: ["Refined Types — Light bridge to Ars Nouveau: store Source inside your RS2 network!"]
 	quest.2B000000000000D2.title: "1024B Source Disk"
 	quest.2B000000000000D2.quest_desc: ["Refined Types — Endgame Ars Nouveau Source archive on a single disk."]
+	quest.7CE3F64355418B54.title: "256k Energy Disk"
+	quest.7CE3F64355418B54.quest_desc: ["Stores 256k FE directly inside your RS2 disk drive."]
+	quest.061B93FE6A431B34.title: "8,192k Energy Disk"
+	quest.061B93FE6A431B34.quest_desc: ["High-capacity FE storage disk for heavy Create/RS power grids."]
+	quest.29B1CC3228130D9E.title: "65,536k Energy Disk"
+	quest.29B1CC3228130D9E.quest_desc: ["Industrial-scale FE storage disk."]
+	quest.1FC8EB9132A17BAC.title: "262,144k Energy Disk"
+	quest.1FC8EB9132A17BAC.quest_desc: ["Massive energy buffer disk for nuclear \\& diesel plants."]
+	quest.0AAE738F866E7E4A.title: "1,048,576k Energy Disk"
+	quest.0AAE738F866E7E4A.quest_desc: ["Over 1 billion FE stored inside a single RS2 drive slot."]
+	quest.5CDEDDFCC21DDE0A.title: "8,388,608k Energy Disk"
+	quest.5CDEDDFCC21DDE0A.quest_desc: ["Top-tier survival FE disk from Refined Types."]
+	quest.2DB6A23BD2594AB8.title: "256B Source Disk"
+	quest.2DB6A23BD2594AB8.quest_desc: ["Stores 256 jars of Ars Nouveau Source in your RS2 network."]
+	quest.1E30829D701BEEC4.title: "8,192B Source Disk"
+	quest.1E30829D701BEEC4.quest_desc: ["Large Ars Nouveau Source storage disk for big magical factories."]
+	quest.0E36CFF502BAB3BC.title: "65,536B Source Disk"
+	quest.0E36CFF502BAB3BC.quest_desc: ["Industrial-scale Ars Nouveau Source buffer disk."]
+	quest.548757D24C4A091C.title: "262,144B Source Disk"
+	quest.548757D24C4A091C.quest_desc: ["Massive Source disk for endgame Ars automation."]
+	quest.3F0AB5F2EDE93632.title: "1,048,576B Source Disk"
+	quest.3F0AB5F2EDE93632.quest_desc: ["Over 1 million jars of Source on one disk."]
+	quest.1178B3D85A598C5C.title: "8,388,608B Source Disk"
+	quest.1178B3D85A598C5C.quest_desc: ["Top-tier survival Ars Source disk from Refined Types."]
 	chapter.1B00000000000004.title: "Logistics, Rails \\& Smart Automation"
 	chapter.1B00000000000004.chapter_subtitle: ["Build package networks, Robo-Bees, trains, hypertubes, Modular Routers, and cross-mod automation."]
 	quest.2B000000000000D3.title: "Packager"

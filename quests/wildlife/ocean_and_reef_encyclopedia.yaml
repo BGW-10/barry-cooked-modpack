@@ -1629,3 +1629,189 @@ sections:
     icon: hybrid_aquatic:wrasse_spawn_egg
     task_id: 3A000000000001A1
     observe: hybrid_aquatic:wrasse
+- id: ch3_creature_buckets
+  layout: grid
+  cols: 10
+  dx: 1.15
+  dy: 1.25
+  banner:
+    id: ch3_creature_buckets
+    theme: ocean
+    title: "Creature Buckets"
+    subtitle: "Scoop Every Canonical Aquatic & Cave Critter"
+    icon: minecraft:pufferfish_bucket
+    y: 44.0
+    hover: "Collect every Canonical creature-in-a-bucket across Vanilla, Alex's Mobs, Ben's Sharks, Critters & Companions, Upgrade Aquatic, Clutter Bestiary, Naturalist, and Cataclysm (excluding Axolotls above and Tide rod-only fish)."
+  quests:
+  - title: Bucket of Cod
+    desc: Vanilla — Scoop a common ocean cod into a bucket.
+    icon: minecraft:cod_bucket
+    item: minecraft:cod_bucket
+  - title: Bucket of Salmon
+    desc: Vanilla — Scoop a river-running salmon into a bucket.
+    icon: minecraft:salmon_bucket
+    item: minecraft:salmon_bucket
+  - title: Bucket of Pufferfish
+    desc: Vanilla — Scoop a warm-water pufferfish into a bucket.
+    icon: minecraft:pufferfish_bucket
+    item: minecraft:pufferfish_bucket
+  - title: Bucket of Tropical Fish
+    desc: Vanilla — Scoop a colorful coral-reef fish into a bucket.
+    icon: minecraft:tropical_fish_bucket
+    item: minecraft:tropical_fish_bucket
+  - title: Bucket of Tadpole
+    desc: Vanilla — Scoop a tadpole from a frogspawn pond.
+    icon: minecraft:tadpole_bucket
+    item: minecraft:tadpole_bucket
+  - title: Bucket of Blobfish
+    desc: Alex's Mobs — Scoop a deep-ocean blobfish.
+    icon: alexsmobs:blobfish_bucket
+    item: alexsmobs:blobfish_bucket
+  - title: Bucket of Comb Jelly
+    desc: Alex's Mobs — Scoop a bioluminescent comb jelly.
+    icon: alexsmobs:comb_jelly_bucket
+    item: alexsmobs:comb_jelly_bucket
+  - title: Bucket of Cosmic Cod
+    desc: Alex's Mobs — Scoop a cosmic cod from The End.
+    icon: alexsmobs:cosmic_cod_bucket
+    item: alexsmobs:cosmic_cod_bucket
+  - title: Bucket of Devil's Hole Pupfish
+    desc: Alex's Mobs — Scoop a rare Devil's Hole Pupfish.
+    icon: alexsmobs:devils_hole_pupfish_bucket
+    item: alexsmobs:devils_hole_pupfish_bucket
+  - title: Bucket of Flying Fish
+    desc: Alex's Mobs — Scoop a mangrove flying fish.
+    icon: alexsmobs:flying_fish_bucket
+    item: alexsmobs:flying_fish_bucket
+  - title: Bucket of Frilled Shark
+    desc: Alex's Mobs — Scoop a living-fossil frilled shark.
+    icon: alexsmobs:frilled_shark_bucket
+    item: alexsmobs:frilled_shark_bucket
+  - title: Bucket of Small Catfish
+    desc: Alex's Mobs — Scoop a small catfish.
+    icon: alexsmobs:small_catfish_bucket
+    item: alexsmobs:small_catfish_bucket
+  - title: Bucket of Medium Catfish
+    desc: Alex's Mobs — Scoop a medium catfish.
+    icon: alexsmobs:medium_catfish_bucket
+    item: alexsmobs:medium_catfish_bucket
+  - title: Bucket of Large Catfish
+    desc: Alex's Mobs — Scoop a large catfish.
+    icon: alexsmobs:large_catfish_bucket
+    item: alexsmobs:large_catfish_bucket
+  - title: Bucket of Lobster
+    desc: Alex's Mobs — Scoop a cold-water lobster.
+    icon: alexsmobs:lobster_bucket
+    item: alexsmobs:lobster_bucket
+  - title: Bucket of Mimic Octopus
+    desc: Alex's Mobs — Scoop a shape-shifting mimic octopus.
+    icon: alexsmobs:mimic_octopus_bucket
+    item: alexsmobs:mimic_octopus_bucket
+  - title: Bucket of Mudskipper
+    desc: Alex's Mobs — Scoop a mangrove mudskipper.
+    icon: alexsmobs:mudskipper_bucket
+    item: alexsmobs:mudskipper_bucket
+  - title: Bucket of Platypus
+    desc: Alex's Mobs — Scoop an electric-bill platypus.
+    icon: alexsmobs:platypus_bucket
+    item: alexsmobs:platypus_bucket
+  - title: Bucket of Stradpole
+    desc: Alex's Mobs — Scoop a stray stradpole.
+    icon: alexsmobs:stradpole_bucket
+    item: alexsmobs:stradpole_bucket
+  - title: Bucket of Terrapin
+    desc: Alex's Mobs — Scoop a snapping terrapin.
+    icon: alexsmobs:terrapin_bucket
+    item: alexsmobs:terrapin_bucket
+  - title: Bucket of Triops
+    desc: Alex's Mobs — Scoop an ancient triops.
+    icon: alexsmobs:triops_bucket
+    item: alexsmobs:triops_bucket
+  - title: Bucket of Barracuda
+    desc: Ben's Sharks — Scoop a reef barracuda.
+    icon: benssharks:barracuda_bucket
+    item: benssharks:barracuda_bucket
+  - title: Bucket of Blacktip Reef Shark
+    desc: Ben's Sharks — Scoop a blacktip reef shark.
+    icon: benssharks:blacktip_reef_shark_bucket
+    item: benssharks:blacktip_reef_shark_bucket
+  - title: Bucket of Bonnethead Shark
+    desc: Ben's Sharks — Scoop a hammer-headed bonnethead shark.
+    icon: benssharks:bonnethead_shark_bucket
+    item: benssharks:bonnethead_shark_bucket
+  - title: Bucket of Cookiecutter Shark
+    desc: Ben's Sharks — Scoop a cookiecutter shark.
+    icon: benssharks:cookiecutter_shark_bucket
+    item: benssharks:cookiecutter_shark_bucket
+  - title: Krill Bucket
+    desc: Ben's Sharks — Scoop a swarm of krill.
+    icon: benssharks:krill_bucket
+    item: benssharks:krill_bucket
+  - title: Bucket of Remora
+    desc: Ben's Sharks — Scoop a hitchhiking remora.
+    icon: benssharks:remora_bucket
+    item: benssharks:remora_bucket
+  - title: Bucket of Koi Fish
+    desc: Critters & Companions — Scoop an ornamental koi fish.
+    icon: crittersandcompanions:koi_fish_bucket
+    item: crittersandcompanions:koi_fish_bucket
+  - title: Bucket of Dumbo Octopus
+    desc: Critters & Companions — Scoop a deep-sea dumbo octopus.
+    icon: crittersandcompanions:dumbo_octopus_bucket
+    item: crittersandcompanions:dumbo_octopus_bucket
+  - title: Bucket of Sea Bunny
+    desc: Critters & Companions — Scoop a sea bunny nudibranch.
+    icon: crittersandcompanions:sea_bunny_bucket
+    item: crittersandcompanions:sea_bunny_bucket
+  - title: Bucket of Squid
+    desc: Upgrade Aquatic — Scoop a squid.
+    icon: upgrade_aquatic:squid_bucket
+    item: upgrade_aquatic:squid_bucket
+  - title: Bucket of Glow Squid
+    desc: Upgrade Aquatic — Scoop a glow squid from deep caves.
+    icon: upgrade_aquatic:glow_squid_bucket
+    item: upgrade_aquatic:glow_squid_bucket
+  - title: Bucket of Nautilus
+    desc: Upgrade Aquatic — Scoop a shelled nautilus.
+    icon: upgrade_aquatic:nautilus_bucket
+    item: upgrade_aquatic:nautilus_bucket
+  - title: Bucket of Perch
+    desc: Upgrade Aquatic — Scoop a river perch.
+    icon: upgrade_aquatic:perch_bucket
+    item: upgrade_aquatic:perch_bucket
+  - title: Bucket of Pike
+    desc: Upgrade Aquatic — Scoop a freshwater pike.
+    icon: upgrade_aquatic:pike_bucket
+    item: upgrade_aquatic:pike_bucket
+  - title: Bucket of Chorus Echofin
+    desc: Clutter Bestiary — Scoop a chorus echofin.
+    icon: clutterbestiary:chorus_echofin_bucket
+    item: clutterbestiary:chorus_echofin_bucket
+  - title: Bucket of Levitating Echofin
+    desc: Clutter Bestiary — Scoop a levitating echofin.
+    icon: clutterbestiary:levitating_echofin_bucket
+    item: clutterbestiary:levitating_echofin_bucket
+  - title: Bucket of River Turtle
+    desc: Clutter Bestiary — Scoop a river turtle.
+    icon: clutterbestiary:river_turtle_bucket
+    item: clutterbestiary:river_turtle_bucket
+  - title: Bucket of Bass
+    desc: Naturalist — Scoop a river bass.
+    icon: naturalist:bass_bucket
+    item: naturalist:bass_bucket
+  - title: Bucket of Duckling
+    desc: Naturalist — Scoop a duckling.
+    icon: naturalist:duck_bucket
+    item: naturalist:duck_bucket
+  - title: Bucket of Modern Remnant
+    desc: Cataclysm — Scoop a modern remnant.
+    icon: cataclysm:modern_remnant_bucket
+    item: cataclysm:modern_remnant_bucket
+  - title: Bucket of Netherite Ministrosity
+    desc: Cataclysm — Scoop a netherite ministrosity.
+    icon: cataclysm:netherite_ministrosity_bucket
+    item: cataclysm:netherite_ministrosity_bucket
+  - title: Bucket of the Baby Leviathan
+    desc: Cataclysm — Scoop a baby leviathan.
+    icon: cataclysm:the_baby_leviathan_bucket
+    item: cataclysm:the_baby_leviathan_bucket

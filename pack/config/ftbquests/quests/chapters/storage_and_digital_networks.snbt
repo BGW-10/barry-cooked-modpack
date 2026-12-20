@@ -48,7 +48,7 @@
 			rotation: 0.0d
 			width: 10.92d
 			x: 4.25d
-			y: 17.65d
+			y: 18.95d
 		}
 		{
 			alpha: 255
@@ -62,7 +62,7 @@
 			rotation: 0.0d
 			width: 10.87d
 			x: 4.22d
-			y: 21.9d
+			y: 24.5d
 		}
 	]
 	order_index: 5
@@ -1542,6 +1542,7 @@
 			dependencies: [
 				"2B000000000000AB"
 			]
+			hide_dependency_lines: true
 			icon: {
 				id: "refinedstorage:1k_storage_disk"
 			}
@@ -1555,12 +1556,12 @@
 				}
 				type: "item"
 			}]
-			x: 11.6d
-			y: 14.6d
+			x: 0.0d
+			y: 17.2d
 		}
 		{
 			dependencies: [
-				"2B000000000000B4"
+				"2488CC3671F99E52"
 			]
 			icon: {
 				id: "refinedstorage:64k_storage_disk"
@@ -1575,13 +1576,14 @@
 				}
 				type: "item"
 			}]
-			x: 13.05d
-			y: 14.6d
+			x: 4.35d
+			y: 17.2d
 		}
 		{
 			dependencies: [
-				"2B000000000000B5"
+				"2B000000000000AB"
 			]
+			hide_dependency_lines: true
 			icon: {
 				id: "refinedstorage:64b_fluid_storage_disk"
 			}
@@ -1594,8 +1596,108 @@
 				}
 				type: "item"
 			}]
-			x: 13.05d
-			y: 15.9d
+			x: 7.25d
+			y: 17.2d
+		}
+		{
+			dependencies: [
+				"2B000000000000B4"
+			]
+			icon: {
+				id: "refinedstorage:4k_storage_disk"
+			}
+			id: "3AFDB7DC6D3041C8"
+			shape: "rsquare"
+			tasks: [{
+				id: "4DFB14A8DC5151BE"
+				item: {
+					count: 1
+					id: "refinedstorage:4k_storage_disk"
+				}
+				type: "item"
+			}]
+			x: 1.45d
+			y: 17.2d
+		}
+		{
+			dependencies: [
+				"3AFDB7DC6D3041C8"
+			]
+			icon: {
+				id: "refinedstorage:16k_storage_disk"
+			}
+			id: "2488CC3671F99E52"
+			shape: "rsquare"
+			tasks: [{
+				id: "549AE0B6391E8EA8"
+				item: {
+					count: 1
+					id: "refinedstorage:16k_storage_disk"
+				}
+				type: "item"
+			}]
+			x: 2.9d
+			y: 17.2d
+		}
+		{
+			dependencies: [
+				"2B000000000000B6"
+			]
+			icon: {
+				id: "refinedstorage:256b_fluid_storage_disk"
+			}
+			id: "3BBD6B5D049ADC48"
+			shape: "rsquare"
+			tasks: [{
+				id: "756B2123597BBB0A"
+				item: {
+					count: 1
+					id: "refinedstorage:256b_fluid_storage_disk"
+				}
+				type: "item"
+			}]
+			x: 8.7d
+			y: 17.2d
+		}
+		{
+			dependencies: [
+				"3BBD6B5D049ADC48"
+			]
+			icon: {
+				id: "refinedstorage:1024b_fluid_storage_disk"
+			}
+			id: "64DF9BD9235AB70E"
+			shape: "rsquare"
+			tasks: [{
+				id: "74A9049A8B71BE7C"
+				item: {
+					count: 1
+					id: "refinedstorage:1024b_fluid_storage_disk"
+				}
+				type: "item"
+			}]
+			x: 10.15d
+			y: 17.2d
+		}
+		{
+			dependencies: [
+				"64DF9BD9235AB70E"
+			]
+			icon: {
+				id: "refinedstorage:4096b_fluid_storage_disk"
+			}
+			id: "6D9043609A3D94A8"
+			shape: "rsquare"
+			tasks: [{
+				id: "4848D303002BECBA"
+				item: {
+					count: 1
+					id: "refinedstorage:4096b_fluid_storage_disk"
+				}
+				type: "item"
+			}]
+			x: 11.6d
+			y: 17.2d
 		}
 		{
 			dependencies: [
@@ -1616,7 +1718,7 @@
 				type: "item"
 			}]
 			x: 0.0d
-			y: 18.85d
+			y: 20.15d
 		}
 		{
 			dependencies: [
@@ -1636,7 +1738,7 @@
 				type: "item"
 			}]
 			x: 1.45d
-			y: 18.85d
+			y: 20.15d
 		}
 		{
 			dependencies: [
@@ -1656,7 +1758,7 @@
 				type: "item"
 			}]
 			x: 2.9d
-			y: 18.85d
+			y: 20.15d
 		}
 		{
 			dependencies: [
@@ -1676,7 +1778,7 @@
 				type: "item"
 			}]
 			x: 4.35d
-			y: 18.85d
+			y: 20.15d
 		}
 		{
 			dependencies: [
@@ -1695,7 +1797,7 @@
 				type: "item"
 			}]
 			x: 5.8d
-			y: 18.85d
+			y: 20.15d
 		}
 		{
 			dependencies: [
@@ -1717,7 +1819,7 @@
 				type: "item"
 			}]
 			x: 7.25d
-			y: 18.85d
+			y: 20.15d
 		}
 		{
 			dependencies: [
@@ -1737,7 +1839,7 @@
 				type: "item"
 			}]
 			x: 8.7d
-			y: 18.85d
+			y: 20.15d
 		}
 		{
 			dependencies: [
@@ -1757,7 +1859,7 @@
 				type: "item"
 			}]
 			x: 10.15d
-			y: 18.85d
+			y: 20.15d
 		}
 		{
 			dependencies: [
@@ -1777,7 +1879,7 @@
 				type: "item"
 			}]
 			x: 11.6d
-			y: 18.85d
+			y: 20.15d
 		}
 		{
 			dependencies: [
@@ -1797,7 +1899,7 @@
 				type: "item"
 			}]
 			x: 13.05d
-			y: 18.85d
+			y: 20.15d
 		}
 		{
 			dependencies: [
@@ -1817,7 +1919,7 @@
 				type: "item"
 			}]
 			x: 0.0d
-			y: 20.15d
+			y: 21.45d
 		}
 		{
 			dependencies: [
@@ -1836,7 +1938,7 @@
 				type: "item"
 			}]
 			x: 1.45d
-			y: 20.15d
+			y: 21.45d
 		}
 		{
 			dependencies: [
@@ -1855,7 +1957,7 @@
 				type: "item"
 			}]
 			x: 2.9d
-			y: 20.15d
+			y: 21.45d
 		}
 		{
 			dependencies: [
@@ -1875,7 +1977,7 @@
 				type: "item"
 			}]
 			x: 4.35d
-			y: 20.15d
+			y: 21.45d
 		}
 		{
 			dependencies: [
@@ -1895,7 +1997,7 @@
 				type: "item"
 			}]
 			x: 5.8d
-			y: 20.15d
+			y: 21.45d
 		}
 		{
 			dependencies: [
@@ -1914,7 +2016,7 @@
 				type: "item"
 			}]
 			x: 7.25d
-			y: 20.15d
+			y: 21.45d
 		}
 		{
 			dependencies: [
@@ -1933,7 +2035,88 @@
 				type: "item"
 			}]
 			x: 8.7d
-			y: 20.15d
+			y: 21.45d
+		}
+		{
+			dependencies: [
+				"2B000000000000BC"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "extrastorage:disk_16384b_fluid"
+			}
+			id: "6E6F1F7E427781D0"
+			shape: "rsquare"
+			tasks: [{
+				id: "222795D97F924268"
+				item: {
+					count: 1
+					id: "extrastorage:disk_16384b_fluid"
+				}
+				type: "item"
+			}]
+			x: 0.0d
+			y: 22.75d
+		}
+		{
+			dependencies: [
+				"6E6F1F7E427781D0"
+			]
+			icon: {
+				id: "extrastorage:disk_65536b_fluid"
+			}
+			id: "380CCD37C13A77C0"
+			shape: "rsquare"
+			tasks: [{
+				id: "430BD47FD983C1AC"
+				item: {
+					count: 1
+					id: "extrastorage:disk_65536b_fluid"
+				}
+				type: "item"
+			}]
+			x: 1.45d
+			y: 22.75d
+		}
+		{
+			dependencies: [
+				"380CCD37C13A77C0"
+			]
+			icon: {
+				id: "extrastorage:disk_262144b_fluid"
+			}
+			id: "5D95A963179803A2"
+			shape: "rsquare"
+			tasks: [{
+				id: "08B631BF517E9764"
+				item: {
+					count: 1
+					id: "extrastorage:disk_262144b_fluid"
+				}
+				type: "item"
+			}]
+			x: 2.9d
+			y: 22.75d
+		}
+		{
+			dependencies: [
+				"5D95A963179803A2"
+			]
+			icon: {
+				id: "extrastorage:disk_1048576b_fluid"
+			}
+			id: "1DE5917DFA55F4CE"
+			shape: "rsquare"
+			tasks: [{
+				id: "714C785BA6097402"
+				item: {
+					count: 1
+					id: "extrastorage:disk_1048576b_fluid"
+				}
+				type: "item"
+			}]
+			x: 4.35d
+			y: 22.75d
 		}
 		{
 			dependencies: [
@@ -1954,7 +2137,7 @@
 				type: "item"
 			}]
 			x: 0.0d
-			y: 23.1d
+			y: 25.7d
 		}
 		{
 			dependencies: [
@@ -1974,7 +2157,7 @@
 				type: "item"
 			}]
 			x: 1.45d
-			y: 23.1d
+			y: 25.7d
 		}
 		{
 			dependencies: [
@@ -1994,7 +2177,7 @@
 				type: "item"
 			}]
 			x: 2.9d
-			y: 23.1d
+			y: 25.7d
 		}
 		{
 			dependencies: [
@@ -2014,7 +2197,7 @@
 				type: "item"
 			}]
 			x: 4.35d
-			y: 23.1d
+			y: 25.7d
 		}
 		{
 			dependencies: [
@@ -2034,7 +2217,7 @@
 				type: "item"
 			}]
 			x: 5.8d
-			y: 23.1d
+			y: 25.7d
 		}
 		{
 			dependencies: [
@@ -2054,7 +2237,7 @@
 				type: "item"
 			}]
 			x: 7.25d
-			y: 23.1d
+			y: 25.7d
 		}
 		{
 			dependencies: [
@@ -2073,7 +2256,7 @@
 				type: "item"
 			}]
 			x: 0.0d
-			y: 24.4d
+			y: 27.0d
 		}
 		{
 			dependencies: [
@@ -2092,12 +2275,12 @@
 				}
 				type: "item"
 			}]
-			x: 2.9d
-			y: 24.4d
+			x: 0.0d
+			y: 28.3d
 		}
 		{
 			dependencies: [
-				"2B000000000000CF"
+				"7CE3F64355418B54"
 			]
 			icon: {
 				id: "refinedtypes:1024k_energy_storage_disk"
@@ -2111,8 +2294,8 @@
 				}
 				type: "item"
 			}]
-			x: 4.35d
-			y: 24.4d
+			x: 2.9d
+			y: 28.3d
 		}
 		{
 			dependencies: [
@@ -2131,12 +2314,12 @@
 				}
 				type: "item"
 			}]
-			x: 5.8d
-			y: 24.4d
+			x: 0.0d
+			y: 29.6d
 		}
 		{
 			dependencies: [
-				"2B000000000000D1"
+				"2DB6A23BD2594AB8"
 			]
 			icon: {
 				id: "refinedtypes:1024b_source_storage_disk"
@@ -2150,8 +2333,248 @@
 				}
 				type: "item"
 			}]
+			x: 2.9d
+			y: 29.6d
+		}
+		{
+			dependencies: [
+				"2B000000000000CF"
+			]
+			icon: {
+				id: "refinedtypes:256k_energy_storage_disk"
+			}
+			id: "7CE3F64355418B54"
+			shape: "rsquare"
+			tasks: [{
+				id: "7AA4F85C20F2AB76"
+				item: {
+					count: 1
+					id: "refinedtypes:256k_energy_storage_disk"
+				}
+				type: "item"
+			}]
+			x: 1.45d
+			y: 28.3d
+		}
+		{
+			dependencies: [
+				"2B000000000000D0"
+			]
+			icon: {
+				id: "refinedtypes:8192k_energy_storage_disk"
+			}
+			id: "061B93FE6A431B34"
+			shape: "rsquare"
+			tasks: [{
+				id: "28508E8F3C8C3B1A"
+				item: {
+					count: 1
+					id: "refinedtypes:8192k_energy_storage_disk"
+				}
+				type: "item"
+			}]
+			x: 4.35d
+			y: 28.3d
+		}
+		{
+			dependencies: [
+				"061B93FE6A431B34"
+			]
+			icon: {
+				id: "refinedtypes:65536k_energy_storage_disk"
+			}
+			id: "29B1CC3228130D9E"
+			shape: "rsquare"
+			tasks: [{
+				id: "6B2EB8957C67524C"
+				item: {
+					count: 1
+					id: "refinedtypes:65536k_energy_storage_disk"
+				}
+				type: "item"
+			}]
+			x: 5.8d
+			y: 28.3d
+		}
+		{
+			dependencies: [
+				"29B1CC3228130D9E"
+			]
+			icon: {
+				id: "refinedtypes:262144k_energy_storage_disk"
+			}
+			id: "1FC8EB9132A17BAC"
+			shape: "rsquare"
+			tasks: [{
+				id: "0D5F8E6DE63CA36E"
+				item: {
+					count: 1
+					id: "refinedtypes:262144k_energy_storage_disk"
+				}
+				type: "item"
+			}]
 			x: 7.25d
-			y: 24.4d
+			y: 28.3d
+		}
+		{
+			dependencies: [
+				"1FC8EB9132A17BAC"
+			]
+			icon: {
+				id: "refinedtypes:1048576k_energy_storage_disk"
+			}
+			id: "0AAE738F866E7E4A"
+			shape: "rsquare"
+			tasks: [{
+				id: "5B85AD4C41C419CE"
+				item: {
+					count: 1
+					id: "refinedtypes:1048576k_energy_storage_disk"
+				}
+				type: "item"
+			}]
+			x: 8.7d
+			y: 28.3d
+		}
+		{
+			dependencies: [
+				"0AAE738F866E7E4A"
+			]
+			icon: {
+				id: "refinedtypes:8388608k_energy_storage_disk"
+			}
+			id: "5CDEDDFCC21DDE0A"
+			shape: "rsquare"
+			tasks: [{
+				id: "3F9752C220E84B7C"
+				item: {
+					count: 1
+					id: "refinedtypes:8388608k_energy_storage_disk"
+				}
+				type: "item"
+			}]
+			x: 10.15d
+			y: 28.3d
+		}
+		{
+			dependencies: [
+				"2B000000000000D1"
+			]
+			icon: {
+				id: "refinedtypes:256b_source_storage_disk"
+			}
+			id: "2DB6A23BD2594AB8"
+			shape: "rsquare"
+			tasks: [{
+				id: "72D94A125E8F839A"
+				item: {
+					count: 1
+					id: "refinedtypes:256b_source_storage_disk"
+				}
+				type: "item"
+			}]
+			x: 1.45d
+			y: 29.6d
+		}
+		{
+			dependencies: [
+				"2B000000000000D2"
+			]
+			icon: {
+				id: "refinedtypes:8192b_source_storage_disk"
+			}
+			id: "1E30829D701BEEC4"
+			shape: "rsquare"
+			tasks: [{
+				id: "76EDEBB6183A3D6C"
+				item: {
+					count: 1
+					id: "refinedtypes:8192b_source_storage_disk"
+				}
+				type: "item"
+			}]
+			x: 4.35d
+			y: 29.6d
+		}
+		{
+			dependencies: [
+				"1E30829D701BEEC4"
+			]
+			icon: {
+				id: "refinedtypes:65536b_source_storage_disk"
+			}
+			id: "0E36CFF502BAB3BC"
+			shape: "rsquare"
+			tasks: [{
+				id: "29D4A41A42D38248"
+				item: {
+					count: 1
+					id: "refinedtypes:65536b_source_storage_disk"
+				}
+				type: "item"
+			}]
+			x: 5.8d
+			y: 29.6d
+		}
+		{
+			dependencies: [
+				"0E36CFF502BAB3BC"
+			]
+			icon: {
+				id: "refinedtypes:262144b_source_storage_disk"
+			}
+			id: "548757D24C4A091C"
+			shape: "rsquare"
+			tasks: [{
+				id: "192623579E1FDB1E"
+				item: {
+					count: 1
+					id: "refinedtypes:262144b_source_storage_disk"
+				}
+				type: "item"
+			}]
+			x: 7.25d
+			y: 29.6d
+		}
+		{
+			dependencies: [
+				"548757D24C4A091C"
+			]
+			icon: {
+				id: "refinedtypes:1048576b_source_storage_disk"
+			}
+			id: "3F0AB5F2EDE93632"
+			shape: "rsquare"
+			tasks: [{
+				id: "1ED54954924784BE"
+				item: {
+					count: 1
+					id: "refinedtypes:1048576b_source_storage_disk"
+				}
+				type: "item"
+			}]
+			x: 8.7d
+			y: 29.6d
+		}
+		{
+			dependencies: [
+				"3F0AB5F2EDE93632"
+			]
+			icon: {
+				id: "refinedtypes:8388608b_source_storage_disk"
+			}
+			id: "1178B3D85A598C5C"
+			shape: "rsquare"
+			tasks: [{
+				id: "6327816DCDF6EBBA"
+				item: {
+					count: 1
+					id: "refinedtypes:8388608b_source_storage_disk"
+				}
+				type: "item"
+			}]
+			x: 10.15d
+			y: 29.6d
 		}
 	]
 }

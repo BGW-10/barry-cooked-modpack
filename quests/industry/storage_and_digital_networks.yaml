@@ -751,7 +751,7 @@ sections:
   - id: 2B000000000000B4
     title: 1k Storage Disk
     desc: Your very first digital storage disk.
-    pos: [11.6, 14.6]
+    pos: [0.0, 17.2]
     icon: refinedstorage:1k_storage_disk
     shape: rsquare
     deps:
@@ -761,22 +761,67 @@ sections:
   - id: 2B000000000000B5
     title: 64k Storage Disk
     desc: Core base-mod maximum item disk — plenty for mid-game before ExtraStorage!
-    pos: [13.05, 14.6]
+    pos: [4.35, 17.2]
     icon: refinedstorage:64k_storage_disk
     shape: rsquare
     deps:
-    - 2B000000000000B4
+    - rs_disk_16k
     task_id: 3B000000000000B5
     item: refinedstorage:64k_storage_disk
   - id: 2B000000000000B6
     title: 64B Fluid Disk
     desc: Store water, diesel, biofuels, and liquid experience digitally.
-    pos: [13.05, 15.9]
+    pos: [7.25, 17.2]
     icon: refinedstorage:64b_fluid_storage_disk
     deps:
-    - 2B000000000000B5
+    - 2B000000000000AB
     task_id: 3B000000000000B6
     item: refinedstorage:64b_fluid_storage_disk
+  - key: rs_disk_4k
+    title: 4k Storage Disk
+    desc: Mid-early RS2 item disk holding 4,000 items.
+    pos: [1.45, 17.2]
+    icon: refinedstorage:4k_storage_disk
+    shape: rsquare
+    deps:
+    - 2B000000000000B4
+    item: refinedstorage:4k_storage_disk
+  - key: rs_disk_16k
+    title: 16k Storage Disk
+    desc: Solid mid-tier RS2 item disk holding 16,000 items.
+    pos: [2.9, 17.2]
+    icon: refinedstorage:16k_storage_disk
+    shape: rsquare
+    deps:
+    - rs_disk_4k
+    item: refinedstorage:16k_storage_disk
+  - key: rs_fluid_256b
+    title: 256B Fluid Disk
+    desc: Stores 256 buckets of fluid inside your RS2 network.
+    pos: [8.7, 17.2]
+    icon: refinedstorage:256b_fluid_storage_disk
+    shape: rsquare
+    deps:
+    - 2B000000000000B6
+    item: refinedstorage:256b_fluid_storage_disk
+  - key: rs_fluid_1024b
+    title: 1024B Fluid Disk
+    desc: Stores 1,024 buckets of fluid — great for diesel, oil, or honey.
+    pos: [10.15, 17.2]
+    icon: refinedstorage:1024b_fluid_storage_disk
+    shape: rsquare
+    deps:
+    - rs_fluid_256b
+    item: refinedstorage:1024b_fluid_storage_disk
+  - key: rs_fluid_4096b
+    title: 4096B Fluid Disk
+    desc: Top base-RS2 fluid disk holding 4,096 buckets.
+    pos: [11.6, 17.2]
+    icon: refinedstorage:4096b_fluid_storage_disk
+    shape: rsquare
+    deps:
+    - rs_fluid_1024b
+    item: refinedstorage:4096b_fluid_storage_disk
 - id: ind_ch3_autocraft
   banner:
     id: ind_ch3_autocraft
@@ -784,13 +829,13 @@ sections:
     title: Autocrafting, ExtraStorage & Tiers
     subtitle: Patterns, Neural Processors, Requester & Mega Cables
     icon: extrastorage:neural_processor
-    y: 17.6
+    y: 18.9
     hover: Automate crafting recipes, maintain stock levels with RSRequestify, and scale to 16,384k disks & Mega Cable Tiers.
   quests:
   - id: 2B000000000000B7
     title: Pattern Grid
     desc: Encode crafting and processing patterns for automated production.
-    pos: [0.0, 18.85]
+    pos: [0.0, 20.15]
     icon: refinedstorage:pattern_grid
     shape: rsquare
     deps:
@@ -801,7 +846,7 @@ sections:
   - id: 2B000000000000B8
     title: Autocrafter
     desc: Craft items on demand or attach to Create Mixers, Presses, and Mechanical Crafters.
-    pos: [1.45, 18.85]
+    pos: [1.45, 20.15]
     icon: refinedstorage:autocrafter
     shape: rsquare
     deps:
@@ -811,7 +856,7 @@ sections:
   - id: 2B000000000000B9
     title: Autocrafter Manager
     desc: Organize and edit every Autocrafter pattern across your entire base from one terminal.
-    pos: [2.9, 18.85]
+    pos: [2.9, 20.15]
     icon: refinedstorage:autocrafter_manager
     shape: rsquare
     deps:
@@ -821,7 +866,7 @@ sections:
   - id: 2B000000000000BA
     title: RS Requester
     desc: RSRequestify — Create Brass & Redstone Link auto-stocker for target item levels!
-    pos: [4.35, 18.85]
+    pos: [4.35, 20.15]
     icon: rsrequestify:requester
     shape: rsquare
     deps:
@@ -831,7 +876,7 @@ sections:
   - id: 2B000000000000BB
     title: Crafting Emitter
     desc: RSRequestify — Outputs redstone whenever a specific autocraft is active.
-    pos: [5.8, 18.85]
+    pos: [5.8, 20.15]
     icon: rsrequestify:crafting_emitter
     deps:
     - 2B000000000000BA
@@ -840,7 +885,7 @@ sections:
   - id: 2B000000000000BC
     title: Neural Processor
     desc: ExtraStorage — Sequenced Assembly on a Precision Mechanism!
-    pos: [7.25, 18.85]
+    pos: [7.25, 20.15]
     icon: extrastorage:neural_processor
     shape: rsquare
     deps:
@@ -852,7 +897,7 @@ sections:
   - id: 2B000000000000BD
     title: 256k Storage Disk
     desc: First ExtraStorage mega-capacity tier.
-    pos: [8.7, 18.85]
+    pos: [8.7, 20.15]
     icon: extrastorage:disk_256k
     shape: rsquare
     deps:
@@ -862,7 +907,7 @@ sections:
   - id: 2B000000000000BE
     title: 1024k Storage Disk
     desc: Million-item digital disk.
-    pos: [10.15, 18.85]
+    pos: [10.15, 20.15]
     icon: extrastorage:disk_1024k
     shape: rsquare
     deps:
@@ -872,7 +917,7 @@ sections:
   - id: 2B000000000000BF
     title: 4096k Storage Disk
     desc: Massive multi-million item storage.
-    pos: [11.6, 18.85]
+    pos: [11.6, 20.15]
     icon: extrastorage:disk_4096k
     shape: rsquare
     deps:
@@ -882,7 +927,7 @@ sections:
   - id: 2B000000000000C0
     title: 16384k Storage Disk
     desc: Endgame hoarders' dream — 16 million items in a single slot.
-    pos: [13.05, 18.85]
+    pos: [13.05, 20.15]
     icon: extrastorage:disk_16384k
     shape: rsquare
     deps:
@@ -892,7 +937,7 @@ sections:
   - id: 2B000000000000C1
     title: Elite Importer
     desc: Cable Tiers — Brass & Electron Tube multi-slot high-speed importer.
-    pos: [0.0, 20.15]
+    pos: [0.0, 21.45]
     icon: cabletiers:elite_importer
     deps:
     - 2B000000000000B8
@@ -902,7 +947,7 @@ sections:
   - id: 2B000000000000C2
     title: Ultra Importer
     desc: Cable Tiers — Precision Mechanism stack-per-tick throughput.
-    pos: [1.45, 20.15]
+    pos: [1.45, 21.45]
     icon: cabletiers:ultra_importer
     deps:
     - 2B000000000000C1
@@ -911,7 +956,7 @@ sections:
   - id: 2B000000000000C3
     title: Mega Importer
     desc: Cable Tiers — Sturdy Sheet & Neural Processor extreme import speed.
-    pos: [2.9, 20.15]
+    pos: [2.9, 21.45]
     icon: cabletiers:mega_importer
     deps:
     - 2B000000000000C2
@@ -920,7 +965,7 @@ sections:
   - id: 2B000000000000C4
     title: Elite Autocrafter
     desc: Cable Tiers — Upgraded multi-speed autocrafter.
-    pos: [4.35, 20.15]
+    pos: [4.35, 21.45]
     icon: cabletiers:elite_autocrafter
     deps:
     - 2B000000000000B8
@@ -930,7 +975,7 @@ sections:
   - id: 2B000000000000C5
     title: Mega Autocrafter
     desc: Cable Tiers — Endgame parallel crafting monster.
-    pos: [5.8, 20.15]
+    pos: [5.8, 21.45]
     icon: cabletiers:mega_autocrafter
     shape: rsquare
     deps:
@@ -940,7 +985,7 @@ sections:
   - id: 2B000000000000C6
     title: Diamond Crafter
     desc: High-speed, high-slot autocrafter upgrade.
-    pos: [7.25, 20.15]
+    pos: [7.25, 21.45]
     icon: extrastorage:diamond_crafter
     deps:
     - 2B000000000000BC
@@ -949,12 +994,48 @@ sections:
   - id: 2B000000000000C7
     title: Netherite Crafter
     desc: Blazing-fast endgame autocrafter with massive pattern capacity.
-    pos: [8.7, 20.15]
+    pos: [8.7, 21.45]
     icon: extrastorage:netherite_crafter
     deps:
     - 2B000000000000C6
     task_id: 3B000000000000C7
     item: extrastorage:netherite_crafter
+  - key: es_fluid_16384b
+    title: 16,384B Fluid Disk
+    desc: ExtraStorage bulk fluid disk powered by Neural Processors.
+    pos: [0.0, 22.75]
+    icon: extrastorage:disk_16384b_fluid
+    shape: rsquare
+    deps:
+    - 2B000000000000BC
+    item: extrastorage:disk_16384b_fluid
+  - key: es_fluid_65536b
+    title: 65,536B Fluid Disk
+    desc: High-capacity ExtraStorage fluid disk for industrial refineries.
+    pos: [1.45, 22.75]
+    icon: extrastorage:disk_65536b_fluid
+    shape: rsquare
+    deps:
+    - es_fluid_16384b
+    item: extrastorage:disk_65536b_fluid
+  - key: es_fluid_262144b
+    title: 262,144B Fluid Disk
+    desc: Massive fluid storage disk for late-game fuel & chemical loops.
+    pos: [2.9, 22.75]
+    icon: extrastorage:disk_262144b_fluid
+    shape: rsquare
+    deps:
+    - es_fluid_65536b
+    item: extrastorage:disk_262144b_fluid
+  - key: es_fluid_1048576b
+    title: 1,048,576B Fluid Disk
+    desc: Ultimate ExtraStorage fluid disk — over one million buckets on one drive.
+    pos: [4.35, 22.75]
+    icon: extrastorage:disk_1048576b_fluid
+    shape: rsquare
+    deps:
+    - es_fluid_262144b
+    item: extrastorage:disk_1048576b_fluid
 - id: ind_ch3_wireless
   banner:
     id: ind_ch3_wireless
@@ -962,13 +1043,13 @@ sections:
     title: Wireless, Cross-Type & Dimensional
     subtitle: Universal Grid, Energy/Source Disks & Dimension Card
     icon: rsinfinitybooster:dimension_card
-    y: 21.85
+    y: 24.45
     hover: Go fully wireless across dimensions, store FE & Ars Nouveau Source on RS2 disks, and cook straight from storage.
   quests:
   - id: 2B000000000000C8
     title: Wireless Transmitter
     desc: Broadcasts your RS2 network locally using Create Redstone Links.
-    pos: [0.0, 23.1]
+    pos: [0.0, 25.7]
     icon: refinedstorage:wireless_transmitter
     shape: rsquare
     deps:
@@ -979,7 +1060,7 @@ sections:
   - id: 2B000000000000C9
     title: Wireless Grid
     desc: Pocket access to your entire storage network.
-    pos: [1.45, 23.1]
+    pos: [1.45, 25.7]
     icon: refinedstorage:wireless_grid
     shape: rsquare
     deps:
@@ -989,7 +1070,7 @@ sections:
   - id: 2B000000000000CA
     title: Wireless Crafting Grid
     desc: Quartz Arsenal — Full 3x3 crafting anywhere inside wireless range.
-    pos: [2.9, 23.1]
+    pos: [2.9, 25.7]
     icon: refinedstorage_quartz_arsenal:wireless_crafting_grid
     shape: rsquare
     deps:
@@ -999,7 +1080,7 @@ sections:
   - id: 2B000000000000CB
     title: Wireless Universal Grid
     desc: Universal Grid — Switches between Grid, Crafting, Pattern & Autocrafting Monitor in one device!
-    pos: [4.35, 23.1]
+    pos: [4.35, 25.7]
     icon: universalgrid:wireless_universal_grid
     shape: rsquare
     deps:
@@ -1009,7 +1090,7 @@ sections:
   - id: 2B000000000000CC
     title: Infinity Range Booster
     desc: Mechanical Crafted unlimited same-dimension range (power-gated at 512 FE/t!).
-    pos: [5.8, 23.1]
+    pos: [5.8, 25.7]
     icon: rsinfinitybooster:infinity_card
     shape: rsquare
     deps:
@@ -1019,7 +1100,7 @@ sections:
   - id: 2B000000000000CD
     title: Dimension Card
     desc: Mechanical Crafted cross-dimensional RS2 access (power-gated at 2,048 FE/t!).
-    pos: [7.25, 23.1]
+    pos: [7.25, 25.7]
     icon: rsinfinitybooster:dimension_card
     shape: rsquare
     deps:
@@ -1029,7 +1110,7 @@ sections:
   - id: 2B000000000000CE
     title: Wireless Cooking Pot
     desc: 'Refined Delight — Light Culinary bridge: cook Farmer''s Delight meals straight from RS2!'
-    pos: [0.0, 24.4]
+    pos: [0.0, 27.0]
     icon: refineddelight:wireless_cooking_pot
     deps:
     - 2B000000000000C8
@@ -1038,7 +1119,7 @@ sections:
   - id: 2B000000000000CF
     title: 64k Energy Disk
     desc: Refined Types — Store Forge Energy directly inside your RS2 Disk Drive!
-    pos: [2.9, 24.4]
+    pos: [0.0, 28.3]
     icon: refinedtypes:64k_energy_storage_disk
     deps:
     - 2B000000000000AB
@@ -1048,16 +1129,16 @@ sections:
   - id: 2B000000000000D0
     title: 1024k Energy Disk
     desc: Refined Types — Massive digital FE battery bank.
-    pos: [4.35, 24.4]
+    pos: [2.9, 28.3]
     icon: refinedtypes:1024k_energy_storage_disk
     deps:
-    - 2B000000000000CF
+    - rt_energy_256k
     task_id: 3B000000000000D0
     item: refinedtypes:1024k_energy_storage_disk
   - id: 2B000000000000D1
     title: 64B Source Disk
     desc: 'Refined Types — Light bridge to Ars Nouveau: store Source inside your RS2 network!'
-    pos: [5.8, 24.4]
+    pos: [0.0, 29.6]
     icon: refinedtypes:64b_source_storage_disk
     deps:
     - 2B000000000000AB
@@ -1067,9 +1148,117 @@ sections:
   - id: 2B000000000000D2
     title: 1024B Source Disk
     desc: Refined Types — Endgame Ars Nouveau Source archive on a single disk.
-    pos: [7.25, 24.4]
+    pos: [2.9, 29.6]
     icon: refinedtypes:1024b_source_storage_disk
     deps:
-    - 2B000000000000D1
+    - rt_source_256b
     task_id: 3B000000000000D2
     item: refinedtypes:1024b_source_storage_disk
+  - key: rt_energy_256k
+    title: 256k Energy Disk
+    desc: Stores 256k FE directly inside your RS2 disk drive.
+    pos: [1.45, 28.3]
+    icon: refinedtypes:256k_energy_storage_disk
+    shape: rsquare
+    deps:
+    - 2B000000000000CF
+    item: refinedtypes:256k_energy_storage_disk
+  - key: rt_energy_8192k
+    title: 8,192k Energy Disk
+    desc: High-capacity FE storage disk for heavy Create/RS power grids.
+    pos: [4.35, 28.3]
+    icon: refinedtypes:8192k_energy_storage_disk
+    shape: rsquare
+    deps:
+    - 2B000000000000D0
+    item: refinedtypes:8192k_energy_storage_disk
+  - key: rt_energy_65536k
+    title: 65,536k Energy Disk
+    desc: Industrial-scale FE storage disk.
+    pos: [5.8, 28.3]
+    icon: refinedtypes:65536k_energy_storage_disk
+    shape: rsquare
+    deps:
+    - rt_energy_8192k
+    item: refinedtypes:65536k_energy_storage_disk
+  - key: rt_energy_262144k
+    title: 262,144k Energy Disk
+    desc: Massive energy buffer disk for nuclear & diesel plants.
+    pos: [7.25, 28.3]
+    icon: refinedtypes:262144k_energy_storage_disk
+    shape: rsquare
+    deps:
+    - rt_energy_65536k
+    item: refinedtypes:262144k_energy_storage_disk
+  - key: rt_energy_1048576k
+    title: 1,048,576k Energy Disk
+    desc: Over 1 billion FE stored inside a single RS2 drive slot.
+    pos: [8.7, 28.3]
+    icon: refinedtypes:1048576k_energy_storage_disk
+    shape: rsquare
+    deps:
+    - rt_energy_262144k
+    item: refinedtypes:1048576k_energy_storage_disk
+  - key: rt_energy_8388608k
+    title: 8,388,608k Energy Disk
+    desc: Top-tier survival FE disk from Refined Types.
+    pos: [10.15, 28.3]
+    icon: refinedtypes:8388608k_energy_storage_disk
+    shape: rsquare
+    deps:
+    - rt_energy_1048576k
+    item: refinedtypes:8388608k_energy_storage_disk
+  - key: rt_source_256b
+    title: 256B Source Disk
+    desc: Stores 256 jars of Ars Nouveau Source in your RS2 network.
+    pos: [1.45, 29.6]
+    icon: refinedtypes:256b_source_storage_disk
+    shape: rsquare
+    deps:
+    - 2B000000000000D1
+    item: refinedtypes:256b_source_storage_disk
+  - key: rt_source_8192b
+    title: 8,192B Source Disk
+    desc: Large Ars Nouveau Source storage disk for big magical factories.
+    pos: [4.35, 29.6]
+    icon: refinedtypes:8192b_source_storage_disk
+    shape: rsquare
+    deps:
+    - 2B000000000000D2
+    item: refinedtypes:8192b_source_storage_disk
+  - key: rt_source_65536b
+    title: 65,536B Source Disk
+    desc: Industrial-scale Ars Nouveau Source buffer disk.
+    pos: [5.8, 29.6]
+    icon: refinedtypes:65536b_source_storage_disk
+    shape: rsquare
+    deps:
+    - rt_source_8192b
+    item: refinedtypes:65536b_source_storage_disk
+  - key: rt_source_262144b
+    title: 262,144B Source Disk
+    desc: Massive Source disk for endgame Ars automation.
+    pos: [7.25, 29.6]
+    icon: refinedtypes:262144b_source_storage_disk
+    shape: rsquare
+    deps:
+    - rt_source_65536b
+    item: refinedtypes:262144b_source_storage_disk
+  - key: rt_source_1048576b
+    title: 1,048,576B Source Disk
+    desc: Over 1 million jars of Source on one disk.
+    pos: [8.7, 29.6]
+    icon: refinedtypes:1048576b_source_storage_disk
+    shape: rsquare
+    deps:
+    - rt_source_262144b
+    item: refinedtypes:1048576b_source_storage_disk
+  - key: rt_source_8388608b
+    title: 8,388,608B Source Disk
+    desc: Top-tier survival Ars Source disk from Refined Types.
+    pos: [10.15, 29.6]
+    icon: refinedtypes:8388608b_source_storage_disk
+    shape: rsquare
+    deps:
+    - rt_source_1048576b
+    item: refinedtypes:8388608b_source_storage_disk
