@@ -330,7 +330,7 @@ land_r2 = [
     (
         "Flutter",
         "alexsmobs:spawn_egg_flutter",
-        "Alex's Mobs — Tame with Bonemeal or Flowers in lush caves.",
+        "Alex's Mobs — Tame in Lush Caves by feeding 4-6 different kinds of flowers (no repeats; right-click with a Flower Pot to pot it).",
         "flutter",
         am_crits("alexsmobs:flutter"),
     ),
@@ -1229,7 +1229,7 @@ axolotl_variants = [
 for idx, (name, variant_id, d) in enumerate(axolotl_variants):
     r = idx // 10
     c = idx % 10
-    comp = {"mavapi:axolotl/variant": variant_id}
+    comp = {"minecraft:bucket_entity_data": {"variant": variant_id}}
     icon_obj = {"id": "minecraft:axolotl_bucket", "count": 1, "components": comp}
     add_quest(
         ch3,
@@ -1592,13 +1592,24 @@ def write_chapter(filename, cid, order_idx, icon_id, qlist, images):
             for did in q["deps"]:
                 lines.append(f'\t\t\t\t"{did}"')
             lines.append("\t\t\t]")
+        def emit_components(comp_dict, indent):
+            lines.append(f"{indent}components: {{")
+            for ck, cv in comp_dict.items():
+                if isinstance(cv, dict):
+                    lines.append(f'{indent}\t"{ck}": {{')
+                    for nk, nv in cv.items():
+                        nv_str = f'"{nv}"' if isinstance(nv, str) else str(nv)
+                        lines.append(f"{indent}\t\t{nk}: {nv_str}")
+                    lines.append(f"{indent}\t}}")
+                else:
+                    cv_str = f'"{cv}"' if isinstance(cv, str) else str(cv)
+                    lines.append(f'{indent}\t"{ck}": {cv_str}')
+            lines.append(f"{indent}}}")
+
         lines.append("\t\t\ticon: {")
         if isinstance(q["icon"], dict):
             if q["icon"].get("components"):
-                lines.append("\t\t\t\tcomponents: {")
-                for ck, cv in q["icon"]["components"].items():
-                    lines.append(f'\t\t\t\t\t"{ck}": "{cv}"')
-                lines.append("\t\t\t\t}")
+                emit_components(q["icon"]["components"], "\t\t\t\t")
             lines.append(f"\t\t\t\tcount: {q['icon'].get('count', 1)}")
             lines.append(f'\t\t\t\tid: "{q["icon"]["id"]}"')
         else:
@@ -1617,10 +1628,7 @@ def write_chapter(filename, cid, order_idx, icon_id, qlist, images):
         elif t["type"] == "item":
             lines.append("\t\t\t\titem: {")
             if t.get("components"):
-                lines.append("\t\t\t\t\tcomponents: {")
-                for ck, cv in t["components"].items():
-                    lines.append(f'\t\t\t\t\t\t"{ck}": "{cv}"')
-                lines.append("\t\t\t\t\t}")
+                emit_components(t["components"], "\t\t\t\t\t")
             lines.append(f"\t\t\t\t\tcount: {t['count']}")
             lines.append(f'\t\t\t\t\tid: "{t["item"]}"')
             lines.append("\t\t\t\t}")

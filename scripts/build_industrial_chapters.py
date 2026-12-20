@@ -2589,7 +2589,7 @@ q_sail = add_item_quest(
     "Ship Cotton Sail",
     DX * 0,
     4.2,
-    "smallships:sail",
+    "smallships:cotton_sails",
     shape="rsquare",
     deps=[q_alloy],
     desc="Create-integrated using White Sails and rope.",

@@ -98,7 +98,9 @@ def main():
             item_ids.add(iid)
         for eid in re.findall(r'to_observe:\s*"([a-z0-9_]+:[a-z0-9_/]+)"', txt):
             entity_ids.add(eid)
-        for av in re.findall(r'"mavapi:axolotl/variant":\s*"([a-z0-9_]+:[a-z0-9_]+)"', txt):
+        for av in re.findall(
+            r'(?:"mavapi:axolotl/variant"|variant):\s*"([a-z0-9_]+:[a-z0-9_]+)"', txt
+        ):
             axolotl_variants.add(av)
         item_task_count += len(re.findall(r'type:\s*"item"', txt))
         obs_task_count += len(re.findall(r'type:\s*"observation"', txt))

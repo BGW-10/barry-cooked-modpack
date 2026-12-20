@@ -188,7 +188,7 @@
 			]
 			hide_dependency_lines: true
 			icon: {
-				id: "smallships:sail"
+				id: "smallships:cotton_sails"
 			}
 			id: "2B0000000000010D"
 			shape: "rsquare"
@@ -197,7 +197,7 @@
 					id: "3B0000000000010D"
 					item: {
 						count: 1
-						id: "smallships:sail"
+						id: "smallships:cotton_sails"
 					}
 					type: "item"
 				}

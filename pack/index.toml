@@ -110,7 +110,7 @@ hash = "eb6ad510e906fd3e9de5300df946485a2741f16c2f04758139383283b8be51a7"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/land_and_sky_safari.snbt"
-hash = "8c014eb72b228bdd43d9693cbd3967c7f84eb2b7d64a603885d925ce3cf4cc42"
+hash = "3450a4a540a6c173d7003c6ab903cee4cbfb07f77f87a190721138c4390efd4e"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/logistics_rails_and_automation.snbt"
@@ -122,11 +122,11 @@ hash = "3561a90e69f75cee3fbb86eee363f7dfc5fdb0b3006a32e43f09e18544df0e7f"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/menagerie_and_wildlife.snbt"
-hash = "6c96e31151154c199dead02d9f4dc8ccace59c1b4a401818d17b4c050dd6e923"
+hash = "802215ee3fdf5c4cf854bd456df47a28621491c7466fa9ed6fa7f29c0baec4cd"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ocean_and_reef_encyclopedia.snbt"
-hash = "d7f3d24514334766d84d84fd71b517cf1796ff8311e32a111a4c56960d7f0ab3"
+hash = "c3533d988870fabc5a5e56e14569644d49add7a5d2e766a4aa4ced3aec8a259a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/power_oil_and_nuclear.snbt"
@@ -134,7 +134,7 @@ hash = "e01fbd9ee3a1ddfa73142741fd71d1466ea3106ff6ea4b405d264c3120b4d6c0"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/skies_seas_and_master_engineering.snbt"
-hash = "0e6bc8488324e17a807fb920089b950291974bf761e0373c506e1a3f10ba4dfa"
+hash = "4a656df56d3f3c51051a2121b0d0a0057fd73acac9395e0a439db0d8a7665207"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/storage_and_digital_networks.snbt"
@@ -146,7 +146,7 @@ hash = "79c8dddc440c060e18657374b41a132b3ed4b5431051f4781b0b26549e6476c2"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "14854aa4a8fe6972c50351c171ae3fcab7f6518bf6c6d82f169e769af9a6f3dd"
+hash = "d2ebddce289782ef50c1f20a1f1f761e36d876ce7278e129b20834cc76c9fef7"
 
 [[files]]
 file = "config/geo_mod/geo_mod.json"
@@ -307,6 +307,10 @@ hash = "9d465e463e783f4fa276ad4794680a0ce4c3b158eeb0bfffaac5593ec7600cac"
 [[files]]
 file = "config/yosbr/config/jade/jade.json"
 hash = "2fbe3a250a605a61f2590be7ad40e6997543fa367a818a56e4555cbf2fe35ec5"
+
+[[files]]
+file = "config/yosbr/config/sodium-extra-options.json"
+hash = "4af1bd00465193f9d6bee2137303c8fa6c56306046e960317041c763db9ced33"
 
 [[files]]
 file = "config/yosbr/config/xaero/minimap/default_radar_categories_client.json"
@@ -4648,8 +4652,36 @@ file = "resourcepacks/barry_cooked_resources/assets/emi/recipe/filters/barry_coo
 hash = "189485ee6dcc20e5f0d5204b6d02920a7eb0868d22c15743cad1fd008ffdbde5"
 
 [[files]]
+file = "resourcepacks/barry_cooked_resources/assets/hybrid_aquatic/models/item/argonaut_spawn_egg.json"
+hash = "d2d67b22443c23da9188100f1a63ddf1f7ec4e0e4a3dcc4e6a1d04d87b2213ef"
+
+[[files]]
+file = "resourcepacks/barry_cooked_resources/assets/minecraft/models/item/redstone_torch.json"
+hash = "57352152eeda71b1fc92ab83831abc373f66eb7845acab13f0b0b5a44c133920"
+
+[[files]]
+file = "resourcepacks/barry_cooked_resources/assets/minecraft/models/item/soul_torch.json"
+hash = "3e8a41fe95f3f94de316ca0b3014b6b76053ca70aa9e8bbfc60c1ecfdd9183ac"
+
+[[files]]
+file = "resourcepacks/barry_cooked_resources/assets/minecraft/models/item/torch.json"
+hash = "4c02a60e7089d380f7815283d8f288b45f33ece944e5d1fdd47b9f5bd1f20e12"
+
+[[files]]
 file = "resourcepacks/barry_cooked_resources/assets/minecraft/sounds.json"
 hash = "1fb8356669a3d2500cbdb8c7f7c4a90d2d6f88a5a52dda1dc69dbbcaf57caa35"
+
+[[files]]
+file = "resourcepacks/barry_cooked_resources/assets/minecraft/textures/item/redstone_torch.png"
+hash = "5e454c7720c41f05501ce45d6dcfc046dd25262942fbdeff0693ac60261319df"
+
+[[files]]
+file = "resourcepacks/barry_cooked_resources/assets/minecraft/textures/item/soul_torch.png"
+hash = "d66897f5ec44b9b8efd2ee569cadf69f4153c6f1874f7e3c0dccd94fb1b3b314"
+
+[[files]]
+file = "resourcepacks/barry_cooked_resources/assets/minecraft/textures/item/torch.png"
+hash = "61711d6381a3f45cf729a72f0326a239a497aa6b6ef2a08f81e2efb2d74a0a09"
 
 [[files]]
 file = "resourcepacks/barry_cooked_resources/pack.mcmeta"
