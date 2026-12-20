@@ -1,0 +1,555 @@
+id: 1B00000000000001
+filename: mechanical_foundations
+title: Mechanical Foundations
+subtitle: Master Create 6's Andesite, Copper/Steam, and Brass Ages plus workshop addons.
+icon: create:precision_mechanism
+default_quest_shape: circle
+default_hide_dependency_lines: false
+orthogonal_layout: true
+sections:
+- id: ind_ch1_andesite
+  banner:
+    id: ind_ch1_andesite
+    theme: brass
+    title: Andesite Age Foundations
+    subtitle: Kinetic Power, Pressing & Rolling
+    icon: create:andesite_alloy
+    y: 0.0
+    hover: 'Start Create 6: craft Andesite Alloy, generate rotation, and unlock the Mechanical Press & Rolling Mill (manual
+      hammers/wire cutters are disabled).'
+  quests:
+  - id: 2B00000000000001
+    title: Andesite Alloy
+    desc: The backbone of early Create machinery. Craft from Andesite and Iron/Zinc Nuggets.
+    pos: [0.0, 1.25]
+    icon: create:andesite_alloy
+    shape: rsquare
+    task_id: 3B00000000000001
+    item: create:andesite_alloy
+  - id: 2B00000000000002
+    title: Water Wheel
+    desc: Steady, renewable rotational power from flowing water.
+    pos: [1.45, 1.25]
+    icon: create:water_wheel
+    shape: rsquare
+    deps:
+    - 2B00000000000001
+    task_id: 3B00000000000002
+    item: create:water_wheel
+  - id: 2B00000000000003
+    title: Large Water Wheel
+    desc: High-torque water wheel for heavier early factory setups.
+    pos: [2.9, 1.25]
+    icon: create:large_water_wheel
+    shape: rsquare
+    deps:
+    - 2B00000000000002
+    task_id: 3B00000000000003
+    item: create:large_water_wheel
+  - id: 2B00000000000004
+    title: Mechanical Press
+    desc: Unlocks all metal sheets! Diesel Generators' manual hand-hammer is disabled so the Press stays your milestone.
+    pos: [4.35, 1.25]
+    icon: create:mechanical_press
+    shape: rsquare
+    deps:
+    - 2B00000000000003
+    task_id: 3B00000000000004
+    item: create:mechanical_press
+  - id: 2B00000000000005
+    title: Rolling Mill
+    desc: Unlocks all metal rods & wires! Diesel Generators' wire cutters and Silent Gear's iron rod recipe are disabled.
+    pos: [5.8, 1.25]
+    icon: createaddition:rolling_mill
+    shape: rsquare
+    deps:
+    - 2B00000000000004
+    task_id: 3B00000000000005
+    item: createaddition:rolling_mill
+  - id: 2B00000000000006
+    title: Mechanical Mixer
+    desc: Required for mixing Andesite Alloy cheaply, Brass Ingots, food, and potions inside a Basin.
+    pos: [7.25, 1.25]
+    icon: create:mechanical_mixer
+    shape: rsquare
+    deps:
+    - 2B00000000000005
+    task_id: 3B00000000000006
+    item: create:mechanical_mixer
+  - id: 2B00000000000007
+    title: Millstone
+    desc: Grinds wheat into flour, cobble into gravel, and quartz into Refined Storage silicon.
+    pos: [8.7, 1.25]
+    icon: create:millstone
+    shape: rsquare
+    deps:
+    - 2B00000000000006
+    task_id: 3B00000000000007
+    item: create:millstone
+  - id: 2B00000000000008
+    title: Mechanical Saw
+    desc: Automatically fells trees and cuts logs, planks, and stripped wood.
+    pos: [10.15, 1.25]
+    icon: create:mechanical_saw
+    shape: rsquare
+    deps:
+    - 2B00000000000007
+    task_id: 3B00000000000008
+    item: create:mechanical_saw
+  - id: 2B00000000000009
+    title: Belt Connector
+    desc: Link shafts horizontally or diagonally to move items and transmit rotation.
+    pos: [0.0, 2.55]
+    icon: create:belt_connector
+    deps:
+    - 2B00000000000001
+    task_id: 3B00000000000009
+    item: create:belt_connector
+  - id: 2B0000000000000A
+    title: Depot
+    desc: Holds a single stack under Presses, Spouts, Deployers, and Fans.
+    pos: [1.45, 2.55]
+    icon: create:depot
+    deps:
+    - 2B00000000000009
+    task_id: 3B0000000000000A
+    item: create:depot
+  - id: 2B0000000000000B
+    title: Windmill Bearing
+    desc: Attach sails or wool blocks for massive, scalable rotational stress capacity.
+    pos: [2.9, 2.55]
+    icon: create:windmill_bearing
+    deps:
+    - 2B00000000000003
+    task_id: 3B0000000000000B
+    item: create:windmill_bearing
+  - id: 2B0000000000000C
+    title: Engineer's Wrench
+    desc: Rotate, configure, and instantly pick up Create blocks.
+    pos: [4.35, 2.55]
+    icon: create:wrench
+    deps:
+    - 2B00000000000004
+    task_id: 3B0000000000000C
+    item: create:wrench
+  - id: 2B0000000000000D
+    title: Engineer's Goggles
+    desc: Inspect Stress Units, RPM, tank volumes, and machine contents on look.
+    pos: [5.8, 2.55]
+    icon: create:goggles
+    deps:
+    - 2B00000000000005
+    task_id: 3B0000000000000D
+    item: create:goggles
+  - id: 2B0000000000000E
+    title: Encased Fan
+    desc: Bulk washing, blasting, smoking, and haunting items with water, lava, fire, or soul fire.
+    pos: [7.25, 2.55]
+    icon: create:encased_fan
+    deps:
+    - 2B00000000000006
+    task_id: 3B0000000000000E
+    item: create:encased_fan
+  - id: 2B0000000000000F
+    title: Chute
+    desc: Simple vertical item hopper that pulls from inventories above.
+    pos: [8.7, 2.55]
+    icon: create:chute
+    deps:
+    - 2B00000000000007
+    task_id: 3B0000000000000F
+    item: create:chute
+  - id: 2B00000000000010
+    title: Mechanical Drill
+    desc: Breaks blocks for cobble generators, tunnel bores, and quarry contraptions.
+    pos: [10.15, 2.55]
+    icon: create:mechanical_drill
+    deps:
+    - 2B00000000000008
+    task_id: 3B00000000000010
+    item: create:mechanical_drill
+- id: ind_ch1_copper
+  banner:
+    id: ind_ch1_copper
+    theme: brass
+    title: Copper & Steam Engineering
+    subtitle: Fluid Pipes, Spouts & Boilers
+    icon: create:copper_sheet
+    y: 4.25
+    hover: Move fluids, build high-output Steam Engines, and equip your first Copper Backtank.
+  quests:
+  - id: 2B00000000000011
+    title: Copper Casing
+    desc: Apply a Copper Ingot to stripped wood to unlock fluid logistics.
+    pos: [0.0, 5.5]
+    icon: create:copper_casing
+    shape: rsquare
+    deps:
+    - 2B00000000000004
+    hide_dependency_lines: true
+    task_id: 3B00000000000011
+    item: create:copper_casing
+  - id: 2B00000000000012
+    title: Fluid Pipe
+    desc: Transports water, lava, milk, oil, biofuels, and experience.
+    pos: [1.45, 5.5]
+    icon: create:fluid_pipe
+    shape: rsquare
+    deps:
+    - 2B00000000000011
+    task_id: 3B00000000000012
+    item: create:fluid_pipe
+  - id: 2B00000000000013
+    title: Mechanical Pump
+    desc: Drives fluid direction and pressure along your pipe network.
+    pos: [2.9, 5.5]
+    icon: create:mechanical_pump
+    shape: rsquare
+    deps:
+    - 2B00000000000012
+    task_id: 3B00000000000013
+    item: create:mechanical_pump
+  - id: 2B00000000000014
+    title: Fluid Tank
+    desc: Stackable multiblock fluid storage and the body of every Steam Engine boiler.
+    pos: [4.35, 5.5]
+    icon: create:fluid_tank
+    shape: rsquare
+    deps:
+    - 2B00000000000013
+    task_id: 3B00000000000014
+    item: create:fluid_tank
+  - id: 2B00000000000015
+    title: Steam Engine
+    desc: Heat a Fluid Tank filled with water over campfires or Blaze Burners for huge SU!
+    pos: [5.8, 5.5]
+    icon: create:steam_engine
+    shape: rsquare
+    deps:
+    - 2B00000000000014
+    task_id: 3B00000000000015
+    item: create:steam_engine
+  - id: 2B00000000000016
+    title: Spout
+    desc: Fills buckets, bottles, and Sequenced Assembly items with fluids.
+    pos: [7.25, 5.5]
+    icon: create:spout
+    deps:
+    - 2B00000000000015
+    task_id: 3B00000000000016
+    item: create:spout
+  - id: 2B00000000000017
+    title: Hose Pulley
+    desc: Drains or fills large fluid pools (10,000+ source blocks count as infinite!).
+    pos: [8.7, 5.5]
+    icon: create:hose_pulley
+    deps:
+    - 2B00000000000016
+    task_id: 3B00000000000017
+    item: create:hose_pulley
+  - id: 2B00000000000018
+    title: Copper Backtank
+    desc: Store pressurized air for diving helmets, Extendo Grips, and your Jetpack upgrade.
+    pos: [0.0, 6.8]
+    icon: create:copper_backtank
+    deps:
+    - 2B00000000000011
+    task_id: 3B00000000000018
+    item: create:copper_backtank
+  - id: 2B00000000000019
+    title: Item Drain
+    desc: Empties fluid containers into pipes or tanks below.
+    pos: [1.45, 6.8]
+    icon: create:item_drain
+    deps:
+    - 2B00000000000012
+    task_id: 3B00000000000019
+    item: create:item_drain
+- id: ind_ch1_brass
+  banner:
+    id: ind_ch1_brass
+    theme: brass
+    title: Brass & Precision Age
+    subtitle: Sequenced Assembly, Crafters & Crushing
+    icon: create:precision_mechanism
+    y: 8.5
+    hover: Capture a Blaze, mix Brass, and build Precision Mechanisms, Deployers, Crafters & Crushing Wheels.
+  quests:
+  - id: 2B0000000000001A
+    title: Blaze Burner
+    desc: Right-click a Blaze or Blaze Spawner with an Empty Blaze Burner to heat Basins and boilers.
+    pos: [0.0, 9.75]
+    icon: create:blaze_burner
+    shape: rsquare
+    deps:
+    - 2B00000000000006
+    hide_dependency_lines: true
+    task_id: 3B0000000000001A
+    item: create:blaze_burner
+  - id: 2B0000000000001B
+    title: Brass Ingot
+    desc: Heated-mix Copper and Zinc to unlock Create's smartest machines.
+    pos: [1.45, 9.75]
+    icon: create:brass_ingot
+    shape: rsquare
+    deps:
+    - 2B0000000000001A
+    task_id: 3B0000000000001B
+    item: create:brass_ingot
+  - id: 2B0000000000001C
+    title: Brass Casing
+    desc: Foundation of Precision Age machinery, Modular Routers, and Refined Storage 2 casings.
+    pos: [2.9, 9.75]
+    icon: create:brass_casing
+    shape: rsquare
+    deps:
+    - 2B0000000000001B
+    task_id: 3B0000000000001C
+    item: create:brass_casing
+  - id: 2B0000000000001D
+    title: Polished Rose Quartz
+    desc: Polish Rose Quartz with shaped Sand Paper (2x2 SS/PP) for Electron Tubes.
+    pos: [4.35, 9.75]
+    icon: create:polished_rose_quartz
+    shape: rsquare
+    deps:
+    - 2B0000000000001C
+    task_id: 3B0000000000001D
+    item: create:polished_rose_quartz
+  - id: 2B0000000000001E
+    title: Electron Tube
+    desc: Core circuit component across Create, RS2 processors, and Modular Routers.
+    pos: [5.8, 9.75]
+    icon: create:electron_tube
+    shape: rsquare
+    deps:
+    - 2B0000000000001D
+    task_id: 3B0000000000001E
+    item: create:electron_tube
+  - id: 2B0000000000001F
+    title: Precision Mechanism
+    desc: Sequenced Assembly masterpiece — unlocks high-tier Create, aircraft, and RS2 recipes.
+    pos: [7.25, 9.75]
+    icon: create:precision_mechanism
+    shape: rsquare
+    deps:
+    - 2B0000000000001E
+    task_id: 3B0000000000001F
+    item: create:precision_mechanism
+  - id: 2B00000000000020
+    title: Deployer
+    desc: Automates right-click placement, crafting steps, and Sequenced Assembly lines.
+    pos: [8.7, 9.75]
+    icon: create:deployer
+    shape: rsquare
+    deps:
+    - 2B0000000000001F
+    task_id: 3B00000000000020
+    item: create:deployer
+  - id: 2B00000000000021
+    title: Mechanical Crafter
+    desc: Connect into oversized crafting grids for Crushing Wheels, RS2 Controller, and airplanes.
+    pos: [10.15, 9.75]
+    icon: create:mechanical_crafter
+    shape: rsquare
+    deps:
+    - 2B00000000000020
+    task_id: 3B00000000000021
+    item: create:mechanical_crafter
+  - id: 2B00000000000022
+    title: Crushing Wheel
+    desc: High-efficiency ore doubling & byproduct extraction (including Silent Gear & Meadow ores!).
+    pos: [11.6, 9.75]
+    icon: create:crushing_wheel
+    shape: rsquare
+    deps:
+    - 2B00000000000021
+    task_id: 3B00000000000022
+    item: create:crushing_wheel
+  - id: 2B00000000000023
+    title: Brass Funnel
+    desc: Filtered, exact-count item input/output for belts and inventories.
+    pos: [2.9, 11.05]
+    icon: create:brass_funnel
+    deps:
+    - 2B0000000000001C
+    task_id: 3B00000000000023
+    item: create:brass_funnel
+  - id: 2B00000000000024
+    title: Smart Chute
+    desc: Filtered vertical item mover with stack-size control.
+    pos: [4.35, 11.05]
+    icon: create:smart_chute
+    deps:
+    - 2B00000000000023
+    task_id: 3B00000000000024
+    item: create:smart_chute
+  - id: 2B00000000000025
+    title: Redstone Link
+    desc: Wireless redstone signal transmission used in RS2 wireless tech and Modular Routers.
+    pos: [5.8, 11.05]
+    icon: create:redstone_link
+    deps:
+    - 2B0000000000001E
+    task_id: 3B00000000000025
+    item: create:redstone_link
+  - id: 2B00000000000026
+    title: Mechanical Arm
+    desc: Multi-target robotic arm ideal for feeding Blaze Burners and complex assembly loops.
+    pos: [7.25, 11.05]
+    icon: create:mechanical_arm
+    deps:
+    - 2B0000000000001F
+    task_id: 3B00000000000026
+    item: create:mechanical_arm
+- id: ind_ch1_workshop
+  banner:
+    id: ind_ch1_workshop
+    theme: brass
+    title: Workshop Addons & Decor
+    subtitle: Connected, Encased, Copycats, Escalators & Loaders
+    icon: create:wrench
+    y: 12.75
+    hover: Optional quality-of-life addons, architectural building blocks, escalators, pipe organs, and chunk loaders.
+  quests:
+  - id: 2B00000000000027
+    title: Andesite Chunk Loader
+    desc: 'Create: Power Loader — Keep your starter kinetic plant loaded while rotating.'
+    pos: [0.0, 14.0]
+    icon: create_power_loader:andesite_chunk_loader
+    shape: rsquare
+    deps:
+    - 2B00000000000001
+    hide_dependency_lines: true
+    task_id: 3B00000000000027
+    item: create_power_loader:andesite_chunk_loader
+  - id: 2B00000000000028
+    title: Brass Chunk Loader
+    desc: 'Create: Power Loader — Brass Casing upgrade for configurable 3x3 or 5x5 chunk loading.'
+    pos: [1.45, 14.0]
+    icon: create_power_loader:brass_chunk_loader
+    shape: rsquare
+    deps:
+    - 2B00000000000027
+    task_id: 3B00000000000028
+    item: create_power_loader:brass_chunk_loader
+  - id: 2B00000000000029
+    title: Six-Way Gearbox
+    desc: 'Create: Connected — Compact rotational splitting in all 6 directions.'
+    pos: [2.9, 14.0]
+    icon: create_connected:six_way_gearbox
+    deps:
+    - 2B00000000000001
+    hide_dependency_lines: true
+    task_id: 3B00000000000029
+    item: create_connected:six_way_gearbox
+  - id: 2B0000000000002A
+    title: Overstress Clutch
+    desc: 'Create: Connected — Auto-disconnects a branch if your network overstresses.'
+    pos: [4.35, 14.0]
+    icon: create_connected:overstress_clutch
+    deps:
+    - 2B0000000000001C
+    hide_dependency_lines: true
+    task_id: 3B0000000000002A
+    item: create_connected:overstress_clutch
+  - id: 2B0000000000002B
+    title: Item Silo
+    desc: 'Create: Connected — Vertical alternative to Item Vaults for compact bases.'
+    pos: [5.8, 14.0]
+    icon: create_connected:item_silo
+    deps:
+    - 2B00000000000004
+    hide_dependency_lines: true
+    task_id: 3B0000000000002B
+    item: create_connected:item_silo
+  - id: 2B0000000000002C
+    title: Fluid Vessel
+    desc: 'Create: Connected — Horizontal pressurized fluid tank.'
+    pos: [7.25, 14.0]
+    icon: create_connected:fluid_vessel
+    deps:
+    - 2B00000000000014
+    hide_dependency_lines: true
+    task_id: 3B0000000000002C
+    item: create_connected:fluid_vessel
+  - id: 2B0000000000002D
+    title: Configurable Gearbox
+    desc: Create Encased — Toggle individual gearbox faces on the fly with a Wrench.
+    pos: [8.7, 14.0]
+    icon: createcasing:brass_configurable_gearbox
+    deps:
+    - 2B0000000000001C
+    hide_dependency_lines: true
+    task_id: 3B0000000000002D
+    item: createcasing:brass_configurable_gearbox
+  - id: 2B0000000000002E
+    title: Copycat Block
+    desc: 'Create: Copycats+ — Mimics any block texture for custom factory facades.'
+    pos: [10.15, 14.0]
+    icon: copycats:copycat_block
+    deps:
+    - 2B00000000000001
+    hide_dependency_lines: true
+    task_id: 3B0000000000002E
+    item: copycats:copycat_block
+  - id: 2B0000000000002F
+    title: Andesite Catwalk
+    desc: 'Create: Deco — Industrial catwalks, sheet metal, doors, and decals.'
+    pos: [0.0, 15.3]
+    icon: createdeco:andesite_catwalk
+    deps:
+    - 2B00000000000004
+    hide_dependency_lines: true
+    task_id: 3B0000000000002F
+    item: createdeco:andesite_catwalk
+  - id: 2B00000000000030
+    title: Nixie Board
+    desc: 'Create: Bits ''n'' Bobs — Retro display boards and industrial lamps.'
+    pos: [1.45, 15.3]
+    icon: bits_n_bobs:nixie_board
+    deps:
+    - 2B0000000000001E
+    hide_dependency_lines: true
+    task_id: 3B00000000000030
+    item: bits_n_bobs:nixie_board
+  - id: 2B00000000000031
+    title: Comfort Chair
+    desc: 'Create: Interiors — Cozy seats, chairs, and padded floor tiles for trains and workshops.'
+    pos: [2.9, 15.3]
+    icon: interiors:black_chair
+    deps:
+    - 2B00000000000001
+    hide_dependency_lines: true
+    task_id: 3B00000000000031
+    item: interiors:black_chair
+  - id: 2B00000000000032
+    title: Metal Escalator Steps
+    desc: 'Create: Escalated — Working mechanical escalators and moving walkways.'
+    pos: [4.35, 15.3]
+    icon: escalated:metal_walkway_steps
+    deps:
+    - 2B00000000000004
+    hide_dependency_lines: true
+    task_id: 3B00000000000032
+    item: escalated:metal_walkway_steps
+  - id: 2B00000000000033
+    title: Organ Windchest
+    desc: 'Create: Pipe Organs — Build playable steam-powered pipe organs!'
+    pos: [5.8, 15.3]
+    icon: pipeorgans:windchest
+    deps:
+    - 2B00000000000015
+    hide_dependency_lines: true
+    task_id: 3B00000000000033
+    item: pipeorgans:windchest
+  - id: 2B00000000000034
+    title: Pattern Schematic
+    desc: 'Create: Pattern Schematics — Tile repeatable bridge, wall, and tunnel blueprints.'
+    pos: [7.25, 15.3]
+    icon: create_pattern_schematics:pattern_schematic_and_quill
+    deps:
+    - 2B00000000000001
+    hide_dependency_lines: true
+    task_id: 3B00000000000034
+    item: create_pattern_schematics:pattern_schematic_and_quill

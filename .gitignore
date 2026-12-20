@@ -12,8 +12,10 @@
 !tracked-configs.txt
 !Publish-Pack.bat
 !scripts/
+!quests/
 !pack/
 !.vscode/
+!pyproject.toml
 !ruff.toml
 
 # Ignore Python bytecode inside allowlisted folders

@@ -1,0 +1,1075 @@
+id: 1B00000000000003
+filename: storage_and_digital_networks
+title: Storage & Digital Networks
+subtitle: Progress from Sophisticated Storage to Create-gated Refined Storage 2, autocrafting, and dimensional wireless.
+icon: refinedstorage:controller
+default_quest_shape: circle
+default_hide_dependency_lines: false
+orthogonal_layout: true
+sections:
+- id: ind_ch3_physical
+  banner:
+    id: ind_ch3_physical
+    theme: quartz
+    title: Sophisticated Storage & Backpacks
+    subtitle: Tiered Barrels, Controllers & Stack Upgrades
+    icon: sophisticatedbackpacks:upgrade_base
+    y: 0.0
+    hover: Upgrade every Sophisticated Storage tier (barrels, chests, shulker boxes, tanks & backpacks), then link them to
+      Create via the Brass Storage Controller.
+  quests:
+  - id: 2B00000000000068
+    title: Barrel
+    desc: Sophisticated Barrel — upgradeable, lockable bulk storage. Use Tier Upgrades to promote placed barrels in-world!
+    pos: [0.0, 1.25]
+    icon: sophisticatedstorage:barrel
+    shape: rsquare
+    task_id: 3B00000000000068
+    item: sophisticatedstorage:barrel
+  - id: 2B00000000000069
+    title: Copper Barrel
+    desc: Copper-tier barrel with more slots and upgrade capacity.
+    pos: [1.45, 1.25]
+    icon: sophisticatedstorage:copper_barrel
+    shape: rsquare
+    deps:
+    - 2B00000000000068
+    task_id: 3B00000000000069
+    item: sophisticatedstorage:copper_barrel
+  - id: 2B0000000000006A
+    title: Iron Barrel
+    desc: Iron-tier barrel with more slots and upgrade capacity.
+    pos: [2.9, 1.25]
+    icon: sophisticatedstorage:iron_barrel
+    shape: rsquare
+    deps:
+    - 2B00000000000069
+    task_id: 3B0000000000006A
+    item: sophisticatedstorage:iron_barrel
+  - id: 2B0000000000006B
+    title: Gold Barrel
+    desc: Gold-tier barrel with more slots and upgrade capacity.
+    pos: [4.35, 1.25]
+    icon: sophisticatedstorage:gold_barrel
+    shape: rsquare
+    deps:
+    - 2B0000000000006A
+    task_id: 3B0000000000006B
+    item: sophisticatedstorage:gold_barrel
+  - id: 2B0000000000006C
+    title: Diamond Barrel
+    desc: Diamond-tier barrel with more slots and upgrade capacity.
+    pos: [5.8, 1.25]
+    icon: sophisticatedstorage:diamond_barrel
+    shape: rsquare
+    deps:
+    - 2B0000000000006B
+    task_id: 3B0000000000006C
+    item: sophisticatedstorage:diamond_barrel
+  - id: 2B0000000000006D
+    title: Netherite Barrel
+    desc: Netherite-tier barrel with more slots and upgrade capacity.
+    pos: [7.25, 1.25]
+    icon: sophisticatedstorage:netherite_barrel
+    shape: rsquare
+    deps:
+    - 2B0000000000006C
+    task_id: 3B0000000000006D
+    item: sophisticatedstorage:netherite_barrel
+  - id: 2B0000000000006E
+    title: Limited Barrel
+    desc: Drawer-style single-item barrel with a big front display (1–4 compartments).
+    pos: [8.7, 1.25]
+    icon: sophisticatedstorage:limited_barrel_1
+    task_id: 3B0000000000006E
+    item: sophisticatedstorage:limited_barrel_1
+  - id: 2B0000000000006F
+    title: Packing Tape
+    desc: Tape up a full chest or barrel to move it without spilling its contents.
+    pos: [10.15, 1.25]
+    icon: sophisticatedstorage:packing_tape
+    task_id: 3B0000000000006F
+    item: sophisticatedstorage:packing_tape
+  - id: 2B00000000000070
+    title: Chest
+    desc: Sophisticated Chest — double-able tiered chests that accept the same upgrades as barrels.
+    pos: [0.0, 2.55]
+    icon: sophisticatedstorage:chest
+    shape: rsquare
+    task_id: 3B00000000000070
+    item: sophisticatedstorage:chest
+  - id: 2B00000000000071
+    title: Copper Chest
+    desc: Copper-tier chest with more slots and upgrade capacity.
+    pos: [1.45, 2.55]
+    icon: sophisticatedstorage:copper_chest
+    shape: rsquare
+    deps:
+    - 2B00000000000070
+    task_id: 3B00000000000071
+    item: sophisticatedstorage:copper_chest
+  - id: 2B00000000000072
+    title: Iron Chest
+    desc: Iron-tier chest with more slots and upgrade capacity.
+    pos: [2.9, 2.55]
+    icon: sophisticatedstorage:iron_chest
+    shape: rsquare
+    deps:
+    - 2B00000000000071
+    task_id: 3B00000000000072
+    item: sophisticatedstorage:iron_chest
+  - id: 2B00000000000073
+    title: Gold Chest
+    desc: Gold-tier chest with more slots and upgrade capacity.
+    pos: [4.35, 2.55]
+    icon: sophisticatedstorage:gold_chest
+    shape: rsquare
+    deps:
+    - 2B00000000000072
+    task_id: 3B00000000000073
+    item: sophisticatedstorage:gold_chest
+  - id: 2B00000000000074
+    title: Diamond Chest
+    desc: Diamond-tier chest with more slots and upgrade capacity.
+    pos: [5.8, 2.55]
+    icon: sophisticatedstorage:diamond_chest
+    shape: rsquare
+    deps:
+    - 2B00000000000073
+    task_id: 3B00000000000074
+    item: sophisticatedstorage:diamond_chest
+  - id: 2B00000000000075
+    title: Netherite Chest
+    desc: Netherite-tier chest with more slots and upgrade capacity.
+    pos: [7.25, 2.55]
+    icon: sophisticatedstorage:netherite_chest
+    shape: rsquare
+    deps:
+    - 2B00000000000074
+    task_id: 3B00000000000075
+    item: sophisticatedstorage:netherite_chest
+  - id: 2B00000000000076
+    title: Storage Tool
+    desc: Configure Storage Link/Controller connections and lock slot memory.
+    pos: [8.7, 2.55]
+    icon: sophisticatedstorage:storage_tool
+    task_id: 3B00000000000076
+    item: sophisticatedstorage:storage_tool
+  - id: 2B00000000000077
+    title: Paintbrush
+    desc: Recolor and retexture storage blocks to match your build.
+    pos: [10.15, 2.55]
+    icon: sophisticatedstorage:paintbrush
+    task_id: 3B00000000000077
+    item: sophisticatedstorage:paintbrush
+  - id: 2B00000000000078
+    title: Shulker Box
+    desc: Sophisticated Shulker Box — portable tiered storage that keeps its contents and upgrades when broken.
+    pos: [0.0, 3.85]
+    icon: sophisticatedstorage:shulker_box
+    shape: rsquare
+    task_id: 3B00000000000078
+    item: sophisticatedstorage:shulker_box
+  - id: 2B00000000000079
+    title: Copper Shulker Box
+    desc: Copper-tier shulker box with more slots and upgrade capacity.
+    pos: [1.45, 3.85]
+    icon: sophisticatedstorage:copper_shulker_box
+    shape: rsquare
+    deps:
+    - 2B00000000000078
+    task_id: 3B00000000000079
+    item: sophisticatedstorage:copper_shulker_box
+  - id: 2B0000000000007A
+    title: Iron Shulker Box
+    desc: Iron-tier shulker box with more slots and upgrade capacity.
+    pos: [2.9, 3.85]
+    icon: sophisticatedstorage:iron_shulker_box
+    shape: rsquare
+    deps:
+    - 2B00000000000079
+    task_id: 3B0000000000007A
+    item: sophisticatedstorage:iron_shulker_box
+  - id: 2B0000000000007B
+    title: Gold Shulker Box
+    desc: Gold-tier shulker box with more slots and upgrade capacity.
+    pos: [4.35, 3.85]
+    icon: sophisticatedstorage:gold_shulker_box
+    shape: rsquare
+    deps:
+    - 2B0000000000007A
+    task_id: 3B0000000000007B
+    item: sophisticatedstorage:gold_shulker_box
+  - id: 2B0000000000007C
+    title: Diamond Shulker Box
+    desc: Diamond-tier shulker box with more slots and upgrade capacity.
+    pos: [5.8, 3.85]
+    icon: sophisticatedstorage:diamond_shulker_box
+    shape: rsquare
+    deps:
+    - 2B0000000000007B
+    task_id: 3B0000000000007C
+    item: sophisticatedstorage:diamond_shulker_box
+  - id: 2B0000000000007D
+    title: Netherite Shulker Box
+    desc: Netherite-tier shulker box with more slots and upgrade capacity.
+    pos: [7.25, 3.85]
+    icon: sophisticatedstorage:netherite_shulker_box
+    shape: rsquare
+    deps:
+    - 2B0000000000007C
+    task_id: 3B0000000000007D
+    item: sophisticatedstorage:netherite_shulker_box
+  - id: 2B0000000000007E
+    title: Tank
+    desc: Sophisticated Tank — upgradeable fluid storage that slots right into Storage Controller networks.
+    pos: [0.0, 5.15]
+    icon: sophisticatedstorage:tank
+    shape: rsquare
+    task_id: 3B0000000000007E
+    item: sophisticatedstorage:tank
+  - id: 2B0000000000007F
+    title: Copper Tank
+    desc: Copper-tier tank with more slots and upgrade capacity.
+    pos: [1.45, 5.15]
+    icon: sophisticatedstorage:copper_tank
+    shape: rsquare
+    deps:
+    - 2B0000000000007E
+    task_id: 3B0000000000007F
+    item: sophisticatedstorage:copper_tank
+  - id: 2B00000000000080
+    title: Iron Tank
+    desc: Iron-tier tank with more slots and upgrade capacity.
+    pos: [2.9, 5.15]
+    icon: sophisticatedstorage:iron_tank
+    shape: rsquare
+    deps:
+    - 2B0000000000007F
+    task_id: 3B00000000000080
+    item: sophisticatedstorage:iron_tank
+  - id: 2B00000000000081
+    title: Gold Tank
+    desc: Gold-tier tank with more slots and upgrade capacity.
+    pos: [4.35, 5.15]
+    icon: sophisticatedstorage:gold_tank
+    shape: rsquare
+    deps:
+    - 2B00000000000080
+    task_id: 3B00000000000081
+    item: sophisticatedstorage:gold_tank
+  - id: 2B00000000000082
+    title: Diamond Tank
+    desc: Diamond-tier tank with more slots and upgrade capacity.
+    pos: [5.8, 5.15]
+    icon: sophisticatedstorage:diamond_tank
+    shape: rsquare
+    deps:
+    - 2B00000000000081
+    task_id: 3B00000000000082
+    item: sophisticatedstorage:diamond_tank
+  - id: 2B00000000000083
+    title: Netherite Tank
+    desc: Netherite-tier tank with more slots and upgrade capacity.
+    pos: [7.25, 5.15]
+    icon: sophisticatedstorage:netherite_tank
+    shape: rsquare
+    deps:
+    - 2B00000000000082
+    task_id: 3B00000000000083
+    item: sophisticatedstorage:netherite_tank
+  - id: 2B00000000000084
+    title: Storage Upgrade Base
+    desc: Create-integrated base using Iron Plates for all Sophisticated Storage upgrades.
+    pos: [0.0, 6.45]
+    icon: sophisticatedstorage:upgrade_base
+    shape: rsquare
+    deps:
+    - 2B00000000000004
+    hide_dependency_lines: true
+    task_id: 3B00000000000084
+    item: sophisticatedstorage:upgrade_base
+  - id: 2B00000000000085
+    title: Storage Controller
+    desc: Create-gated hub (Brass Casing + Stock Link) uniting every adjacent barrel & chest!
+    pos: [1.45, 6.45]
+    icon: sophisticatedstorage:controller
+    shape: rsquare
+    deps:
+    - 2B00000000000084
+    task_id: 3B00000000000085
+    item: sophisticatedstorage:controller
+  - id: 2B00000000000086
+    title: Storage Link
+    desc: Wireless link connecting remote barrels back to your Storage Controller.
+    pos: [2.9, 6.45]
+    icon: sophisticatedstorage:storage_link
+    deps:
+    - 2B00000000000085
+    task_id: 3B00000000000086
+    item: sophisticatedstorage:storage_link
+  - id: 2B00000000000087
+    title: Storage I/O
+    desc: Expose the entire Storage Controller network to pipes, funnels, and RS2 External Storage.
+    pos: [4.35, 6.45]
+    icon: sophisticatedstorage:storage_io
+    deps:
+    - 2B00000000000086
+    task_id: 3B00000000000087
+    item: sophisticatedstorage:storage_io
+  - id: 2B00000000000088
+    title: Storage Input
+    desc: Insert-only network port (Brass Funnel + Electron Tube).
+    pos: [5.8, 6.45]
+    icon: sophisticatedstorage:storage_input
+    deps:
+    - 2B00000000000087
+    task_id: 3B00000000000088
+    item: sophisticatedstorage:storage_input
+  - id: 2B00000000000089
+    title: Storage Output
+    desc: Extract-only network port (Brass Funnel + Gold Plate).
+    pos: [7.25, 6.45]
+    icon: sophisticatedstorage:storage_output
+    deps:
+    - 2B00000000000088
+    task_id: 3B00000000000089
+    item: sophisticatedstorage:storage_output
+  - id: 2B0000000000008A
+    title: Storage Connector
+    desc: Bridges gaps between storages so they all join one Controller network.
+    pos: [8.7, 6.45]
+    icon: sophisticatedstorage:oak_storage_connector
+    deps:
+    - 2B00000000000085
+    hide_dependency_lines: true
+    task_id: 3B0000000000008A
+    item: sophisticatedstorage:oak_storage_connector
+  - id: 2B0000000000008B
+    title: Stack Upgrade T1
+    desc: Multiplies stack size per slot — up to 32x at Tier 5 for industrial bulk storage!
+    pos: [0.0, 7.75]
+    icon: sophisticatedstorage:stack_upgrade_tier_1
+    deps:
+    - 2B00000000000084
+    task_id: 3B0000000000008B
+    item: sophisticatedstorage:stack_upgrade_tier_1
+  - id: 2B0000000000008C
+    title: Stack Upgrade T2
+    desc: Tier 2 stack multiplier.
+    pos: [1.45, 7.75]
+    icon: sophisticatedstorage:stack_upgrade_tier_2
+    deps:
+    - 2B0000000000008B
+    task_id: 3B0000000000008C
+    item: sophisticatedstorage:stack_upgrade_tier_2
+  - id: 2B0000000000008D
+    title: Stack Upgrade T3
+    desc: Tier 3 stack multiplier.
+    pos: [2.9, 7.75]
+    icon: sophisticatedstorage:stack_upgrade_tier_3
+    deps:
+    - 2B0000000000008C
+    task_id: 3B0000000000008D
+    item: sophisticatedstorage:stack_upgrade_tier_3
+  - id: 2B0000000000008E
+    title: Stack Upgrade T4
+    desc: Tier 4 stack multiplier.
+    pos: [4.35, 7.75]
+    icon: sophisticatedstorage:stack_upgrade_tier_4
+    deps:
+    - 2B0000000000008D
+    task_id: 3B0000000000008E
+    item: sophisticatedstorage:stack_upgrade_tier_4
+  - id: 2B0000000000008F
+    title: Stack Upgrade T5
+    desc: Tier 5 stack multiplier.
+    pos: [5.8, 7.75]
+    icon: sophisticatedstorage:stack_upgrade_tier_5
+    deps:
+    - 2B0000000000008E
+    task_id: 3B0000000000008F
+    item: sophisticatedstorage:stack_upgrade_tier_5
+  - id: 2B00000000000090
+    title: Pickup Upgrade
+    desc: Auto-collects matching items dropped nearby.
+    pos: [7.25, 7.75]
+    icon: sophisticatedstorage:pickup_upgrade
+    deps:
+    - 2B00000000000084
+    hide_dependency_lines: true
+    task_id: 3B00000000000090
+    item: sophisticatedstorage:pickup_upgrade
+  - id: 2B00000000000091
+    title: Adv. Pickup Upgrade
+    desc: Filtered auto-pickup (Create Brass + Electron Tube).
+    pos: [8.7, 7.75]
+    icon: sophisticatedstorage:advanced_pickup_upgrade
+    deps:
+    - 2B00000000000090
+    task_id: 3B00000000000091
+    item: sophisticatedstorage:advanced_pickup_upgrade
+  - id: 2B00000000000092
+    title: Magnet Upgrade
+    desc: Pulls nearby items and XP into storage.
+    pos: [10.15, 7.75]
+    icon: sophisticatedstorage:magnet_upgrade
+    deps:
+    - 2B00000000000084
+    hide_dependency_lines: true
+    task_id: 3B00000000000092
+    item: sophisticatedstorage:magnet_upgrade
+  - id: 2B00000000000093
+    title: Adv. Magnet Upgrade
+    desc: Filtered magnet that pulls loot directly into your storage or backpack.
+    pos: [11.6, 7.75]
+    icon: sophisticatedstorage:advanced_magnet_upgrade
+    deps:
+    - 2B00000000000092
+    task_id: 3B00000000000093
+    item: sophisticatedstorage:advanced_magnet_upgrade
+  - id: 2B00000000000094
+    title: Compacting Upgrade
+    desc: Auto-compresses nuggets, ingots, and crops into storage blocks.
+    pos: [0.0, 9.05]
+    icon: sophisticatedstorage:compacting_upgrade
+    deps:
+    - 2B00000000000084
+    hide_dependency_lines: true
+    task_id: 3B00000000000094
+    item: sophisticatedstorage:compacting_upgrade
+  - id: 2B00000000000095
+    title: Adv. Compacting Upgrade
+    desc: Handles 3x3 recipes and filters.
+    pos: [1.45, 9.05]
+    icon: sophisticatedstorage:advanced_compacting_upgrade
+    deps:
+    - 2B00000000000094
+    task_id: 3B00000000000095
+    item: sophisticatedstorage:advanced_compacting_upgrade
+  - id: 2B00000000000096
+    title: Void Upgrade
+    desc: Deletes overflow junk like cobblestone and dirt.
+    pos: [2.9, 9.05]
+    icon: sophisticatedstorage:void_upgrade
+    deps:
+    - 2B00000000000084
+    hide_dependency_lines: true
+    task_id: 3B00000000000096
+    item: sophisticatedstorage:void_upgrade
+  - id: 2B00000000000097
+    title: Hopper Upgrade
+    desc: Pulls from and pushes into adjacent inventories.
+    pos: [4.35, 9.05]
+    icon: sophisticatedstorage:hopper_upgrade
+    deps:
+    - 2B00000000000084
+    hide_dependency_lines: true
+    task_id: 3B00000000000097
+    item: sophisticatedstorage:hopper_upgrade
+  - id: 2B00000000000098
+    title: Adv. Hopper Upgrade
+    desc: Filtered, faster hopper transfers.
+    pos: [5.8, 9.05]
+    icon: sophisticatedstorage:advanced_hopper_upgrade
+    deps:
+    - 2B00000000000097
+    task_id: 3B00000000000098
+    item: sophisticatedstorage:advanced_hopper_upgrade
+  - id: 2B00000000000099
+    title: Crafting Upgrade
+    desc: Adds a crafting grid right inside the storage GUI.
+    pos: [7.25, 9.05]
+    icon: sophisticatedstorage:crafting_upgrade
+    deps:
+    - 2B00000000000084
+    hide_dependency_lines: true
+    task_id: 3B00000000000099
+    item: sophisticatedstorage:crafting_upgrade
+  - id: 2B0000000000009A
+    title: Smelting Upgrade
+    desc: Turns a barrel into a furnace.
+    pos: [8.7, 9.05]
+    icon: sophisticatedstorage:smelting_upgrade
+    deps:
+    - 2B00000000000084
+    hide_dependency_lines: true
+    task_id: 3B0000000000009A
+    item: sophisticatedstorage:smelting_upgrade
+  - id: 2B0000000000009B
+    title: Auto-Smelting Upgrade
+    desc: Automatically smelts incoming items.
+    pos: [10.15, 9.05]
+    icon: sophisticatedstorage:auto_smelting_upgrade
+    deps:
+    - 2B0000000000009A
+    task_id: 3B0000000000009B
+    item: sophisticatedstorage:auto_smelting_upgrade
+  - id: 2B0000000000009C
+    title: Pump Upgrade
+    desc: Moves fluids in and out of Sophisticated Tanks.
+    pos: [11.6, 9.05]
+    icon: sophisticatedstorage:pump_upgrade
+    deps:
+    - 2B00000000000084
+    hide_dependency_lines: true
+    task_id: 3B0000000000009C
+    item: sophisticatedstorage:pump_upgrade
+  - id: 2B0000000000009D
+    title: Backpack
+    desc: Wearable, dyeable mobile storage — opens right from your Curios/Accessories slot!
+    pos: [0.0, 10.35]
+    icon: sophisticatedbackpacks:backpack
+    shape: rsquare
+    task_id: 3B0000000000009D
+    item: sophisticatedbackpacks:backpack
+  - id: 2B0000000000009E
+    title: Copper Backpack
+    desc: Copper-tier backpack with more slots and upgrade capacity.
+    pos: [1.45, 10.35]
+    icon: sophisticatedbackpacks:copper_backpack
+    shape: rsquare
+    deps:
+    - 2B0000000000009D
+    task_id: 3B0000000000009E
+    item: sophisticatedbackpacks:copper_backpack
+  - id: 2B0000000000009F
+    title: Iron Backpack
+    desc: Iron-tier backpack with more slots and upgrade capacity.
+    pos: [2.9, 10.35]
+    icon: sophisticatedbackpacks:iron_backpack
+    shape: rsquare
+    deps:
+    - 2B0000000000009E
+    task_id: 3B0000000000009F
+    item: sophisticatedbackpacks:iron_backpack
+  - id: 2B000000000000A0
+    title: Gold Backpack
+    desc: Gold-tier backpack with more slots and upgrade capacity.
+    pos: [4.35, 10.35]
+    icon: sophisticatedbackpacks:gold_backpack
+    shape: rsquare
+    deps:
+    - 2B0000000000009F
+    task_id: 3B000000000000A0
+    item: sophisticatedbackpacks:gold_backpack
+  - id: 2B000000000000A1
+    title: Diamond Backpack
+    desc: Diamond-tier backpack with more slots and upgrade capacity.
+    pos: [5.8, 10.35]
+    icon: sophisticatedbackpacks:diamond_backpack
+    shape: rsquare
+    deps:
+    - 2B000000000000A0
+    task_id: 3B000000000000A1
+    item: sophisticatedbackpacks:diamond_backpack
+  - id: 2B000000000000A2
+    title: Netherite Backpack
+    desc: Netherite-tier backpack with more slots and upgrade capacity.
+    pos: [7.25, 10.35]
+    icon: sophisticatedbackpacks:netherite_backpack
+    shape: rsquare
+    deps:
+    - 2B000000000000A1
+    task_id: 3B000000000000A2
+    item: sophisticatedbackpacks:netherite_backpack
+- id: ind_ch3_rs_core
+  banner:
+    id: ind_ch3_rs_core
+    theme: quartz
+    title: 'Refined Storage 2: Create Core'
+    subtitle: Milled Silicon, Sequenced Processors & Controller
+    icon: refinedstorage:advanced_processor
+    y: 12.05
+    hover: 'Progress through our custom Create 6 Refined Storage 2 recipes: Milling, Heated Mixing, Compacting & Sequenced
+      Assembly!'
+  quests:
+  - id: 2B000000000000A3
+    title: Silicon
+    desc: Milled from Nether Quartz in a Create Millstone or Crushing Wheel (with 25% bonus!).
+    pos: [0.0, 13.3]
+    icon: refinedstorage:silicon
+    shape: rsquare
+    deps:
+    - 2B00000000000007
+    hide_dependency_lines: true
+    task_id: 3B000000000000A3
+    item: refinedstorage:silicon
+  - id: 2B000000000000A4
+    title: Quartz Enriched Iron
+    desc: Heated-mixed in a Create Basin — structural alloy of Refined Storage 2.
+    pos: [1.45, 13.3]
+    icon: refinedstorage:quartz_enriched_iron
+    shape: rsquare
+    deps:
+    - 2B000000000000A3
+    task_id: 3B000000000000A4
+    item: refinedstorage:quartz_enriched_iron
+  - id: 2B000000000000A5
+    title: Processor Binding
+    desc: Compacted in a Basin as the base of every RS2 processor.
+    pos: [2.9, 13.3]
+    icon: refinedstorage:processor_binding
+    shape: rsquare
+    deps:
+    - 2B000000000000A4
+    task_id: 3B000000000000A5
+    item: refinedstorage:processor_binding
+  - id: 2B000000000000A6
+    title: Basic Processor
+    desc: Sequenced Assembly on Processor Binding (Redstone -> Polished Rose Quartz -> Electron Tube -> Press).
+    pos: [4.35, 13.3]
+    icon: refinedstorage:basic_processor
+    shape: rsquare
+    deps:
+    - 2B000000000000A5
+    task_id: 3B000000000000A6
+    item: refinedstorage:basic_processor
+  - id: 2B000000000000A7
+    title: Improved Processor
+    desc: Gold-tier Sequenced Assembly processor for Grids, Drives, and Upgrades.
+    pos: [5.8, 13.3]
+    icon: refinedstorage:improved_processor
+    shape: rsquare
+    deps:
+    - 2B000000000000A6
+    task_id: 3B000000000000A7
+    item: refinedstorage:improved_processor
+  - id: 2B000000000000A8
+    title: Advanced Processor
+    desc: Diamond-tier Sequenced Assembly processor for Controllers, Autocrafters & Mega Disks.
+    pos: [7.25, 13.3]
+    icon: refinedstorage:advanced_processor
+    shape: rsquare
+    deps:
+    - 2B000000000000A7
+    task_id: 3B000000000000A8
+    item: refinedstorage:advanced_processor
+  - id: 2B000000000000A9
+    title: RS Machine Casing
+    desc: 2-loop Sequenced Assembly on a Brass Casing with Quartz Enriched Iron.
+    pos: [8.7, 13.3]
+    icon: refinedstorage:machine_casing
+    shape: rsquare
+    deps:
+    - 2B000000000000A8
+    task_id: 3B000000000000A9
+    item: refinedstorage:machine_casing
+  - id: 2B000000000000AA
+    title: RS2 Controller
+    desc: Mechanical Crafted heart of your digital network — feed it steady FE power!
+    pos: [10.15, 13.3]
+    icon: refinedstorage:controller
+    shape: rsquare
+    deps:
+    - 2B000000000000A9
+    task_id: 3B000000000000AA
+    item: refinedstorage:controller
+  - id: 2B000000000000AB
+    title: Disk Drive
+    desc: Create-integrated using an Item Vault — holds up to 8 item, fluid, energy, or Source disks.
+    pos: [11.6, 13.3]
+    icon: refinedstorage:disk_drive
+    shape: rsquare
+    deps:
+    - 2B000000000000AA
+    task_id: 3B000000000000AB
+    item: refinedstorage:disk_drive
+  - id: 2B000000000000AC
+    title: Construction Core
+    desc: Deployed processor core used for placement, exporting, and building machines.
+    pos: [4.35, 14.6]
+    icon: refinedstorage:construction_core
+    deps:
+    - 2B000000000000A6
+    task_id: 3B000000000000AC
+    item: refinedstorage:construction_core
+  - id: 2B000000000000AD
+    title: Destruction Core
+    desc: Deployed processor core used for importing and breaking blocks.
+    pos: [4.35, 15.9]
+    icon: refinedstorage:destruction_core
+    deps:
+    - 2B000000000000AC
+    task_id: 3B000000000000AD
+    item: refinedstorage:destruction_core
+  - id: 2B000000000000AE
+    title: RS Upgrade Base
+    desc: Create-gated using 2x Brass Plates.
+    pos: [5.8, 14.6]
+    icon: refinedstorage:upgrade
+    deps:
+    - 2B000000000000A7
+    task_id: 3B000000000000AE
+    item: refinedstorage:upgrade
+  - id: 2B000000000000AF
+    title: Speed Upgrade
+    desc: Dramatically accelerates Importers, Exporters, and Destructors.
+    pos: [7.25, 14.6]
+    icon: refinedstorage:speed_upgrade
+    deps:
+    - 2B000000000000AE
+    task_id: 3B000000000000AF
+    item: refinedstorage:speed_upgrade
+  - id: 2B000000000000B0
+    title: Crafting Grid
+    desc: Access and craft across every item in your entire network from one screen.
+    pos: [10.15, 14.6]
+    icon: refinedstorage:crafting_grid
+    deps:
+    - 2B000000000000AA
+    task_id: 3B000000000000B0
+    item: refinedstorage:crafting_grid
+  - id: 2B000000000000B1
+    title: Importer
+    desc: Pulls items or fluids from chests and machines into your network.
+    pos: [8.7, 15.9]
+    icon: refinedstorage:importer
+    deps:
+    - 2B000000000000AA
+    hide_dependency_lines: true
+    task_id: 3B000000000000B1
+    item: refinedstorage:importer
+  - id: 2B000000000000B2
+    title: Exporter
+    desc: Pushes requested items or fluids out into machines automatically.
+    pos: [10.15, 15.9]
+    icon: refinedstorage:exporter
+    deps:
+    - 2B000000000000B1
+    task_id: 3B000000000000B2
+    item: refinedstorage:exporter
+  - id: 2B000000000000B3
+    title: External Storage
+    desc: Attach directly to your Sophisticated Storage Controller so barrels appear inside RS2!
+    pos: [11.6, 15.9]
+    icon: refinedstorage:external_storage
+    deps:
+    - 2B000000000000B2
+    task_id: 3B000000000000B3
+    item: refinedstorage:external_storage
+  - id: 2B000000000000B4
+    title: 1k Storage Disk
+    desc: Your very first digital storage disk.
+    pos: [11.6, 14.6]
+    icon: refinedstorage:1k_storage_disk
+    shape: rsquare
+    deps:
+    - 2B000000000000AB
+    task_id: 3B000000000000B4
+    item: refinedstorage:1k_storage_disk
+  - id: 2B000000000000B5
+    title: 64k Storage Disk
+    desc: Core base-mod maximum item disk — plenty for mid-game before ExtraStorage!
+    pos: [13.05, 14.6]
+    icon: refinedstorage:64k_storage_disk
+    shape: rsquare
+    deps:
+    - 2B000000000000B4
+    task_id: 3B000000000000B5
+    item: refinedstorage:64k_storage_disk
+  - id: 2B000000000000B6
+    title: 64B Fluid Disk
+    desc: Store water, diesel, biofuels, and liquid experience digitally.
+    pos: [13.05, 15.9]
+    icon: refinedstorage:64b_fluid_storage_disk
+    deps:
+    - 2B000000000000B5
+    task_id: 3B000000000000B6
+    item: refinedstorage:64b_fluid_storage_disk
+- id: ind_ch3_autocraft
+  banner:
+    id: ind_ch3_autocraft
+    theme: quartz
+    title: Autocrafting, ExtraStorage & Tiers
+    subtitle: Patterns, Neural Processors, Requester & Mega Cables
+    icon: extrastorage:neural_processor
+    y: 17.6
+    hover: Automate crafting recipes, maintain stock levels with RSRequestify, and scale to 16,384k disks & Mega Cable Tiers.
+  quests:
+  - id: 2B000000000000B7
+    title: Pattern Grid
+    desc: Encode crafting and processing patterns for automated production.
+    pos: [0.0, 18.85]
+    icon: refinedstorage:pattern_grid
+    shape: rsquare
+    deps:
+    - 2B000000000000AA
+    hide_dependency_lines: true
+    task_id: 3B000000000000B7
+    item: refinedstorage:pattern_grid
+  - id: 2B000000000000B8
+    title: Autocrafter
+    desc: Craft items on demand or attach to Create Mixers, Presses, and Mechanical Crafters.
+    pos: [1.45, 18.85]
+    icon: refinedstorage:autocrafter
+    shape: rsquare
+    deps:
+    - 2B000000000000B7
+    task_id: 3B000000000000B8
+    item: refinedstorage:autocrafter
+  - id: 2B000000000000B9
+    title: Autocrafter Manager
+    desc: Organize and edit every Autocrafter pattern across your entire base from one terminal.
+    pos: [2.9, 18.85]
+    icon: refinedstorage:autocrafter_manager
+    shape: rsquare
+    deps:
+    - 2B000000000000B8
+    task_id: 3B000000000000B9
+    item: refinedstorage:autocrafter_manager
+  - id: 2B000000000000BA
+    title: RS Requester
+    desc: RSRequestify — Create Brass & Redstone Link auto-stocker for target item levels!
+    pos: [4.35, 18.85]
+    icon: rsrequestify:requester
+    shape: rsquare
+    deps:
+    - 2B000000000000B9
+    task_id: 3B000000000000BA
+    item: rsrequestify:requester
+  - id: 2B000000000000BB
+    title: Crafting Emitter
+    desc: RSRequestify — Outputs redstone whenever a specific autocraft is active.
+    pos: [5.8, 18.85]
+    icon: rsrequestify:crafting_emitter
+    deps:
+    - 2B000000000000BA
+    task_id: 3B000000000000BB
+    item: rsrequestify:crafting_emitter
+  - id: 2B000000000000BC
+    title: Neural Processor
+    desc: ExtraStorage — Sequenced Assembly on a Precision Mechanism!
+    pos: [7.25, 18.85]
+    icon: extrastorage:neural_processor
+    shape: rsquare
+    deps:
+    - 2B000000000000A8
+    - 2B0000000000001F
+    hide_dependency_lines: true
+    task_id: 3B000000000000BC
+    item: extrastorage:neural_processor
+  - id: 2B000000000000BD
+    title: 256k Storage Disk
+    desc: First ExtraStorage mega-capacity tier.
+    pos: [8.7, 18.85]
+    icon: extrastorage:disk_256k
+    shape: rsquare
+    deps:
+    - 2B000000000000BC
+    task_id: 3B000000000000BD
+    item: extrastorage:disk_256k
+  - id: 2B000000000000BE
+    title: 1024k Storage Disk
+    desc: Million-item digital disk.
+    pos: [10.15, 18.85]
+    icon: extrastorage:disk_1024k
+    shape: rsquare
+    deps:
+    - 2B000000000000BD
+    task_id: 3B000000000000BE
+    item: extrastorage:disk_1024k
+  - id: 2B000000000000BF
+    title: 4096k Storage Disk
+    desc: Massive multi-million item storage.
+    pos: [11.6, 18.85]
+    icon: extrastorage:disk_4096k
+    shape: rsquare
+    deps:
+    - 2B000000000000BE
+    task_id: 3B000000000000BF
+    item: extrastorage:disk_4096k
+  - id: 2B000000000000C0
+    title: 16384k Storage Disk
+    desc: Endgame hoarders' dream — 16 million items in a single slot.
+    pos: [13.05, 18.85]
+    icon: extrastorage:disk_16384k
+    shape: rsquare
+    deps:
+    - 2B000000000000BF
+    task_id: 3B000000000000C0
+    item: extrastorage:disk_16384k
+  - id: 2B000000000000C1
+    title: Elite Importer
+    desc: Cable Tiers — Brass & Electron Tube multi-slot high-speed importer.
+    pos: [0.0, 20.15]
+    icon: cabletiers:elite_importer
+    deps:
+    - 2B000000000000B8
+    hide_dependency_lines: true
+    task_id: 3B000000000000C1
+    item: cabletiers:elite_importer
+  - id: 2B000000000000C2
+    title: Ultra Importer
+    desc: Cable Tiers — Precision Mechanism stack-per-tick throughput.
+    pos: [1.45, 20.15]
+    icon: cabletiers:ultra_importer
+    deps:
+    - 2B000000000000C1
+    task_id: 3B000000000000C2
+    item: cabletiers:ultra_importer
+  - id: 2B000000000000C3
+    title: Mega Importer
+    desc: Cable Tiers — Sturdy Sheet & Neural Processor extreme import speed.
+    pos: [2.9, 20.15]
+    icon: cabletiers:mega_importer
+    deps:
+    - 2B000000000000C2
+    task_id: 3B000000000000C3
+    item: cabletiers:mega_importer
+  - id: 2B000000000000C4
+    title: Elite Autocrafter
+    desc: Cable Tiers — Upgraded multi-speed autocrafter.
+    pos: [4.35, 20.15]
+    icon: cabletiers:elite_autocrafter
+    deps:
+    - 2B000000000000B8
+    hide_dependency_lines: true
+    task_id: 3B000000000000C4
+    item: cabletiers:elite_autocrafter
+  - id: 2B000000000000C5
+    title: Mega Autocrafter
+    desc: Cable Tiers — Endgame parallel crafting monster.
+    pos: [5.8, 20.15]
+    icon: cabletiers:mega_autocrafter
+    shape: rsquare
+    deps:
+    - 2B000000000000C4
+    task_id: 3B000000000000C5
+    item: cabletiers:mega_autocrafter
+  - id: 2B000000000000C6
+    title: Diamond Crafter
+    desc: High-speed, high-slot autocrafter upgrade.
+    pos: [7.25, 20.15]
+    icon: extrastorage:diamond_crafter
+    deps:
+    - 2B000000000000BC
+    task_id: 3B000000000000C6
+    item: extrastorage:diamond_crafter
+  - id: 2B000000000000C7
+    title: Netherite Crafter
+    desc: Blazing-fast endgame autocrafter with massive pattern capacity.
+    pos: [8.7, 20.15]
+    icon: extrastorage:netherite_crafter
+    deps:
+    - 2B000000000000C6
+    task_id: 3B000000000000C7
+    item: extrastorage:netherite_crafter
+- id: ind_ch3_wireless
+  banner:
+    id: ind_ch3_wireless
+    theme: quartz
+    title: Wireless, Cross-Type & Dimensional
+    subtitle: Universal Grid, Energy/Source Disks & Dimension Card
+    icon: rsinfinitybooster:dimension_card
+    y: 21.85
+    hover: Go fully wireless across dimensions, store FE & Ars Nouveau Source on RS2 disks, and cook straight from storage.
+  quests:
+  - id: 2B000000000000C8
+    title: Wireless Transmitter
+    desc: Broadcasts your RS2 network locally using Create Redstone Links.
+    pos: [0.0, 23.1]
+    icon: refinedstorage:wireless_transmitter
+    shape: rsquare
+    deps:
+    - 2B000000000000AA
+    hide_dependency_lines: true
+    task_id: 3B000000000000C8
+    item: refinedstorage:wireless_transmitter
+  - id: 2B000000000000C9
+    title: Wireless Grid
+    desc: Pocket access to your entire storage network.
+    pos: [1.45, 23.1]
+    icon: refinedstorage:wireless_grid
+    shape: rsquare
+    deps:
+    - 2B000000000000C8
+    task_id: 3B000000000000C9
+    item: refinedstorage:wireless_grid
+  - id: 2B000000000000CA
+    title: Wireless Crafting Grid
+    desc: Quartz Arsenal — Full 3x3 crafting anywhere inside wireless range.
+    pos: [2.9, 23.1]
+    icon: refinedstorage_quartz_arsenal:wireless_crafting_grid
+    shape: rsquare
+    deps:
+    - 2B000000000000C9
+    task_id: 3B000000000000CA
+    item: refinedstorage_quartz_arsenal:wireless_crafting_grid
+  - id: 2B000000000000CB
+    title: Wireless Universal Grid
+    desc: Universal Grid — Switches between Grid, Crafting, Pattern & Autocrafting Monitor in one device!
+    pos: [4.35, 23.1]
+    icon: universalgrid:wireless_universal_grid
+    shape: rsquare
+    deps:
+    - 2B000000000000CA
+    task_id: 3B000000000000CB
+    item: universalgrid:wireless_universal_grid
+  - id: 2B000000000000CC
+    title: Infinity Range Booster
+    desc: Mechanical Crafted unlimited same-dimension range (power-gated at 512 FE/t!).
+    pos: [5.8, 23.1]
+    icon: rsinfinitybooster:infinity_card
+    shape: rsquare
+    deps:
+    - 2B000000000000CB
+    task_id: 3B000000000000CC
+    item: rsinfinitybooster:infinity_card
+  - id: 2B000000000000CD
+    title: Dimension Card
+    desc: Mechanical Crafted cross-dimensional RS2 access (power-gated at 2,048 FE/t!).
+    pos: [7.25, 23.1]
+    icon: rsinfinitybooster:dimension_card
+    shape: rsquare
+    deps:
+    - 2B000000000000CC
+    task_id: 3B000000000000CD
+    item: rsinfinitybooster:dimension_card
+  - id: 2B000000000000CE
+    title: Wireless Cooking Pot
+    desc: 'Refined Delight — Light Culinary bridge: cook Farmer''s Delight meals straight from RS2!'
+    pos: [0.0, 24.4]
+    icon: refineddelight:wireless_cooking_pot
+    deps:
+    - 2B000000000000C8
+    task_id: 3B000000000000CE
+    item: refineddelight:wireless_cooking_pot
+  - id: 2B000000000000CF
+    title: 64k Energy Disk
+    desc: Refined Types — Store Forge Energy directly inside your RS2 Disk Drive!
+    pos: [2.9, 24.4]
+    icon: refinedtypes:64k_energy_storage_disk
+    deps:
+    - 2B000000000000AB
+    hide_dependency_lines: true
+    task_id: 3B000000000000CF
+    item: refinedtypes:64k_energy_storage_disk
+  - id: 2B000000000000D0
+    title: 1024k Energy Disk
+    desc: Refined Types — Massive digital FE battery bank.
+    pos: [4.35, 24.4]
+    icon: refinedtypes:1024k_energy_storage_disk
+    deps:
+    - 2B000000000000CF
+    task_id: 3B000000000000D0
+    item: refinedtypes:1024k_energy_storage_disk
+  - id: 2B000000000000D1
+    title: 64B Source Disk
+    desc: 'Refined Types — Light bridge to Ars Nouveau: store Source inside your RS2 network!'
+    pos: [5.8, 24.4]
+    icon: refinedtypes:64b_source_storage_disk
+    deps:
+    - 2B000000000000AB
+    hide_dependency_lines: true
+    task_id: 3B000000000000D1
+    item: refinedtypes:64b_source_storage_disk
+  - id: 2B000000000000D2
+    title: 1024B Source Disk
+    desc: Refined Types — Endgame Ars Nouveau Source archive on a single disk.
+    pos: [7.25, 24.4]
+    icon: refinedtypes:1024b_source_storage_disk
+    deps:
+    - 2B000000000000D1
+    task_id: 3B000000000000D2
+    item: refinedtypes:1024b_source_storage_disk

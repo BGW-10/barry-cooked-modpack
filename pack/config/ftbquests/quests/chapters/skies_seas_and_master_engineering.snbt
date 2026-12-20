@@ -79,16 +79,14 @@
 			}
 			id: "2B00000000000108"
 			shape: "rsquare"
-			tasks: [
-				{
-					id: "3B00000000000108"
-					item: {
-						count: 1
-						id: "create_jetpack:jetpack"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B00000000000108"
+				item: {
+					count: 1
+					id: "create_jetpack:jetpack"
 				}
-			]
+				type: "item"
+			}]
 			x: 0.0d
 			y: 1.25d
 		}
@@ -101,16 +99,14 @@
 			}
 			id: "2B00000000000109"
 			shape: "rsquare"
-			tasks: [
-				{
-					id: "3B00000000000109"
-					item: {
-						count: 1
-						id: "create_jetpack:netherite_jetpack"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B00000000000109"
+				item: {
+					count: 1
+					id: "create_jetpack:netherite_jetpack"
 				}
-			]
+				type: "item"
+			}]
 			x: 1.45d
 			y: 1.25d
 		}
@@ -124,16 +120,14 @@
 			}
 			id: "2B0000000000010A"
 			shape: "rsquare"
-			tasks: [
-				{
-					id: "3B0000000000010A"
-					item: {
-						count: 1
-						id: "createornithopterglider:ornithopterglider"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B0000000000010A"
+				item: {
+					count: 1
+					id: "createornithopterglider:ornithopterglider"
 				}
-			]
+				type: "item"
+			}]
 			x: 4.35d
 			y: 1.25d
 		}
@@ -147,16 +141,14 @@
 			}
 			id: "2B0000000000010B"
 			shape: "rsquare"
-			tasks: [
-				{
-					id: "3B0000000000010B"
-					item: {
-						count: 1
-						id: "naturescompass:naturescompass"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B0000000000010B"
+				item: {
+					count: 1
+					id: "naturescompass:naturescompass"
 				}
-			]
+				type: "item"
+			}]
 			x: 7.25d
 			y: 1.25d
 		}
@@ -169,16 +161,14 @@
 			}
 			id: "2B0000000000010C"
 			shape: "rsquare"
-			tasks: [
-				{
-					id: "3B0000000000010C"
-					item: {
-						count: 1
-						id: "explorerscompass:explorerscompass"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B0000000000010C"
+				item: {
+					count: 1
+					id: "explorerscompass:explorerscompass"
 				}
-			]
+				type: "item"
+			}]
 			x: 8.7d
 			y: 1.25d
 		}
@@ -192,16 +182,14 @@
 			}
 			id: "2B0000000000010D"
 			shape: "rsquare"
-			tasks: [
-				{
-					id: "3B0000000000010D"
-					item: {
-						count: 1
-						id: "smallships:cotton_sails"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B0000000000010D"
+				item: {
+					count: 1
+					id: "smallships:cotton_sails"
 				}
-			]
+				type: "item"
+			}]
 			x: 0.0d
 			y: 4.2d
 		}
@@ -214,16 +202,14 @@
 			}
 			id: "2B0000000000010E"
 			shape: "rsquare"
-			tasks: [
-				{
-					id: "3B0000000000010E"
-					item: {
-						count: 1
-						id: "smallships:oak_cog"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B0000000000010E"
+				item: {
+					count: 1
+					id: "smallships:oak_cog"
 				}
-			]
+				type: "item"
+			}]
 			x: 1.45d
 			y: 4.2d
 		}
@@ -236,16 +222,14 @@
 			}
 			id: "2B0000000000010F"
 			shape: "rsquare"
-			tasks: [
-				{
-					id: "3B0000000000010F"
-					item: {
-						count: 1
-						id: "smallships:oak_galley"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B0000000000010F"
+				item: {
+					count: 1
+					id: "smallships:oak_galley"
 				}
-			]
+				type: "item"
+			}]
 			x: 2.9d
 			y: 4.2d
 		}
@@ -258,16 +242,14 @@
 			}
 			id: "2B00000000000110"
 			shape: "rsquare"
-			tasks: [
-				{
-					id: "3B00000000000110"
-					item: {
-						count: 1
-						id: "smallships:oak_brigg"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B00000000000110"
+				item: {
+					count: 1
+					id: "smallships:oak_brigg"
 				}
-			]
+				type: "item"
+			}]
 			x: 4.35d
 			y: 4.2d
 		}
@@ -279,16 +261,14 @@
 				id: "smallships:oak_drakkar"
 			}
 			id: "2B00000000000111"
-			tasks: [
-				{
-					id: "3B00000000000111"
-					item: {
-						count: 1
-						id: "smallships:oak_drakkar"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B00000000000111"
+				item: {
+					count: 1
+					id: "smallships:oak_drakkar"
 				}
-			]
+				type: "item"
+			}]
 			x: 5.8d
 			y: 4.2d
 		}
@@ -301,16 +281,14 @@
 				id: "smallships:cannon"
 			}
 			id: "2B00000000000112"
-			tasks: [
-				{
-					id: "3B00000000000112"
-					item: {
-						count: 1
-						id: "smallships:cannon"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B00000000000112"
+				item: {
+					count: 1
+					id: "smallships:cannon"
 				}
-			]
+				type: "item"
+			}]
 			x: 8.7d
 			y: 4.2d
 		}
@@ -322,16 +300,14 @@
 				id: "smallships:cannon_ball"
 			}
 			id: "2B00000000000113"
-			tasks: [
-				{
-					id: "3B00000000000113"
-					item: {
-						count: 1
-						id: "smallships:cannon_ball"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B00000000000113"
+				item: {
+					count: 1
+					id: "smallships:cannon_ball"
 				}
-			]
+				type: "item"
+			}]
 			x: 10.15d
 			y: 4.2d
 		}
@@ -345,16 +321,14 @@
 			}
 			id: "2B00000000000114"
 			shape: "rsquare"
-			tasks: [
-				{
-					id: "3B00000000000114"
-					item: {
-						count: 1
-						id: "immersive_aircraft:hull"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B00000000000114"
+				item: {
+					count: 1
+					id: "immersive_aircraft:hull"
 				}
-			]
+				type: "item"
+			}]
 			x: 0.0d
 			y: 7.15d
 		}
@@ -367,16 +341,14 @@
 			}
 			id: "2B00000000000115"
 			shape: "rsquare"
-			tasks: [
-				{
-					id: "3B00000000000115"
-					item: {
-						count: 1
-						id: "immersive_aircraft:sail"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B00000000000115"
+				item: {
+					count: 1
+					id: "immersive_aircraft:sail"
 				}
-			]
+				type: "item"
+			}]
 			x: 1.45d
 			y: 7.15d
 		}
@@ -389,16 +361,14 @@
 			}
 			id: "2B00000000000116"
 			shape: "rsquare"
-			tasks: [
-				{
-					id: "3B00000000000116"
-					item: {
-						count: 1
-						id: "immersive_aircraft:gyrodyne"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B00000000000116"
+				item: {
+					count: 1
+					id: "immersive_aircraft:gyrodyne"
 				}
-			]
+				type: "item"
+			}]
 			x: 2.9d
 			y: 7.15d
 		}
@@ -411,16 +381,14 @@
 			}
 			id: "2B00000000000117"
 			shape: "rsquare"
-			tasks: [
-				{
-					id: "3B00000000000117"
-					item: {
-						count: 1
-						id: "immersive_aircraft:airship"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B00000000000117"
+				item: {
+					count: 1
+					id: "immersive_aircraft:airship"
 				}
-			]
+				type: "item"
+			}]
 			x: 4.35d
 			y: 7.15d
 		}
@@ -433,16 +401,14 @@
 			}
 			id: "2B00000000000118"
 			shape: "rsquare"
-			tasks: [
-				{
-					id: "3B00000000000118"
-					item: {
-						count: 1
-						id: "immersive_aircraft:cargo_airship"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B00000000000118"
+				item: {
+					count: 1
+					id: "immersive_aircraft:cargo_airship"
 				}
-			]
+				type: "item"
+			}]
 			x: 5.8d
 			y: 7.15d
 		}
@@ -455,16 +421,14 @@
 			}
 			id: "2B00000000000119"
 			shape: "rsquare"
-			tasks: [
-				{
-					id: "3B00000000000119"
-					item: {
-						count: 1
-						id: "immersive_aircraft:warship"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B00000000000119"
+				item: {
+					count: 1
+					id: "immersive_aircraft:warship"
 				}
-			]
+				type: "item"
+			}]
 			x: 7.25d
 			y: 7.15d
 		}
@@ -477,16 +441,14 @@
 			}
 			id: "2B0000000000011A"
 			shape: "rsquare"
-			tasks: [
-				{
-					id: "3B0000000000011A"
-					item: {
-						count: 1
-						id: "immersive_aircraft:propeller"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B0000000000011A"
+				item: {
+					count: 1
+					id: "immersive_aircraft:propeller"
 				}
-			]
+				type: "item"
+			}]
 			x: 0.0d
 			y: 8.45d
 		}
@@ -499,16 +461,14 @@
 			}
 			id: "2B0000000000011B"
 			shape: "rsquare"
-			tasks: [
-				{
-					id: "3B0000000000011B"
-					item: {
-						count: 1
-						id: "immersive_aircraft:engine"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B0000000000011B"
+				item: {
+					count: 1
+					id: "immersive_aircraft:engine"
 				}
-			]
+				type: "item"
+			}]
 			x: 1.45d
 			y: 8.45d
 		}
@@ -521,16 +481,14 @@
 			}
 			id: "2B0000000000011C"
 			shape: "rsquare"
-			tasks: [
-				{
-					id: "3B0000000000011C"
-					item: {
-						count: 1
-						id: "immersive_aircraft:biplane"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B0000000000011C"
+				item: {
+					count: 1
+					id: "immersive_aircraft:biplane"
 				}
-			]
+				type: "item"
+			}]
 			x: 2.9d
 			y: 8.45d
 		}
@@ -542,16 +500,14 @@
 				id: "immersive_aircraft:quadrocopter"
 			}
 			id: "2B0000000000011D"
-			tasks: [
-				{
-					id: "3B0000000000011D"
-					item: {
-						count: 1
-						id: "immersive_aircraft:quadrocopter"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B0000000000011D"
+				item: {
+					count: 1
+					id: "immersive_aircraft:quadrocopter"
 				}
-			]
+				type: "item"
+			}]
 			x: 4.35d
 			y: 8.45d
 		}
@@ -563,16 +519,14 @@
 				id: "immersive_aircraft:bamboo_hopper"
 			}
 			id: "2B0000000000011E"
-			tasks: [
-				{
-					id: "3B0000000000011E"
-					item: {
-						count: 1
-						id: "immersive_aircraft:bamboo_hopper"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B0000000000011E"
+				item: {
+					count: 1
+					id: "immersive_aircraft:bamboo_hopper"
 				}
-			]
+				type: "item"
+			}]
 			x: 5.8d
 			y: 8.45d
 		}
@@ -585,16 +539,14 @@
 			}
 			id: "2B0000000000011F"
 			shape: "rsquare"
-			tasks: [
-				{
-					id: "3B0000000000011F"
-					item: {
-						count: 1
-						id: "man_of_many_planes:scarlet_biplane"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B0000000000011F"
+				item: {
+					count: 1
+					id: "man_of_many_planes:scarlet_biplane"
 				}
-			]
+				type: "item"
+			}]
 			x: 7.25d
 			y: 8.45d
 		}
@@ -606,16 +558,14 @@
 				id: "immersive_aircraft:eco_engine"
 			}
 			id: "2B00000000000120"
-			tasks: [
-				{
-					id: "3B00000000000120"
-					item: {
-						count: 1
-						id: "immersive_aircraft:eco_engine"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B00000000000120"
+				item: {
+					count: 1
+					id: "immersive_aircraft:eco_engine"
 				}
-			]
+				type: "item"
+			}]
 			x: 1.45d
 			y: 9.75d
 		}
@@ -627,16 +577,14 @@
 				id: "immersive_aircraft:nether_engine"
 			}
 			id: "2B00000000000121"
-			tasks: [
-				{
-					id: "3B00000000000121"
-					item: {
-						count: 1
-						id: "immersive_aircraft:nether_engine"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B00000000000121"
+				item: {
+					count: 1
+					id: "immersive_aircraft:nether_engine"
 				}
-			]
+				type: "item"
+			}]
 			x: 2.9d
 			y: 9.75d
 		}
@@ -649,16 +597,14 @@
 				id: "immersive_aircraft:gyroscope_dials"
 			}
 			id: "2B00000000000122"
-			tasks: [
-				{
-					id: "3B00000000000122"
-					item: {
-						count: 1
-						id: "immersive_aircraft:gyroscope_dials"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B00000000000122"
+				item: {
+					count: 1
+					id: "immersive_aircraft:gyroscope_dials"
 				}
-			]
+				type: "item"
+			}]
 			x: 4.35d
 			y: 9.75d
 		}
@@ -670,16 +616,14 @@
 				id: "immersive_aircraft:gyroscope_hud"
 			}
 			id: "2B00000000000123"
-			tasks: [
-				{
-					id: "3B00000000000123"
-					item: {
-						count: 1
-						id: "immersive_aircraft:gyroscope_hud"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B00000000000123"
+				item: {
+					count: 1
+					id: "immersive_aircraft:gyroscope_hud"
 				}
-			]
+				type: "item"
+			}]
 			x: 5.8d
 			y: 9.75d
 		}
@@ -692,16 +636,14 @@
 				id: "immersive_aircraft:rotary_cannon"
 			}
 			id: "2B00000000000124"
-			tasks: [
-				{
-					id: "3B00000000000124"
-					item: {
-						count: 1
-						id: "immersive_aircraft:rotary_cannon"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B00000000000124"
+				item: {
+					count: 1
+					id: "immersive_aircraft:rotary_cannon"
 				}
-			]
+				type: "item"
+			}]
 			x: 7.25d
 			y: 9.75d
 		}
@@ -714,16 +656,14 @@
 				id: "immersive_aircraft:bomb_bay"
 			}
 			id: "2B00000000000125"
-			tasks: [
-				{
-					id: "3B00000000000125"
-					item: {
-						count: 1
-						id: "immersive_aircraft:bomb_bay"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B00000000000125"
+				item: {
+					count: 1
+					id: "immersive_aircraft:bomb_bay"
 				}
-			]
+				type: "item"
+			}]
 			x: 8.7d
 			y: 9.75d
 		}

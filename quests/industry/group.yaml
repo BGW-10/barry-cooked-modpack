@@ -1,0 +1,9 @@
+id: '1900000000000002'
+title: Industry & Engineering
+order: 1
+chapters:
+- mechanical_foundations
+- power_oil_and_nuclear
+- storage_and_digital_networks
+- logistics_rails_and_automation
+- skies_seas_and_master_engineering

@@ -1,0 +1,538 @@
+id: 1B00000000000002
+filename: power_oil_and_nuclear
+title: Power, Oil & Nuclear Energy
+subtitle: Scale from kinetic alternators and biofuels to pumpjacks, diesel engines, and nuclear reactors.
+icon: create_new_age:nuclear_fuel
+default_quest_shape: circle
+default_hide_dependency_lines: false
+orthogonal_layout: true
+sections:
+- id: ind_ch2_kinetic_fe
+  banner:
+    id: ind_ch2_kinetic_fe
+    theme: volt
+    title: Early Kinetic Power & Batteries
+    subtitle: Alternators, Wires, Accumulators & Coils
+    icon: createaddition:copper_spool
+    y: 0.0
+    hover: Convert rotational SU into Forge Energy (FE) to power Refined Storage 2, chargers, and induction coils.
+  quests:
+  - id: 2B00000000000035
+    title: Copper Spool
+    desc: Wires rolled on the Rolling Mill — links Connectors to move FE.
+    pos: [0.0, 1.25]
+    icon: createaddition:copper_spool
+    shape: rsquare
+    deps:
+    - 2B00000000000005
+    hide_dependency_lines: true
+    task_id: 3B00000000000035
+    item: createaddition:copper_spool
+  - id: 2B00000000000036
+    title: Connector
+    desc: Attach to power producers, batteries, and consumers to string overhead wires.
+    pos: [1.45, 1.25]
+    icon: createaddition:connector
+    shape: rsquare
+    deps:
+    - 2B00000000000035
+    task_id: 3B00000000000036
+    item: createaddition:connector
+  - id: 2B00000000000037
+    title: Alternator
+    desc: Converts rotational energy (SU) directly into Forge Energy (FE).
+    pos: [2.9, 1.25]
+    icon: createaddition:alternator
+    shape: rsquare
+    deps:
+    - 2B00000000000036
+    task_id: 3B00000000000037
+    item: createaddition:alternator
+  - id: 2B00000000000038
+    title: Modular Accumulator
+    desc: Expandable multiblock battery bank — buffer power before running Dimensional RS2!
+    pos: [4.35, 1.25]
+    icon: createaddition:modular_accumulator
+    shape: rsquare
+    deps:
+    - 2B00000000000037
+    task_id: 3B00000000000038
+    item: createaddition:modular_accumulator
+  - id: 2B00000000000039
+    title: Electric Motor
+    desc: Converts FE back into crisp, speed-controlled rotational SU anywhere.
+    pos: [5.8, 1.25]
+    icon: createaddition:electric_motor
+    shape: rsquare
+    deps:
+    - 2B00000000000038
+    task_id: 3B00000000000039
+    item: createaddition:electric_motor
+  - id: 2B0000000000003A
+    title: Tesla Coil
+    desc: Wirelessly charges FE tools, armor, and items placed on a Depot below.
+    pos: [7.25, 1.25]
+    icon: createaddition:tesla_coil
+    deps:
+    - 2B00000000000039
+    task_id: 3B0000000000003A
+    item: createaddition:tesla_coil
+  - id: 2B0000000000003B
+    title: Gold Spool
+    desc: Higher-throughput wiring for mid-tier power grids.
+    pos: [0.0, 2.55]
+    icon: createaddition:gold_spool
+    deps:
+    - 2B00000000000035
+    task_id: 3B0000000000003B
+    item: createaddition:gold_spool
+  - id: 2B0000000000003C
+    title: Electrum Spool
+    desc: High-voltage power line wire with generous transfer capacity.
+    pos: [1.45, 2.55]
+    icon: createaddition:electrum_spool
+    deps:
+    - 2B0000000000003B
+    task_id: 3B0000000000003C
+    item: createaddition:electrum_spool
+  - id: 2B0000000000003D
+    title: Large Connector
+    desc: High-capacity connector for Alternators, Accumulators, and Diesel plants.
+    pos: [2.9, 2.55]
+    icon: createaddition:large_connector
+    deps:
+    - 2B00000000000037
+    task_id: 3B0000000000003D
+    item: createaddition:large_connector
+  - id: 2B0000000000003E
+    title: Magnetite Block
+    desc: 'Create: New Age — Surround a Generator Coil with magnets to generate FE.'
+    pos: [4.35, 2.55]
+    icon: create_new_age:magnetite_block
+    deps:
+    - 2B00000000000004
+    hide_dependency_lines: true
+    task_id: 3B0000000000003E
+    item: create_new_age:magnetite_block
+  - id: 2B0000000000003F
+    title: Carbon Brushes
+    desc: Pulls generated FE off a spinning Generator Coil.
+    pos: [5.8, 2.55]
+    icon: create_new_age:carbon_brushes
+    deps:
+    - 2B0000000000003E
+    task_id: 3B0000000000003F
+    item: create_new_age:carbon_brushes
+  - id: 2B00000000000040
+    title: Generator Coil
+    desc: Spin inside a ring of Magnets to scale kinetic FE generation far beyond Alternators.
+    pos: [7.25, 2.55]
+    icon: create_new_age:generator_coil
+    deps:
+    - 2B0000000000003F
+    task_id: 3B00000000000040
+    item: create_new_age:generator_coil
+- id: ind_ch2_oil_diesel
+  banner:
+    id: ind_ch2_oil_diesel
+    theme: volt
+    title: Biofuel, Oil & Diesel Engines
+    subtitle: Fermenters, Pumpjacks & Distillation Towers
+    icon: minecraft:blaze_powder
+    y: 4.25
+    hover: Ferment crops into biodiesel, locate underground crude oil veins, refine Diesel & Gasoline, and run Huge Diesel
+      Engines.
+  quests:
+  - id: 2B00000000000041
+    title: Basin Lid
+    desc: Seals a Basin to ferment crops into Bioethanol or press seeds into Plant Oil.
+    pos: [0.0, 5.5]
+    icon: createdieselgenerators:basin_lid
+    shape: rsquare
+    deps:
+    - 2B00000000000006
+    hide_dependency_lines: true
+    task_id: 3B00000000000041
+    item: createdieselgenerators:basin_lid
+  - id: 2B00000000000042
+    title: Plant Oil Bucket
+    desc: Combine with Bioethanol to synthesize Biodiesel right on your farm.
+    pos: [1.45, 5.5]
+    icon: createdieselgenerators:plant_oil_bucket
+    shape: rsquare
+    deps:
+    - 2B00000000000041
+    task_id: 3B00000000000042
+    item: createdieselgenerators:plant_oil_bucket
+  - id: 2B00000000000043
+    title: Bioethanol Bucket
+    desc: 'Ferment pack-unified #createdieselgenerators:fermentable crops for renewable fuel.'
+    pos: [2.9, 5.5]
+    icon: createdieselgenerators:ethanol_bucket
+    shape: rsquare
+    deps:
+    - 2B00000000000042
+    task_id: 3B00000000000043
+    item: createdieselgenerators:ethanol_bucket
+  - id: 2B00000000000044
+    title: Bulk Fermenter
+    desc: Industrial-scale multiblock fermenter for high-volume biofuel production.
+    pos: [4.35, 5.5]
+    icon: createdieselgenerators:bulk_fermenter
+    deps:
+    - 2B00000000000043
+    task_id: 3B00000000000044
+    item: createdieselgenerators:bulk_fermenter
+  - id: 2B00000000000045
+    title: Oil Scanner
+    desc: Right-click to survey the current chunk for underground Crude Oil deposits.
+    pos: [0.0, 6.8]
+    icon: createdieselgenerators:oil_scanner
+    shape: rsquare
+    deps:
+    - 2B0000000000001C
+    hide_dependency_lines: true
+    task_id: 3B00000000000045
+    item: createdieselgenerators:oil_scanner
+  - id: 2B00000000000046
+    title: Pumpjack Bearing
+    desc: Core rotating hinge of a Crude Oil Pumpjack rig.
+    pos: [1.45, 6.8]
+    icon: createdieselgenerators:pumpjack_bearing
+    shape: rsquare
+    deps:
+    - 2B00000000000045
+    task_id: 3B00000000000046
+    item: createdieselgenerators:pumpjack_bearing
+  - id: 2B00000000000047
+    title: Pumpjack Head
+    desc: Connects down into the oil well via vertical Fluid Pipes.
+    pos: [2.9, 6.8]
+    icon: createdieselgenerators:pumpjack_head
+    deps:
+    - 2B00000000000046
+    task_id: 3B00000000000047
+    item: createdieselgenerators:pumpjack_head
+  - id: 2B00000000000048
+    title: Pumpjack Crank
+    desc: Drives the rocking motion of the Pumpjack.
+    pos: [4.35, 6.8]
+    icon: createdieselgenerators:pumpjack_crank
+    deps:
+    - 2B00000000000047
+    task_id: 3B00000000000048
+    item: createdieselgenerators:pumpjack_crank
+  - id: 2B00000000000049
+    title: Crude Oil Bucket
+    desc: Raw oil pumped from the earth — ready for fractional distillation.
+    pos: [5.8, 6.8]
+    icon: createdieselgenerators:crude_oil_bucket
+    shape: rsquare
+    deps:
+    - 2B00000000000048
+    task_id: 3B00000000000049
+    item: createdieselgenerators:crude_oil_bucket
+  - id: 2B0000000000004A
+    title: Distillation Controller
+    desc: Convert a heated Fluid Tank stack into a Distillation Tower yielding Diesel & Gasoline.
+    pos: [7.25, 6.8]
+    icon: createdieselgenerators:distillation_controller
+    shape: rsquare
+    deps:
+    - 2B00000000000049
+    task_id: 3B0000000000004A
+    item: createdieselgenerators:distillation_controller
+  - id: 2B0000000000004B
+    title: Diesel Bucket
+    desc: High-efficiency fuel for Diesel Engines and Immersive Aircraft.
+    pos: [8.7, 6.8]
+    icon: createdieselgenerators:diesel_bucket
+    shape: rsquare
+    deps:
+    - 2B0000000000004A
+    task_id: 3B0000000000004B
+    item: createdieselgenerators:diesel_bucket
+  - id: 2B0000000000004C
+    title: Diesel Engine
+    desc: Compact liquid-fueled rotational engine with massive SU output.
+    pos: [10.15, 6.8]
+    icon: createdieselgenerators:diesel_engine
+    shape: rsquare
+    deps:
+    - 2B0000000000004B
+    task_id: 3B0000000000004C
+    item: createdieselgenerators:diesel_engine
+  - id: 2B0000000000004D
+    title: Modular Diesel Engine
+    desc: Stack multiple modules together for scalable power generation.
+    pos: [11.6, 6.8]
+    icon: createdieselgenerators:large_diesel_engine
+    shape: rsquare
+    deps:
+    - 2B0000000000004C
+    task_id: 3B0000000000004D
+    item: createdieselgenerators:large_diesel_engine
+  - id: 2B0000000000004E
+    title: Huge Diesel Engine
+    desc: Colossal piston engine — pair with an Alternator or New Age Generator Coil for endgame FE!
+    pos: [13.05, 6.8]
+    icon: createdieselgenerators:huge_diesel_engine
+    shape: rsquare
+    deps:
+    - 2B0000000000004D
+    task_id: 3B0000000000004E
+    item: createdieselgenerators:huge_diesel_engine
+  - id: 2B0000000000004F
+    title: Oil Canister
+    desc: Portable fuel drum for refueling Aircraft and storing liquids.
+    pos: [5.8, 8.1]
+    icon: createdieselgenerators:canister
+    deps:
+    - 2B00000000000049
+    task_id: 3B0000000000004F
+    item: createdieselgenerators:canister
+  - id: 2B00000000000050
+    title: Gasoline Bucket
+    desc: High-RPM volatile fuel for maximum burst power.
+    pos: [7.25, 8.1]
+    icon: createdieselgenerators:gasoline_bucket
+    deps:
+    - 2B0000000000004A
+    task_id: 3B00000000000050
+    item: createdieselgenerators:gasoline_bucket
+  - id: 2B00000000000051
+    title: Oil Burner
+    desc: Burn liquid fuels under Steam Engines or Distillation Towers.
+    pos: [8.7, 8.1]
+    icon: createdieselgenerators:burner
+    deps:
+    - 2B0000000000004B
+    task_id: 3B00000000000051
+    item: createdieselgenerators:burner
+- id: ind_ch2_nuclear
+  banner:
+    id: ind_ch2_nuclear
+    theme: volt
+    title: High-Voltage Magnetics & Nuclear
+    subtitle: Energisers, Netherite Magnets & Reactors
+    icon: create_new_age:nuclear_fuel
+    y: 9.8
+    hover: Energise metals, upgrade Magnet arrays to Netherite, and build a Thorium Nuclear Reactor.
+  quests:
+  - id: 2B00000000000052
+    title: Basic Energiser
+    desc: Overcharges gold, iron, and diamond with FE to craft New Age magnetic alloys.
+    pos: [0.0, 11.05]
+    icon: create_new_age:basic_energiser
+    shape: rsquare
+    deps:
+    - 2B00000000000040
+    hide_dependency_lines: true
+    task_id: 3B00000000000052
+    item: create_new_age:basic_energiser
+  - id: 2B00000000000053
+    title: Redstone Magnet
+    desc: First magnetic upgrade over raw Magnetite for stronger Generator Coils.
+    pos: [1.45, 11.05]
+    icon: create_new_age:redstone_magnet
+    shape: rsquare
+    deps:
+    - 2B00000000000052
+    task_id: 3B00000000000053
+    item: create_new_age:redstone_magnet
+  - id: 2B00000000000054
+    title: Layered Magnet
+    desc: Mid-tier magnet crafted with overcharged Gold and Iron.
+    pos: [2.9, 11.05]
+    icon: create_new_age:layered_magnet
+    shape: rsquare
+    deps:
+    - 2B00000000000053
+    task_id: 3B00000000000054
+    item: create_new_age:layered_magnet
+  - id: 2B00000000000055
+    title: Fluxuated Magnetite
+    desc: High-flux magnet using overcharged Diamonds.
+    pos: [4.35, 11.05]
+    icon: create_new_age:fluxuated_magnetite
+    shape: rsquare
+    deps:
+    - 2B00000000000054
+    task_id: 3B00000000000055
+    item: create_new_age:fluxuated_magnetite
+  - id: 2B00000000000056
+    title: Netherite Magnet
+    desc: Peak magnetic efficiency for mega Generator Coil power plants.
+    pos: [5.8, 11.05]
+    icon: create_new_age:netherite_magnet
+    shape: rsquare
+    deps:
+    - 2B00000000000055
+    task_id: 3B00000000000056
+    item: create_new_age:netherite_magnet
+  - id: 2B00000000000057
+    title: Solar Heating Plate
+    desc: Passive daytime heat source to drive Steam Engines via Heat Pipes.
+    pos: [8.7, 11.05]
+    icon: create_new_age:basic_solar_heating_plate
+    deps:
+    - 2B00000000000040
+    hide_dependency_lines: true
+    task_id: 3B00000000000057
+    item: create_new_age:basic_solar_heating_plate
+  - id: 2B00000000000058
+    title: Advanced Solar Plate
+    desc: Stronger thermal collection for clean daylight boilers.
+    pos: [10.15, 11.05]
+    icon: create_new_age:advanced_solar_heating_plate
+    deps:
+    - 2B00000000000057
+    task_id: 3B00000000000058
+    item: create_new_age:advanced_solar_heating_plate
+  - id: 2B00000000000059
+    title: Advanced Energiser
+    desc: Faster energising for larger factory setups.
+    pos: [0.0, 12.35]
+    icon: create_new_age:advanced_energiser
+    shape: rsquare
+    deps:
+    - 2B00000000000052
+    task_id: 3B00000000000059
+    item: create_new_age:advanced_energiser
+  - id: 2B0000000000005A
+    title: Reinforced Energiser
+    desc: Top-tier high-speed energising station.
+    pos: [1.45, 12.35]
+    icon: create_new_age:reinforced_energiser
+    shape: rsquare
+    deps:
+    - 2B00000000000059
+    task_id: 3B0000000000005A
+    item: create_new_age:reinforced_energiser
+  - id: 2B0000000000005B
+    title: Basic Electric Motor
+    desc: 'Create: New Age — FE-to-SU motor; pair with extensions for higher stress capacity.'
+    pos: [2.9, 12.35]
+    icon: create_new_age:basic_motor
+    deps:
+    - 2B00000000000052
+    hide_dependency_lines: true
+    task_id: 3B0000000000005B
+    item: create_new_age:basic_motor
+  - id: 2B0000000000005C
+    title: Advanced Motor
+    desc: Higher-torque FE motor for heavy Brass Age assembly lines.
+    pos: [4.35, 12.35]
+    icon: create_new_age:advanced_motor
+    deps:
+    - 2B0000000000005B
+    task_id: 3B0000000000005C
+    item: create_new_age:advanced_motor
+  - id: 2B0000000000005D
+    title: Reinforced Motor
+    desc: Endgame FE-driven rotational powerhouse.
+    pos: [5.8, 12.35]
+    icon: create_new_age:reinforced_motor
+    deps:
+    - 2B0000000000005C
+    task_id: 3B0000000000005D
+    item: create_new_age:reinforced_motor
+  - id: 2B0000000000005E
+    title: Thorium
+    desc: Mine underground Thorium Ore or multiply it with Crushing Wheels to fuel reactors.
+    pos: [0.0, 13.65]
+    icon: create_new_age:thorium
+    shape: rsquare
+    deps:
+    - 2B00000000000052
+    hide_dependency_lines: true
+    task_id: 3B0000000000005E
+    item: create_new_age:thorium
+  - id: 2B0000000000005F
+    title: Nuclear Fuel
+    desc: Fissile rod fuel — handle safely and keep your reactor properly vented!
+    pos: [1.45, 13.65]
+    icon: create_new_age:nuclear_fuel
+    shape: rsquare
+    deps:
+    - 2B0000000000005E
+    task_id: 3B0000000000005F
+    item: create_new_age:nuclear_fuel
+  - id: 2B00000000000060
+    title: Reactor Casing
+    desc: Radiation-shielded shell surrounding every reactor structure.
+    pos: [2.9, 13.65]
+    icon: create_new_age:reactor_casing
+    shape: rsquare
+    deps:
+    - 2B0000000000005F
+    task_id: 3B00000000000060
+    item: create_new_age:reactor_casing
+  - id: 2B00000000000061
+    title: Reactor Glass
+    desc: Watch your reactor core glow safely from outside.
+    pos: [4.35, 13.65]
+    icon: create_new_age:reactor_glass
+    deps:
+    - 2B00000000000060
+    task_id: 3B00000000000061
+    item: create_new_age:reactor_glass
+  - id: 2B00000000000062
+    title: Reactor Rod
+    desc: Houses Nuclear Fuel and outputs intense thermal energy.
+    pos: [5.8, 13.65]
+    icon: create_new_age:reactor_rod
+    shape: rsquare
+    deps:
+    - 2B00000000000061
+    task_id: 3B00000000000062
+    item: create_new_age:reactor_rod
+  - id: 2B00000000000063
+    title: Fuel Acceptor
+    desc: Feeds fresh Nuclear Fuel into connected Reactor Rods automatically.
+    pos: [7.25, 13.65]
+    icon: create_new_age:reactor_fuel_acceptor
+    shape: rsquare
+    deps:
+    - 2B00000000000062
+    task_id: 3B00000000000063
+    item: create_new_age:reactor_fuel_acceptor
+  - id: 2B00000000000064
+    title: Reactor Heat Vent
+    desc: Extracts reactor heat safely into Heat Pipes.
+    pos: [8.7, 13.65]
+    icon: create_new_age:reactor_heat_vent
+    shape: rsquare
+    deps:
+    - 2B00000000000063
+    task_id: 3B00000000000064
+    item: create_new_age:reactor_heat_vent
+  - id: 2B00000000000065
+    title: Heat Pipe
+    desc: Conducts thermal energy from reactors or Solar Heating Plates to boilers.
+    pos: [10.15, 13.65]
+    icon: create_new_age:heat_pipe
+    shape: rsquare
+    deps:
+    - 2B00000000000064
+    task_id: 3B00000000000065
+    item: create_new_age:heat_pipe
+  - id: 2B00000000000066
+    title: Heat Pump
+    desc: Actively pushes heat further along long pipe runs.
+    pos: [11.6, 13.65]
+    icon: create_new_age:heat_pump
+    deps:
+    - 2B00000000000065
+    task_id: 3B00000000000066
+    item: create_new_age:heat_pump
+  - id: 2B00000000000067
+    title: Boiler Heater
+    desc: Places directly under Fluid Tanks to boil Steam Engines cleanly off nuclear or solar heat!
+    pos: [13.05, 13.65]
+    icon: create_new_age:heater
+    shape: rsquare
+    deps:
+    - 2B00000000000066
+    task_id: 3B00000000000067
+    item: create_new_age:heater

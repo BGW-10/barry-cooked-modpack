@@ -1,0 +1,523 @@
+id: 1B00000000000005
+filename: skies_seas_and_master_engineering
+title: Skies, Seas & Master Engineering
+subtitle: Conquer air and ocean with jetpacks, ships, and aircraft, then claim the 6 Master Engineer capstones.
+icon: immersive_aircraft:warship
+default_quest_shape: circle
+default_hide_dependency_lines: false
+orthogonal_layout: true
+sections:
+- id: ind_ch5_mobility
+  banner:
+    id: ind_ch5_mobility
+    theme: royal
+    title: Personal Mobility & Compasses
+    subtitle: Jetpacks, Ornithopter Glider & Create Compasses
+    icon: create:goggles
+    y: 0.0
+    hover: Upgrade your Copper Backtank into a Netherite Jetpack, glide on an Ornithopter, and craft Create-gated Compasses.
+  quests:
+  - id: 2B00000000000108
+    title: Create Jetpack
+    desc: Hover and fly smoothly using pressurized air from a Backtank!
+    pos: [0.0, 1.25]
+    icon: create_jetpack:jetpack
+    shape: rsquare
+    deps:
+    - 2B00000000000018
+    - 2B0000000000001F
+    hide_dependency_lines: true
+    task_id: 3B00000000000108
+    item: create_jetpack:jetpack
+  - id: 2B00000000000109
+    title: Netherite Jetpack
+    desc: Fireproof, armored endgame flight pack.
+    pos: [1.45, 1.25]
+    icon: create_jetpack:netherite_jetpack
+    shape: rsquare
+    deps:
+    - 2B00000000000108
+    task_id: 3B00000000000109
+    item: create_jetpack:netherite_jetpack
+  - id: 2B0000000000010A
+    title: Ornithopter Glider
+    desc: Mechanical flapping glider — stylish alternative to Elytra across dimensions!
+    pos: [4.35, 1.25]
+    icon: createornithopterglider:ornithopterglider
+    shape: rsquare
+    deps:
+    - 2B0000000000001F
+    hide_dependency_lines: true
+    task_id: 3B0000000000010A
+    item: createornithopterglider:ornithopterglider
+  - id: 2B0000000000010B
+    title: Nature's Compass
+    desc: Create-gated (Brass + Polished Rose Quartz) biome locator.
+    pos: [7.25, 1.25]
+    icon: naturescompass:naturescompass
+    shape: rsquare
+    deps:
+    - 2B0000000000001D
+    hide_dependency_lines: true
+    task_id: 3B0000000000010B
+    item: naturescompass:naturescompass
+  - id: 2B0000000000010C
+    title: Explorer's Compass
+    desc: Mechanical Crafted (Precision Mechanism + Ender Eye) structure locator.
+    pos: [8.7, 1.25]
+    icon: explorerscompass:explorerscompass
+    shape: rsquare
+    deps:
+    - 2B0000000000010B
+    task_id: 3B0000000000010C
+    item: explorerscompass:explorerscompass
+- id: ind_ch5_ships
+  banner:
+    id: ind_ch5_ships
+    theme: royal
+    title: Naval Engineering (Small Ships)
+    subtitle: Cotton Sails, Scantlings, Cannons & Fleet
+    icon: smallships:cannon_ball
+    y: 2.95
+    hover: 'Build your fleet through our create_small_ships/ recipes: cotton sails, copper plating, iron scantlings & cannons.'
+  quests:
+  - id: 2B0000000000010D
+    title: Ship Cotton Sail
+    desc: Create-integrated using White Sails and rope.
+    pos: [0.0, 4.2]
+    icon: smallships:cotton_sails
+    shape: rsquare
+    deps:
+    - 2B00000000000001
+    hide_dependency_lines: true
+    task_id: 3B0000000000010D
+    item: smallships:cotton_sails
+  - id: 2B0000000000010E
+    title: Oak Cog
+    desc: Reliable starter merchant vessel with cargo holds.
+    pos: [1.45, 4.2]
+    icon: smallships:oak_cog
+    shape: rsquare
+    deps:
+    - 2B0000000000010D
+    task_id: 3B0000000000010E
+    item: smallships:oak_cog
+  - id: 2B0000000000010F
+    title: Oak Galley
+    desc: Oar-powered coastal cruiser that stays fast even against the wind.
+    pos: [2.9, 4.2]
+    icon: smallships:oak_galley
+    shape: rsquare
+    deps:
+    - 2B0000000000010E
+    task_id: 3B0000000000010F
+    item: smallships:oak_galley
+  - id: 2B00000000000110
+    title: Oak Brigg
+    desc: Flagship broadside warship with massive cargo and cannon mounts!
+    pos: [4.35, 4.2]
+    icon: smallships:oak_brigg
+    shape: rsquare
+    deps:
+    - 2B0000000000010F
+    task_id: 3B00000000000110
+    item: smallships:oak_brigg
+  - id: 2B00000000000111
+    title: Oak Drakkar
+    desc: Sleek Viking longship built for fast coastal exploration.
+    pos: [5.8, 4.2]
+    icon: smallships:oak_drakkar
+    deps:
+    - 2B00000000000110
+    task_id: 3B00000000000111
+    item: smallships:oak_drakkar
+  - id: 2B00000000000112
+    title: Ship Cannon
+    desc: Mount onto any Small Ship for naval artillery.
+    pos: [8.7, 4.2]
+    icon: smallships:cannon
+    deps:
+    - 2B00000000000004
+    hide_dependency_lines: true
+    task_id: 3B00000000000112
+    item: smallships:cannon
+  - id: 2B00000000000113
+    title: Cannon Ball
+    desc: Compacted in a Create Basin — stock up before sailing into ocean danger!
+    pos: [10.15, 4.2]
+    icon: smallships:cannon_ball
+    deps:
+    - 2B00000000000112
+    task_id: 3B00000000000113
+    item: smallships:cannon_ball
+- id: ind_ch5_aviation
+  banner:
+    id: ind_ch5_aviation
+    theme: royal
+    title: Aviation Engineering (Aircraft)
+    subtitle: Create Airframes, Engines, Biplanes & Warships
+    icon: immersive_aircraft:biplane
+    y: 5.9
+    hover: Construct all-Create aircraft from airframes and engines up to the Scarlet Biplane and flying Warship.
+  quests:
+  - id: 2B00000000000114
+    title: Aircraft Hull
+    desc: Create-integrated reinforced fuselage frame.
+    pos: [0.0, 7.15]
+    icon: immersive_aircraft:hull
+    shape: rsquare
+    deps:
+    - 2B00000000000004
+    hide_dependency_lines: true
+    task_id: 3B00000000000114
+    item: immersive_aircraft:hull
+  - id: 2B00000000000115
+    title: Aircraft Sail
+    desc: Lightweight canvas fabric for gliders and airships.
+    pos: [1.45, 7.15]
+    icon: immersive_aircraft:sail
+    shape: rsquare
+    deps:
+    - 2B00000000000114
+    task_id: 3B00000000000115
+    item: immersive_aircraft:sail
+  - id: 2B00000000000116
+    title: Gyrodyne
+    desc: Human-powered pedal helicopter — no fuel needed!
+    pos: [2.9, 7.15]
+    icon: immersive_aircraft:gyrodyne
+    shape: rsquare
+    deps:
+    - 2B00000000000115
+    task_id: 3B00000000000116
+    item: immersive_aircraft:gyrodyne
+  - id: 2B00000000000117
+    title: Airship
+    desc: Relaxed exploration balloon fueled by biofuels or diesel.
+    pos: [4.35, 7.15]
+    icon: immersive_aircraft:airship
+    shape: rsquare
+    deps:
+    - 2B00000000000116
+    task_id: 3B00000000000117
+    item: immersive_aircraft:airship
+  - id: 2B00000000000118
+    title: Cargo Airship
+    desc: Mobile sky freighter with huge onboard storage.
+    pos: [5.8, 7.15]
+    icon: immersive_aircraft:cargo_airship
+    shape: rsquare
+    deps:
+    - 2B00000000000117
+    task_id: 3B00000000000118
+    item: immersive_aircraft:cargo_airship
+  - id: 2B00000000000119
+    title: Warship
+    desc: Colossal armored sky-fortress capable of carrying friends and cannons!
+    pos: [7.25, 7.15]
+    icon: immersive_aircraft:warship
+    shape: rsquare
+    deps:
+    - 2B00000000000118
+    task_id: 3B00000000000119
+    item: immersive_aircraft:warship
+  - id: 2B0000000000011A
+    title: Propeller
+    desc: Balanced iron/brass blades required for powered flight.
+    pos: [0.0, 8.45]
+    icon: immersive_aircraft:propeller
+    shape: rsquare
+    deps:
+    - 2B00000000000114
+    task_id: 3B0000000000011A
+    item: immersive_aircraft:propeller
+  - id: 2B0000000000011B
+    title: Aircraft Engine
+    desc: Create-powered liquid/coal propulsion core.
+    pos: [1.45, 8.45]
+    icon: immersive_aircraft:engine
+    shape: rsquare
+    deps:
+    - 2B0000000000011A
+    task_id: 3B0000000000011B
+    item: immersive_aircraft:engine
+  - id: 2B0000000000011C
+    title: Biplane
+    desc: Fast, nimble fixed-wing aircraft.
+    pos: [2.9, 8.45]
+    icon: immersive_aircraft:biplane
+    shape: rsquare
+    deps:
+    - 2B0000000000011B
+    task_id: 3B0000000000011C
+    item: immersive_aircraft:biplane
+  - id: 2B0000000000011D
+    title: Quadrocopter
+    desc: Agile four-rotor builder's drone for vertical construction.
+    pos: [4.35, 8.45]
+    icon: immersive_aircraft:quadrocopter
+    deps:
+    - 2B0000000000011C
+    task_id: 3B0000000000011D
+    item: immersive_aircraft:quadrocopter
+  - id: 2B0000000000011E
+    title: Bamboo Hopper
+    desc: Amphibious floatplane that lands cleanly on oceans and rivers.
+    pos: [5.8, 8.45]
+    icon: immersive_aircraft:bamboo_hopper
+    deps:
+    - 2B0000000000011D
+    task_id: 3B0000000000011E
+    item: immersive_aircraft:bamboo_hopper
+  - id: 2B0000000000011F
+    title: Scarlet Biplane
+    desc: Man of Many Planes — Mechanical Crafted classic crimson ace fighter!
+    pos: [7.25, 8.45]
+    icon: man_of_many_planes:scarlet_biplane
+    shape: rsquare
+    deps:
+    - 2B0000000000011E
+    task_id: 3B0000000000011F
+    item: man_of_many_planes:scarlet_biplane
+  - id: 2B00000000000120
+    title: Eco Engine
+    desc: High-efficiency upgrade burning less Create biofuel per flight.
+    pos: [1.45, 9.75]
+    icon: immersive_aircraft:eco_engine
+    deps:
+    - 2B0000000000011B
+    task_id: 3B00000000000120
+    item: immersive_aircraft:eco_engine
+  - id: 2B00000000000121
+    title: Nether Engine
+    desc: High-speed heavy thrust upgrade for big airframes.
+    pos: [2.9, 9.75]
+    icon: immersive_aircraft:nether_engine
+    deps:
+    - 2B00000000000120
+    task_id: 3B00000000000121
+    item: immersive_aircraft:nether_engine
+  - id: 2B00000000000122
+    title: Gyroscope Dials
+    desc: Precision Mechanism-stabilized flight instruments.
+    pos: [4.35, 9.75]
+    icon: immersive_aircraft:gyroscope_dials
+    deps:
+    - 2B0000000000001F
+    hide_dependency_lines: true
+    task_id: 3B00000000000122
+    item: immersive_aircraft:gyroscope_dials
+  - id: 2B00000000000123
+    title: Gyroscope HUD
+    desc: Full cockpit artificial horizon & pitch indicator.
+    pos: [5.8, 9.75]
+    icon: immersive_aircraft:gyroscope_hud
+    deps:
+    - 2B00000000000122
+    task_id: 3B00000000000123
+    item: immersive_aircraft:gyroscope_hud
+  - id: 2B00000000000124
+    title: Rotary Cannon
+    desc: Non-destructive aerial defense turret (block damage disabled in pack config).
+    pos: [7.25, 9.75]
+    icon: immersive_aircraft:rotary_cannon
+    deps:
+    - 2B0000000000011C
+    hide_dependency_lines: true
+    task_id: 3B00000000000124
+    item: immersive_aircraft:rotary_cannon
+  - id: 2B00000000000125
+    title: Bomb Bay
+    desc: Aerial payload bay for clearing mobs from above.
+    pos: [8.7, 9.75]
+    icon: immersive_aircraft:bomb_bay
+    deps:
+    - 2B00000000000119
+    hide_dependency_lines: true
+    task_id: 3B00000000000125
+    item: immersive_aircraft:bomb_bay
+- id: ind_ch5_mastery
+  banner:
+    id: ind_ch5_mastery
+    theme: royal
+    title: Master Engineer Capstones
+    subtitle: Endgame Cross-Chapter Industrial Trophies
+    icon: minecraft:nether_star
+    y: 11.45
+    hover: Six cross-chapter endgame trophies proving total mastery of Create 6, power, storage, logistics, and transit.
+  quests:
+  - id: 2B00000000000126
+    title: Omnipresent Storage
+    desc: Hold a Dimension Card, Wireless Universal Grid, 16384k Disk & Mega Autocrafter.
+    pos: [0.0, 12.95]
+    icon: rsinfinitybooster:dimension_card
+    shape: gear
+    size: 1.25
+    deps:
+    - 2B000000000000CD
+    - 2B000000000000C0
+    - 2B000000000000C5
+    hide_dependency_lines: true
+    tasks:
+    - id: 3B00000000000126
+      type: item
+      item: rsinfinitybooster:dimension_card
+    - id: 3B00000000000127
+      type: item
+      item: universalgrid:wireless_universal_grid
+    - id: 3B00000000000128
+      type: item
+      item: extrastorage:disk_16384k
+    - id: 3B00000000000129
+      type: item
+      item: cabletiers:mega_autocrafter
+  - id: 2B00000000000127
+    title: Atomic & Diesel Grid
+    desc: Build a Huge Diesel Engine, 4x Reactor Rods, 4x Netherite Magnets & 4x Accumulators.
+    pos: [2.17, 12.95]
+    icon: create_new_age:nuclear_fuel
+    shape: gear
+    size: 1.25
+    deps:
+    - 2B0000000000004E
+    - 2B00000000000056
+    - 2B00000000000067
+    hide_dependency_lines: true
+    tasks:
+    - id: 3B0000000000012A
+      type: item
+      item: createdieselgenerators:huge_diesel_engine
+    - id: 3B0000000000012B
+      type: item
+      item: create_new_age:reactor_rod
+      count: 4
+    - id: 3B0000000000012C
+      type: item
+      item: create_new_age:netherite_magnet
+      count: 4
+    - id: 3B0000000000012D
+      type: item
+      item: createaddition:modular_accumulator
+      count: 4
+  - id: 2B00000000000128
+    title: Factory Tycoon
+    desc: Assemble a full 21x Mechanical Crafter wall, Crushing Wheels, 4x Factory Gauges, Brass Chunk Loader & Bee Port.
+    pos: [4.35, 12.95]
+    icon: create:factory_gauge
+    shape: gear
+    size: 1.25
+    deps:
+    - 2B000000000000D8
+    - 2B00000000000028
+    - 2B000000000000DD
+    - 2B00000000000022
+    hide_dependency_lines: true
+    tasks:
+    - id: 3B0000000000012E
+      type: item
+      item: create:mechanical_crafter
+      count: 21
+    - id: 3B0000000000012F
+      type: item
+      item: create:crushing_wheel
+      count: 2
+    - id: 3B00000000000130
+      type: item
+      item: create:factory_gauge
+      count: 4
+    - id: 3B00000000000131
+      type: item
+      item: create_power_loader:brass_chunk_loader
+    - id: 3B00000000000132
+      type: item
+      item: create_mobile_packages:bee_port
+  - id: 2B00000000000129
+    title: Master of Sky & Sea
+    desc: Command a Netherite Jetpack, Ornithopter Glider, Warship, Scarlet Biplane & Oak Brigg.
+    pos: [6.52, 12.95]
+    icon: immersive_aircraft:warship
+    shape: gear
+    size: 1.25
+    deps:
+    - 2B00000000000109
+    - 2B0000000000010A
+    - 2B00000000000119
+    - 2B0000000000011F
+    - 2B00000000000110
+    hide_dependency_lines: true
+    tasks:
+    - id: 3B00000000000133
+      type: item
+      item: create_jetpack:netherite_jetpack
+    - id: 3B00000000000134
+      type: item
+      item: createornithopterglider:ornithopterglider
+    - id: 3B00000000000135
+      type: item
+      item: immersive_aircraft:warship
+    - id: 3B00000000000136
+      type: item
+      item: man_of_many_planes:scarlet_biplane
+    - id: 3B00000000000137
+      type: item
+      item: smallships:oak_brigg
+  - id: 2B0000000000012A
+    title: Arcane Machinist
+    desc: 'Unite magic & metal: Blaze Enchanter, Blaze Forger, Super Experience Block, 4x Tyrian Steel & 1024B Source Disk.'
+    pos: [8.7, 12.95]
+    icon: silentgear:tyrian_steel_ingot
+    shape: gear
+    size: 1.25
+    deps:
+    - 2B000000000000FD
+    - 2B00000000000106
+    - 2B000000000000D2
+    hide_dependency_lines: true
+    tasks:
+    - id: 3B00000000000138
+      type: item
+      item: create_enchantment_industry:blaze_enchanter
+    - id: 3B00000000000139
+      type: item
+      item: create_enchantment_industry:blaze_forger
+    - id: 3B0000000000013A
+      type: item
+      item: create_enchantment_industry:super_experience_block
+    - id: 3B0000000000013B
+      type: item
+      item: silentgear:tyrian_steel_ingot
+      count: 4
+    - id: 3B0000000000013C
+      type: item
+      item: refinedtypes:1024b_source_storage_disk
+  - id: 2B0000000000012B
+    title: Grand Engineer
+    desc: The ultimate Industry & Engineering capstone! Complete all 5 Master goals and hold the core late-game components.
+    pos: [4.35, 14.75]
+    icon: minecraft:nether_star
+    shape: gear
+    size: 1.5
+    allow_fan: true
+    deps:
+    - 2B00000000000126
+    - 2B00000000000127
+    - 2B00000000000128
+    - 2B00000000000129
+    - 2B0000000000012A
+    tasks:
+    - id: 3B0000000000013D
+      type: item
+      item: create:precision_mechanism
+      count: 16
+    - id: 3B0000000000013E
+      type: item
+      item: extrastorage:neural_processor
+      count: 4
+    - id: 3B0000000000013F
+      type: item
+      item: create_new_age:nuclear_fuel
+      count: 4
+    - id: 3B00000000000140
+      type: item
+      item: modularrouters:modular_router
+      count: 4

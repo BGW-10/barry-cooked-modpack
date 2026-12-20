@@ -1,0 +1,1631 @@
+id: 1A00000000000003
+filename: ocean_and_reef_encyclopedia
+title: Ocean & Reef Encyclopedia
+subtitle: Spot every Canonical shark, whale, reef critter, and fish, and collect rare axolotls.
+icon: hapi:creature_net
+default_quest_shape: circle
+default_hide_dependency_lines: false
+sections:
+- id: ch3_reef_gear
+  banner:
+    id: ch3_reef_gear
+    theme: ocean
+    title: Reef Gear
+    subtitle: Catch Small Reef, Bird & Critter Mobs
+    icon: hapi:creature_net
+    y: 0.0
+    hover: Craft a Hybrid API Creature Net to safely scoop up small aquatic, bird, and critter mobs.
+  quests:
+  - id: 2A000000000000DB
+    title: Craft a Creature Net
+    desc: Craft a Hybrid API Creature Net to safely scoop up small aquatic, bird, and critter mobs.
+    pos: [0.0, 1.25]
+    icon: hapi:creature_net
+    task_id: 3A000000000000DB
+    item: hapi:creature_net
+- id: ch3_shark_plushies
+  banner:
+    id: ch3_shark_plushies
+    theme: ocean
+    title: Shark Plushie Collector
+    subtitle: Collect All 8 Hybrid Aquatic Shark Plushies
+    icon: hybrid_aquatic:shark_tooth
+    y: 3.0
+    hover: Find and hold each of the 8 Hybrid Aquatic Shark Plushies (you can even wear them as hats!).
+  quests:
+  - id: 2A000000000000DC
+    title: Basking Shark Plushie
+    desc: Hybrid Aquatic — Collect a Basking Shark Plushie!
+    pos: [0.0, 4.25]
+    icon: hybrid_aquatic:basking_shark_plushie
+    task_id: 3A000000000000DC
+    item: hybrid_aquatic:basking_shark_plushie
+  - id: 2A000000000000DD
+    title: Bull Shark Plushie
+    desc: Hybrid Aquatic — Collect a Bull Shark Plushie!
+    pos: [1.15, 4.25]
+    icon: hybrid_aquatic:bull_shark_plushie
+    task_id: 3A000000000000DD
+    item: hybrid_aquatic:bull_shark_plushie
+  - id: 2A000000000000DE
+    title: Frilled Shark Plushie
+    desc: Hybrid Aquatic — Collect a Frilled Shark Plushie!
+    pos: [2.3, 4.25]
+    icon: hybrid_aquatic:frilled_shark_plushie
+    task_id: 3A000000000000DE
+    item: hybrid_aquatic:frilled_shark_plushie
+  - id: 2A000000000000DF
+    title: Great White Shark Plushie
+    desc: Hybrid Aquatic — Collect a Great White Shark Plushie!
+    pos: [3.45, 4.25]
+    icon: hybrid_aquatic:great_white_shark_plushie
+    task_id: 3A000000000000DF
+    item: hybrid_aquatic:great_white_shark_plushie
+  - id: 2A000000000000E0
+    title: Hammerhead Shark Plushie
+    desc: Hybrid Aquatic — Collect a Hammerhead Shark Plushie!
+    pos: [4.6, 4.25]
+    icon: hybrid_aquatic:hammerhead_shark_plushie
+    task_id: 3A000000000000E0
+    item: hybrid_aquatic:hammerhead_shark_plushie
+  - id: 2A000000000000E1
+    title: Thresher Shark Plushie
+    desc: Hybrid Aquatic — Collect a Thresher Shark Plushie!
+    pos: [5.75, 4.25]
+    icon: hybrid_aquatic:thresher_shark_plushie
+    task_id: 3A000000000000E1
+    item: hybrid_aquatic:thresher_shark_plushie
+  - id: 2A000000000000E2
+    title: Tiger Shark Plushie
+    desc: Hybrid Aquatic — Collect a Tiger Shark Plushie!
+    pos: [6.9, 4.25]
+    icon: hybrid_aquatic:tiger_shark_plushie
+    task_id: 3A000000000000E2
+    item: hybrid_aquatic:tiger_shark_plushie
+  - id: 2A000000000000E3
+    title: Whale Shark Plushie
+    desc: Hybrid Aquatic — Collect a Whale Shark Plushie!
+    pos: [8.05, 4.25]
+    icon: hybrid_aquatic:whale_shark_plushie
+    task_id: 3A000000000000E3
+    item: hybrid_aquatic:whale_shark_plushie
+- id: ch3_axolotl_buckets
+  banner:
+    id: ch3_axolotl_buckets
+    theme: ocean
+    title: Axolotl Bucket Collector
+    subtitle: Collect All 15 Vanilla & More Axolotl Variants
+    icon: minecraft:axolotl_bucket
+    y: 6.0
+    hover: Bucket all 5 Vanilla axolotls and all 10 More Axolotl Variants morphs in Lush Caves and oceans.
+  quests:
+  - id: 2A000000000000E4
+    title: Lucy Axolotl Bucket
+    desc: Vanilla — Pink Leucistic axolotl found in Lush Caves.
+    pos: [0.0, 7.25]
+    icon:
+      components:
+        minecraft:bucket_entity_data:
+          variant: minecraft:lucy
+      count: 1
+      id: minecraft:axolotl_bucket
+    task_id: 3A000000000000E4
+    item:
+      id: minecraft:axolotl_bucket
+      components:
+        minecraft:bucket_entity_data:
+          variant: minecraft:lucy
+      match_components: fuzzy
+  - id: 2A000000000000E5
+    title: Wild Axolotl Bucket
+    desc: Vanilla — Brown Wild axolotl found in Lush Caves.
+    pos: [1.15, 7.25]
+    icon:
+      components:
+        minecraft:bucket_entity_data:
+          variant: minecraft:wild
+      count: 1
+      id: minecraft:axolotl_bucket
+    task_id: 3A000000000000E5
+    item:
+      id: minecraft:axolotl_bucket
+      components:
+        minecraft:bucket_entity_data:
+          variant: minecraft:wild
+      match_components: fuzzy
+  - id: 2A000000000000E6
+    title: Gold Axolotl Bucket
+    desc: Vanilla — Golden axolotl found in Lush Caves.
+    pos: [2.3, 7.25]
+    icon:
+      components:
+        minecraft:bucket_entity_data:
+          variant: minecraft:gold
+      count: 1
+      id: minecraft:axolotl_bucket
+    task_id: 3A000000000000E6
+    item:
+      id: minecraft:axolotl_bucket
+      components:
+        minecraft:bucket_entity_data:
+          variant: minecraft:gold
+      match_components: fuzzy
+  - id: 2A000000000000E7
+    title: Cyan Axolotl Bucket
+    desc: Vanilla — Cyan axolotl found in Lush Caves.
+    pos: [3.45, 7.25]
+    icon:
+      components:
+        minecraft:bucket_entity_data:
+          variant: minecraft:cyan
+      count: 1
+      id: minecraft:axolotl_bucket
+    task_id: 3A000000000000E7
+    item:
+      id: minecraft:axolotl_bucket
+      components:
+        minecraft:bucket_entity_data:
+          variant: minecraft:cyan
+      match_components: fuzzy
+  - id: 2A000000000000E8
+    title: Blue Axolotl Bucket
+    desc: Vanilla — Ultra-rare Blue axolotl (1/1200 breeding chance!).
+    pos: [4.6, 7.25]
+    icon:
+      components:
+        minecraft:bucket_entity_data:
+          variant: minecraft:blue
+      count: 1
+      id: minecraft:axolotl_bucket
+    task_id: 3A000000000000E8
+    item:
+      id: minecraft:axolotl_bucket
+      components:
+        minecraft:bucket_entity_data:
+          variant: minecraft:blue
+      match_components: fuzzy
+  - id: 2A000000000000E9
+    title: Lucia Axolotl Bucket
+    desc: More Axolotl Variants — Rare Lucia variant.
+    pos: [5.75, 7.25]
+    icon:
+      components:
+        minecraft:bucket_entity_data:
+          variant: mavm:lucia
+      count: 1
+      id: minecraft:axolotl_bucket
+    task_id: 3A000000000000E9
+    item:
+      id: minecraft:axolotl_bucket
+      components:
+        minecraft:bucket_entity_data:
+          variant: mavm:lucia
+      match_components: fuzzy
+  - id: 2A000000000000EA
+    title: Wilder Axolotl Bucket
+    desc: More Axolotl Variants — Rare Wilder variant.
+    pos: [6.9, 7.25]
+    icon:
+      components:
+        minecraft:bucket_entity_data:
+          variant: mavm:wilder
+      count: 1
+      id: minecraft:axolotl_bucket
+    task_id: 3A000000000000EA
+    item:
+      id: minecraft:axolotl_bucket
+      components:
+        minecraft:bucket_entity_data:
+          variant: mavm:wilder
+      match_components: fuzzy
+  - id: 2A000000000000EB
+    title: Golden Axolotl Bucket
+    desc: More Axolotl Variants — Rare Golden variant.
+    pos: [8.05, 7.25]
+    icon:
+      components:
+        minecraft:bucket_entity_data:
+          variant: mavm:golden
+      count: 1
+      id: minecraft:axolotl_bucket
+    task_id: 3A000000000000EB
+    item:
+      id: minecraft:axolotl_bucket
+      components:
+        minecraft:bucket_entity_data:
+          variant: mavm:golden
+      match_components: fuzzy
+  - id: 2A000000000000EC
+    title: Green Axolotl Bucket
+    desc: More Axolotl Variants — Rare Green variant.
+    pos: [9.2, 7.25]
+    icon:
+      components:
+        minecraft:bucket_entity_data:
+          variant: mavm:green
+      count: 1
+      id: minecraft:axolotl_bucket
+    task_id: 3A000000000000EC
+    item:
+      id: minecraft:axolotl_bucket
+      components:
+        minecraft:bucket_entity_data:
+          variant: mavm:green
+      match_components: fuzzy
+  - id: 2A000000000000ED
+    title: Black Axolotl Bucket
+    desc: More Axolotl Variants — Rare Black variant.
+    pos: [10.35, 7.25]
+    icon:
+      components:
+        minecraft:bucket_entity_data:
+          variant: mavm:black
+      count: 1
+      id: minecraft:axolotl_bucket
+    task_id: 3A000000000000ED
+    item:
+      id: minecraft:axolotl_bucket
+      components:
+        minecraft:bucket_entity_data:
+          variant: mavm:black
+      match_components: fuzzy
+  - id: 2A000000000000EE
+    title: Red Axolotl Bucket
+    desc: More Axolotl Variants — Rare Red variant.
+    pos: [0.0, 8.5]
+    icon:
+      components:
+        minecraft:bucket_entity_data:
+          variant: mavm:red
+      count: 1
+      id: minecraft:axolotl_bucket
+    task_id: 3A000000000000EE
+    item:
+      id: minecraft:axolotl_bucket
+      components:
+        minecraft:bucket_entity_data:
+          variant: mavm:red
+      match_components: fuzzy
+  - id: 2A000000000000EF
+    title: White Axolotl Bucket
+    desc: More Axolotl Variants — Rare White variant.
+    pos: [1.15, 8.5]
+    icon:
+      components:
+        minecraft:bucket_entity_data:
+          variant: mavm:white
+      count: 1
+      id: minecraft:axolotl_bucket
+    task_id: 3A000000000000EF
+    item:
+      id: minecraft:axolotl_bucket
+      components:
+        minecraft:bucket_entity_data:
+          variant: mavm:white
+      match_components: fuzzy
+  - id: 2A000000000000F0
+    title: Cyanide Axolotl Bucket
+    desc: More Axolotl Variants — Rare Cyanide variant.
+    pos: [2.3, 8.5]
+    icon:
+      components:
+        minecraft:bucket_entity_data:
+          variant: mavm:cyanide
+      count: 1
+      id: minecraft:axolotl_bucket
+    task_id: 3A000000000000F0
+    item:
+      id: minecraft:axolotl_bucket
+      components:
+        minecraft:bucket_entity_data:
+          variant: mavm:cyanide
+      match_components: fuzzy
+  - id: 2A000000000000F1
+    title: Glowxolotl Bucket
+    desc: More Axolotl Variants — Rare bioluminescent Glowxolotl variant.
+    pos: [3.45, 8.5]
+    icon:
+      components:
+        minecraft:bucket_entity_data:
+          variant: mavm:glowxolotl
+      count: 1
+      id: minecraft:axolotl_bucket
+    task_id: 3A000000000000F1
+    item:
+      id: minecraft:axolotl_bucket
+      components:
+        minecraft:bucket_entity_data:
+          variant: mavm:glowxolotl
+      match_components: fuzzy
+  - id: 2A000000000000F2
+    title: Sculk Axolotl Bucket
+    desc: More Axolotl Variants — Rare Deep Dark Sculk axolotl variant.
+    pos: [4.6, 8.5]
+    icon:
+      components:
+        minecraft:bucket_entity_data:
+          variant: mavm:sculk
+      count: 1
+      id: minecraft:axolotl_bucket
+    task_id: 3A000000000000F2
+    item:
+      id: minecraft:axolotl_bucket
+      components:
+        minecraft:bucket_entity_data:
+          variant: mavm:sculk
+      match_components: fuzzy
+- id: ch3_vanilla_aquatic
+  banner:
+    id: ch3_vanilla_aquatic
+    theme: ocean
+    title: Vanilla & Multi-Mod Aquatic Life
+    subtitle: Vanilla, Naturalist, Alex's Mobs, Critters & More
+    icon: minecraft:heart_of_the_sea
+    y: 10.25
+    hover: Spot every Canonical non-shark aquatic creature outside Hybrid Aquatic.
+  quests:
+  - id: 2A000000000000F3
+    title: Squid
+    desc: Vanilla — Oceans & rivers.
+    pos: [0.0, 11.5]
+    icon: minecraft:squid_spawn_egg
+    task_id: 3A000000000000F3
+    observe: minecraft:squid
+  - id: 2A000000000000F4
+    title: Glow Squid
+    desc: Vanilla — Dark underwater caves.
+    pos: [1.15, 11.5]
+    icon: minecraft:glow_squid_spawn_egg
+    task_id: 3A000000000000F4
+    observe: minecraft:glow_squid
+  - id: 2A000000000000F5
+    title: Dolphin
+    desc: Vanilla — Oceans.
+    pos: [2.3, 11.5]
+    icon: minecraft:dolphin_spawn_egg
+    task_id: 3A000000000000F5
+    observe: minecraft:dolphin
+  - id: 2A000000000000F6
+    title: Axolotl
+    desc: Vanilla — Lush caves.
+    pos: [3.45, 11.5]
+    icon: minecraft:axolotl_spawn_egg
+    task_id: 3A000000000000F6
+    observe: minecraft:axolotl
+  - id: 2A000000000000F7
+    title: Cod
+    desc: Vanilla — Cold & temperate oceans.
+    pos: [4.6, 11.5]
+    icon: minecraft:cod_spawn_egg
+    task_id: 3A000000000000F7
+    observe: minecraft:cod
+  - id: 2A000000000000F8
+    title: Salmon
+    desc: Vanilla — Rivers & cold oceans.
+    pos: [5.75, 11.5]
+    icon: minecraft:salmon_spawn_egg
+    task_id: 3A000000000000F8
+    observe: minecraft:salmon
+  - id: 2A000000000000F9
+    title: Pufferfish
+    desc: Vanilla — Warm oceans.
+    pos: [6.9, 11.5]
+    icon: minecraft:pufferfish_spawn_egg
+    task_id: 3A000000000000F9
+    observe: minecraft:pufferfish
+  - id: 2A000000000000FA
+    title: Tropical Fish
+    desc: Vanilla — Warm oceans & lush caves.
+    pos: [8.05, 11.5]
+    icon: minecraft:tropical_fish_spawn_egg
+    task_id: 3A000000000000FA
+    observe: minecraft:tropical_fish
+  - id: 2A000000000000FB
+    title: Whale
+    desc: Naturalist — Deep oceans.
+    pos: [9.2, 11.5]
+    icon: naturalist:whale_spawn_egg
+    task_id: 3A000000000000FB
+    observe: naturalist:whale
+  - id: 2A000000000000FC
+    title: Bass
+    desc: Naturalist — Rivers & lakes.
+    pos: [10.35, 11.5]
+    icon: naturalist:bass_spawn_egg
+    task_id: 3A000000000000FC
+    observe: naturalist:bass
+  - id: 2A000000000000FD
+    title: Clam
+    desc: Naturalist — Ocean & river beds.
+    pos: [0.0, 12.75]
+    icon: naturalist:clam_spawn_egg
+    task_id: 3A000000000000FD
+    observe: naturalist:clam
+  - id: 2A000000000000FE
+    title: Orca
+    desc: Alex's Mobs — Cold oceans.
+    pos: [1.15, 12.75]
+    icon: alexsmobs:spawn_egg_orca
+    task_id: 3A000000000000FE
+    observe: alexsmobs:orca
+  - id: 2A000000000000FF
+    title: Cachalot Whale
+    desc: Alex's Mobs — Deep oceans.
+    pos: [2.3, 12.75]
+    icon: alexsmobs:spawn_egg_cachalot_whale
+    task_id: 3A000000000000FF
+    observe: alexsmobs:cachalot_whale
+  - id: 2A00000000000100
+    title: Giant Squid
+    desc: Alex's Mobs — Deep oceans.
+    pos: [3.45, 12.75]
+    icon: alexsmobs:spawn_egg_giant_squid
+    task_id: 3A00000000000100
+    observe: alexsmobs:giant_squid
+  - id: 2A00000000000101
+    title: Blobfish
+    desc: Alex's Mobs — Deep ocean trenches.
+    pos: [4.6, 12.75]
+    icon: alexsmobs:spawn_egg_blobfish
+    task_id: 3A00000000000101
+    observe: alexsmobs:blobfish
+  - id: 2A00000000000102
+    title: Catfish
+    desc: Alex's Mobs — Rivers & swamps.
+    pos: [5.75, 12.75]
+    icon: alexsmobs:spawn_egg_catfish
+    task_id: 3A00000000000102
+    observe: alexsmobs:catfish
+  - id: 2A00000000000103
+    title: Comb Jelly (AM)
+    desc: Alex's Mobs — Frozen oceans.
+    pos: [6.9, 12.75]
+    icon: alexsmobs:spawn_egg_comb_jelly
+    task_id: 3A00000000000103
+    observe: alexsmobs:comb_jelly
+  - id: 2A00000000000104
+    title: Cosmic Cod
+    desc: Alex's Mobs — The End.
+    pos: [8.05, 12.75]
+    icon: alexsmobs:spawn_egg_cosmic_cod
+    task_id: 3A00000000000104
+    observe: alexsmobs:cosmic_cod
+  - id: 2A00000000000105
+    title: Devil's Hole Pupfish
+    desc: Alex's Mobs — Desert springs.
+    pos: [9.2, 12.75]
+    icon: alexsmobs:spawn_egg_devils_hole_pupfish
+    task_id: 3A00000000000105
+    observe: alexsmobs:devils_hole_pupfish
+  - id: 2A00000000000106
+    title: Flying Fish
+    desc: Alex's Mobs — Warm oceans.
+    pos: [10.35, 12.75]
+    icon: alexsmobs:spawn_egg_flying_fish
+    task_id: 3A00000000000106
+    observe: alexsmobs:flying_fish
+  - id: 2A00000000000107
+    title: Frilled Shark
+    desc: Alex's Mobs — Deep oceans.
+    pos: [0.0, 14.0]
+    icon: alexsmobs:spawn_egg_frilled_shark
+    task_id: 3A00000000000107
+    observe: alexsmobs:frilled_shark
+  - id: 2A00000000000108
+    title: Hammerhead Shark
+    desc: Alex's Mobs — Warm oceans.
+    pos: [1.15, 14.0]
+    icon: alexsmobs:spawn_egg_hammerhead_shark
+    task_id: 3A00000000000108
+    observe: alexsmobs:hammerhead_shark
+  - id: 2A00000000000109
+    title: Lobster
+    desc: Alex's Mobs — Beaches & coasts.
+    pos: [2.3, 14.0]
+    icon: alexsmobs:spawn_egg_lobster
+    task_id: 3A00000000000109
+    observe: alexsmobs:lobster
+  - id: 2A0000000000010A
+    title: Skelewag
+    desc: Alex's Mobs — Shipwrecks.
+    pos: [3.45, 14.0]
+    icon: alexsmobs:spawn_egg_skelewag
+    task_id: 3A0000000000010A
+    observe: alexsmobs:skelewag
+  - id: 2A0000000000010B
+    title: Triops
+    desc: Alex's Mobs — Desert pools.
+    pos: [4.6, 14.0]
+    icon: alexsmobs:spawn_egg_triops
+    task_id: 3A0000000000010B
+    observe: alexsmobs:triops
+  - id: 2A0000000000010C
+    title: Dumbo Octopus
+    desc: Critters & Companions — Deep oceans.
+    pos: [5.75, 14.0]
+    icon: crittersandcompanions:dumbo_octopus_spawn_egg
+    task_id: 3A0000000000010C
+    observe: crittersandcompanions:dumbo_octopus
+  - id: 2A0000000000010D
+    title: Koi Fish
+    desc: Critters & Companions — Rivers & ponds.
+    pos: [6.9, 14.0]
+    icon: crittersandcompanions:koi_fish_spawn_egg
+    task_id: 3A0000000000010D
+    observe: crittersandcompanions:koi_fish
+  - id: 2A0000000000010E
+    title: Sea Bunny
+    desc: Critters & Companions — Oceans.
+    pos: [8.05, 14.0]
+    icon: crittersandcompanions:sea_bunny_spawn_egg
+    task_id: 3A0000000000010E
+    observe: crittersandcompanions:sea_bunny
+  - id: 2A0000000000010F
+    title: Nautilus (UA)
+    desc: Upgrade Aquatic — Deep oceans.
+    pos: [9.2, 14.0]
+    icon: upgrade_aquatic:nautilus_spawn_egg
+    task_id: 3A0000000000010F
+    observe: upgrade_aquatic:nautilus
+  - id: 2A00000000000110
+    title: Perch
+    desc: Upgrade Aquatic — Rivers & swamps.
+    pos: [10.35, 14.0]
+    icon: upgrade_aquatic:perch_spawn_egg
+    task_id: 3A00000000000110
+    observe: upgrade_aquatic:perch
+  - id: 2A00000000000111
+    title: Pike
+    desc: Upgrade Aquatic — Rivers & swamps.
+    pos: [0.0, 15.25]
+    icon: upgrade_aquatic:pike_spawn_egg
+    task_id: 3A00000000000111
+    observe: upgrade_aquatic:pike
+  - id: 2A00000000000112
+    title: Thrasher
+    desc: Upgrade Aquatic — Cold deep oceans.
+    pos: [1.15, 15.25]
+    icon: upgrade_aquatic:thrasher_spawn_egg
+    task_id: 3A00000000000112
+    observe: upgrade_aquatic:thrasher
+  - id: 2A00000000000113
+    title: Great Thrasher
+    desc: Upgrade Aquatic — Frozen deep oceans.
+    pos: [2.3, 15.25]
+    icon: upgrade_aquatic:great_thrasher_spawn_egg
+    task_id: 3A00000000000113
+    observe: upgrade_aquatic:great_thrasher
+  - id: 2A00000000000114
+    title: Crab
+    desc: Friends&Foes — Mangrove swamps & beaches.
+    pos: [3.45, 15.25]
+    icon: friendsandfoes:crab_spawn_egg
+    task_id: 3A00000000000114
+    observe: friendsandfoes:crab
+  - id: 2A00000000000115
+    title: Arrowfish
+    desc: 'Clutter: Bestiary — Oceans.'
+    pos: [4.6, 15.25]
+    icon: clutterbestiary:arrowfish_spawn_egg
+    task_id: 3A00000000000115
+    observe: clutterbestiary:arrowfish
+- id: ch3_sharks
+  banner:
+    id: ch3_sharks
+    theme: ocean
+    title: Sharks & Apex Ocean Wildlife
+    subtitle: Ben's Sharks, Hybrid Aquatic & Alex's Mobs
+    icon: benssharks:shark_tooth
+    y: 17.0
+    hover: Spot every Canonical wild shark and ocean companion.
+  quests:
+  - id: 2A00000000000116
+    title: Great White Shark
+    desc: Ben's Sharks — Open oceans.
+    pos: [0.0, 18.25]
+    icon: benssharks:greatwhiteshark_spawn_egg
+    task_id: 3A00000000000116
+    observe: benssharks:greatwhiteshark
+  - id: 2A00000000000117
+    title: Whale Shark
+    desc: Ben's Sharks — Warm/temperate oceans.
+    pos: [1.15, 18.25]
+    icon: benssharks:whale_shark_spawn_egg
+    task_id: 3A00000000000117
+    observe: benssharks:whale_shark
+  - id: 2A00000000000118
+    title: Basking Shark
+    desc: Ben's Sharks — Cold oceans.
+    pos: [2.3, 18.25]
+    icon: benssharks:basking_shark_spawn_egg
+    task_id: 3A00000000000118
+    observe: benssharks:basking_shark
+  - id: 2A00000000000119
+    title: Blacktip Reef Shark
+    desc: Ben's Sharks — Coral reefs.
+    pos: [3.45, 18.25]
+    icon: benssharks:blacktip_reef_shark_spawn_egg
+    task_id: 3A00000000000119
+    observe: benssharks:blacktip_reef_shark
+  - id: 2A0000000000011A
+    title: Blue Shark
+    desc: Ben's Sharks — Deep oceans.
+    pos: [4.6, 18.25]
+    icon: benssharks:blue_shark_spawn_egg
+    task_id: 3A0000000000011A
+    observe: benssharks:blue_shark
+  - id: 2A0000000000011B
+    title: Bonnethead Shark
+    desc: Ben's Sharks — Shallow coasts.
+    pos: [5.75, 18.25]
+    icon: benssharks:bonnethead_shark_spawn_egg
+    task_id: 3A0000000000011B
+    observe: benssharks:bonnethead_shark
+  - id: 2A0000000000011C
+    title: Bull Shark
+    desc: Ben's Sharks — Coasts & rivers.
+    pos: [6.9, 18.25]
+    icon: benssharks:bull_shark_spawn_egg
+    task_id: 3A0000000000011C
+    observe: benssharks:bull_shark
+  - id: 2A0000000000011D
+    title: Cookiecutter Shark
+    desc: Ben's Sharks — Deep oceans.
+    pos: [8.05, 18.25]
+    icon: benssharks:cookiecutter_shark_spawn_egg
+    task_id: 3A0000000000011D
+    observe: benssharks:cookiecutter_shark
+  - id: 2A0000000000011E
+    title: Greenland Shark
+    desc: Ben's Sharks — Frozen oceans.
+    pos: [9.2, 18.25]
+    icon: benssharks:greenland_shark_spawn_egg
+    task_id: 3A0000000000011E
+    observe: benssharks:greenland_shark
+  - id: 2A0000000000011F
+    title: Lemon Shark
+    desc: Ben's Sharks — Warm coasts.
+    pos: [10.35, 18.25]
+    icon: benssharks:lemon_shark_spawn_egg
+    task_id: 3A0000000000011F
+    observe: benssharks:lemon_shark
+  - id: 2A00000000000120
+    title: Mako Shark
+    desc: Ben's Sharks — Open oceans.
+    pos: [0.0, 19.5]
+    icon: benssharks:mako_shark_spawn_egg
+    task_id: 3A00000000000120
+    observe: benssharks:mako_shark
+  - id: 2A00000000000121
+    title: Megalodon
+    desc: Ben's Sharks — Rare deep ocean titan.
+    pos: [1.15, 19.5]
+    icon: benssharks:megalodon_spawn_egg
+    task_id: 3A00000000000121
+    observe: benssharks:megalodon
+  - id: 2A00000000000122
+    title: Tiger Shark
+    desc: Ben's Sharks — Warm oceans.
+    pos: [2.3, 19.5]
+    icon: benssharks:tiger_shark_spawn_egg
+    task_id: 3A00000000000122
+    observe: benssharks:tiger_shark
+  - id: 2A00000000000123
+    title: Oceanic Whitetip Shark
+    desc: Ben's Sharks — Deep oceans.
+    pos: [3.45, 19.5]
+    icon: benssharks:whitetip_shark_spawn_egg
+    task_id: 3A00000000000123
+    observe: benssharks:whitetip_shark
+  - id: 2A00000000000124
+    title: Barracuda
+    desc: Ben's Sharks — Warm oceans.
+    pos: [4.6, 19.5]
+    icon: benssharks:barracuda_spawn_egg
+    task_id: 3A00000000000124
+    observe: benssharks:barracuda
+  - id: 2A00000000000125
+    title: Axodile
+    desc: Ben's Sharks — Lush/swamp waters.
+    pos: [5.75, 19.5]
+    icon: benssharks:axodile_spawn_egg
+    task_id: 3A00000000000125
+    observe: benssharks:axodile
+  - id: 2A00000000000126
+    title: Greater Axodile
+    desc: Ben's Sharks — Rare Axodile.
+    pos: [6.9, 19.5]
+    icon: benssharks:greater_axodile_spawn_egg
+    task_id: 3A00000000000126
+    observe: benssharks:greater_axodile
+  - id: 2A00000000000127
+    title: Pilot Fish
+    desc: Ben's Sharks — Swims near sharks.
+    pos: [8.05, 19.5]
+    icon: benssharks:pilot_fish_spawn_egg
+    task_id: 3A00000000000127
+    observe: benssharks:pilot_fish
+  - id: 2A00000000000128
+    title: Remora
+    desc: Ben's Sharks — Swims near sharks.
+    pos: [9.2, 19.5]
+    icon: benssharks:remora_spawn_egg
+    task_id: 3A00000000000128
+    observe: benssharks:remora
+  - id: 2A00000000000129
+    title: Krill
+    desc: Ben's Sharks — Cold ocean swarms.
+    pos: [10.35, 19.5]
+    icon: benssharks:krill_spawn_egg
+    task_id: 3A00000000000129
+    observe: benssharks:krill
+  - id: 2A0000000000012A
+    title: Thalassoger
+    desc: Ben's Sharks — Deep sea.
+    pos: [0.0, 20.75]
+    icon: benssharks:thalassoger_spawn_egg
+    task_id: 3A0000000000012A
+    observe: benssharks:thalassoger
+  - id: 2A0000000000012B
+    title: Goblin Shark
+    desc: Hybrid Aquatic — Deep trenches.
+    pos: [1.15, 20.75]
+    icon: hybrid_aquatic:goblin_shark_spawn_egg
+    task_id: 3A0000000000012B
+    observe: hybrid_aquatic:goblin_shark
+  - id: 2A0000000000012C
+    title: Hound Shark
+    desc: Hybrid Aquatic — Temperate coasts.
+    pos: [2.3, 20.75]
+    icon: hybrid_aquatic:hound_shark_spawn_egg
+    task_id: 3A0000000000012C
+    observe: hybrid_aquatic:hound_shark
+  - id: 2A0000000000012D
+    title: Lantern Shark
+    desc: Hybrid Aquatic — Bioluminescent deep sea.
+    pos: [3.45, 20.75]
+    icon: hybrid_aquatic:lantern_shark_spawn_egg
+    task_id: 3A0000000000012D
+    observe: hybrid_aquatic:lantern_shark
+  - id: 2A0000000000012E
+    title: Sand Tiger Shark
+    desc: Hybrid Aquatic — Coasts & reefs.
+    pos: [4.6, 20.75]
+    icon: hybrid_aquatic:sand_tiger_shark_spawn_egg
+    task_id: 3A0000000000012E
+    observe: hybrid_aquatic:sand_tiger_shark
+  - id: 2A0000000000012F
+    title: Sixgill Shark
+    desc: Hybrid Aquatic — Deep oceans.
+    pos: [5.75, 20.75]
+    icon: hybrid_aquatic:sixgill_shark_spawn_egg
+    task_id: 3A0000000000012F
+    observe: hybrid_aquatic:sixgill_shark
+  - id: 2A00000000000130
+    title: Sleeper Shark
+    desc: Hybrid Aquatic — Cold deep oceans.
+    pos: [6.9, 20.75]
+    icon: hybrid_aquatic:sleeper_shark_spawn_egg
+    task_id: 3A00000000000130
+    observe: hybrid_aquatic:sleeper_shark
+  - id: 2A00000000000131
+    title: Thresher Shark
+    desc: Hybrid Aquatic — Open oceans.
+    pos: [8.05, 20.75]
+    icon: hybrid_aquatic:thresher_shark_spawn_egg
+    task_id: 3A00000000000131
+    observe: hybrid_aquatic:thresher_shark
+- id: ch3_rays_jellies
+  banner:
+    id: ch3_rays_jellies
+    theme: ocean
+    title: 'Hybrid Aquatic: Rays, Mammals & Jellies'
+    subtitle: Rays, Dugongs, Cephalopods & Jellyfish
+    icon: minecraft:glow_ink_sac
+    y: 22.5
+    hover: 25 Species — Spot every Canonical ray, sea cow, octopus, squid, and jellyfish in Hybrid Aquatic.
+  quests:
+  - id: 2A00000000000132
+    title: Arrow Squid
+    desc: Hybrid Aquatic — Spot in oceans, rivers, or deep trenches.
+    pos: [0.0, 23.75]
+    icon: hybrid_aquatic:arrow_squid_spawn_egg
+    task_id: 3A00000000000132
+    observe: hybrid_aquatic:arrow_squid
+  - id: 2A00000000000133
+    title: Barrel Jellyfish
+    desc: Hybrid Aquatic — Spot in oceans, rivers, or deep trenches.
+    pos: [1.15, 23.75]
+    icon: hybrid_aquatic:barrel_jellyfish_spawn_egg
+    task_id: 3A00000000000133
+    observe: hybrid_aquatic:barrel_jellyfish
+  - id: 2A00000000000134
+    title: Big Red Jellyfish
+    desc: Hybrid Aquatic — Spot in oceans, rivers, or deep trenches.
+    pos: [2.3, 23.75]
+    icon: hybrid_aquatic:big_red_jellyfish_spawn_egg
+    task_id: 3A00000000000134
+    observe: hybrid_aquatic:big_red_jellyfish
+  - id: 2A00000000000135
+    title: Blue Jellyfish
+    desc: Hybrid Aquatic — Spot in oceans, rivers, or deep trenches.
+    pos: [3.45, 23.75]
+    icon: hybrid_aquatic:blue_jellyfish_spawn_egg
+    task_id: 3A00000000000135
+    observe: hybrid_aquatic:blue_jellyfish
+  - id: 2A00000000000136
+    title: Box Jellyfish
+    desc: Hybrid Aquatic — Spot in oceans, rivers, or deep trenches.
+    pos: [4.6, 23.75]
+    icon: hybrid_aquatic:box_jellyfish_spawn_egg
+    task_id: 3A00000000000136
+    observe: hybrid_aquatic:box_jellyfish
+  - id: 2A00000000000137
+    title: Cepheidae Jellyfish
+    desc: Hybrid Aquatic — Spot in oceans, rivers, or deep trenches.
+    pos: [5.75, 23.75]
+    icon: hybrid_aquatic:cepheidae_jellyfish_spawn_egg
+    task_id: 3A00000000000137
+    observe: hybrid_aquatic:cepheidae_jellyfish
+  - id: 2A00000000000138
+    title: Colossal Squid
+    desc: Hybrid Aquatic — Spot in oceans, rivers, or deep trenches.
+    pos: [6.9, 23.75]
+    icon: hybrid_aquatic:colossal_squid_spawn_egg
+    task_id: 3A00000000000138
+    observe: hybrid_aquatic:colossal_squid
+  - id: 2A00000000000139
+    title: Comb Jelly
+    desc: Hybrid Aquatic — Spot in oceans, rivers, or deep trenches.
+    pos: [8.05, 23.75]
+    icon: hybrid_aquatic:comb_jelly_spawn_egg
+    task_id: 3A00000000000139
+    observe: hybrid_aquatic:comb_jelly
+  - id: 2A0000000000013A
+    title: Cosmic Jellyfish
+    desc: Hybrid Aquatic — Spot in oceans, rivers, or deep trenches.
+    pos: [9.2, 23.75]
+    icon: hybrid_aquatic:cosmic_jellyfish_spawn_egg
+    task_id: 3A0000000000013A
+    observe: hybrid_aquatic:cosmic_jellyfish
+  - id: 2A0000000000013B
+    title: Crown Jellyfish
+    desc: Hybrid Aquatic — Spot in oceans, rivers, or deep trenches.
+    pos: [10.35, 23.75]
+    icon: hybrid_aquatic:crown_jellyfish_spawn_egg
+    task_id: 3A0000000000013B
+    observe: hybrid_aquatic:crown_jellyfish
+  - id: 2A0000000000013C
+    title: Cuttlefish
+    desc: Hybrid Aquatic — Spot in oceans, rivers, or deep trenches.
+    pos: [0.0, 25.0]
+    icon: hybrid_aquatic:cuttlefish_spawn_egg
+    task_id: 3A0000000000013C
+    observe: hybrid_aquatic:cuttlefish
+  - id: 2A0000000000013D
+    title: Dugong
+    desc: Hybrid Aquatic — Spot in oceans, rivers, or deep trenches.
+    pos: [1.15, 25.0]
+    icon: hybrid_aquatic:dugong_spawn_egg
+    task_id: 3A0000000000013D
+    observe: hybrid_aquatic:dugong
+  - id: 2A0000000000013E
+    title: Firefly Squid
+    desc: Hybrid Aquatic — Spot in oceans, rivers, or deep trenches.
+    pos: [2.3, 25.0]
+    icon: hybrid_aquatic:firefly_squid_spawn_egg
+    task_id: 3A0000000000013E
+    observe: hybrid_aquatic:firefly_squid
+  - id: 2A0000000000013F
+    title: Firework Jellyfish
+    desc: Hybrid Aquatic — Spot in oceans, rivers, or deep trenches.
+    pos: [3.45, 25.0]
+    icon: hybrid_aquatic:firework_jellyfish_spawn_egg
+    task_id: 3A0000000000013F
+    observe: hybrid_aquatic:firework_jellyfish
+  - id: 2A00000000000140
+    title: Lion's Mane Jellyfish
+    desc: Hybrid Aquatic — Spot in oceans, rivers, or deep trenches.
+    pos: [4.6, 25.0]
+    icon: hybrid_aquatic:lions_mane_jellyfish_spawn_egg
+    task_id: 3A00000000000140
+    observe: hybrid_aquatic:lions_mane_jellyfish
+  - id: 2A00000000000141
+    title: Manatee
+    desc: Hybrid Aquatic — Spot in oceans, rivers, or deep trenches.
+    pos: [5.75, 25.0]
+    icon: hybrid_aquatic:manatee_spawn_egg
+    task_id: 3A00000000000141
+    observe: hybrid_aquatic:manatee
+  - id: 2A00000000000142
+    title: Manta Ray
+    desc: Hybrid Aquatic — Spot in oceans, rivers, or deep trenches.
+    pos: [6.9, 25.0]
+    icon: hybrid_aquatic:manta_ray_spawn_egg
+    task_id: 3A00000000000142
+    observe: hybrid_aquatic:manta_ray
+  - id: 2A00000000000143
+    title: Mauve Stinger
+    desc: Hybrid Aquatic — Spot in oceans, rivers, or deep trenches.
+    pos: [8.05, 25.0]
+    icon: hybrid_aquatic:mauve_stinger_spawn_egg
+    task_id: 3A00000000000143
+    observe: hybrid_aquatic:mauve_stinger
+  - id: 2A00000000000144
+    title: Moon Jellyfish
+    desc: Hybrid Aquatic — Spot in oceans, rivers, or deep trenches.
+    pos: [9.2, 25.0]
+    icon: hybrid_aquatic:moon_jellyfish_spawn_egg
+    task_id: 3A00000000000144
+    observe: hybrid_aquatic:moon_jellyfish
+  - id: 2A00000000000145
+    title: Nomura Jellyfish
+    desc: Hybrid Aquatic — Spot in oceans, rivers, or deep trenches.
+    pos: [10.35, 25.0]
+    icon: hybrid_aquatic:nomura_jellyfish_spawn_egg
+    task_id: 3A00000000000145
+    observe: hybrid_aquatic:nomura_jellyfish
+  - id: 2A00000000000146
+    title: Octopus
+    desc: Hybrid Aquatic — Spot in oceans, rivers, or deep trenches.
+    pos: [0.0, 26.25]
+    icon: hybrid_aquatic:octopus_spawn_egg
+    task_id: 3A00000000000146
+    observe: hybrid_aquatic:octopus
+  - id: 2A00000000000147
+    title: Sea Nettle
+    desc: Hybrid Aquatic — Spot in oceans, rivers, or deep trenches.
+    pos: [1.15, 26.25]
+    icon: hybrid_aquatic:sea_nettle_spawn_egg
+    task_id: 3A00000000000147
+    observe: hybrid_aquatic:sea_nettle
+  - id: 2A00000000000148
+    title: Stingray
+    desc: Hybrid Aquatic — Spot in oceans, rivers, or deep trenches.
+    pos: [2.3, 26.25]
+    icon: hybrid_aquatic:stingray_spawn_egg
+    task_id: 3A00000000000148
+    observe: hybrid_aquatic:stingray
+  - id: 2A00000000000149
+    title: Umbrella Octopus
+    desc: Hybrid Aquatic — Spot in oceans, rivers, or deep trenches.
+    pos: [3.45, 26.25]
+    icon: hybrid_aquatic:umbrella_octopus_spawn_egg
+    task_id: 3A00000000000149
+    observe: hybrid_aquatic:umbrella_octopus
+  - id: 2A0000000000014A
+    title: Vampire Squid
+    desc: Hybrid Aquatic — Spot in oceans, rivers, or deep trenches.
+    pos: [4.6, 26.25]
+    icon: hybrid_aquatic:vampire_squid_spawn_egg
+    task_id: 3A0000000000014A
+    observe: hybrid_aquatic:vampire_squid
+- id: ch3_crabs_critters
+  banner:
+    id: ch3_crabs_critters
+    theme: ocean
+    title: 'Hybrid Aquatic: Crabs & Reef Critters'
+    subtitle: Crabs, Crustaceans, Seahorses & Seafloor Critters
+    icon: minecraft:nautilus_shell
+    y: 28.0
+    hover: 31 Species — Spot every Canonical crab, crustacean, seahorse, starfish, and seafloor critter in Hybrid Aquatic.
+  quests:
+  - id: 2A0000000000014B
+    title: Argonaut
+    desc: Hybrid Aquatic — Spot in oceans, rivers, or deep trenches.
+    pos: [0.0, 29.25]
+    icon: hybrid_aquatic:argonaut_spawn_egg
+    task_id: 3A0000000000014B
+    observe: hybrid_aquatic:argonaut
+  - id: 2A0000000000014C
+    title: Beakling
+    desc: Hybrid Aquatic — Spot in oceans, rivers, or deep trenches.
+    pos: [1.15, 29.25]
+    icon: hybrid_aquatic:beakling_spawn_egg
+    task_id: 3A0000000000014C
+    observe: hybrid_aquatic:beakling
+  - id: 2A0000000000014D
+    title: Coconut Crab
+    desc: Hybrid Aquatic — Spot in oceans, rivers, or deep trenches.
+    pos: [2.3, 29.25]
+    icon: hybrid_aquatic:coconut_crab_spawn_egg
+    task_id: 3A0000000000014D
+    observe: hybrid_aquatic:coconut_crab
+  - id: 2A0000000000014E
+    title: Crayfish
+    desc: Hybrid Aquatic — Spot in oceans, rivers, or deep trenches.
+    pos: [3.45, 29.25]
+    icon: hybrid_aquatic:crayfish_spawn_egg
+    task_id: 3A0000000000014E
+    observe: hybrid_aquatic:crayfish
+  - id: 2A0000000000014F
+    title: Decorator Crab
+    desc: Hybrid Aquatic — Spot in oceans, rivers, or deep trenches.
+    pos: [4.6, 29.25]
+    icon: hybrid_aquatic:decorator_crab_spawn_egg
+    task_id: 3A0000000000014F
+    observe: hybrid_aquatic:decorator_crab
+  - id: 2A00000000000150
+    title: Dungeness Crab
+    desc: Hybrid Aquatic — Spot in oceans, rivers, or deep trenches.
+    pos: [5.75, 29.25]
+    icon: hybrid_aquatic:dungeness_crab_spawn_egg
+    task_id: 3A00000000000150
+    observe: hybrid_aquatic:dungeness_crab
+  - id: 2A00000000000151
+    title: Fiddler Crab
+    desc: Hybrid Aquatic — Spot in oceans, rivers, or deep trenches.
+    pos: [6.9, 29.25]
+    icon: hybrid_aquatic:fiddler_crab_spawn_egg
+    task_id: 3A00000000000151
+    observe: hybrid_aquatic:fiddler_crab
+  - id: 2A00000000000152
+    title: Flower Crab
+    desc: Hybrid Aquatic — Spot in oceans, rivers, or deep trenches.
+    pos: [8.05, 29.25]
+    icon: hybrid_aquatic:flower_crab_spawn_egg
+    task_id: 3A00000000000152
+    observe: hybrid_aquatic:flower_crab
+  - id: 2A00000000000153
+    title: Ghost Crab
+    desc: Hybrid Aquatic — Spot in oceans, rivers, or deep trenches.
+    pos: [9.2, 29.25]
+    icon: hybrid_aquatic:ghost_crab_spawn_egg
+    task_id: 3A00000000000153
+    observe: hybrid_aquatic:ghost_crab
+  - id: 2A00000000000154
+    title: Giant Isopod
+    desc: Hybrid Aquatic — Spot in oceans, rivers, or deep trenches.
+    pos: [10.35, 29.25]
+    icon: hybrid_aquatic:giant_isopod_spawn_egg
+    task_id: 3A00000000000154
+    observe: hybrid_aquatic:giant_isopod
+  - id: 2A00000000000155
+    title: Hermit Crab
+    desc: Hybrid Aquatic — Spot in oceans, rivers, or deep trenches.
+    pos: [0.0, 30.5]
+    icon: hybrid_aquatic:hermit_crab_spawn_egg
+    task_id: 3A00000000000155
+    observe: hybrid_aquatic:hermit_crab
+  - id: 2A00000000000156
+    title: Horseshoe Crab
+    desc: Hybrid Aquatic — Spot in oceans, rivers, or deep trenches.
+    pos: [1.15, 30.5]
+    icon: hybrid_aquatic:horseshoe_crab_spawn_egg
+    task_id: 3A00000000000156
+    observe: hybrid_aquatic:horseshoe_crab
+  - id: 2A00000000000157
+    title: Karcinogen
+    desc: Hybrid Aquatic — Spot in oceans, rivers, or deep trenches.
+    pos: [2.3, 30.5]
+    icon: hybrid_aquatic:karcinogen_spawn_egg
+    task_id: 3A00000000000157
+    observe: hybrid_aquatic:karcinogen
+  - id: 2A00000000000158
+    title: Karcinoma
+    desc: Hybrid Aquatic — Spot in oceans, rivers, or deep trenches.
+    pos: [3.45, 30.5]
+    icon: hybrid_aquatic:karcinoma_spawn_egg
+    task_id: 3A00000000000158
+    observe: hybrid_aquatic:karcinoma
+  - id: 2A00000000000159
+    title: Karkinos
+    desc: Hybrid Aquatic — Spot in oceans, rivers, or deep trenches.
+    pos: [4.6, 30.5]
+    icon: hybrid_aquatic:karkinos_spawn_egg
+    task_id: 3A00000000000159
+    observe: hybrid_aquatic:karkinos
+  - id: 2A0000000000015A
+    title: Lightfoot Crab
+    desc: Hybrid Aquatic — Spot in oceans, rivers, or deep trenches.
+    pos: [5.75, 30.5]
+    icon: hybrid_aquatic:lightfoot_crab_spawn_egg
+    task_id: 3A0000000000015A
+    observe: hybrid_aquatic:lightfoot_crab
+  - id: 2A0000000000015B
+    title: Nautilus
+    desc: Hybrid Aquatic — Spot in oceans, rivers, or deep trenches.
+    pos: [6.9, 30.5]
+    icon: hybrid_aquatic:nautilus_spawn_egg
+    task_id: 3A0000000000015B
+    observe: hybrid_aquatic:nautilus
+  - id: 2A0000000000015C
+    title: Scalyfoot Snail
+    desc: Hybrid Aquatic — Spot in oceans, rivers, or deep trenches.
+    pos: [8.05, 30.5]
+    icon: hybrid_aquatic:scalyfoot_snail_spawn_egg
+    task_id: 3A0000000000015C
+    observe: hybrid_aquatic:scalyfoot_snail
+  - id: 2A0000000000015D
+    title: Sea Angel
+    desc: Hybrid Aquatic — Spot in oceans, rivers, or deep trenches.
+    pos: [9.2, 30.5]
+    icon: hybrid_aquatic:sea_angel_spawn_egg
+    task_id: 3A0000000000015D
+    observe: hybrid_aquatic:sea_angel
+  - id: 2A0000000000015E
+    title: Sea Cucumber
+    desc: Hybrid Aquatic — Spot in oceans, rivers, or deep trenches.
+    pos: [10.35, 30.5]
+    icon: hybrid_aquatic:sea_cucumber_spawn_egg
+    task_id: 3A0000000000015E
+    observe: hybrid_aquatic:sea_cucumber
+  - id: 2A0000000000015F
+    title: Sea Slug
+    desc: Hybrid Aquatic — Spot in oceans, rivers, or deep trenches.
+    pos: [0.0, 31.75]
+    icon: hybrid_aquatic:sea_slug_spawn_egg
+    task_id: 3A0000000000015F
+    observe: hybrid_aquatic:sea_slug
+  - id: 2A00000000000160
+    title: Sea Urchin
+    desc: Hybrid Aquatic — Spot in oceans, rivers, or deep trenches.
+    pos: [1.15, 31.75]
+    icon: hybrid_aquatic:sea_urchin_spawn_egg
+    task_id: 3A00000000000160
+    observe: hybrid_aquatic:sea_urchin
+  - id: 2A00000000000161
+    title: Seadragon
+    desc: Hybrid Aquatic — Spot in oceans, rivers, or deep trenches.
+    pos: [2.3, 31.75]
+    icon: hybrid_aquatic:seadragon_spawn_egg
+    task_id: 3A00000000000161
+    observe: hybrid_aquatic:seadragon
+  - id: 2A00000000000162
+    title: Seahorse
+    desc: Hybrid Aquatic — Spot in oceans, rivers, or deep trenches.
+    pos: [3.45, 31.75]
+    icon: hybrid_aquatic:seahorse_spawn_egg
+    task_id: 3A00000000000162
+    observe: hybrid_aquatic:seahorse
+  - id: 2A00000000000163
+    title: Shell Beast
+    desc: Hybrid Aquatic — Spot in oceans, rivers, or deep trenches.
+    pos: [4.6, 31.75]
+    icon: hybrid_aquatic:shell_beast_spawn_egg
+    task_id: 3A00000000000163
+    observe: hybrid_aquatic:shell_beast
+  - id: 2A00000000000164
+    title: Shrimp
+    desc: Hybrid Aquatic — Spot in oceans, rivers, or deep trenches.
+    pos: [5.75, 31.75]
+    icon: hybrid_aquatic:shrimp_spawn_egg
+    task_id: 3A00000000000164
+    observe: hybrid_aquatic:shrimp
+  - id: 2A00000000000165
+    title: Snailfish
+    desc: Hybrid Aquatic — Spot in oceans, rivers, or deep trenches.
+    pos: [6.9, 31.75]
+    icon: hybrid_aquatic:snailfish_spawn_egg
+    task_id: 3A00000000000165
+    observe: hybrid_aquatic:snailfish
+  - id: 2A00000000000166
+    title: Spider Crab
+    desc: Hybrid Aquatic — Spot in oceans, rivers, or deep trenches.
+    pos: [8.05, 31.75]
+    icon: hybrid_aquatic:spider_crab_spawn_egg
+    task_id: 3A00000000000166
+    observe: hybrid_aquatic:spider_crab
+  - id: 2A00000000000167
+    title: Starfish
+    desc: Hybrid Aquatic — Spot in oceans, rivers, or deep trenches.
+    pos: [9.2, 31.75]
+    icon: hybrid_aquatic:starfish_spawn_egg
+    task_id: 3A00000000000167
+    observe: hybrid_aquatic:starfish
+  - id: 2A00000000000168
+    title: Vampire Crab
+    desc: Hybrid Aquatic — Spot in oceans, rivers, or deep trenches.
+    pos: [10.35, 31.75]
+    icon: hybrid_aquatic:vampire_crab_spawn_egg
+    task_id: 3A00000000000168
+    observe: hybrid_aquatic:vampire_crab
+  - id: 2A00000000000169
+    title: Yeti Crab
+    desc: Hybrid Aquatic — Spot in oceans, rivers, or deep trenches.
+    pos: [0.0, 33.0]
+    icon: hybrid_aquatic:yeti_crab_spawn_egg
+    task_id: 3A00000000000169
+    observe: hybrid_aquatic:yeti_crab
+- id: ch3_reef_fish
+  banner:
+    id: ch3_reef_fish
+    theme: ocean
+    title: 'Hybrid Aquatic: Reef, River & Deep Fish'
+    subtitle: Reef, River & Deep-Trench Fish
+    icon: hybrid_aquatic:clownfish
+    y: 34.75
+    hover: 56 Species — Spot every Canonical reef, river, and deep-trench fish in Hybrid Aquatic.
+  quests:
+  - id: 2A0000000000016A
+    title: African Butterflyfish
+    desc: Hybrid Aquatic — Spot in oceans, rivers, or deep trenches.
+    pos: [0.0, 36.0]
+    icon: hybrid_aquatic:african_butterflyfish_spawn_egg
+    task_id: 3A0000000000016A
+    observe: hybrid_aquatic:african_butterflyfish
+  - id: 2A0000000000016B
+    title: Anglerfish
+    desc: Hybrid Aquatic — Spot in oceans, rivers, or deep trenches.
+    pos: [1.15, 36.0]
+    icon: hybrid_aquatic:anglerfish_spawn_egg
+    task_id: 3A0000000000016B
+    observe: hybrid_aquatic:anglerfish
+  - id: 2A0000000000016C
+    title: Barreleye
+    desc: Hybrid Aquatic — Spot in oceans, rivers, or deep trenches.
+    pos: [2.3, 36.0]
+    icon: hybrid_aquatic:barreleye_spawn_egg
+    task_id: 3A0000000000016C
+    observe: hybrid_aquatic:barreleye
+  - id: 2A0000000000016D
+    title: Betta
+    desc: Hybrid Aquatic — Spot in oceans, rivers, or deep trenches.
+    pos: [3.45, 36.0]
+    icon: hybrid_aquatic:betta_spawn_egg
+    task_id: 3A0000000000016D
+    observe: hybrid_aquatic:betta
+  - id: 2A0000000000016E
+    title: Blowfish
+    desc: Hybrid Aquatic — Spot in oceans, rivers, or deep trenches.
+    pos: [4.6, 36.0]
+    icon: hybrid_aquatic:blowfish_spawn_egg
+    task_id: 3A0000000000016E
+    observe: hybrid_aquatic:blowfish
+  - id: 2A0000000000016F
+    title: Boxfish
+    desc: Hybrid Aquatic — Spot in oceans, rivers, or deep trenches.
+    pos: [5.75, 36.0]
+    icon: hybrid_aquatic:boxfish_spawn_egg
+    task_id: 3A0000000000016F
+    observe: hybrid_aquatic:boxfish
+  - id: 2A00000000000170
+    title: Carp
+    desc: Hybrid Aquatic — Spot in oceans, rivers, or deep trenches.
+    pos: [6.9, 36.0]
+    icon: hybrid_aquatic:carp_spawn_egg
+    task_id: 3A00000000000170
+    observe: hybrid_aquatic:carp
+  - id: 2A00000000000171
+    title: Cichlid
+    desc: Hybrid Aquatic — Spot in oceans, rivers, or deep trenches.
+    pos: [8.05, 36.0]
+    icon: hybrid_aquatic:cichlid_spawn_egg
+    task_id: 3A00000000000171
+    observe: hybrid_aquatic:cichlid
+  - id: 2A00000000000172
+    title: Clownfish
+    desc: Hybrid Aquatic — Spot in oceans, rivers, or deep trenches.
+    pos: [9.2, 36.0]
+    icon: hybrid_aquatic:clownfish_spawn_egg
+    task_id: 3A00000000000172
+    observe: hybrid_aquatic:clownfish
+  - id: 2A00000000000173
+    title: Coelacanth
+    desc: Hybrid Aquatic — Spot in oceans, rivers, or deep trenches.
+    pos: [10.35, 36.0]
+    icon: hybrid_aquatic:coelacanth_spawn_egg
+    task_id: 3A00000000000173
+    observe: hybrid_aquatic:coelacanth
+  - id: 2A00000000000174
+    title: Corydora
+    desc: Hybrid Aquatic — Spot in oceans, rivers, or deep trenches.
+    pos: [0.0, 37.25]
+    icon: hybrid_aquatic:corydora_spawn_egg
+    task_id: 3A00000000000174
+    observe: hybrid_aquatic:corydora
+  - id: 2A00000000000175
+    title: Damselfish
+    desc: Hybrid Aquatic — Spot in oceans, rivers, or deep trenches.
+    pos: [1.15, 37.25]
+    icon: hybrid_aquatic:damselfish_spawn_egg
+    task_id: 3A00000000000175
+    observe: hybrid_aquatic:damselfish
+  - id: 2A00000000000176
+    title: Danio
+    desc: Hybrid Aquatic — Spot in oceans, rivers, or deep trenches.
+    pos: [2.3, 37.25]
+    icon: hybrid_aquatic:danio_spawn_egg
+    task_id: 3A00000000000176
+    observe: hybrid_aquatic:danio
+  - id: 2A00000000000177
+    title: Discus
+    desc: Hybrid Aquatic — Spot in oceans, rivers, or deep trenches.
+    pos: [3.45, 37.25]
+    icon: hybrid_aquatic:discus_spawn_egg
+    task_id: 3A00000000000177
+    observe: hybrid_aquatic:discus
+  - id: 2A00000000000178
+    title: Dragonfish
+    desc: Hybrid Aquatic — Spot in oceans, rivers, or deep trenches.
+    pos: [4.6, 37.25]
+    icon: hybrid_aquatic:dragonfish_spawn_egg
+    task_id: 3A00000000000178
+    observe: hybrid_aquatic:dragonfish
+  - id: 2A00000000000179
+    title: Fangtooth
+    desc: Hybrid Aquatic — Spot in oceans, rivers, or deep trenches.
+    pos: [5.75, 37.25]
+    icon: hybrid_aquatic:fangtooth_spawn_egg
+    task_id: 3A00000000000179
+    observe: hybrid_aquatic:fangtooth
+  - id: 2A0000000000017A
+    title: Flashlight Fish
+    desc: Hybrid Aquatic — Spot in oceans, rivers, or deep trenches.
+    pos: [6.9, 37.25]
+    icon: hybrid_aquatic:flashlight_fish_spawn_egg
+    task_id: 3A0000000000017A
+    observe: hybrid_aquatic:flashlight_fish
+  - id: 2A0000000000017B
+    title: Garden Eel
+    desc: Hybrid Aquatic — Spot in oceans, rivers, or deep trenches.
+    pos: [8.05, 37.25]
+    icon: hybrid_aquatic:garden_eel_spawn_egg
+    task_id: 3A0000000000017B
+    observe: hybrid_aquatic:garden_eel
+  - id: 2A0000000000017C
+    title: Golden Dorado
+    desc: Hybrid Aquatic — Spot in oceans, rivers, or deep trenches.
+    pos: [9.2, 37.25]
+    icon: hybrid_aquatic:golden_dorado_spawn_egg
+    task_id: 3A0000000000017C
+    observe: hybrid_aquatic:golden_dorado
+  - id: 2A0000000000017D
+    title: Goldfish
+    desc: Hybrid Aquatic — Spot in oceans, rivers, or deep trenches.
+    pos: [10.35, 37.25]
+    icon: hybrid_aquatic:goldfish_spawn_egg
+    task_id: 3A0000000000017D
+    observe: hybrid_aquatic:goldfish
+  - id: 2A0000000000017E
+    title: Gourami
+    desc: Hybrid Aquatic — Spot in oceans, rivers, or deep trenches.
+    pos: [0.0, 38.5]
+    icon: hybrid_aquatic:gourami_spawn_egg
+    task_id: 3A0000000000017E
+    observe: hybrid_aquatic:gourami
+  - id: 2A0000000000017F
+    title: Hagfish
+    desc: Hybrid Aquatic — Spot in oceans, rivers, or deep trenches.
+    pos: [1.15, 38.5]
+    icon: hybrid_aquatic:hagfish_spawn_egg
+    task_id: 3A0000000000017F
+    observe: hybrid_aquatic:hagfish
+  - id: 2A00000000000180
+    title: Hatchetfish
+    desc: Hybrid Aquatic — Spot in oceans, rivers, or deep trenches.
+    pos: [2.3, 38.5]
+    icon: hybrid_aquatic:hatchetfish_spawn_egg
+    task_id: 3A00000000000180
+    observe: hybrid_aquatic:hatchetfish
+  - id: 2A00000000000181
+    title: Herring
+    desc: Hybrid Aquatic — Spot in oceans, rivers, or deep trenches.
+    pos: [3.45, 38.5]
+    icon: hybrid_aquatic:herring_spawn_egg
+    task_id: 3A00000000000181
+    observe: hybrid_aquatic:herring
+  - id: 2A00000000000182
+    title: John Dory
+    desc: Hybrid Aquatic — Spot in oceans, rivers, or deep trenches.
+    pos: [4.6, 38.5]
+    icon: hybrid_aquatic:john_dory_spawn_egg
+    task_id: 3A00000000000182
+    observe: hybrid_aquatic:john_dory
+  - id: 2A00000000000183
+    title: Lionfish
+    desc: Hybrid Aquatic — Spot in oceans, rivers, or deep trenches.
+    pos: [5.75, 38.5]
+    icon: hybrid_aquatic:lionfish_spawn_egg
+    task_id: 3A00000000000183
+    observe: hybrid_aquatic:lionfish
+  - id: 2A00000000000184
+    title: Mackerel
+    desc: Hybrid Aquatic — Spot in oceans, rivers, or deep trenches.
+    pos: [6.9, 38.5]
+    icon: hybrid_aquatic:mackerel_spawn_egg
+    task_id: 3A00000000000184
+    observe: hybrid_aquatic:mackerel
+  - id: 2A00000000000185
+    title: Mahi
+    desc: Hybrid Aquatic — Spot in oceans, rivers, or deep trenches.
+    pos: [8.05, 38.5]
+    icon: hybrid_aquatic:mahi_spawn_egg
+    task_id: 3A00000000000185
+    observe: hybrid_aquatic:mahi
+  - id: 2A00000000000186
+    title: Moray Eel
+    desc: Hybrid Aquatic — Spot in oceans, rivers, or deep trenches.
+    pos: [9.2, 38.5]
+    icon: hybrid_aquatic:moray_eel_spawn_egg
+    task_id: 3A00000000000186
+    observe: hybrid_aquatic:moray_eel
+  - id: 2A00000000000187
+    title: Needlefish
+    desc: Hybrid Aquatic — Spot in oceans, rivers, or deep trenches.
+    pos: [10.35, 38.5]
+    icon: hybrid_aquatic:needlefish_spawn_egg
+    task_id: 3A00000000000187
+    observe: hybrid_aquatic:needlefish
+  - id: 2A00000000000188
+    title: Oarfish
+    desc: Hybrid Aquatic — Spot in oceans, rivers, or deep trenches.
+    pos: [0.0, 39.75]
+    icon: hybrid_aquatic:oarfish_spawn_egg
+    task_id: 3A00000000000188
+    observe: hybrid_aquatic:oarfish
+  - id: 2A00000000000189
+    title: Ocean Sunfish
+    desc: Hybrid Aquatic — Spot in oceans, rivers, or deep trenches.
+    pos: [1.15, 39.75]
+    icon: hybrid_aquatic:ocean_sunfish_spawn_egg
+    task_id: 3A00000000000189
+    observe: hybrid_aquatic:ocean_sunfish
+  - id: 2A0000000000018A
+    title: Opah
+    desc: Hybrid Aquatic — Spot in oceans, rivers, or deep trenches.
+    pos: [2.3, 39.75]
+    icon: hybrid_aquatic:opah_spawn_egg
+    task_id: 3A0000000000018A
+    observe: hybrid_aquatic:opah
+  - id: 2A0000000000018B
+    title: Parrotfish
+    desc: Hybrid Aquatic — Spot in oceans, rivers, or deep trenches.
+    pos: [3.45, 39.75]
+    icon: hybrid_aquatic:parrotfish_spawn_egg
+    task_id: 3A0000000000018B
+    observe: hybrid_aquatic:parrotfish
+  - id: 2A0000000000018C
+    title: Pearlfish
+    desc: Hybrid Aquatic — Spot in oceans, rivers, or deep trenches.
+    pos: [4.6, 39.75]
+    icon: hybrid_aquatic:pearlfish_spawn_egg
+    task_id: 3A0000000000018C
+    observe: hybrid_aquatic:pearlfish
+  - id: 2A0000000000018D
+    title: Piranha
+    desc: Hybrid Aquatic — Spot in oceans, rivers, or deep trenches.
+    pos: [5.75, 39.75]
+    icon: hybrid_aquatic:piranha_spawn_egg
+    task_id: 3A0000000000018D
+    observe: hybrid_aquatic:piranha
+  - id: 2A0000000000018E
+    title: Pleco
+    desc: Hybrid Aquatic — Spot in oceans, rivers, or deep trenches.
+    pos: [6.9, 39.75]
+    icon: hybrid_aquatic:pleco_spawn_egg
+    task_id: 3A0000000000018E
+    observe: hybrid_aquatic:pleco
+  - id: 2A0000000000018F
+    title: Pupfish
+    desc: Hybrid Aquatic — Spot in oceans, rivers, or deep trenches.
+    pos: [8.05, 39.75]
+    icon: hybrid_aquatic:pupfish_spawn_egg
+    task_id: 3A0000000000018F
+    observe: hybrid_aquatic:pupfish
+  - id: 2A00000000000190
+    title: Ratfish
+    desc: Hybrid Aquatic — Spot in oceans, rivers, or deep trenches.
+    pos: [9.2, 39.75]
+    icon: hybrid_aquatic:ratfish_spawn_egg
+    task_id: 3A00000000000190
+    observe: hybrid_aquatic:ratfish
+  - id: 2A00000000000191
+    title: Rockfish
+    desc: Hybrid Aquatic — Spot in oceans, rivers, or deep trenches.
+    pos: [10.35, 39.75]
+    icon: hybrid_aquatic:rockfish_spawn_egg
+    task_id: 3A00000000000191
+    observe: hybrid_aquatic:rockfish
+  - id: 2A00000000000192
+    title: Sea Bass
+    desc: Hybrid Aquatic — Spot in oceans, rivers, or deep trenches.
+    pos: [0.0, 41.0]
+    icon: hybrid_aquatic:sea_bass_spawn_egg
+    task_id: 3A00000000000192
+    observe: hybrid_aquatic:sea_bass
+  - id: 2A00000000000193
+    title: Shiner
+    desc: Hybrid Aquatic — Spot in oceans, rivers, or deep trenches.
+    pos: [1.15, 41.0]
+    icon: hybrid_aquatic:shiner_spawn_egg
+    task_id: 3A00000000000193
+    observe: hybrid_aquatic:shiner
+  - id: 2A00000000000194
+    title: Slickhead
+    desc: Hybrid Aquatic — Spot in oceans, rivers, or deep trenches.
+    pos: [2.3, 41.0]
+    icon: hybrid_aquatic:slickhead_spawn_egg
+    task_id: 3A00000000000194
+    observe: hybrid_aquatic:slickhead
+  - id: 2A00000000000195
+    title: Squirrelfish
+    desc: Hybrid Aquatic — Spot in oceans, rivers, or deep trenches.
+    pos: [3.45, 41.0]
+    icon: hybrid_aquatic:squirrelfish_spawn_egg
+    task_id: 3A00000000000195
+    observe: hybrid_aquatic:squirrelfish
+  - id: 2A00000000000196
+    title: Stonefish
+    desc: Hybrid Aquatic — Spot in oceans, rivers, or deep trenches.
+    pos: [4.6, 41.0]
+    icon: hybrid_aquatic:stonefish_spawn_egg
+    task_id: 3A00000000000196
+    observe: hybrid_aquatic:stonefish
+  - id: 2A00000000000197
+    title: Sunfish
+    desc: Hybrid Aquatic — Spot in oceans, rivers, or deep trenches.
+    pos: [5.75, 41.0]
+    icon: hybrid_aquatic:sunfish_spawn_egg
+    task_id: 3A00000000000197
+    observe: hybrid_aquatic:sunfish
+  - id: 2A00000000000198
+    title: Surgeonfish
+    desc: Hybrid Aquatic — Spot in oceans, rivers, or deep trenches.
+    pos: [6.9, 41.0]
+    icon: hybrid_aquatic:surgeonfish_spawn_egg
+    task_id: 3A00000000000198
+    observe: hybrid_aquatic:surgeonfish
+  - id: 2A00000000000199
+    title: Tetra
+    desc: Hybrid Aquatic — Spot in oceans, rivers, or deep trenches.
+    pos: [8.05, 41.0]
+    icon: hybrid_aquatic:tetra_spawn_egg
+    task_id: 3A00000000000199
+    observe: hybrid_aquatic:tetra
+  - id: 2A0000000000019A
+    title: Tiger Barb
+    desc: Hybrid Aquatic — Spot in oceans, rivers, or deep trenches.
+    pos: [9.2, 41.0]
+    icon: hybrid_aquatic:tiger_barb_spawn_egg
+    task_id: 3A0000000000019A
+    observe: hybrid_aquatic:tiger_barb
+  - id: 2A0000000000019B
+    title: Trevally
+    desc: Hybrid Aquatic — Spot in oceans, rivers, or deep trenches.
+    pos: [10.35, 41.0]
+    icon: hybrid_aquatic:trevally_spawn_egg
+    task_id: 3A0000000000019B
+    observe: hybrid_aquatic:trevally
+  - id: 2A0000000000019C
+    title: Triggerfish
+    desc: Hybrid Aquatic — Spot in oceans, rivers, or deep trenches.
+    pos: [0.0, 42.25]
+    icon: hybrid_aquatic:triggerfish_spawn_egg
+    task_id: 3A0000000000019C
+    observe: hybrid_aquatic:triggerfish
+  - id: 2A0000000000019D
+    title: Tripod Fish
+    desc: Hybrid Aquatic — Spot in oceans, rivers, or deep trenches.
+    pos: [1.15, 42.25]
+    icon: hybrid_aquatic:tripod_fish_spawn_egg
+    task_id: 3A0000000000019D
+    observe: hybrid_aquatic:tripod_fish
+  - id: 2A0000000000019E
+    title: Trout
+    desc: Hybrid Aquatic — Spot in oceans, rivers, or deep trenches.
+    pos: [2.3, 42.25]
+    icon: hybrid_aquatic:trout_spawn_egg
+    task_id: 3A0000000000019E
+    observe: hybrid_aquatic:trout
+  - id: 2A0000000000019F
+    title: Tuna
+    desc: Hybrid Aquatic — Spot in oceans, rivers, or deep trenches.
+    pos: [3.45, 42.25]
+    icon: hybrid_aquatic:tuna_spawn_egg
+    task_id: 3A0000000000019F
+    observe: hybrid_aquatic:tuna
+  - id: 2A000000000001A0
+    title: Viperfish
+    desc: Hybrid Aquatic — Spot in oceans, rivers, or deep trenches.
+    pos: [4.6, 42.25]
+    icon: hybrid_aquatic:viperfish_spawn_egg
+    task_id: 3A000000000001A0
+    observe: hybrid_aquatic:viperfish
+  - id: 2A000000000001A1
+    title: Wrasse
+    desc: Hybrid Aquatic — Spot in oceans, rivers, or deep trenches.
+    pos: [5.75, 42.25]
+    icon: hybrid_aquatic:wrasse_spawn_egg
+    task_id: 3A000000000001A1
+    observe: hybrid_aquatic:wrasse

@@ -1,0 +1,9 @@
+[project]
+name = "barry-cooked-tools"
+version = "0.1.0"
+description = "Build, quest generation, banner rendering, validation, and sync tooling for the Barry Cooked Minecraft 1.21.1 modpack."
+requires-python = ">=3.11"
+dependencies = [
+    "pillow>=11.0.0",
+    "pyyaml>=6.0.2",
+]

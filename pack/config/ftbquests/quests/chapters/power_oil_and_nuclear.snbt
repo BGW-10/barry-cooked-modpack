@@ -64,16 +64,14 @@
 			}
 			id: "2B00000000000035"
 			shape: "rsquare"
-			tasks: [
-				{
-					id: "3B00000000000035"
-					item: {
-						count: 1
-						id: "createaddition:copper_spool"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B00000000000035"
+				item: {
+					count: 1
+					id: "createaddition:copper_spool"
 				}
-			]
+				type: "item"
+			}]
 			x: 0.0d
 			y: 1.25d
 		}
@@ -86,16 +84,14 @@
 			}
 			id: "2B00000000000036"
 			shape: "rsquare"
-			tasks: [
-				{
-					id: "3B00000000000036"
-					item: {
-						count: 1
-						id: "createaddition:connector"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B00000000000036"
+				item: {
+					count: 1
+					id: "createaddition:connector"
 				}
-			]
+				type: "item"
+			}]
 			x: 1.45d
 			y: 1.25d
 		}
@@ -108,16 +104,14 @@
 			}
 			id: "2B00000000000037"
 			shape: "rsquare"
-			tasks: [
-				{
-					id: "3B00000000000037"
-					item: {
-						count: 1
-						id: "createaddition:alternator"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B00000000000037"
+				item: {
+					count: 1
+					id: "createaddition:alternator"
 				}
-			]
+				type: "item"
+			}]
 			x: 2.9d
 			y: 1.25d
 		}
@@ -130,16 +124,14 @@
 			}
 			id: "2B00000000000038"
 			shape: "rsquare"
-			tasks: [
-				{
-					id: "3B00000000000038"
-					item: {
-						count: 1
-						id: "createaddition:modular_accumulator"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B00000000000038"
+				item: {
+					count: 1
+					id: "createaddition:modular_accumulator"
 				}
-			]
+				type: "item"
+			}]
 			x: 4.35d
 			y: 1.25d
 		}
@@ -152,16 +144,14 @@
 			}
 			id: "2B00000000000039"
 			shape: "rsquare"
-			tasks: [
-				{
-					id: "3B00000000000039"
-					item: {
-						count: 1
-						id: "createaddition:electric_motor"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B00000000000039"
+				item: {
+					count: 1
+					id: "createaddition:electric_motor"
 				}
-			]
+				type: "item"
+			}]
 			x: 5.8d
 			y: 1.25d
 		}
@@ -173,16 +163,14 @@
 				id: "createaddition:tesla_coil"
 			}
 			id: "2B0000000000003A"
-			tasks: [
-				{
-					id: "3B0000000000003A"
-					item: {
-						count: 1
-						id: "createaddition:tesla_coil"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B0000000000003A"
+				item: {
+					count: 1
+					id: "createaddition:tesla_coil"
 				}
-			]
+				type: "item"
+			}]
 			x: 7.25d
 			y: 1.25d
 		}
@@ -194,16 +182,14 @@
 				id: "createaddition:gold_spool"
 			}
 			id: "2B0000000000003B"
-			tasks: [
-				{
-					id: "3B0000000000003B"
-					item: {
-						count: 1
-						id: "createaddition:gold_spool"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B0000000000003B"
+				item: {
+					count: 1
+					id: "createaddition:gold_spool"
 				}
-			]
+				type: "item"
+			}]
 			x: 0.0d
 			y: 2.55d
 		}
@@ -215,16 +201,14 @@
 				id: "createaddition:electrum_spool"
 			}
 			id: "2B0000000000003C"
-			tasks: [
-				{
-					id: "3B0000000000003C"
-					item: {
-						count: 1
-						id: "createaddition:electrum_spool"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B0000000000003C"
+				item: {
+					count: 1
+					id: "createaddition:electrum_spool"
 				}
-			]
+				type: "item"
+			}]
 			x: 1.45d
 			y: 2.55d
 		}
@@ -236,16 +220,14 @@
 				id: "createaddition:large_connector"
 			}
 			id: "2B0000000000003D"
-			tasks: [
-				{
-					id: "3B0000000000003D"
-					item: {
-						count: 1
-						id: "createaddition:large_connector"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B0000000000003D"
+				item: {
+					count: 1
+					id: "createaddition:large_connector"
 				}
-			]
+				type: "item"
+			}]
 			x: 2.9d
 			y: 2.55d
 		}
@@ -258,16 +240,14 @@
 				id: "create_new_age:magnetite_block"
 			}
 			id: "2B0000000000003E"
-			tasks: [
-				{
-					id: "3B0000000000003E"
-					item: {
-						count: 1
-						id: "create_new_age:magnetite_block"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B0000000000003E"
+				item: {
+					count: 1
+					id: "create_new_age:magnetite_block"
 				}
-			]
+				type: "item"
+			}]
 			x: 4.35d
 			y: 2.55d
 		}
@@ -279,16 +259,14 @@
 				id: "create_new_age:carbon_brushes"
 			}
 			id: "2B0000000000003F"
-			tasks: [
-				{
-					id: "3B0000000000003F"
-					item: {
-						count: 1
-						id: "create_new_age:carbon_brushes"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B0000000000003F"
+				item: {
+					count: 1
+					id: "create_new_age:carbon_brushes"
 				}
-			]
+				type: "item"
+			}]
 			x: 5.8d
 			y: 2.55d
 		}
@@ -300,16 +278,14 @@
 				id: "create_new_age:generator_coil"
 			}
 			id: "2B00000000000040"
-			tasks: [
-				{
-					id: "3B00000000000040"
-					item: {
-						count: 1
-						id: "create_new_age:generator_coil"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B00000000000040"
+				item: {
+					count: 1
+					id: "create_new_age:generator_coil"
 				}
-			]
+				type: "item"
+			}]
 			x: 7.25d
 			y: 2.55d
 		}
@@ -323,16 +299,14 @@
 			}
 			id: "2B00000000000041"
 			shape: "rsquare"
-			tasks: [
-				{
-					id: "3B00000000000041"
-					item: {
-						count: 1
-						id: "createdieselgenerators:basin_lid"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B00000000000041"
+				item: {
+					count: 1
+					id: "createdieselgenerators:basin_lid"
 				}
-			]
+				type: "item"
+			}]
 			x: 0.0d
 			y: 5.5d
 		}
@@ -345,16 +319,14 @@
 			}
 			id: "2B00000000000042"
 			shape: "rsquare"
-			tasks: [
-				{
-					id: "3B00000000000042"
-					item: {
-						count: 1
-						id: "createdieselgenerators:plant_oil_bucket"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B00000000000042"
+				item: {
+					count: 1
+					id: "createdieselgenerators:plant_oil_bucket"
 				}
-			]
+				type: "item"
+			}]
 			x: 1.45d
 			y: 5.5d
 		}
@@ -367,16 +339,14 @@
 			}
 			id: "2B00000000000043"
 			shape: "rsquare"
-			tasks: [
-				{
-					id: "3B00000000000043"
-					item: {
-						count: 1
-						id: "createdieselgenerators:ethanol_bucket"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B00000000000043"
+				item: {
+					count: 1
+					id: "createdieselgenerators:ethanol_bucket"
 				}
-			]
+				type: "item"
+			}]
 			x: 2.9d
 			y: 5.5d
 		}
@@ -388,16 +358,14 @@
 				id: "createdieselgenerators:bulk_fermenter"
 			}
 			id: "2B00000000000044"
-			tasks: [
-				{
-					id: "3B00000000000044"
-					item: {
-						count: 1
-						id: "createdieselgenerators:bulk_fermenter"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B00000000000044"
+				item: {
+					count: 1
+					id: "createdieselgenerators:bulk_fermenter"
 				}
-			]
+				type: "item"
+			}]
 			x: 4.35d
 			y: 5.5d
 		}
@@ -411,16 +379,14 @@
 			}
 			id: "2B00000000000045"
 			shape: "rsquare"
-			tasks: [
-				{
-					id: "3B00000000000045"
-					item: {
-						count: 1
-						id: "createdieselgenerators:oil_scanner"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B00000000000045"
+				item: {
+					count: 1
+					id: "createdieselgenerators:oil_scanner"
 				}
-			]
+				type: "item"
+			}]
 			x: 0.0d
 			y: 6.8d
 		}
@@ -433,16 +399,14 @@
 			}
 			id: "2B00000000000046"
 			shape: "rsquare"
-			tasks: [
-				{
-					id: "3B00000000000046"
-					item: {
-						count: 1
-						id: "createdieselgenerators:pumpjack_bearing"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B00000000000046"
+				item: {
+					count: 1
+					id: "createdieselgenerators:pumpjack_bearing"
 				}
-			]
+				type: "item"
+			}]
 			x: 1.45d
 			y: 6.8d
 		}
@@ -454,16 +418,14 @@
 				id: "createdieselgenerators:pumpjack_head"
 			}
 			id: "2B00000000000047"
-			tasks: [
-				{
-					id: "3B00000000000047"
-					item: {
-						count: 1
-						id: "createdieselgenerators:pumpjack_head"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B00000000000047"
+				item: {
+					count: 1
+					id: "createdieselgenerators:pumpjack_head"
 				}
-			]
+				type: "item"
+			}]
 			x: 2.9d
 			y: 6.8d
 		}
@@ -475,16 +437,14 @@
 				id: "createdieselgenerators:pumpjack_crank"
 			}
 			id: "2B00000000000048"
-			tasks: [
-				{
-					id: "3B00000000000048"
-					item: {
-						count: 1
-						id: "createdieselgenerators:pumpjack_crank"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B00000000000048"
+				item: {
+					count: 1
+					id: "createdieselgenerators:pumpjack_crank"
 				}
-			]
+				type: "item"
+			}]
 			x: 4.35d
 			y: 6.8d
 		}
@@ -497,16 +457,14 @@
 			}
 			id: "2B00000000000049"
 			shape: "rsquare"
-			tasks: [
-				{
-					id: "3B00000000000049"
-					item: {
-						count: 1
-						id: "createdieselgenerators:crude_oil_bucket"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B00000000000049"
+				item: {
+					count: 1
+					id: "createdieselgenerators:crude_oil_bucket"
 				}
-			]
+				type: "item"
+			}]
 			x: 5.8d
 			y: 6.8d
 		}
@@ -519,16 +477,14 @@
 			}
 			id: "2B0000000000004A"
 			shape: "rsquare"
-			tasks: [
-				{
-					id: "3B0000000000004A"
-					item: {
-						count: 1
-						id: "createdieselgenerators:distillation_controller"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B0000000000004A"
+				item: {
+					count: 1
+					id: "createdieselgenerators:distillation_controller"
 				}
-			]
+				type: "item"
+			}]
 			x: 7.25d
 			y: 6.8d
 		}
@@ -541,16 +497,14 @@
 			}
 			id: "2B0000000000004B"
 			shape: "rsquare"
-			tasks: [
-				{
-					id: "3B0000000000004B"
-					item: {
-						count: 1
-						id: "createdieselgenerators:diesel_bucket"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B0000000000004B"
+				item: {
+					count: 1
+					id: "createdieselgenerators:diesel_bucket"
 				}
-			]
+				type: "item"
+			}]
 			x: 8.7d
 			y: 6.8d
 		}
@@ -563,16 +517,14 @@
 			}
 			id: "2B0000000000004C"
 			shape: "rsquare"
-			tasks: [
-				{
-					id: "3B0000000000004C"
-					item: {
-						count: 1
-						id: "createdieselgenerators:diesel_engine"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B0000000000004C"
+				item: {
+					count: 1
+					id: "createdieselgenerators:diesel_engine"
 				}
-			]
+				type: "item"
+			}]
 			x: 10.15d
 			y: 6.8d
 		}
@@ -585,16 +537,14 @@
 			}
 			id: "2B0000000000004D"
 			shape: "rsquare"
-			tasks: [
-				{
-					id: "3B0000000000004D"
-					item: {
-						count: 1
-						id: "createdieselgenerators:large_diesel_engine"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B0000000000004D"
+				item: {
+					count: 1
+					id: "createdieselgenerators:large_diesel_engine"
 				}
-			]
+				type: "item"
+			}]
 			x: 11.6d
 			y: 6.8d
 		}
@@ -607,16 +557,14 @@
 			}
 			id: "2B0000000000004E"
 			shape: "rsquare"
-			tasks: [
-				{
-					id: "3B0000000000004E"
-					item: {
-						count: 1
-						id: "createdieselgenerators:huge_diesel_engine"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B0000000000004E"
+				item: {
+					count: 1
+					id: "createdieselgenerators:huge_diesel_engine"
 				}
-			]
+				type: "item"
+			}]
 			x: 13.05d
 			y: 6.8d
 		}
@@ -628,16 +576,14 @@
 				id: "createdieselgenerators:canister"
 			}
 			id: "2B0000000000004F"
-			tasks: [
-				{
-					id: "3B0000000000004F"
-					item: {
-						count: 1
-						id: "createdieselgenerators:canister"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B0000000000004F"
+				item: {
+					count: 1
+					id: "createdieselgenerators:canister"
 				}
-			]
+				type: "item"
+			}]
 			x: 5.8d
 			y: 8.1d
 		}
@@ -649,16 +595,14 @@
 				id: "createdieselgenerators:gasoline_bucket"
 			}
 			id: "2B00000000000050"
-			tasks: [
-				{
-					id: "3B00000000000050"
-					item: {
-						count: 1
-						id: "createdieselgenerators:gasoline_bucket"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B00000000000050"
+				item: {
+					count: 1
+					id: "createdieselgenerators:gasoline_bucket"
 				}
-			]
+				type: "item"
+			}]
 			x: 7.25d
 			y: 8.1d
 		}
@@ -670,16 +614,14 @@
 				id: "createdieselgenerators:burner"
 			}
 			id: "2B00000000000051"
-			tasks: [
-				{
-					id: "3B00000000000051"
-					item: {
-						count: 1
-						id: "createdieselgenerators:burner"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B00000000000051"
+				item: {
+					count: 1
+					id: "createdieselgenerators:burner"
 				}
-			]
+				type: "item"
+			}]
 			x: 8.7d
 			y: 8.1d
 		}
@@ -693,16 +635,14 @@
 			}
 			id: "2B00000000000052"
 			shape: "rsquare"
-			tasks: [
-				{
-					id: "3B00000000000052"
-					item: {
-						count: 1
-						id: "create_new_age:basic_energiser"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B00000000000052"
+				item: {
+					count: 1
+					id: "create_new_age:basic_energiser"
 				}
-			]
+				type: "item"
+			}]
 			x: 0.0d
 			y: 11.05d
 		}
@@ -715,16 +655,14 @@
 			}
 			id: "2B00000000000053"
 			shape: "rsquare"
-			tasks: [
-				{
-					id: "3B00000000000053"
-					item: {
-						count: 1
-						id: "create_new_age:redstone_magnet"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B00000000000053"
+				item: {
+					count: 1
+					id: "create_new_age:redstone_magnet"
 				}
-			]
+				type: "item"
+			}]
 			x: 1.45d
 			y: 11.05d
 		}
@@ -737,16 +675,14 @@
 			}
 			id: "2B00000000000054"
 			shape: "rsquare"
-			tasks: [
-				{
-					id: "3B00000000000054"
-					item: {
-						count: 1
-						id: "create_new_age:layered_magnet"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B00000000000054"
+				item: {
+					count: 1
+					id: "create_new_age:layered_magnet"
 				}
-			]
+				type: "item"
+			}]
 			x: 2.9d
 			y: 11.05d
 		}
@@ -759,16 +695,14 @@
 			}
 			id: "2B00000000000055"
 			shape: "rsquare"
-			tasks: [
-				{
-					id: "3B00000000000055"
-					item: {
-						count: 1
-						id: "create_new_age:fluxuated_magnetite"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B00000000000055"
+				item: {
+					count: 1
+					id: "create_new_age:fluxuated_magnetite"
 				}
-			]
+				type: "item"
+			}]
 			x: 4.35d
 			y: 11.05d
 		}
@@ -781,16 +715,14 @@
 			}
 			id: "2B00000000000056"
 			shape: "rsquare"
-			tasks: [
-				{
-					id: "3B00000000000056"
-					item: {
-						count: 1
-						id: "create_new_age:netherite_magnet"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B00000000000056"
+				item: {
+					count: 1
+					id: "create_new_age:netherite_magnet"
 				}
-			]
+				type: "item"
+			}]
 			x: 5.8d
 			y: 11.05d
 		}
@@ -803,16 +735,14 @@
 				id: "create_new_age:basic_solar_heating_plate"
 			}
 			id: "2B00000000000057"
-			tasks: [
-				{
-					id: "3B00000000000057"
-					item: {
-						count: 1
-						id: "create_new_age:basic_solar_heating_plate"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B00000000000057"
+				item: {
+					count: 1
+					id: "create_new_age:basic_solar_heating_plate"
 				}
-			]
+				type: "item"
+			}]
 			x: 8.7d
 			y: 11.05d
 		}
@@ -824,16 +754,14 @@
 				id: "create_new_age:advanced_solar_heating_plate"
 			}
 			id: "2B00000000000058"
-			tasks: [
-				{
-					id: "3B00000000000058"
-					item: {
-						count: 1
-						id: "create_new_age:advanced_solar_heating_plate"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B00000000000058"
+				item: {
+					count: 1
+					id: "create_new_age:advanced_solar_heating_plate"
 				}
-			]
+				type: "item"
+			}]
 			x: 10.15d
 			y: 11.05d
 		}
@@ -846,16 +774,14 @@
 			}
 			id: "2B00000000000059"
 			shape: "rsquare"
-			tasks: [
-				{
-					id: "3B00000000000059"
-					item: {
-						count: 1
-						id: "create_new_age:advanced_energiser"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B00000000000059"
+				item: {
+					count: 1
+					id: "create_new_age:advanced_energiser"
 				}
-			]
+				type: "item"
+			}]
 			x: 0.0d
 			y: 12.35d
 		}
@@ -868,16 +794,14 @@
 			}
 			id: "2B0000000000005A"
 			shape: "rsquare"
-			tasks: [
-				{
-					id: "3B0000000000005A"
-					item: {
-						count: 1
-						id: "create_new_age:reinforced_energiser"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B0000000000005A"
+				item: {
+					count: 1
+					id: "create_new_age:reinforced_energiser"
 				}
-			]
+				type: "item"
+			}]
 			x: 1.45d
 			y: 12.35d
 		}
@@ -890,16 +814,14 @@
 				id: "create_new_age:basic_motor"
 			}
 			id: "2B0000000000005B"
-			tasks: [
-				{
-					id: "3B0000000000005B"
-					item: {
-						count: 1
-						id: "create_new_age:basic_motor"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B0000000000005B"
+				item: {
+					count: 1
+					id: "create_new_age:basic_motor"
 				}
-			]
+				type: "item"
+			}]
 			x: 2.9d
 			y: 12.35d
 		}
@@ -911,16 +833,14 @@
 				id: "create_new_age:advanced_motor"
 			}
 			id: "2B0000000000005C"
-			tasks: [
-				{
-					id: "3B0000000000005C"
-					item: {
-						count: 1
-						id: "create_new_age:advanced_motor"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B0000000000005C"
+				item: {
+					count: 1
+					id: "create_new_age:advanced_motor"
 				}
-			]
+				type: "item"
+			}]
 			x: 4.35d
 			y: 12.35d
 		}
@@ -932,16 +852,14 @@
 				id: "create_new_age:reinforced_motor"
 			}
 			id: "2B0000000000005D"
-			tasks: [
-				{
-					id: "3B0000000000005D"
-					item: {
-						count: 1
-						id: "create_new_age:reinforced_motor"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B0000000000005D"
+				item: {
+					count: 1
+					id: "create_new_age:reinforced_motor"
 				}
-			]
+				type: "item"
+			}]
 			x: 5.8d
 			y: 12.35d
 		}
@@ -955,16 +873,14 @@
 			}
 			id: "2B0000000000005E"
 			shape: "rsquare"
-			tasks: [
-				{
-					id: "3B0000000000005E"
-					item: {
-						count: 1
-						id: "create_new_age:thorium"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B0000000000005E"
+				item: {
+					count: 1
+					id: "create_new_age:thorium"
 				}
-			]
+				type: "item"
+			}]
 			x: 0.0d
 			y: 13.65d
 		}
@@ -977,16 +893,14 @@
 			}
 			id: "2B0000000000005F"
 			shape: "rsquare"
-			tasks: [
-				{
-					id: "3B0000000000005F"
-					item: {
-						count: 1
-						id: "create_new_age:nuclear_fuel"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B0000000000005F"
+				item: {
+					count: 1
+					id: "create_new_age:nuclear_fuel"
 				}
-			]
+				type: "item"
+			}]
 			x: 1.45d
 			y: 13.65d
 		}
@@ -999,16 +913,14 @@
 			}
 			id: "2B00000000000060"
 			shape: "rsquare"
-			tasks: [
-				{
-					id: "3B00000000000060"
-					item: {
-						count: 1
-						id: "create_new_age:reactor_casing"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B00000000000060"
+				item: {
+					count: 1
+					id: "create_new_age:reactor_casing"
 				}
-			]
+				type: "item"
+			}]
 			x: 2.9d
 			y: 13.65d
 		}
@@ -1020,16 +932,14 @@
 				id: "create_new_age:reactor_glass"
 			}
 			id: "2B00000000000061"
-			tasks: [
-				{
-					id: "3B00000000000061"
-					item: {
-						count: 1
-						id: "create_new_age:reactor_glass"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B00000000000061"
+				item: {
+					count: 1
+					id: "create_new_age:reactor_glass"
 				}
-			]
+				type: "item"
+			}]
 			x: 4.35d
 			y: 13.65d
 		}
@@ -1042,16 +952,14 @@
 			}
 			id: "2B00000000000062"
 			shape: "rsquare"
-			tasks: [
-				{
-					id: "3B00000000000062"
-					item: {
-						count: 1
-						id: "create_new_age:reactor_rod"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B00000000000062"
+				item: {
+					count: 1
+					id: "create_new_age:reactor_rod"
 				}
-			]
+				type: "item"
+			}]
 			x: 5.8d
 			y: 13.65d
 		}
@@ -1064,16 +972,14 @@
 			}
 			id: "2B00000000000063"
 			shape: "rsquare"
-			tasks: [
-				{
-					id: "3B00000000000063"
-					item: {
-						count: 1
-						id: "create_new_age:reactor_fuel_acceptor"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B00000000000063"
+				item: {
+					count: 1
+					id: "create_new_age:reactor_fuel_acceptor"
 				}
-			]
+				type: "item"
+			}]
 			x: 7.25d
 			y: 13.65d
 		}
@@ -1086,16 +992,14 @@
 			}
 			id: "2B00000000000064"
 			shape: "rsquare"
-			tasks: [
-				{
-					id: "3B00000000000064"
-					item: {
-						count: 1
-						id: "create_new_age:reactor_heat_vent"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B00000000000064"
+				item: {
+					count: 1
+					id: "create_new_age:reactor_heat_vent"
 				}
-			]
+				type: "item"
+			}]
 			x: 8.7d
 			y: 13.65d
 		}
@@ -1108,16 +1012,14 @@
 			}
 			id: "2B00000000000065"
 			shape: "rsquare"
-			tasks: [
-				{
-					id: "3B00000000000065"
-					item: {
-						count: 1
-						id: "create_new_age:heat_pipe"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B00000000000065"
+				item: {
+					count: 1
+					id: "create_new_age:heat_pipe"
 				}
-			]
+				type: "item"
+			}]
 			x: 10.15d
 			y: 13.65d
 		}
@@ -1129,16 +1031,14 @@
 				id: "create_new_age:heat_pump"
 			}
 			id: "2B00000000000066"
-			tasks: [
-				{
-					id: "3B00000000000066"
-					item: {
-						count: 1
-						id: "create_new_age:heat_pump"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B00000000000066"
+				item: {
+					count: 1
+					id: "create_new_age:heat_pump"
 				}
-			]
+				type: "item"
+			}]
 			x: 11.6d
 			y: 13.65d
 		}
@@ -1151,16 +1051,14 @@
 			}
 			id: "2B00000000000067"
 			shape: "rsquare"
-			tasks: [
-				{
-					id: "3B00000000000067"
-					item: {
-						count: 1
-						id: "create_new_age:heater"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B00000000000067"
+				item: {
+					count: 1
+					id: "create_new_age:heater"
 				}
-			]
+				type: "item"
+			}]
 			x: 13.05d
 			y: 13.65d
 		}

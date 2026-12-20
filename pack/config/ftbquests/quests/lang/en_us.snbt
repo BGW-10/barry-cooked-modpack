@@ -1,2900 +1,1452 @@
 {
-	chapter_group.1900000000000002.title: "Industry \\& Engineering"
-	chapter.1B00000000000001.title: "Mechanical Foundations"
-	chapter.1B00000000000001.chapter_subtitle: [
-		"Master Create 6's Andesite, Copper/Steam, and Brass Ages plus workshop addons."
-	]
-	chapter.1B00000000000002.title: "Power, Oil \\& Nuclear Energy"
-	chapter.1B00000000000002.chapter_subtitle: [
-		"Scale from kinetic alternators and biofuels to pumpjacks, diesel engines, and nuclear reactors."
-	]
-	chapter.1B00000000000003.title: "Storage \\& Digital Networks"
-	chapter.1B00000000000003.chapter_subtitle: [
-		"Progress from Sophisticated Storage to Create-gated Refined Storage 2, autocrafting, and dimensional wireless."
-	]
-	chapter.1B00000000000004.title: "Logistics, Rails \\& Smart Automation"
-	chapter.1B00000000000004.chapter_subtitle: [
-		"Build package networks, Robo-Bees, trains, hypertubes, Modular Routers, and cross-mod automation."
-	]
-	chapter.1B00000000000005.title: "Skies, Seas \\& Master Engineering"
-	chapter.1B00000000000005.chapter_subtitle: [
-		"Conquer air and ocean with jetpacks, ships, and aircraft, then claim the 6 Master Engineer capstones."
-	]
-	quest.2B00000000000001.title: "Andesite Alloy"
-	quest.2B00000000000001.quest_desc: [
-		"The backbone of early Create machinery. Craft from Andesite and Iron/Zinc Nuggets."
-	]
-	quest.2B00000000000002.title: "Water Wheel"
-	quest.2B00000000000002.quest_desc: [
-		"Steady, renewable rotational power from flowing water."
-	]
-	quest.2B00000000000003.title: "Large Water Wheel"
-	quest.2B00000000000003.quest_desc: [
-		"High-torque water wheel for heavier early factory setups."
-	]
-	quest.2B00000000000004.title: "Mechanical Press"
-	quest.2B00000000000004.quest_desc: [
-		"Unlocks all metal sheets! Diesel Generators' manual hand-hammer is disabled so the Press stays your milestone."
-	]
-	quest.2B00000000000005.title: "Rolling Mill"
-	quest.2B00000000000005.quest_desc: [
-		"Unlocks all metal rods \\& wires! Diesel Generators' wire cutters and Silent Gear's iron rod recipe are disabled."
-	]
-	quest.2B00000000000006.title: "Mechanical Mixer"
-	quest.2B00000000000006.quest_desc: [
-		"Required for mixing Andesite Alloy cheaply, Brass Ingots, food, and potions inside a Basin."
-	]
-	quest.2B00000000000007.title: "Millstone"
-	quest.2B00000000000007.quest_desc: [
-		"Grinds wheat into flour, cobble into gravel, and quartz into Refined Storage silicon."
-	]
-	quest.2B00000000000008.title: "Mechanical Saw"
-	quest.2B00000000000008.quest_desc: [
-		"Automatically fells trees and cuts logs, planks, and stripped wood."
-	]
-	quest.2B00000000000009.title: "Belt Connector"
-	quest.2B00000000000009.quest_desc: [
-		"Link shafts horizontally or diagonally to move items and transmit rotation."
-	]
-	quest.2B0000000000000A.title: "Depot"
-	quest.2B0000000000000A.quest_desc: [
-		"Holds a single stack under Presses, Spouts, Deployers, and Fans."
-	]
-	quest.2B0000000000000B.title: "Windmill Bearing"
-	quest.2B0000000000000B.quest_desc: [
-		"Attach sails or wool blocks for massive, scalable rotational stress capacity."
-	]
-	quest.2B0000000000000C.title: "Engineer's Wrench"
-	quest.2B0000000000000C.quest_desc: [
-		"Rotate, configure, and instantly pick up Create blocks."
-	]
-	quest.2B0000000000000D.title: "Engineer's Goggles"
-	quest.2B0000000000000D.quest_desc: [
-		"Inspect Stress Units, RPM, tank volumes, and machine contents on look."
-	]
-	quest.2B0000000000000E.title: "Encased Fan"
-	quest.2B0000000000000E.quest_desc: [
-		"Bulk washing, blasting, smoking, and haunting items with water, lava, fire, or soul fire."
-	]
-	quest.2B0000000000000F.title: "Chute"
-	quest.2B0000000000000F.quest_desc: [
-		"Simple vertical item hopper that pulls from inventories above."
-	]
-	quest.2B00000000000010.title: "Mechanical Drill"
-	quest.2B00000000000010.quest_desc: [
-		"Breaks blocks for cobble generators, tunnel bores, and quarry contraptions."
-	]
-	quest.2B00000000000011.title: "Copper Casing"
-	quest.2B00000000000011.quest_desc: [
-		"Apply a Copper Ingot to stripped wood to unlock fluid logistics."
-	]
-	quest.2B00000000000012.title: "Fluid Pipe"
-	quest.2B00000000000012.quest_desc: [
-		"Transports water, lava, milk, oil, biofuels, and experience."
-	]
-	quest.2B00000000000013.title: "Mechanical Pump"
-	quest.2B00000000000013.quest_desc: [
-		"Drives fluid direction and pressure along your pipe network."
-	]
-	quest.2B00000000000014.title: "Fluid Tank"
-	quest.2B00000000000014.quest_desc: [
-		"Stackable multiblock fluid storage and the body of every Steam Engine boiler."
-	]
-	quest.2B00000000000015.title: "Steam Engine"
-	quest.2B00000000000015.quest_desc: [
-		"Heat a Fluid Tank filled with water over campfires or Blaze Burners for huge SU!"
-	]
-	quest.2B00000000000016.title: "Spout"
-	quest.2B00000000000016.quest_desc: [
-		"Fills buckets, bottles, and Sequenced Assembly items with fluids."
-	]
-	quest.2B00000000000017.title: "Hose Pulley"
-	quest.2B00000000000017.quest_desc: [
-		"Drains or fills large fluid pools (10,000+ source blocks count as infinite!)."
-	]
-	quest.2B00000000000018.title: "Copper Backtank"
-	quest.2B00000000000018.quest_desc: [
-		"Store pressurized air for diving helmets, Extendo Grips, and your Jetpack upgrade."
-	]
-	quest.2B00000000000019.title: "Item Drain"
-	quest.2B00000000000019.quest_desc: [
-		"Empties fluid containers into pipes or tanks below."
-	]
-	quest.2B0000000000001A.title: "Blaze Burner"
-	quest.2B0000000000001A.quest_desc: [
-		"Right-click a Blaze or Blaze Spawner with an Empty Blaze Burner to heat Basins and boilers."
-	]
-	quest.2B0000000000001B.title: "Brass Ingot"
-	quest.2B0000000000001B.quest_desc: [
-		"Heated-mix Copper and Zinc to unlock Create's smartest machines."
-	]
-	quest.2B0000000000001C.title: "Brass Casing"
-	quest.2B0000000000001C.quest_desc: [
-		"Foundation of Precision Age machinery, Modular Routers, and Refined Storage 2 casings."
-	]
-	quest.2B0000000000001D.title: "Polished Rose Quartz"
-	quest.2B0000000000001D.quest_desc: [
-		"Polish Rose Quartz with shaped Sand Paper (2x2 SS/PP) for Electron Tubes."
-	]
-	quest.2B0000000000001E.title: "Electron Tube"
-	quest.2B0000000000001E.quest_desc: [
-		"Core circuit component across Create, RS2 processors, and Modular Routers."
-	]
-	quest.2B0000000000001F.title: "Precision Mechanism"
-	quest.2B0000000000001F.quest_desc: [
-		"Sequenced Assembly masterpiece — unlocks high-tier Create, aircraft, and RS2 recipes."
-	]
-	quest.2B00000000000020.title: "Deployer"
-	quest.2B00000000000020.quest_desc: [
-		"Automates right-click placement, crafting steps, and Sequenced Assembly lines."
-	]
-	quest.2B00000000000021.title: "Mechanical Crafter"
-	quest.2B00000000000021.quest_desc: [
-		"Connect into oversized crafting grids for Crushing Wheels, RS2 Controller, and airplanes."
-	]
-	quest.2B00000000000022.title: "Crushing Wheel"
-	quest.2B00000000000022.quest_desc: [
-		"High-efficiency ore doubling \\& byproduct extraction (including Silent Gear \\& Meadow ores!)."
-	]
-	quest.2B00000000000023.title: "Brass Funnel"
-	quest.2B00000000000023.quest_desc: [
-		"Filtered, exact-count item input/output for belts and inventories."
-	]
-	quest.2B00000000000024.title: "Smart Chute"
-	quest.2B00000000000024.quest_desc: [
-		"Filtered vertical item mover with stack-size control."
-	]
-	quest.2B00000000000025.title: "Redstone Link"
-	quest.2B00000000000025.quest_desc: [
-		"Wireless redstone signal transmission used in RS2 wireless tech and Modular Routers."
-	]
-	quest.2B00000000000026.title: "Mechanical Arm"
-	quest.2B00000000000026.quest_desc: [
-		"Multi-target robotic arm ideal for feeding Blaze Burners and complex assembly loops."
-	]
-	quest.2B00000000000027.title: "Andesite Chunk Loader"
-	quest.2B00000000000027.quest_desc: [
-		"Create: Power Loader — Keep your starter kinetic plant loaded while rotating."
-	]
-	quest.2B00000000000028.title: "Brass Chunk Loader"
-	quest.2B00000000000028.quest_desc: [
-		"Create: Power Loader — Brass Casing upgrade for configurable 3x3 or 5x5 chunk loading."
-	]
-	quest.2B00000000000029.title: "Six-Way Gearbox"
-	quest.2B00000000000029.quest_desc: [
-		"Create: Connected — Compact rotational splitting in all 6 directions."
-	]
-	quest.2B0000000000002A.title: "Overstress Clutch"
-	quest.2B0000000000002A.quest_desc: [
-		"Create: Connected — Auto-disconnects a branch if your network overstresses."
-	]
-	quest.2B0000000000002B.title: "Item Silo"
-	quest.2B0000000000002B.quest_desc: [
-		"Create: Connected — Vertical alternative to Item Vaults for compact bases."
-	]
-	quest.2B0000000000002C.title: "Fluid Vessel"
-	quest.2B0000000000002C.quest_desc: [
-		"Create: Connected — Horizontal pressurized fluid tank."
-	]
-	quest.2B0000000000002D.title: "Configurable Gearbox"
-	quest.2B0000000000002D.quest_desc: [
-		"Create Encased — Toggle individual gearbox faces on the fly with a Wrench."
-	]
-	quest.2B0000000000002E.title: "Copycat Block"
-	quest.2B0000000000002E.quest_desc: [
-		"Create: Copycats+ — Mimics any block texture for custom factory facades."
-	]
-	quest.2B0000000000002F.title: "Andesite Catwalk"
-	quest.2B0000000000002F.quest_desc: [
-		"Create: Deco — Industrial catwalks, sheet metal, doors, and decals."
-	]
-	quest.2B00000000000030.title: "Nixie Board"
-	quest.2B00000000000030.quest_desc: [
-		"Create: Bits 'n' Bobs — Retro display boards and industrial lamps."
-	]
-	quest.2B00000000000031.title: "Comfort Chair"
-	quest.2B00000000000031.quest_desc: [
-		"Create: Interiors — Cozy seats, chairs, and padded floor tiles for trains and workshops."
-	]
-	quest.2B00000000000032.title: "Metal Escalator Steps"
-	quest.2B00000000000032.quest_desc: [
-		"Create: Escalated — Working mechanical escalators and moving walkways."
-	]
-	quest.2B00000000000033.title: "Organ Windchest"
-	quest.2B00000000000033.quest_desc: [
-		"Create: Pipe Organs — Build playable steam-powered pipe organs!"
-	]
-	quest.2B00000000000034.title: "Pattern Schematic"
-	quest.2B00000000000034.quest_desc: [
-		"Create: Pattern Schematics — Tile repeatable bridge, wall, and tunnel blueprints."
-	]
-	quest.2B00000000000035.title: "Copper Spool"
-	quest.2B00000000000035.quest_desc: [
-		"Wires rolled on the Rolling Mill — links Connectors to move FE."
-	]
-	quest.2B00000000000036.title: "Connector"
-	quest.2B00000000000036.quest_desc: [
-		"Attach to power producers, batteries, and consumers to string overhead wires."
-	]
-	quest.2B00000000000037.title: "Alternator"
-	quest.2B00000000000037.quest_desc: [
-		"Converts rotational energy (SU) directly into Forge Energy (FE)."
-	]
-	quest.2B00000000000038.title: "Modular Accumulator"
-	quest.2B00000000000038.quest_desc: [
-		"Expandable multiblock battery bank — buffer power before running Dimensional RS2!"
-	]
-	quest.2B00000000000039.title: "Electric Motor"
-	quest.2B00000000000039.quest_desc: [
-		"Converts FE back into crisp, speed-controlled rotational SU anywhere."
-	]
-	quest.2B0000000000003A.title: "Tesla Coil"
-	quest.2B0000000000003A.quest_desc: [
-		"Wirelessly charges FE tools, armor, and items placed on a Depot below."
-	]
-	quest.2B0000000000003B.title: "Gold Spool"
-	quest.2B0000000000003B.quest_desc: [
-		"Higher-throughput wiring for mid-tier power grids."
-	]
-	quest.2B0000000000003C.title: "Electrum Spool"
-	quest.2B0000000000003C.quest_desc: [
-		"High-voltage power line wire with generous transfer capacity."
-	]
-	quest.2B0000000000003D.title: "Large Connector"
-	quest.2B0000000000003D.quest_desc: [
-		"High-capacity connector for Alternators, Accumulators, and Diesel plants."
-	]
-	quest.2B0000000000003E.title: "Magnetite Block"
-	quest.2B0000000000003E.quest_desc: [
-		"Create: New Age — Surround a Generator Coil with magnets to generate FE."
-	]
-	quest.2B0000000000003F.title: "Carbon Brushes"
-	quest.2B0000000000003F.quest_desc: [
-		"Pulls generated FE off a spinning Generator Coil."
-	]
-	quest.2B00000000000040.title: "Generator Coil"
-	quest.2B00000000000040.quest_desc: [
-		"Spin inside a ring of Magnets to scale kinetic FE generation far beyond Alternators."
-	]
-	quest.2B00000000000041.title: "Basin Lid"
-	quest.2B00000000000041.quest_desc: [
-		"Seals a Basin to ferment crops into Bioethanol or press seeds into Plant Oil."
-	]
-	quest.2B00000000000042.title: "Plant Oil Bucket"
-	quest.2B00000000000042.quest_desc: [
-		"Combine with Bioethanol to synthesize Biodiesel right on your farm."
-	]
-	quest.2B00000000000043.title: "Bioethanol Bucket"
-	quest.2B00000000000043.quest_desc: [
-		"Ferment pack-unified #createdieselgenerators:fermentable crops for renewable fuel."
-	]
-	quest.2B00000000000044.title: "Bulk Fermenter"
-	quest.2B00000000000044.quest_desc: [
-		"Industrial-scale multiblock fermenter for high-volume biofuel production."
-	]
-	quest.2B00000000000045.title: "Oil Scanner"
-	quest.2B00000000000045.quest_desc: [
-		"Right-click to survey the current chunk for underground Crude Oil deposits."
-	]
-	quest.2B00000000000046.title: "Pumpjack Bearing"
-	quest.2B00000000000046.quest_desc: [
-		"Core rotating hinge of a Crude Oil Pumpjack rig."
-	]
-	quest.2B00000000000047.title: "Pumpjack Head"
-	quest.2B00000000000047.quest_desc: [
-		"Connects down into the oil well via vertical Fluid Pipes."
-	]
-	quest.2B00000000000048.title: "Pumpjack Crank"
-	quest.2B00000000000048.quest_desc: [
-		"Drives the rocking motion of the Pumpjack."
-	]
-	quest.2B00000000000049.title: "Crude Oil Bucket"
-	quest.2B00000000000049.quest_desc: [
-		"Raw oil pumped from the earth — ready for fractional distillation."
-	]
-	quest.2B0000000000004A.title: "Distillation Controller"
-	quest.2B0000000000004A.quest_desc: [
-		"Convert a heated Fluid Tank stack into a Distillation Tower yielding Diesel \\& Gasoline."
-	]
-	quest.2B0000000000004B.title: "Diesel Bucket"
-	quest.2B0000000000004B.quest_desc: [
-		"High-efficiency fuel for Diesel Engines and Immersive Aircraft."
-	]
-	quest.2B0000000000004C.title: "Diesel Engine"
-	quest.2B0000000000004C.quest_desc: [
-		"Compact liquid-fueled rotational engine with massive SU output."
-	]
-	quest.2B0000000000004D.title: "Modular Diesel Engine"
-	quest.2B0000000000004D.quest_desc: [
-		"Stack multiple modules together for scalable power generation."
-	]
-	quest.2B0000000000004E.title: "Huge Diesel Engine"
-	quest.2B0000000000004E.quest_desc: [
-		"Colossal piston engine — pair with an Alternator or New Age Generator Coil for endgame FE!"
-	]
-	quest.2B0000000000004F.title: "Oil Canister"
-	quest.2B0000000000004F.quest_desc: [
-		"Portable fuel drum for refueling Aircraft and storing liquids."
-	]
-	quest.2B00000000000050.title: "Gasoline Bucket"
-	quest.2B00000000000050.quest_desc: [
-		"High-RPM volatile fuel for maximum burst power."
-	]
-	quest.2B00000000000051.title: "Oil Burner"
-	quest.2B00000000000051.quest_desc: [
-		"Burn liquid fuels under Steam Engines or Distillation Towers."
-	]
-	quest.2B00000000000052.title: "Basic Energiser"
-	quest.2B00000000000052.quest_desc: [
-		"Overcharges gold, iron, and diamond with FE to craft New Age magnetic alloys."
-	]
-	quest.2B00000000000053.title: "Redstone Magnet"
-	quest.2B00000000000053.quest_desc: [
-		"First magnetic upgrade over raw Magnetite for stronger Generator Coils."
-	]
-	quest.2B00000000000054.title: "Layered Magnet"
-	quest.2B00000000000054.quest_desc: [
-		"Mid-tier magnet crafted with overcharged Gold and Iron."
-	]
-	quest.2B00000000000055.title: "Fluxuated Magnetite"
-	quest.2B00000000000055.quest_desc: [
-		"High-flux magnet using overcharged Diamonds."
-	]
-	quest.2B00000000000056.title: "Netherite Magnet"
-	quest.2B00000000000056.quest_desc: [
-		"Peak magnetic efficiency for mega Generator Coil power plants."
-	]
-	quest.2B00000000000057.title: "Solar Heating Plate"
-	quest.2B00000000000057.quest_desc: [
-		"Passive daytime heat source to drive Steam Engines via Heat Pipes."
-	]
-	quest.2B00000000000058.title: "Advanced Solar Plate"
-	quest.2B00000000000058.quest_desc: [
-		"Stronger thermal collection for clean daylight boilers."
-	]
-	quest.2B00000000000059.title: "Advanced Energiser"
-	quest.2B00000000000059.quest_desc: [
-		"Faster energising for larger factory setups."
-	]
-	quest.2B0000000000005A.title: "Reinforced Energiser"
-	quest.2B0000000000005A.quest_desc: [
-		"Top-tier high-speed energising station."
-	]
-	quest.2B0000000000005B.title: "Basic Electric Motor"
-	quest.2B0000000000005B.quest_desc: [
-		"Create: New Age — FE-to-SU motor; pair with extensions for higher stress capacity."
-	]
-	quest.2B0000000000005C.title: "Advanced Motor"
-	quest.2B0000000000005C.quest_desc: [
-		"Higher-torque FE motor for heavy Brass Age assembly lines."
-	]
-	quest.2B0000000000005D.title: "Reinforced Motor"
-	quest.2B0000000000005D.quest_desc: [
-		"Endgame FE-driven rotational powerhouse."
-	]
-	quest.2B0000000000005E.title: "Thorium"
-	quest.2B0000000000005E.quest_desc: [
-		"Mine underground Thorium Ore or multiply it with Crushing Wheels to fuel reactors."
-	]
-	quest.2B0000000000005F.title: "Nuclear Fuel"
-	quest.2B0000000000005F.quest_desc: [
-		"Fissile rod fuel — handle safely and keep your reactor properly vented!"
-	]
-	quest.2B00000000000060.title: "Reactor Casing"
-	quest.2B00000000000060.quest_desc: [
-		"Radiation-shielded shell surrounding every reactor structure."
-	]
-	quest.2B00000000000061.title: "Reactor Glass"
-	quest.2B00000000000061.quest_desc: [
-		"Watch your reactor core glow safely from outside."
-	]
-	quest.2B00000000000062.title: "Reactor Rod"
-	quest.2B00000000000062.quest_desc: [
-		"Houses Nuclear Fuel and outputs intense thermal energy."
-	]
-	quest.2B00000000000063.title: "Fuel Acceptor"
-	quest.2B00000000000063.quest_desc: [
-		"Feeds fresh Nuclear Fuel into connected Reactor Rods automatically."
-	]
-	quest.2B00000000000064.title: "Reactor Heat Vent"
-	quest.2B00000000000064.quest_desc: [
-		"Extracts reactor heat safely into Heat Pipes."
-	]
-	quest.2B00000000000065.title: "Heat Pipe"
-	quest.2B00000000000065.quest_desc: [
-		"Conducts thermal energy from reactors or Solar Heating Plates to boilers."
-	]
-	quest.2B00000000000066.title: "Heat Pump"
-	quest.2B00000000000066.quest_desc: [
-		"Actively pushes heat further along long pipe runs."
-	]
-	quest.2B00000000000067.title: "Boiler Heater"
-	quest.2B00000000000067.quest_desc: [
-		"Places directly under Fluid Tanks to boil Steam Engines cleanly off nuclear or solar heat!"
-	]
-	quest.2B00000000000068.title: "Barrel"
-	quest.2B00000000000068.quest_desc: [
-		"Sophisticated Barrel — upgradeable, lockable bulk storage. Use Tier Upgrades to promote placed barrels in-world!"
-	]
-	quest.2B00000000000069.title: "Copper Barrel"
-	quest.2B00000000000069.quest_desc: [
-		"Copper-tier barrel with more slots and upgrade capacity."
-	]
-	quest.2B0000000000006A.title: "Iron Barrel"
-	quest.2B0000000000006A.quest_desc: [
-		"Iron-tier barrel with more slots and upgrade capacity."
-	]
-	quest.2B0000000000006B.title: "Gold Barrel"
-	quest.2B0000000000006B.quest_desc: [
-		"Gold-tier barrel with more slots and upgrade capacity."
-	]
-	quest.2B0000000000006C.title: "Diamond Barrel"
-	quest.2B0000000000006C.quest_desc: [
-		"Diamond-tier barrel with more slots and upgrade capacity."
-	]
-	quest.2B0000000000006D.title: "Netherite Barrel"
-	quest.2B0000000000006D.quest_desc: [
-		"Netherite-tier barrel with more slots and upgrade capacity."
-	]
-	quest.2B0000000000006E.title: "Limited Barrel"
-	quest.2B0000000000006E.quest_desc: [
-		"Drawer-style single-item barrel with a big front display (1–4 compartments)."
-	]
-	quest.2B0000000000006F.title: "Packing Tape"
-	quest.2B0000000000006F.quest_desc: [
-		"Tape up a full chest or barrel to move it without spilling its contents."
-	]
-	quest.2B00000000000070.title: "Chest"
-	quest.2B00000000000070.quest_desc: [
-		"Sophisticated Chest — double-able tiered chests that accept the same upgrades as barrels."
-	]
-	quest.2B00000000000071.title: "Copper Chest"
-	quest.2B00000000000071.quest_desc: [
-		"Copper-tier chest with more slots and upgrade capacity."
-	]
-	quest.2B00000000000072.title: "Iron Chest"
-	quest.2B00000000000072.quest_desc: [
-		"Iron-tier chest with more slots and upgrade capacity."
-	]
-	quest.2B00000000000073.title: "Gold Chest"
-	quest.2B00000000000073.quest_desc: [
-		"Gold-tier chest with more slots and upgrade capacity."
-	]
-	quest.2B00000000000074.title: "Diamond Chest"
-	quest.2B00000000000074.quest_desc: [
-		"Diamond-tier chest with more slots and upgrade capacity."
-	]
-	quest.2B00000000000075.title: "Netherite Chest"
-	quest.2B00000000000075.quest_desc: [
-		"Netherite-tier chest with more slots and upgrade capacity."
-	]
-	quest.2B00000000000076.title: "Storage Tool"
-	quest.2B00000000000076.quest_desc: [
-		"Configure Storage Link/Controller connections and lock slot memory."
-	]
-	quest.2B00000000000077.title: "Paintbrush"
-	quest.2B00000000000077.quest_desc: [
-		"Recolor and retexture storage blocks to match your build."
-	]
-	quest.2B00000000000078.title: "Shulker Box"
-	quest.2B00000000000078.quest_desc: [
-		"Sophisticated Shulker Box — portable tiered storage that keeps its contents and upgrades when broken."
-	]
-	quest.2B00000000000079.title: "Copper Shulker Box"
-	quest.2B00000000000079.quest_desc: [
-		"Copper-tier shulker box with more slots and upgrade capacity."
-	]
-	quest.2B0000000000007A.title: "Iron Shulker Box"
-	quest.2B0000000000007A.quest_desc: [
-		"Iron-tier shulker box with more slots and upgrade capacity."
-	]
-	quest.2B0000000000007B.title: "Gold Shulker Box"
-	quest.2B0000000000007B.quest_desc: [
-		"Gold-tier shulker box with more slots and upgrade capacity."
-	]
-	quest.2B0000000000007C.title: "Diamond Shulker Box"
-	quest.2B0000000000007C.quest_desc: [
-		"Diamond-tier shulker box with more slots and upgrade capacity."
-	]
-	quest.2B0000000000007D.title: "Netherite Shulker Box"
-	quest.2B0000000000007D.quest_desc: [
-		"Netherite-tier shulker box with more slots and upgrade capacity."
-	]
-	quest.2B0000000000007E.title: "Tank"
-	quest.2B0000000000007E.quest_desc: [
-		"Sophisticated Tank — upgradeable fluid storage that slots right into Storage Controller networks."
-	]
-	quest.2B0000000000007F.title: "Copper Tank"
-	quest.2B0000000000007F.quest_desc: [
-		"Copper-tier tank with more slots and upgrade capacity."
-	]
-	quest.2B00000000000080.title: "Iron Tank"
-	quest.2B00000000000080.quest_desc: [
-		"Iron-tier tank with more slots and upgrade capacity."
-	]
-	quest.2B00000000000081.title: "Gold Tank"
-	quest.2B00000000000081.quest_desc: [
-		"Gold-tier tank with more slots and upgrade capacity."
-	]
-	quest.2B00000000000082.title: "Diamond Tank"
-	quest.2B00000000000082.quest_desc: [
-		"Diamond-tier tank with more slots and upgrade capacity."
-	]
-	quest.2B00000000000083.title: "Netherite Tank"
-	quest.2B00000000000083.quest_desc: [
-		"Netherite-tier tank with more slots and upgrade capacity."
-	]
-	quest.2B00000000000084.title: "Storage Upgrade Base"
-	quest.2B00000000000084.quest_desc: [
-		"Create-integrated base using Iron Plates for all Sophisticated Storage upgrades."
-	]
-	quest.2B00000000000085.title: "Storage Controller"
-	quest.2B00000000000085.quest_desc: [
-		"Create-gated hub (Brass Casing + Stock Link) uniting every adjacent barrel \\& chest!"
-	]
-	quest.2B00000000000086.title: "Storage Link"
-	quest.2B00000000000086.quest_desc: [
-		"Wireless link connecting remote barrels back to your Storage Controller."
-	]
-	quest.2B00000000000087.title: "Storage I/O"
-	quest.2B00000000000087.quest_desc: [
-		"Expose the entire Storage Controller network to pipes, funnels, and RS2 External Storage."
-	]
-	quest.2B00000000000088.title: "Storage Input"
-	quest.2B00000000000088.quest_desc: [
-		"Insert-only network port (Brass Funnel + Electron Tube)."
-	]
-	quest.2B00000000000089.title: "Storage Output"
-	quest.2B00000000000089.quest_desc: [
-		"Extract-only network port (Brass Funnel + Gold Plate)."
-	]
-	quest.2B0000000000008A.title: "Storage Connector"
-	quest.2B0000000000008A.quest_desc: [
-		"Bridges gaps between storages so they all join one Controller network."
-	]
-	quest.2B0000000000008B.title: "Stack Upgrade T1"
-	quest.2B0000000000008B.quest_desc: [
-		"Multiplies stack size per slot — up to 32x at Tier 5 for industrial bulk storage!"
-	]
-	quest.2B0000000000008C.title: "Stack Upgrade T2"
-	quest.2B0000000000008C.quest_desc: [
-		"Tier 2 stack multiplier."
-	]
-	quest.2B0000000000008D.title: "Stack Upgrade T3"
-	quest.2B0000000000008D.quest_desc: [
-		"Tier 3 stack multiplier."
-	]
-	quest.2B0000000000008E.title: "Stack Upgrade T4"
-	quest.2B0000000000008E.quest_desc: [
-		"Tier 4 stack multiplier."
-	]
-	quest.2B0000000000008F.title: "Stack Upgrade T5"
-	quest.2B0000000000008F.quest_desc: [
-		"Tier 5 stack multiplier."
-	]
-	quest.2B00000000000090.title: "Pickup Upgrade"
-	quest.2B00000000000090.quest_desc: [
-		"Auto-collects matching items dropped nearby."
-	]
-	quest.2B00000000000091.title: "Adv. Pickup Upgrade"
-	quest.2B00000000000091.quest_desc: [
-		"Filtered auto-pickup (Create Brass + Electron Tube)."
-	]
-	quest.2B00000000000092.title: "Magnet Upgrade"
-	quest.2B00000000000092.quest_desc: [
-		"Pulls nearby items and XP into storage."
-	]
-	quest.2B00000000000093.title: "Adv. Magnet Upgrade"
-	quest.2B00000000000093.quest_desc: [
-		"Filtered magnet that pulls loot directly into your storage or backpack."
-	]
-	quest.2B00000000000094.title: "Compacting Upgrade"
-	quest.2B00000000000094.quest_desc: [
-		"Auto-compresses nuggets, ingots, and crops into storage blocks."
-	]
-	quest.2B00000000000095.title: "Adv. Compacting Upgrade"
-	quest.2B00000000000095.quest_desc: [
-		"Handles 3x3 recipes and filters."
-	]
-	quest.2B00000000000096.title: "Void Upgrade"
-	quest.2B00000000000096.quest_desc: [
-		"Deletes overflow junk like cobblestone and dirt."
-	]
-	quest.2B00000000000097.title: "Hopper Upgrade"
-	quest.2B00000000000097.quest_desc: [
-		"Pulls from and pushes into adjacent inventories."
-	]
-	quest.2B00000000000098.title: "Adv. Hopper Upgrade"
-	quest.2B00000000000098.quest_desc: [
-		"Filtered, faster hopper transfers."
-	]
-	quest.2B00000000000099.title: "Crafting Upgrade"
-	quest.2B00000000000099.quest_desc: [
-		"Adds a crafting grid right inside the storage GUI."
-	]
-	quest.2B0000000000009A.title: "Smelting Upgrade"
-	quest.2B0000000000009A.quest_desc: [
-		"Turns a barrel into a furnace."
-	]
-	quest.2B0000000000009B.title: "Auto-Smelting Upgrade"
-	quest.2B0000000000009B.quest_desc: [
-		"Automatically smelts incoming items."
-	]
-	quest.2B0000000000009C.title: "Pump Upgrade"
-	quest.2B0000000000009C.quest_desc: [
-		"Moves fluids in and out of Sophisticated Tanks."
-	]
-	quest.2B0000000000009D.title: "Backpack"
-	quest.2B0000000000009D.quest_desc: [
-		"Wearable, dyeable mobile storage — opens right from your Curios/Accessories slot!"
-	]
-	quest.2B0000000000009E.title: "Copper Backpack"
-	quest.2B0000000000009E.quest_desc: [
-		"Copper-tier backpack with more slots and upgrade capacity."
-	]
-	quest.2B0000000000009F.title: "Iron Backpack"
-	quest.2B0000000000009F.quest_desc: [
-		"Iron-tier backpack with more slots and upgrade capacity."
-	]
-	quest.2B000000000000A0.title: "Gold Backpack"
-	quest.2B000000000000A0.quest_desc: [
-		"Gold-tier backpack with more slots and upgrade capacity."
-	]
-	quest.2B000000000000A1.title: "Diamond Backpack"
-	quest.2B000000000000A1.quest_desc: [
-		"Diamond-tier backpack with more slots and upgrade capacity."
-	]
-	quest.2B000000000000A2.title: "Netherite Backpack"
-	quest.2B000000000000A2.quest_desc: [
-		"Netherite-tier backpack with more slots and upgrade capacity."
-	]
-	quest.2B000000000000A3.title: "Silicon"
-	quest.2B000000000000A3.quest_desc: [
-		"Milled from Nether Quartz in a Create Millstone or Crushing Wheel (with 25% bonus!)."
-	]
-	quest.2B000000000000A4.title: "Quartz Enriched Iron"
-	quest.2B000000000000A4.quest_desc: [
-		"Heated-mixed in a Create Basin — structural alloy of Refined Storage 2."
-	]
-	quest.2B000000000000A5.title: "Processor Binding"
-	quest.2B000000000000A5.quest_desc: [
-		"Compacted in a Basin as the base of every RS2 processor."
-	]
-	quest.2B000000000000A6.title: "Basic Processor"
-	quest.2B000000000000A6.quest_desc: [
-		"Sequenced Assembly on Processor Binding (Redstone -> Polished Rose Quartz -> Electron Tube -> Press)."
-	]
-	quest.2B000000000000A7.title: "Improved Processor"
-	quest.2B000000000000A7.quest_desc: [
-		"Gold-tier Sequenced Assembly processor for Grids, Drives, and Upgrades."
-	]
-	quest.2B000000000000A8.title: "Advanced Processor"
-	quest.2B000000000000A8.quest_desc: [
-		"Diamond-tier Sequenced Assembly processor for Controllers, Autocrafters \\& Mega Disks."
-	]
-	quest.2B000000000000A9.title: "RS Machine Casing"
-	quest.2B000000000000A9.quest_desc: [
-		"2-loop Sequenced Assembly on a Brass Casing with Quartz Enriched Iron."
-	]
-	quest.2B000000000000AA.title: "RS2 Controller"
-	quest.2B000000000000AA.quest_desc: [
-		"Mechanical Crafted heart of your digital network — feed it steady FE power!"
-	]
-	quest.2B000000000000AB.title: "Disk Drive"
-	quest.2B000000000000AB.quest_desc: [
-		"Create-integrated using an Item Vault — holds up to 8 item, fluid, energy, or Source disks."
-	]
-	quest.2B000000000000AC.title: "Construction Core"
-	quest.2B000000000000AC.quest_desc: [
-		"Deployed processor core used for placement, exporting, and building machines."
-	]
-	quest.2B000000000000AD.title: "Destruction Core"
-	quest.2B000000000000AD.quest_desc: [
-		"Deployed processor core used for importing and breaking blocks."
-	]
-	quest.2B000000000000AE.title: "RS Upgrade Base"
-	quest.2B000000000000AE.quest_desc: [
-		"Create-gated using 2x Brass Plates."
-	]
-	quest.2B000000000000AF.title: "Speed Upgrade"
-	quest.2B000000000000AF.quest_desc: [
-		"Dramatically accelerates Importers, Exporters, and Destructors."
-	]
-	quest.2B000000000000B0.title: "Crafting Grid"
-	quest.2B000000000000B0.quest_desc: [
-		"Access and craft across every item in your entire network from one screen."
-	]
-	quest.2B000000000000B1.title: "Importer"
-	quest.2B000000000000B1.quest_desc: [
-		"Pulls items or fluids from chests and machines into your network."
-	]
-	quest.2B000000000000B2.title: "Exporter"
-	quest.2B000000000000B2.quest_desc: [
-		"Pushes requested items or fluids out into machines automatically."
-	]
-	quest.2B000000000000B3.title: "External Storage"
-	quest.2B000000000000B3.quest_desc: [
-		"Attach directly to your Sophisticated Storage Controller so barrels appear inside RS2!"
-	]
-	quest.2B000000000000B4.title: "1k Storage Disk"
-	quest.2B000000000000B4.quest_desc: [
-		"Your very first digital storage disk."
-	]
-	quest.2B000000000000B5.title: "64k Storage Disk"
-	quest.2B000000000000B5.quest_desc: [
-		"Core base-mod maximum item disk — plenty for mid-game before ExtraStorage!"
-	]
-	quest.2B000000000000B6.title: "64B Fluid Disk"
-	quest.2B000000000000B6.quest_desc: [
-		"Store water, diesel, biofuels, and liquid experience digitally."
-	]
-	quest.2B000000000000B7.title: "Pattern Grid"
-	quest.2B000000000000B7.quest_desc: [
-		"Encode crafting and processing patterns for automated production."
-	]
-	quest.2B000000000000B8.title: "Autocrafter"
-	quest.2B000000000000B8.quest_desc: [
-		"Craft items on demand or attach to Create Mixers, Presses, and Mechanical Crafters."
-	]
-	quest.2B000000000000B9.title: "Autocrafter Manager"
-	quest.2B000000000000B9.quest_desc: [
-		"Organize and edit every Autocrafter pattern across your entire base from one terminal."
-	]
-	quest.2B000000000000BA.title: "RS Requester"
-	quest.2B000000000000BA.quest_desc: [
-		"RSRequestify — Create Brass \\& Redstone Link auto-stocker for target item levels!"
-	]
-	quest.2B000000000000BB.title: "Crafting Emitter"
-	quest.2B000000000000BB.quest_desc: [
-		"RSRequestify — Outputs redstone whenever a specific autocraft is active."
-	]
-	quest.2B000000000000BC.title: "Neural Processor"
-	quest.2B000000000000BC.quest_desc: [
-		"ExtraStorage — Sequenced Assembly on a Precision Mechanism!"
-	]
-	quest.2B000000000000BD.title: "256k Storage Disk"
-	quest.2B000000000000BD.quest_desc: [
-		"First ExtraStorage mega-capacity tier."
-	]
-	quest.2B000000000000BE.title: "1024k Storage Disk"
-	quest.2B000000000000BE.quest_desc: [
-		"Million-item digital disk."
-	]
-	quest.2B000000000000BF.title: "4096k Storage Disk"
-	quest.2B000000000000BF.quest_desc: [
-		"Massive multi-million item storage."
-	]
-	quest.2B000000000000C0.title: "16384k Storage Disk"
-	quest.2B000000000000C0.quest_desc: [
-		"Endgame hoarders' dream — 16 million items in a single slot."
-	]
-	quest.2B000000000000C1.title: "Elite Importer"
-	quest.2B000000000000C1.quest_desc: [
-		"Cable Tiers — Brass \\& Electron Tube multi-slot high-speed importer."
-	]
-	quest.2B000000000000C2.title: "Ultra Importer"
-	quest.2B000000000000C2.quest_desc: [
-		"Cable Tiers — Precision Mechanism stack-per-tick throughput."
-	]
-	quest.2B000000000000C3.title: "Mega Importer"
-	quest.2B000000000000C3.quest_desc: [
-		"Cable Tiers — Sturdy Sheet \\& Neural Processor extreme import speed."
-	]
-	quest.2B000000000000C4.title: "Elite Autocrafter"
-	quest.2B000000000000C4.quest_desc: [
-		"Cable Tiers — Upgraded multi-speed autocrafter."
-	]
-	quest.2B000000000000C5.title: "Mega Autocrafter"
-	quest.2B000000000000C5.quest_desc: [
-		"Cable Tiers — Endgame parallel crafting monster."
-	]
-	quest.2B000000000000C6.title: "Diamond Crafter"
-	quest.2B000000000000C6.quest_desc: [
-		"High-speed, high-slot autocrafter upgrade."
-	]
-	quest.2B000000000000C7.title: "Netherite Crafter"
-	quest.2B000000000000C7.quest_desc: [
-		"Blazing-fast endgame autocrafter with massive pattern capacity."
-	]
-	quest.2B000000000000C8.title: "Wireless Transmitter"
-	quest.2B000000000000C8.quest_desc: [
-		"Broadcasts your RS2 network locally using Create Redstone Links."
-	]
-	quest.2B000000000000C9.title: "Wireless Grid"
-	quest.2B000000000000C9.quest_desc: [
-		"Pocket access to your entire storage network."
-	]
-	quest.2B000000000000CA.title: "Wireless Crafting Grid"
-	quest.2B000000000000CA.quest_desc: [
-		"Quartz Arsenal — Full 3x3 crafting anywhere inside wireless range."
-	]
-	quest.2B000000000000CB.title: "Wireless Universal Grid"
-	quest.2B000000000000CB.quest_desc: [
-		"Universal Grid — Switches between Grid, Crafting, Pattern \\& Autocrafting Monitor in one device!"
-	]
-	quest.2B000000000000CC.title: "Infinity Range Booster"
-	quest.2B000000000000CC.quest_desc: [
-		"Mechanical Crafted unlimited same-dimension range (power-gated at 512 FE/t!)."
-	]
-	quest.2B000000000000CD.title: "Dimension Card"
-	quest.2B000000000000CD.quest_desc: [
-		"Mechanical Crafted cross-dimensional RS2 access (power-gated at 2,048 FE/t!)."
-	]
-	quest.2B000000000000CE.title: "Wireless Cooking Pot"
-	quest.2B000000000000CE.quest_desc: [
-		"Refined Delight — Light Culinary bridge: cook Farmer's Delight meals straight from RS2!"
-	]
-	quest.2B000000000000CF.title: "64k Energy Disk"
-	quest.2B000000000000CF.quest_desc: [
-		"Refined Types — Store Forge Energy directly inside your RS2 Disk Drive!"
-	]
-	quest.2B000000000000D0.title: "1024k Energy Disk"
-	quest.2B000000000000D0.quest_desc: [
-		"Refined Types — Massive digital FE battery bank."
-	]
-	quest.2B000000000000D1.title: "64B Source Disk"
-	quest.2B000000000000D1.quest_desc: [
-		"Refined Types — Light bridge to Ars Nouveau: store Source inside your RS2 network!"
-	]
-	quest.2B000000000000D2.title: "1024B Source Disk"
-	quest.2B000000000000D2.quest_desc: [
-		"Refined Types — Endgame Ars Nouveau Source archive on a single disk."
-	]
-	quest.2B000000000000D3.title: "Packager"
-	quest.2B000000000000D3.quest_desc: [
-		"Boxes items from chests/vaults into addressed cardboard packages."
-	]
-	quest.2B000000000000D4.title: "Package Frogport"
-	quest.2B000000000000D4.quest_desc: [
-		"Sends and grabs packages gliding overhead along Chain Conveyors."
-	]
-	quest.2B000000000000D5.title: "Chain Conveyor"
-	quest.2B000000000000D5.quest_desc: [
-		"Overhead factory zipline for packages — players can ride them with a Wrench too!"
-	]
-	quest.2B000000000000D6.title: "Stock Link"
-	quest.2B000000000000D6.quest_desc: [
-		"Exposes any attached vault, chest, or barrel to Create 6's wireless Stock Network."
-	]
-	quest.2B000000000000D7.title: "Stock Ticker"
-	quest.2B000000000000D7.quest_desc: [
-		"Staff it with a Blaze Burner or Mob to order packages from anywhere in your factory!"
-	]
-	quest.2B000000000000D8.title: "Factory Gauge"
-	quest.2B000000000000D8.quest_desc: [
-		"Set target stock levels and auto-request production across your entire factory."
-	]
-	quest.2B000000000000D9.title: "Fluid Mechanism"
-	quest.2B000000000000D9.quest_desc: [
-		"Create: Factory Logistics — Unlocks packaged fluid transport."
-	]
-	quest.2B000000000000DA.title: "Jar Packager"
-	quest.2B000000000000DA.quest_desc: [
-		"Boxes fluids into jars for Frogport \\& Chain Conveyor routing."
-	]
-	quest.2B000000000000DB.title: "Factory Fluid Gauge"
-	quest.2B000000000000DB.quest_desc: [
-		"Automatically maintains fluid stock levels across your network."
-	]
-	quest.2B000000000000DC.title: "Robo-Bee"
-	quest.2B000000000000DC.quest_desc: [
-		"Create: Mobile Packages — Autonomous delivery bee (range capped at 256 blocks)."
-	]
-	quest.2B000000000000DD.title: "Robo-Bee Port"
-	quest.2B000000000000DD.quest_desc: [
-		"Launches and receives Robo-Bees carrying packages directly to you or remote chests."
-	]
-	quest.2B000000000000DE.title: "Mobile Packager"
-	quest.2B000000000000DE.quest_desc: [
-		"Dispatch items from your inventory back into your storage network via Robo-Bee."
-	]
-	quest.2B000000000000DF.title: "Portable Stock Ticker"
-	quest.2B000000000000DF.quest_desc: [
-		"Order packages from your factory while exploring out in the field!"
-	]
-	quest.2B000000000000E0.title: "Train Casing"
-	quest.2B000000000000E0.quest_desc: [
-		"Crafted from Brass Casing and Sturdy Sheet — unlocks automated Create Trains."
-	]
-	quest.2B000000000000E1.title: "Train Track"
-	quest.2B000000000000E1.quest_desc: [
-		"Curves smoothly over long distances and bridges across terrain."
-	]
-	quest.2B000000000000E2.title: "Train Station"
-	quest.2B000000000000E2.quest_desc: [
-		"Assemble train contraptions and define scheduled stops."
-	]
-	quest.2B000000000000E3.title: "Train Controls"
-	quest.2B000000000000E3.quest_desc: [
-		"Drive manually or hand the seat to a Blaze Burner or Conductor."
-	]
-	quest.2B000000000000E4.title: "Train Schedule"
-	quest.2B000000000000E4.quest_desc: [
-		"Program autonomous round-trip freight \\& passenger routes."
-	]
-	quest.2B000000000000E5.title: "Track Coupler"
-	quest.2B000000000000E5.quest_desc: [
-		"Steam 'n' Rails — Dynamically couple and decouple rolling stock."
-	]
-	quest.2B000000000000E6.title: "Conductor's Cap"
-	quest.2B000000000000E6.quest_desc: [
-		"Steam 'n' Rails — Put on a Conductor to drive trains or trigger remote redstone!"
-	]
-	quest.2B000000000000E7.title: "Semaphore"
-	quest.2B000000000000E7.quest_desc: [
-		"Steam 'n' Rails — Classic mechanical railway signal arms."
-	]
-	quest.2B000000000000E8.title: "Monorail Track"
-	quest.2B000000000000E8.quest_desc: [
-		"Steam 'n' Rails — Sleek elevated transit rails."
-	]
-	quest.2B000000000000E9.title: "Brass Pilot"
-	quest.2B000000000000E9.quest_desc: [
-		"Bells \\& Whistles — Decorative cowcatchers \\& train headlights."
-	]
-	quest.2B000000000000EA.title: "Hypertube"
-	quest.2B000000000000EA.quest_desc: [
-		"Create: Hypertube — High-speed pneumatic player transport tubes!"
-	]
-	quest.2B000000000000EB.title: "Hypertube Entrance"
-	quest.2B000000000000EB.quest_desc: [
-		"Step in to get launched through your tube network."
-	]
-	quest.2B000000000000EC.title: "Hypertube Accelerator"
-	quest.2B000000000000EC.quest_desc: [
-		"Boosts travel speed across long-distance base links."
-	]
-	quest.2B000000000000ED.title: "Hypertube Junction"
-	quest.2B000000000000ED.quest_desc: [
-		"Split and route pneumatic transit lines between buildings."
-	]
-	quest.2B000000000000EE.title: "Blank Module"
-	quest.2B000000000000EE.quest_desc: [
-		"Sequenced Assembly base for every Modular Router module."
-	]
-	quest.2B000000000000EF.title: "Augment Core"
-	quest.2B000000000000EF.quest_desc: [
-		"Deployed core for advanced router augments."
-	]
-	quest.2B000000000000F0.title: "Modular Router"
-	quest.2B000000000000F0.quest_desc: [
-		"Brass-Age Sequenced Assembly powerhouse for compact automation."
-	]
-	quest.2B000000000000F1.title: "Puller Module Mk2"
-	quest.2B000000000000F1.quest_desc: [
-		"Ranged item pulling from any linked container."
-	]
-	quest.2B000000000000F2.title: "Sender Module Mk2"
-	quest.2B000000000000F2.quest_desc: [
-		"Wirelessly sends items up to 24 blocks away."
-	]
-	quest.2B000000000000F3.title: "Sender Module Mk3"
-	quest.2B000000000000F3.quest_desc: [
-		"Cross-dimensional wireless sender using a Create Redstone Link."
-	]
-	quest.2B000000000000F4.title: "Blank Upgrade"
-	quest.2B000000000000F4.quest_desc: [
-		"Sequenced Assembly base for speed, stack, and range upgrades."
-	]
-	quest.2B000000000000F5.title: "MR Speed Upgrade"
-	quest.2B000000000000F5.quest_desc: [
-		"Makes routers tick up to every 2 ticks."
-	]
-	quest.2B000000000000F6.title: "Distributor Module"
-	quest.2B000000000000F6.quest_desc: [
-		"Round-robin distribution across multiple linked inventories."
-	]
-	quest.2B000000000000F7.title: "Vacuum Module"
-	quest.2B000000000000F7.quest_desc: [
-		"Collects dropped items around your farms silently."
-	]
-	quest.2B000000000000F8.title: "Mechanical Grindstone"
-	quest.2B000000000000F8.quest_desc: [
-		"Create: Enchantment Industry — Strips enchantments into liquid Experience."
-	]
-	quest.2B000000000000F9.title: "Experience Hatch"
-	quest.2B000000000000F9.quest_desc: [
-		"Stand next to it to deposit or withdraw liquid XP from tanks."
-	]
-	quest.2B000000000000FA.title: "Printer"
-	quest.2B000000000000FA.quest_desc: [
-		"Duplicate enchanted books, patterns, and nametags using liquid Experience."
-	]
-	quest.2B000000000000FB.title: "Blaze Enchanter"
-	quest.2B000000000000FB.quest_desc: [
-		"Upgrades enchanted gear past vanilla limits with Super Experience!"
-	]
-	quest.2B000000000000FC.title: "Blaze Forger"
-	quest.2B000000000000FC.quest_desc: [
-		"Combines high-level books and equipment using liquid Experience."
-	]
-	quest.2B000000000000FD.title: "Super Experience Block"
-	quest.2B000000000000FD.quest_desc: [
-		"Dense solidified Hyper/Super Experience — fuel for Apothic-tier enchanting!"
-	]
-	quest.2B000000000000FE.title: "Slicer"
-	quest.2B000000000000FE.quest_desc: [
-		"Slice \\& Dice — Automated Farmer's Delight cutting board for food \\& biofuel prep."
-	]
-	quest.2B000000000000FF.title: "Sprinkler"
-	quest.2B000000000000FF.quest_desc: [
-		"Slice \\& Dice — Fertilizes and waters surrounding farm plots automatically."
-	]
-	quest.2B00000000000100.title: "Trading Depot"
-	quest.2B00000000000100.quest_desc: [
-		"Create: Trading Floor — Automate villager trades via belts, funnels, and depots."
-	]
-	quest.2B00000000000101.title: "Crimson Iron Ingot"
-	quest.2B00000000000101.quest_desc: [
-		"Crush Nether Crimson Iron Ore in Create Crushing Wheels for extra yield."
-	]
-	quest.2B00000000000102.title: "Blaze Gold Ingot"
-	quest.2B00000000000102.quest_desc: [
-		"Heated-mixed in a Create Basin (create_silent_gear/ compatibility)."
-	]
-	quest.2B00000000000103.title: "Crimson Steel Ingot"
-	quest.2B00000000000103.quest_desc: [
-		"Superheated-mixed endgame Silent Gear Nether alloy."
-	]
-	quest.2B00000000000104.title: "Azure Silver Ingot"
-	quest.2B00000000000104.quest_desc: [
-		"Crush End Azure Silver Ore in Create Crushing Wheels for extra yield."
-	]
-	quest.2B00000000000105.title: "Azure Electrum Ingot"
-	quest.2B00000000000105.quest_desc: [
-		"Superheated-mixed high-speed End alloy."
-	]
-	quest.2B00000000000106.title: "Tyrian Steel Ingot"
-	quest.2B00000000000106.quest_desc: [
-		"Apex Silent Gear alloy forged via Create Superheated Mixing!"
-	]
-	quest.2B00000000000107.title: "Fluid Hatch"
-	quest.2B00000000000107.quest_desc: [
-		"Create: Dragons Plus — Quick bucket/player fluid interface for any tank."
-	]
-	quest.2B00000000000108.title: "Create Jetpack"
-	quest.2B00000000000108.quest_desc: [
-		"Hover and fly smoothly using pressurized air from a Backtank!"
-	]
-	quest.2B00000000000109.title: "Netherite Jetpack"
-	quest.2B00000000000109.quest_desc: [
-		"Fireproof, armored endgame flight pack."
-	]
-	quest.2B0000000000010A.title: "Ornithopter Glider"
-	quest.2B0000000000010A.quest_desc: [
-		"Mechanical flapping glider — stylish alternative to Elytra across dimensions!"
-	]
-	quest.2B0000000000010B.title: "Nature's Compass"
-	quest.2B0000000000010B.quest_desc: [
-		"Create-gated (Brass + Polished Rose Quartz) biome locator."
-	]
-	quest.2B0000000000010C.title: "Explorer's Compass"
-	quest.2B0000000000010C.quest_desc: [
-		"Mechanical Crafted (Precision Mechanism + Ender Eye) structure locator."
-	]
-	quest.2B0000000000010D.title: "Ship Cotton Sail"
-	quest.2B0000000000010D.quest_desc: [
-		"Create-integrated using White Sails and rope."
-	]
-	quest.2B0000000000010E.title: "Oak Cog"
-	quest.2B0000000000010E.quest_desc: [
-		"Reliable starter merchant vessel with cargo holds."
-	]
-	quest.2B0000000000010F.title: "Oak Galley"
-	quest.2B0000000000010F.quest_desc: [
-		"Oar-powered coastal cruiser that stays fast even against the wind."
-	]
-	quest.2B00000000000110.title: "Oak Brigg"
-	quest.2B00000000000110.quest_desc: [
-		"Flagship broadside warship with massive cargo and cannon mounts!"
-	]
-	quest.2B00000000000111.title: "Oak Drakkar"
-	quest.2B00000000000111.quest_desc: [
-		"Sleek Viking longship built for fast coastal exploration."
-	]
-	quest.2B00000000000112.title: "Ship Cannon"
-	quest.2B00000000000112.quest_desc: [
-		"Mount onto any Small Ship for naval artillery."
-	]
-	quest.2B00000000000113.title: "Cannon Ball"
-	quest.2B00000000000113.quest_desc: [
-		"Compacted in a Create Basin — stock up before sailing into ocean danger!"
-	]
-	quest.2B00000000000114.title: "Aircraft Hull"
-	quest.2B00000000000114.quest_desc: [
-		"Create-integrated reinforced fuselage frame."
-	]
-	quest.2B00000000000115.title: "Aircraft Sail"
-	quest.2B00000000000115.quest_desc: [
-		"Lightweight canvas fabric for gliders and airships."
-	]
-	quest.2B00000000000116.title: "Gyrodyne"
-	quest.2B00000000000116.quest_desc: [
-		"Human-powered pedal helicopter — no fuel needed!"
-	]
-	quest.2B00000000000117.title: "Airship"
-	quest.2B00000000000117.quest_desc: [
-		"Relaxed exploration balloon fueled by biofuels or diesel."
-	]
-	quest.2B00000000000118.title: "Cargo Airship"
-	quest.2B00000000000118.quest_desc: [
-		"Mobile sky freighter with huge onboard storage."
-	]
-	quest.2B00000000000119.title: "Warship"
-	quest.2B00000000000119.quest_desc: [
-		"Colossal armored sky-fortress capable of carrying friends and cannons!"
-	]
-	quest.2B0000000000011A.title: "Propeller"
-	quest.2B0000000000011A.quest_desc: [
-		"Balanced iron/brass blades required for powered flight."
-	]
-	quest.2B0000000000011B.title: "Aircraft Engine"
-	quest.2B0000000000011B.quest_desc: [
-		"Create-powered liquid/coal propulsion core."
-	]
-	quest.2B0000000000011C.title: "Biplane"
-	quest.2B0000000000011C.quest_desc: [
-		"Fast, nimble fixed-wing aircraft."
-	]
-	quest.2B0000000000011D.title: "Quadrocopter"
-	quest.2B0000000000011D.quest_desc: [
-		"Agile four-rotor builder's drone for vertical construction."
-	]
-	quest.2B0000000000011E.title: "Bamboo Hopper"
-	quest.2B0000000000011E.quest_desc: [
-		"Amphibious floatplane that lands cleanly on oceans and rivers."
-	]
-	quest.2B0000000000011F.title: "Scarlet Biplane"
-	quest.2B0000000000011F.quest_desc: [
-		"Man of Many Planes — Mechanical Crafted classic crimson ace fighter!"
-	]
-	quest.2B00000000000120.title: "Eco Engine"
-	quest.2B00000000000120.quest_desc: [
-		"High-efficiency upgrade burning less Create biofuel per flight."
-	]
-	quest.2B00000000000121.title: "Nether Engine"
-	quest.2B00000000000121.quest_desc: [
-		"High-speed heavy thrust upgrade for big airframes."
-	]
-	quest.2B00000000000122.title: "Gyroscope Dials"
-	quest.2B00000000000122.quest_desc: [
-		"Precision Mechanism-stabilized flight instruments."
-	]
-	quest.2B00000000000123.title: "Gyroscope HUD"
-	quest.2B00000000000123.quest_desc: [
-		"Full cockpit artificial horizon \\& pitch indicator."
-	]
-	quest.2B00000000000124.title: "Rotary Cannon"
-	quest.2B00000000000124.quest_desc: [
-		"Non-destructive aerial defense turret (block damage disabled in pack config)."
-	]
-	quest.2B00000000000125.title: "Bomb Bay"
-	quest.2B00000000000125.quest_desc: [
-		"Aerial payload bay for clearing mobs from above."
-	]
-	quest.2B00000000000126.title: "Omnipresent Storage"
-	quest.2B00000000000126.quest_desc: [
-		"Hold a Dimension Card, Wireless Universal Grid, 16384k Disk \\& Mega Autocrafter."
-	]
-	quest.2B00000000000127.title: "Atomic \\& Diesel Grid"
-	quest.2B00000000000127.quest_desc: [
-		"Build a Huge Diesel Engine, 4x Reactor Rods, 4x Netherite Magnets \\& 4x Accumulators."
-	]
-	quest.2B00000000000128.title: "Factory Tycoon"
-	quest.2B00000000000128.quest_desc: [
-		"Assemble a full 21x Mechanical Crafter wall, Crushing Wheels, 4x Factory Gauges, Brass Chunk Loader \\& Bee Port."
-	]
-	quest.2B00000000000129.title: "Master of Sky \\& Sea"
-	quest.2B00000000000129.quest_desc: [
-		"Command a Netherite Jetpack, Ornithopter Glider, Warship, Scarlet Biplane \\& Oak Brigg."
-	]
-	quest.2B0000000000012A.title: "Arcane Machinist"
-	quest.2B0000000000012A.quest_desc: [
-		"Unite magic \\& metal: Blaze Enchanter, Blaze Forger, Super Experience Block, 4x Tyrian Steel \\& 1024B Source Disk."
-	]
-	quest.2B0000000000012B.title: "Grand Engineer"
-	quest.2B0000000000012B.quest_desc: [
-		"The ultimate Industry \\& Engineering capstone! Complete all 5 Master goals and hold the core late-game components."
-	]
 	chapter_group.1900000000000001.title: "Wildlife \\& Menagerie"
+	chapter_group.1900000000000002.title: "Industry \\& Engineering"
 	chapter.1A00000000000001.title: "Menagerie: Tame Every Animal"
-	chapter.1A00000000000001.chapter_subtitle: [
-		"Tame every Canonical pet, mount, bug, bird, and mythical companion in the pack."
-	]
-	chapter.1A00000000000002.title: "Land \\& Sky Wildlife Safari"
-	chapter.1A00000000000002.chapter_subtitle: [
-		"Look directly at every Canonical land, sky, and dimension creature to log it in your Pokedex."
-	]
-	chapter.1A00000000000003.title: "Ocean \\& Reef Encyclopedia"
-	chapter.1A00000000000003.chapter_subtitle: [
-		"Spot every Canonical shark, whale, reef critter, and fish, and collect rare axolotls."
-	]
+	chapter.1A00000000000001.chapter_subtitle: ["Tame every Canonical pet, mount, bug, bird, and mythical companion in the pack."]
 	quest.2A00000000000001.title: "Wolf"
-	quest.2A00000000000001.quest_desc: [
-		"Vanilla — Tame with Bones."
-	]
+	quest.2A00000000000001.quest_desc: ["Vanilla — Tame with Bones."]
 	quest.2A00000000000002.title: "Cat"
-	quest.2A00000000000002.quest_desc: [
-		"Vanilla — Tame with Raw Cod or Salmon in villages."
-	]
+	quest.2A00000000000002.quest_desc: ["Vanilla — Tame with Raw Cod or Salmon in villages."]
 	quest.2A00000000000003.title: "Hamster"
-	quest.2A00000000000003.quest_desc: [
-		"Adorable Hamster Pets — Tame with Sliced Cucumber or Sunflower Seeds; rides on your shoulder!"
-	]
+	quest.2A00000000000003.quest_desc: ["Adorable Hamster Pets — Tame with Sliced Cucumber or Sunflower Seeds; rides on your shoulder!"]
 	quest.2A00000000000004.title: "Ferret"
-	quest.2A00000000000004.quest_desc: [
-		"Critters \\& Companions — Tame with Raw Rabbit or Raw Chicken in plains/forests."
-	]
+	quest.2A00000000000004.quest_desc: ["Critters \\& Companions — Tame with Raw Rabbit or Raw Chicken in plains/forests."]
 	quest.2A00000000000005.title: "Red Panda"
-	quest.2A00000000000005.quest_desc: [
-		"Critters \\& Companions — Tame with Bamboo in bamboo jungles; scares Creepers!"
-	]
+	quest.2A00000000000005.quest_desc: ["Critters \\& Companions — Tame with Bamboo in bamboo jungles; scares Creepers!"]
 	quest.2A00000000000006.title: "Capybara"
-	quest.2A00000000000006.quest_desc: [
-		"Naturalist — Tameable with Apples or Melons near swamps and rivers."
-	]
+	quest.2A00000000000006.quest_desc: ["Naturalist — Tameable with Apples or Melons near swamps and rivers."]
 	quest.2A00000000000007.title: "Hedgehog"
-	quest.2A00000000000007.quest_desc: [
-		"Naturalist — Tame with Sweet Berries or Apples in forests; 19 variants!"
-	]
+	quest.2A00000000000007.quest_desc: ["Naturalist — Tame with Sweet Berries or Apples in forests; 19 variants!"]
 	quest.2A00000000000008.title: "WilderNature Dog"
-	quest.2A00000000000008.quest_desc: [
-		"WilderNature — Canonical WilderNature Dog; tame with Bones or Meat."
-	]
+	quest.2A00000000000008.quest_desc: ["WilderNature — Canonical WilderNature Dog; tame with Bones or Meat."]
 	quest.2A00000000000009.title: "Coati"
-	quest.2A00000000000009.quest_desc: [
-		"Clutter: Bestiary — Tame in jungles/forests; can carry a chest!"
-	]
+	quest.2A00000000000009.quest_desc: ["Clutter: Bestiary — Tame in jungles/forests; can carry a chest!"]
 	quest.2A0000000000000A.title: "Stoat"
-	quest.2A0000000000000A.quest_desc: [
-		"Clutter: Bestiary — Tame with Raw Rabbit or Chicken; changes coat by biome!"
-	]
+	quest.2A0000000000000A.quest_desc: ["Clutter: Bestiary — Tame with Raw Rabbit or Chicken; changes coat by biome!"]
 	quest.2A0000000000000B.title: "Raccoon"
-	quest.2A0000000000000B.quest_desc: [
-		"Alex's Mobs — Wash food near water and tame with Eggs."
-	]
+	quest.2A0000000000000B.quest_desc: ["Alex's Mobs — Wash food near water and tame with Eggs."]
 	quest.2A0000000000000C.title: "Capuchin Monkey"
-	quest.2A0000000000000C.quest_desc: [
-		"Alex's Mobs — Tame with Bananas in jungles."
-	]
+	quest.2A0000000000000C.quest_desc: ["Alex's Mobs — Tame with Bananas in jungles."]
 	quest.2A0000000000000D.title: "Sugar Glider"
-	quest.2A0000000000000D.quest_desc: [
-		"Alex's Mobs — Tame with Honeycombs in forests; glides on your shoulder."
-	]
+	quest.2A0000000000000D.quest_desc: ["Alex's Mobs — Tame with Honeycombs in forests; glides on your shoulder."]
 	quest.2A0000000000000E.title: "Flutter"
-	quest.2A0000000000000E.quest_desc: [
-		"Alex's Mobs — Tame in Lush Caves by feeding 4-6 different kinds of flowers (no repeats; right-click with a Flower Pot to pot it)."
-	]
+	quest.2A0000000000000E.quest_desc: ["Alex's Mobs — Tame in Lush Caves by feeding 4-6 different kinds of flowers (no repeats; right-click with a Flower Pot to pot it)."]
 	quest.2A0000000000000F.title: "Rat"
-	quest.2A0000000000000F.quest_desc: [
-		"Naturalist — Tame in caves/villages; climbs walls."
-	]
+	quest.2A0000000000000F.quest_desc: ["Naturalist — Tame in caves/villages; climbs walls."]
 	quest.2A00000000000010.title: "Lizard"
-	quest.2A00000000000010.quest_desc: [
-		"Naturalist — Tame in deserts/badlands."
-	]
+	quest.2A00000000000010.quest_desc: ["Naturalist — Tame in deserts/badlands."]
 	quest.2A00000000000011.title: "Chameleon"
-	quest.2A00000000000011.quest_desc: [
-		"Clutter: Bestiary — Tame in jungles; shifts colors!"
-	]
+	quest.2A00000000000011.quest_desc: ["Clutter: Bestiary — Tame in jungles; shifts colors!"]
 	quest.2A00000000000012.title: "Tortoise"
-	quest.2A00000000000012.quest_desc: [
-		"Naturalist — Tame near beaches/swamps; hides in its shell."
-	]
+	quest.2A00000000000012.quest_desc: ["Naturalist — Tame near beaches/swamps; hides in its shell."]
 	quest.2A00000000000013.title: "Primal Bear"
-	quest.2A00000000000013.quest_desc: [
-		"Primal — Raise or tame cubs with Honeycombs / Sweet Berries."
-	]
+	quest.2A00000000000013.quest_desc: ["Primal — Raise or tame cubs with Honeycombs / Sweet Berries."]
 	quest.2A00000000000014.title: "Primal Lion"
-	quest.2A00000000000014.quest_desc: [
-		"Primal — Raise or tame cubs with Raw Meat in savannas."
-	]
+	quest.2A00000000000014.quest_desc: ["Primal — Raise or tame cubs with Raw Meat in savannas."]
 	quest.2A00000000000015.title: "Primal Snake"
-	quest.2A00000000000015.quest_desc: [
-		"Primal — Tame from hollow logs; rides around your neck!"
-	]
+	quest.2A00000000000015.quest_desc: ["Primal — Tame from hollow logs; rides around your neck!"]
 	quest.2A00000000000016.title: "Komodo Dragon"
-	quest.2A00000000000016.quest_desc: [
-		"Alex's Mobs — Tame with Rotten Flesh in badlands/swamps; rideable!"
-	]
+	quest.2A00000000000016.quest_desc: ["Alex's Mobs — Tame with Rotten Flesh in badlands/swamps; rideable!"]
 	quest.2A00000000000017.title: "Kangaroo"
-	quest.2A00000000000017.quest_desc: [
-		"Alex's Mobs — Tame with Carrots or Grass in savannas/deserts; carries a chest."
-	]
+	quest.2A00000000000017.quest_desc: ["Alex's Mobs — Tame with Carrots or Grass in savannas/deserts; carries a chest."]
 	quest.2A00000000000018.title: "Gorilla"
-	quest.2A00000000000018.quest_desc: [
-		"Alex's Mobs — Tame with Bananas in jungles."
-	]
+	quest.2A00000000000018.quest_desc: ["Alex's Mobs — Tame with Bananas in jungles."]
 	quest.2A00000000000019.title: "Caiman"
-	quest.2A00000000000019.quest_desc: [
-		"Alex's Mobs — Hatch and tame a Caiman egg near swamps."
-	]
+	quest.2A00000000000019.quest_desc: ["Alex's Mobs — Hatch and tame a Caiman egg near swamps."]
 	quest.2A0000000000001A.title: "Mudskipper"
-	quest.2A0000000000001A.quest_desc: [
-		"Alex's Mobs — Bucketable mangrove pet; tame with Lobster Tail / Fish."
-	]
+	quest.2A0000000000001A.quest_desc: ["Alex's Mobs — Bucketable mangrove pet; tame with Lobster Tail / Fish."]
 	quest.2A0000000000001B.title: "Training Treat"
-	quest.2A0000000000001B.quest_desc: [
-		"Craft a Training Treat to level up your tamed dog."
-	]
+	quest.2A0000000000001B.quest_desc: ["Craft a Training Treat to level up your tamed dog."]
 	quest.2A0000000000001C.title: "Cozy Dog Bed"
-	quest.2A0000000000001C.quest_desc: [
-		"Craft any Dog Bed so your dog has a safe respawn point."
-	]
+	quest.2A0000000000001C.quest_desc: ["Craft any Dog Bed so your dog has a safe respawn point."]
 	quest.2A0000000000001D.title: "Dog Whistle"
-	quest.2A0000000000001D.quest_desc: [
-		"Craft a Whistle to command and call your pack."
-	]
+	quest.2A0000000000001D.quest_desc: ["Craft a Whistle to command and call your pack."]
 	quest.2A0000000000001E.title: "Treat Bag"
-	quest.2A0000000000001E.quest_desc: [
-		"Craft a Treat Bag to store dog treats cleanly in your inventory."
-	]
+	quest.2A0000000000001E.quest_desc: ["Craft a Treat Bag to store dog treats cleanly in your inventory."]
 	quest.2A0000000000001F.title: "Radio Collar"
-	quest.2A0000000000001F.quest_desc: [
-		"Craft a Radio Collar so you can track your dog with a Radar."
-	]
+	quest.2A0000000000001F.quest_desc: ["Craft a Radio Collar so you can track your dog with a Radar."]
 	quest.2A00000000000020.title: "Unlock Your First Talent"
-	quest.2A00000000000020.quest_desc: [
-		"Right-click your trained dog with a Stick to open its Talent GUI and spend your first point!"
-	]
+	quest.2A00000000000020.quest_desc: ["Right-click your trained dog with a Stick to open its Talent GUI and spend your first point!"]
 	quest.2A00000000000021.title: "Feeding Trough"
-	quest.2A00000000000021.quest_desc: [
-		"Animal Feeding Trough — Automatically feeds nearby livestock for effortless breeding."
-	]
+	quest.2A00000000000021.quest_desc: ["Animal Feeding Trough — Automatically feeds nearby livestock for effortless breeding."]
 	quest.2A00000000000022.title: "Golden Lasso"
-	quest.2A00000000000022.quest_desc: [
-		"Mob Lassos — Safely pick up and transport passive animals."
-	]
+	quest.2A00000000000022.quest_desc: ["Mob Lassos — Safely pick up and transport passive animals."]
 	quest.2A00000000000023.title: "Aqua Lasso"
-	quest.2A00000000000023.quest_desc: [
-		"Mob Lassos — Safely pick up and transport aquatic creatures."
-	]
+	quest.2A00000000000023.quest_desc: ["Mob Lassos — Safely pick up and transport aquatic creatures."]
 	quest.2A00000000000024.title: "Diamond Lasso"
-	quest.2A00000000000024.quest_desc: [
-		"Mob Lassos — Transport tougher mobs and companions."
-	]
+	quest.2A00000000000024.quest_desc: ["Mob Lassos — Transport tougher mobs and companions."]
 	quest.2A00000000000025.title: "Hamster Food Mix"
-	quest.2A00000000000025.quest_desc: [
-		"Adorable Hamster Pets — Craft nutritious hamster food mix for your shoulder buddies."
-	]
+	quest.2A00000000000025.quest_desc: ["Adorable Hamster Pets — Craft nutritious hamster food mix for your shoulder buddies."]
 	quest.2A00000000000026.title: "Acorn Hamster Armor"
-	quest.2A00000000000026.quest_desc: [
-		"Adorable Hamster Pets — Protect your tiny hamster with Acorn Hamster Armor."
-	]
+	quest.2A00000000000026.quest_desc: ["Adorable Hamster Pets — Protect your tiny hamster with Acorn Hamster Armor."]
 	quest.2A00000000000027.title: "Iron Dragonfly Armor"
-	quest.2A00000000000027.quest_desc: [
-		"Critters \\& Companions — Equip your tamed Dragonfly with Iron Dragonfly Armor."
-	]
+	quest.2A00000000000027.quest_desc: ["Critters \\& Companions — Equip your tamed Dragonfly with Iron Dragonfly Armor."]
 	quest.2A00000000000028.title: "Falconry Glove"
-	quest.2A00000000000028.quest_desc: [
-		"Alex's Mobs — Pair with a tamed Bald Eagle to launch and recall it from your arm."
-	]
+	quest.2A00000000000028.quest_desc: ["Alex's Mobs — Pair with a tamed Bald Eagle to launch and recall it from your arm."]
 	quest.2A00000000000029.title: "Dog Plushie Toy"
-	quest.2A00000000000029.quest_desc: [
-		"Doggy Talents Next — Craft a squeaky plushie toy for your dogs to play with."
-	]
+	quest.2A00000000000029.quest_desc: ["Doggy Talents Next — Craft a squeaky plushie toy for your dogs to play with."]
 	quest.2A0000000000002A.title: "Jumping Spider"
-	quest.2A0000000000002A.quest_desc: [
-		"Critters \\& Companions — Tameable tiny spider found in forests/plains."
-	]
+	quest.2A0000000000002A.quest_desc: ["Critters \\& Companions — Tameable tiny spider found in forests/plains."]
 	quest.2A0000000000002B.title: "Dragonfly"
-	quest.2A0000000000002B.quest_desc: [
-		"Critters \\& Companions — Tame with Spider Eyes near rivers and swamps."
-	]
+	quest.2A0000000000002B.quest_desc: ["Critters \\& Companions — Tame with Spider Eyes near rivers and swamps."]
 	quest.2A0000000000002C.title: "Ladybug"
-	quest.2A0000000000002C.quest_desc: [
-		"Critters \\& Companions — Tameable garden bug with a gentle healing aura!"
-	]
+	quest.2A0000000000002C.quest_desc: ["Critters \\& Companions — Tameable garden bug with a gentle healing aura!"]
 	quest.2A0000000000002D.title: "Roly Poly"
-	quest.2A0000000000002D.quest_desc: [
-		"Critters \\& Companions — Tameable pill bug; curls into a ball."
-	]
+	quest.2A0000000000002D.quest_desc: ["Critters \\& Companions — Tameable pill bug; curls into a ball."]
 	quest.2A0000000000002E.title: "Stag Beetle"
-	quest.2A0000000000002E.quest_desc: [
-		"Critters \\& Companions — Tameable forest beetle."
-	]
+	quest.2A0000000000002E.quest_desc: ["Critters \\& Companions — Tameable forest beetle."]
 	quest.2A0000000000002F.title: "Stick Bug"
-	quest.2A0000000000002F.quest_desc: [
-		"Critters \\& Companions — Tameable camouflaged forest bug."
-	]
+	quest.2A0000000000002F.quest_desc: ["Critters \\& Companions — Tameable camouflaged forest bug."]
 	quest.2A00000000000030.title: "Weevil"
-	quest.2A00000000000030.quest_desc: [
-		"Critters \\& Companions — Tameable tiny beetle."
-	]
+	quest.2A00000000000030.quest_desc: ["Critters \\& Companions — Tameable tiny beetle."]
 	quest.2A00000000000031.title: "Tarantula Hawk"
-	quest.2A00000000000031.quest_desc: [
-		"Alex's Mobs — Tame with Fermented Spider Eyes in deserts."
-	]
+	quest.2A00000000000031.quest_desc: ["Alex's Mobs — Tame with Fermented Spider Eyes in deserts."]
 	quest.2A00000000000032.title: "Parrot"
-	quest.2A00000000000032.quest_desc: [
-		"Vanilla — Tame with Seeds in jungles."
-	]
+	quest.2A00000000000032.quest_desc: ["Vanilla — Tame with Seeds in jungles."]
 	quest.2A00000000000033.title: "Shima Enaga"
-	quest.2A00000000000033.quest_desc: [
-		"Critters \\& Companions — Tameable snowy snow-tit bird."
-	]
+	quest.2A00000000000033.quest_desc: ["Critters \\& Companions — Tameable snowy snow-tit bird."]
 	quest.2A00000000000034.title: "Bald Eagle"
-	quest.2A00000000000034.quest_desc: [
-		"Alex's Mobs — Tame with Fish in mountains; pair with a Falconry Glove!"
-	]
+	quest.2A00000000000034.quest_desc: ["Alex's Mobs — Tame with Fish in mountains; pair with a Falconry Glove!"]
 	quest.2A00000000000035.title: "Primal Eagle"
-	quest.2A00000000000035.quest_desc: [
-		"Primal — Golden, Harpy \\& Philippine Eagles; tame chicks from mountain/jungle nests."
-	]
+	quest.2A00000000000035.quest_desc: ["Primal — Golden, Harpy \\& Philippine Eagles; tame chicks from mountain/jungle nests."]
 	quest.2A00000000000036.title: "Blue Jay"
-	quest.2A00000000000036.quest_desc: [
-		"Alex's Mobs — Feed Glow Berries to gain trust and track this quest."
-	]
+	quest.2A00000000000036.quest_desc: ["Alex's Mobs — Feed Glow Berries to gain trust and track this quest."]
 	quest.2A00000000000037.title: "Crow"
-	quest.2A00000000000037.quest_desc: [
-		"Alex's Mobs — Tame with Pumpkin Seeds; gathers dropped items."
-	]
+	quest.2A00000000000037.quest_desc: ["Alex's Mobs — Tame with Pumpkin Seeds; gathers dropped items."]
 	quest.2A00000000000038.title: "Pigeon"
-	quest.2A00000000000038.quest_desc: [
-		"Fowl Play — Tame with Seeds in villages/plains."
-	]
+	quest.2A00000000000038.quest_desc: ["Fowl Play — Tame with Seeds in villages/plains."]
 	quest.2A00000000000039.title: "Raven"
-	quest.2A00000000000039.quest_desc: [
-		"Fowl Play — Gains trust (like Foxes/Ocelots) when fed in forests \\& mountains."
-	]
+	quest.2A00000000000039.quest_desc: ["Fowl Play — Gains trust (like Foxes/Ocelots) when fed in forests \\& mountains."]
 	quest.2A0000000000003A.title: "Horse"
-	quest.2A0000000000003A.quest_desc: [
-		"Vanilla — Ride until hearts appear, then equip a Saddle."
-	]
+	quest.2A0000000000003A.quest_desc: ["Vanilla — Ride until hearts appear, then equip a Saddle."]
 	quest.2A0000000000003B.title: "Donkey or Mule"
-	quest.2A0000000000003B.quest_desc: [
-		"Vanilla — Tame and equip a Chest for mobile storage."
-	]
+	quest.2A0000000000003B.quest_desc: ["Vanilla — Tame and equip a Chest for mobile storage."]
 	quest.2A0000000000003C.title: "Llama"
-	quest.2A0000000000003C.quest_desc: [
-		"Vanilla — Tame and equip a Carpet for a caravan."
-	]
+	quest.2A0000000000003C.quest_desc: ["Vanilla — Tame and equip a Carpet for a caravan."]
 	quest.2A0000000000003D.title: "Camel"
-	quest.2A0000000000003D.quest_desc: [
-		"Vanilla — Two-seater desert mount; mount up to track!"
-	]
+	quest.2A0000000000003D.quest_desc: ["Vanilla — Two-seater desert mount; mount up to track!"]
 	quest.2A0000000000003E.title: "Zebra"
-	quest.2A0000000000003E.quest_desc: [
-		"Naturalist — Tameable chested savanna mount."
-	]
+	quest.2A0000000000003E.quest_desc: ["Naturalist — Tameable chested savanna mount."]
 	quest.2A0000000000003F.title: "Elephant"
-	quest.2A0000000000003F.quest_desc: [
-		"Alex's Mobs — Tame with Acacia Blossoms in savannas; two-seater + chested!"
-	]
+	quest.2A0000000000003F.quest_desc: ["Alex's Mobs — Tame with Acacia Blossoms in savannas; two-seater + chested!"]
 	quest.2A00000000000040.title: "Giraffe"
-	quest.2A00000000000040.quest_desc: [
-		"Naturalist — Rideable savanna giant; feed Hay or Leaves."
-	]
+	quest.2A00000000000040.quest_desc: ["Naturalist — Rideable savanna giant; feed Hay or Leaves."]
 	quest.2A00000000000041.title: "Ostrich"
-	quest.2A00000000000041.quest_desc: [
-		"Naturalist — Fast savanna mount; saddle up after taming."
-	]
+	quest.2A00000000000041.quest_desc: ["Naturalist — Fast savanna mount; saddle up after taming."]
 	quest.2A00000000000042.title: "Primal Walrus"
-	quest.2A00000000000042.quest_desc: [
-		"Primal — Tameable \\& rideable icy-ocean mount."
-	]
+	quest.2A00000000000042.quest_desc: ["Primal — Tameable \\& rideable icy-ocean mount."]
 	quest.2A00000000000043.title: "Mossbloom"
-	quest.2A00000000000043.quest_desc: [
-		"Clutter: Bestiary — Tameable, rideable forest deer-mount."
-	]
+	quest.2A00000000000043.quest_desc: ["Clutter: Bestiary — Tameable, rideable forest deer-mount."]
 	quest.2A00000000000044.title: "Mantis Shrimp"
-	quest.2A00000000000044.quest_desc: [
-		"Alex's Mobs — Tame with Tropical Fish in warm oceans."
-	]
+	quest.2A00000000000044.quest_desc: ["Alex's Mobs — Tame with Tropical Fish in warm oceans."]
 	quest.2A00000000000045.title: "Mimic Octopus"
-	quest.2A00000000000045.quest_desc: [
-		"Alex's Mobs — Tame with Tropical Fish or Lobster Tail in oceans."
-	]
+	quest.2A00000000000045.quest_desc: ["Alex's Mobs — Tame with Tropical Fish or Lobster Tail in oceans."]
 	quest.2A00000000000046.title: "Land Shark"
-	quest.2A00000000000046.quest_desc: [
-		"Ben's Sharks — Tameable amphibious shark pup!"
-	]
+	quest.2A00000000000046.quest_desc: ["Ben's Sharks — Tameable amphibious shark pup!"]
 	quest.2A00000000000047.title: "Nurse Shark"
-	quest.2A00000000000047.quest_desc: [
-		"Ben's Sharks — Gentle, tameable ocean shark."
-	]
+	quest.2A00000000000047.quest_desc: ["Ben's Sharks — Gentle, tameable ocean shark."]
 	quest.2A00000000000048.title: "Warped Toad"
-	quest.2A00000000000048.quest_desc: [
-		"Alex's Mobs — Tame with Crimson Mosquito Larva in Warped Forests."
-	]
+	quest.2A00000000000048.quest_desc: ["Alex's Mobs — Tame with Crimson Mosquito Larva in Warped Forests."]
 	quest.2A00000000000049.title: "Crimson Newt"
-	quest.2A00000000000049.quest_desc: [
-		"Clutter: Bestiary — Tameable Nether pet in Crimson Forests."
-	]
+	quest.2A00000000000049.quest_desc: ["Clutter: Bestiary — Tameable Nether pet in Crimson Forests."]
 	quest.2A0000000000004A.title: "Warped Newt"
-	quest.2A0000000000004A.quest_desc: [
-		"Clutter: Bestiary — Tameable Nether pet in Warped Forests."
-	]
+	quest.2A0000000000004A.quest_desc: ["Clutter: Bestiary — Tameable Nether pet in Warped Forests."]
 	quest.2A0000000000004B.title: "Aerbunny"
-	quest.2A0000000000004B.quest_desc: [
-		"The Aether — Right-click to scoop onto your head and slow your fall!"
-	]
+	quest.2A0000000000004B.quest_desc: ["The Aether — Right-click to scoop onto your head and slow your fall!"]
 	quest.2A0000000000004C.title: "Moa"
-	quest.2A0000000000004C.quest_desc: [
-		"The Aether — Hatch a Moa Egg and raise a multi-jump flying mount."
-	]
+	quest.2A0000000000004C.quest_desc: ["The Aether — Hatch a Moa Egg and raise a multi-jump flying mount."]
 	quest.2A0000000000004D.title: "Phyg"
-	quest.2A0000000000004D.quest_desc: [
-		"The Aether — Winged Aether pig mount; equip a Saddle and ride."
-	]
+	quest.2A0000000000004D.quest_desc: ["The Aether — Winged Aether pig mount; equip a Saddle and ride."]
 	quest.2A0000000000004E.title: "Flying Cow"
-	quest.2A0000000000004E.quest_desc: [
-		"The Aether — Winged Aether cow mount; equip a Saddle and ride."
-	]
+	quest.2A0000000000004E.quest_desc: ["The Aether — Winged Aether cow mount; equip a Saddle and ride."]
 	quest.2A0000000000004F.title: "Cosmaw"
-	quest.2A0000000000004F.quest_desc: [
-		"Alex's Mobs — End-dimension flyer; tame with Cosmic Cod."
-	]
+	quest.2A0000000000004F.quest_desc: ["Alex's Mobs — End-dimension flyer; tame with Cosmic Cod."]
 	quest.2A00000000000050.title: "Modern Remnant"
-	quest.2A00000000000050.quest_desc: [
-		"L_Ender's Cataclysm — Hatch \\& tame from the Ancient Remnant boss!"
-	]
+	quest.2A00000000000050.quest_desc: ["L_Ender's Cataclysm — Hatch \\& tame from the Ancient Remnant boss!"]
 	quest.2A00000000000051.title: "The Baby Leviathan"
-	quest.2A00000000000051.quest_desc: [
-		"L_Ender's Cataclysm — Aquatic pet unlocked after defeating The Leviathan."
-	]
+	quest.2A00000000000051.quest_desc: ["L_Ender's Cataclysm — Aquatic pet unlocked after defeating The Leviathan."]
 	quest.2A00000000000052.title: "Netherite Ministrosity"
-	quest.2A00000000000052.quest_desc: [
-		"L_Ender's Cataclysm — Tiny chested pet unlocked from the Netherite Monstrosity."
-	]
+	quest.2A00000000000052.quest_desc: ["L_Ender's Cataclysm — Tiny chested pet unlocked from the Netherite Monstrosity."]
+	chapter.1A00000000000002.title: "Land \\& Sky Wildlife Safari"
+	chapter.1A00000000000002.chapter_subtitle: ["Look directly at every Canonical land, sky, and dimension creature to log it in your Pokedex."]
 	quest.2A00000000000053.title: "Spyglass"
-	quest.2A00000000000053.quest_desc: [
-		"Vanilla — Zoom in to spot distant birds, whales, and shy wildlife."
-	]
+	quest.2A00000000000053.quest_desc: ["Vanilla — Zoom in to spot distant birds, whales, and shy wildlife."]
 	quest.2A00000000000054.title: "Camera"
-	quest.2A00000000000054.quest_desc: [
-		"Exposure — Snap real photographs of the rare animals you discover."
-	]
+	quest.2A00000000000054.quest_desc: ["Exposure — Snap real photographs of the rare animals you discover."]
 	quest.2A00000000000055.title: "Bounty Board"
-	quest.2A00000000000055.quest_desc: [
-		"WilderNature — Craft a Bounty Board to take on wildlife guild commissions."
-	]
+	quest.2A00000000000055.quest_desc: ["WilderNature — Craft a Bounty Board to take on wildlife guild commissions."]
 	quest.2A00000000000056.title: "Butterfly Elytra Template"
-	quest.2A00000000000056.quest_desc: [
-		"Clutter: Bestiary — Craft or find the template to apply Butterfly Wing trims to your Elytra."
-	]
+	quest.2A00000000000056.quest_desc: ["Clutter: Bestiary — Craft or find the template to apply Butterfly Wing trims to your Elytra."]
 	quest.2A00000000000057.title: "Cow"
-	quest.2A00000000000057.quest_desc: [
-		"Vanilla — Plains \\& pastures."
-	]
+	quest.2A00000000000057.quest_desc: ["Vanilla — Plains \\& pastures."]
 	quest.2A00000000000058.title: "Mooshroom"
-	quest.2A00000000000058.quest_desc: [
-		"Vanilla — Mushroom Fields."
-	]
+	quest.2A00000000000058.quest_desc: ["Vanilla — Mushroom Fields."]
 	quest.2A00000000000059.title: "Pig"
-	quest.2A00000000000059.quest_desc: [
-		"Vanilla — Plains \\& forests."
-	]
+	quest.2A00000000000059.quest_desc: ["Vanilla — Plains \\& forests."]
 	quest.2A0000000000005A.title: "Sheep"
-	quest.2A0000000000005A.quest_desc: [
-		"Vanilla — Plains \\& meadows."
-	]
+	quest.2A0000000000005A.quest_desc: ["Vanilla — Plains \\& meadows."]
 	quest.2A0000000000005B.title: "Chicken"
-	quest.2A0000000000005B.quest_desc: [
-		"Vanilla — Overworld grasslands."
-	]
+	quest.2A0000000000005B.quest_desc: ["Vanilla — Overworld grasslands."]
 	quest.2A0000000000005C.title: "Rabbit"
-	quest.2A0000000000005C.quest_desc: [
-		"Vanilla — Deserts, snowy plains \\& flower forests."
-	]
+	quest.2A0000000000005C.quest_desc: ["Vanilla — Deserts, snowy plains \\& flower forests."]
 	quest.2A0000000000005D.title: "Fox"
-	quest.2A0000000000005D.quest_desc: [
-		"Vanilla — Taiga \\& snowy taiga."
-	]
+	quest.2A0000000000005D.quest_desc: ["Vanilla — Taiga \\& snowy taiga."]
 	quest.2A0000000000005E.title: "Ocelot"
-	quest.2A0000000000005E.quest_desc: [
-		"Vanilla — Jungles."
-	]
+	quest.2A0000000000005E.quest_desc: ["Vanilla — Jungles."]
 	quest.2A0000000000005F.title: "Panda"
-	quest.2A0000000000005F.quest_desc: [
-		"Vanilla — Bamboo jungles."
-	]
+	quest.2A0000000000005F.quest_desc: ["Vanilla — Bamboo jungles."]
 	quest.2A00000000000060.title: "Polar Bear"
-	quest.2A00000000000060.quest_desc: [
-		"Vanilla — Frozen oceans \\& snowy plains."
-	]
+	quest.2A00000000000060.quest_desc: ["Vanilla — Frozen oceans \\& snowy plains."]
 	quest.2A00000000000061.title: "Goat"
-	quest.2A00000000000061.quest_desc: [
-		"Vanilla — Jagged \\& frozen mountain peaks."
-	]
+	quest.2A00000000000061.quest_desc: ["Vanilla — Jagged \\& frozen mountain peaks."]
 	quest.2A00000000000062.title: "Bee"
-	quest.2A00000000000062.quest_desc: [
-		"Vanilla — Flower forests \\& meadows."
-	]
+	quest.2A00000000000062.quest_desc: ["Vanilla — Flower forests \\& meadows."]
 	quest.2A00000000000063.title: "Bat"
-	quest.2A00000000000063.quest_desc: [
-		"Vanilla — Underground caves."
-	]
+	quest.2A00000000000063.quest_desc: ["Vanilla — Underground caves."]
 	quest.2A00000000000064.title: "Armadillo"
-	quest.2A00000000000064.quest_desc: [
-		"Vanilla — Savannas \\& badlands."
-	]
+	quest.2A00000000000064.quest_desc: ["Vanilla — Savannas \\& badlands."]
 	quest.2A00000000000065.title: "Sniffer"
-	quest.2A00000000000065.quest_desc: [
-		"Vanilla — Hatch a Sniffer Egg from Warm Ocean Ruins."
-	]
+	quest.2A00000000000065.quest_desc: ["Vanilla — Hatch a Sniffer Egg from Warm Ocean Ruins."]
 	quest.2A00000000000066.title: "Frog"
-	quest.2A00000000000066.quest_desc: [
-		"Vanilla — Swamps \\& mangrove swamps."
-	]
+	quest.2A00000000000066.quest_desc: ["Vanilla — Swamps \\& mangrove swamps."]
 	quest.2A00000000000067.title: "Tadpole"
-	quest.2A00000000000067.quest_desc: [
-		"Vanilla — Bred from Frogs in water."
-	]
+	quest.2A00000000000067.quest_desc: ["Vanilla — Bred from Frogs in water."]
 	quest.2A00000000000068.title: "Turtle"
-	quest.2A00000000000068.quest_desc: [
-		"Vanilla — Warm sandy beaches."
-	]
+	quest.2A00000000000068.quest_desc: ["Vanilla — Warm sandy beaches."]
 	quest.2A00000000000069.title: "Allay"
-	quest.2A00000000000069.quest_desc: [
-		"Vanilla — Woodland Mansions \\& Pillager Outposts."
-	]
+	quest.2A00000000000069.quest_desc: ["Vanilla — Woodland Mansions \\& Pillager Outposts."]
 	quest.2A0000000000006A.title: "Strider"
-	quest.2A0000000000006A.quest_desc: [
-		"Vanilla — Nether lava oceans."
-	]
+	quest.2A0000000000006A.quest_desc: ["Vanilla — Nether lava oceans."]
 	quest.2A0000000000006B.title: "Deer"
-	quest.2A0000000000006B.quest_desc: [
-		"Primal — Forests, taigas \\& snowy biomes (4 species)."
-	]
+	quest.2A0000000000006B.quest_desc: ["Primal — Forests, taigas \\& snowy biomes (4 species)."]
 	quest.2A0000000000006C.title: "Black Bear"
-	quest.2A0000000000006C.quest_desc: [
-		"Naturalist — Temperate forests."
-	]
+	quest.2A0000000000006C.quest_desc: ["Naturalist — Temperate forests."]
 	quest.2A0000000000006D.title: "Boar"
-	quest.2A0000000000006D.quest_desc: [
-		"Naturalist — Savannas \\& forests."
-	]
+	quest.2A0000000000006D.quest_desc: ["Naturalist — Savannas \\& forests."]
 	quest.2A0000000000006E.title: "Hippo"
-	quest.2A0000000000006E.quest_desc: [
-		"Naturalist — Savanna rivers."
-	]
+	quest.2A0000000000006E.quest_desc: ["Naturalist — Savanna rivers."]
 	quest.2A0000000000006F.title: "Mammoth"
-	quest.2A0000000000006F.quest_desc: [
-		"Naturalist — Rare snowy biomes."
-	]
+	quest.2A0000000000006F.quest_desc: ["Naturalist — Rare snowy biomes."]
 	quest.2A00000000000070.title: "Mole"
-	quest.2A00000000000070.quest_desc: [
-		"Naturalist — Underground / dirt."
-	]
+	quest.2A00000000000070.quest_desc: ["Naturalist — Underground / dirt."]
 	quest.2A00000000000071.title: "Ant"
-	quest.2A00000000000071.quest_desc: [
-		"Naturalist — Savannas \\& anthills."
-	]
+	quest.2A00000000000071.quest_desc: ["Naturalist — Savannas \\& anthills."]
 	quest.2A00000000000072.title: "Anteater"
-	quest.2A00000000000072.quest_desc: [
-		"Alex's Mobs — Savannas."
-	]
+	quest.2A00000000000072.quest_desc: ["Alex's Mobs — Savannas."]
 	quest.2A00000000000073.title: "Bison"
-	quest.2A00000000000073.quest_desc: [
-		"Alex's Mobs — Plains."
-	]
+	quest.2A00000000000073.quest_desc: ["Alex's Mobs — Plains."]
 	quest.2A00000000000074.title: "Gazelle"
-	quest.2A00000000000074.quest_desc: [
-		"Alex's Mobs — Savannas."
-	]
+	quest.2A00000000000074.quest_desc: ["Alex's Mobs — Savannas."]
 	quest.2A00000000000075.title: "Gelada Monkey"
-	quest.2A00000000000075.quest_desc: [
-		"Alex's Mobs — Mountain plateaus."
-	]
+	quest.2A00000000000075.quest_desc: ["Alex's Mobs — Mountain plateaus."]
 	quest.2A00000000000076.title: "Jerboa"
-	quest.2A00000000000076.quest_desc: [
-		"Alex's Mobs — Deserts at night."
-	]
+	quest.2A00000000000076.quest_desc: ["Alex's Mobs — Deserts at night."]
 	quest.2A00000000000077.title: "Maned Wolf"
-	quest.2A00000000000077.quest_desc: [
-		"Alex's Mobs — Savannas."
-	]
+	quest.2A00000000000077.quest_desc: ["Alex's Mobs — Savannas."]
 	quest.2A00000000000078.title: "Moose"
-	quest.2A00000000000078.quest_desc: [
-		"Alex's Mobs — Snowy taigas."
-	]
+	quest.2A00000000000078.quest_desc: ["Alex's Mobs — Snowy taigas."]
 	quest.2A00000000000079.title: "Platypus"
-	quest.2A00000000000079.quest_desc: [
-		"Alex's Mobs — Rivers."
-	]
+	quest.2A00000000000079.quest_desc: ["Alex's Mobs — Rivers."]
 	quest.2A0000000000007A.title: "Rhinoceros"
-	quest.2A0000000000007A.quest_desc: [
-		"Alex's Mobs — Savannas."
-	]
+	quest.2A0000000000007A.quest_desc: ["Alex's Mobs — Savannas."]
 	quest.2A0000000000007B.title: "Seal"
-	quest.2A0000000000007B.quest_desc: [
-		"Alex's Mobs — Frozen beaches."
-	]
+	quest.2A0000000000007B.quest_desc: ["Alex's Mobs — Frozen beaches."]
 	quest.2A0000000000007C.title: "Skunk"
-	quest.2A0000000000007C.quest_desc: [
-		"Alex's Mobs — Forests."
-	]
+	quest.2A0000000000007C.quest_desc: ["Alex's Mobs — Forests."]
 	quest.2A0000000000007D.title: "Snow Leopard"
-	quest.2A0000000000007D.quest_desc: [
-		"Alex's Mobs — Snowy mountains."
-	]
+	quest.2A0000000000007D.quest_desc: ["Alex's Mobs — Snowy mountains."]
 	quest.2A0000000000007E.title: "Tasmanian Devil"
-	quest.2A0000000000007E.quest_desc: [
-		"Alex's Mobs — Forests."
-	]
+	quest.2A0000000000007E.quest_desc: ["Alex's Mobs — Forests."]
 	quest.2A0000000000007F.title: "Tiger"
-	quest.2A0000000000007F.quest_desc: [
-		"Alex's Mobs — Jungles \\& bamboo forests."
-	]
+	quest.2A0000000000007F.quest_desc: ["Alex's Mobs — Jungles \\& bamboo forests."]
 	quest.2A00000000000080.title: "Beaver"
-	quest.2A00000000000080.quest_desc: [
-		"WilderNature — Rivers \\& dams."
-	]
+	quest.2A00000000000080.quest_desc: ["WilderNature — Rivers \\& dams."]
 	quest.2A00000000000081.title: "Minisheep"
-	quest.2A00000000000081.quest_desc: [
-		"WilderNature — Plains \\& meadows."
-	]
+	quest.2A00000000000081.quest_desc: ["WilderNature — Plains \\& meadows."]
 	quest.2A00000000000082.title: "Squirrel"
-	quest.2A00000000000082.quest_desc: [
-		"WilderNature — Forests."
-	]
+	quest.2A00000000000082.quest_desc: ["WilderNature — Forests."]
 	quest.2A00000000000083.title: "Swift Fox"
-	quest.2A00000000000083.quest_desc: [
-		"WilderNature — Plains \\& savannas."
-	]
+	quest.2A00000000000083.quest_desc: ["WilderNature — Plains \\& savannas."]
 	quest.2A00000000000084.title: "Otter"
-	quest.2A00000000000084.quest_desc: [
-		"Critters \\& Companions — Rivers."
-	]
+	quest.2A00000000000084.quest_desc: ["Critters \\& Companions — Rivers."]
 	quest.2A00000000000085.title: "Highland Cattle"
-	quest.2A00000000000085.quest_desc: [
-		"[Let's Do] Meadow — Alpine meadows."
-	]
+	quest.2A00000000000085.quest_desc: ["[Let's Do] Meadow — Alpine meadows."]
 	quest.2A00000000000086.title: "Umbra Cattle"
-	quest.2A00000000000086.quest_desc: [
-		"[Let's Do] Meadow — Alpine meadows."
-	]
+	quest.2A00000000000086.quest_desc: ["[Let's Do] Meadow — Alpine meadows."]
 	quest.2A00000000000087.title: "Warped Cow"
-	quest.2A00000000000087.quest_desc: [
-		"[Let's Do] Meadow — Warped Forests."
-	]
+	quest.2A00000000000087.quest_desc: ["[Let's Do] Meadow — Warped Forests."]
 	quest.2A00000000000088.title: "Water Buffalo"
-	quest.2A00000000000088.quest_desc: [
-		"[Let's Do] Meadow — Rivers \\& wetlands."
-	]
+	quest.2A00000000000088.quest_desc: ["[Let's Do] Meadow — Rivers \\& wetlands."]
 	quest.2A00000000000089.title: "Glare"
-	quest.2A00000000000089.quest_desc: [
-		"Friends\\&Foes — Lush caves."
-	]
+	quest.2A00000000000089.quest_desc: ["Friends\\&Foes — Lush caves."]
 	quest.2A0000000000008A.title: "Moobloom"
-	quest.2A0000000000008A.quest_desc: [
-		"Friends\\&Foes — Flower forests."
-	]
+	quest.2A0000000000008A.quest_desc: ["Friends\\&Foes — Flower forests."]
 	quest.2A0000000000008B.title: "Mauler"
-	quest.2A0000000000008B.quest_desc: [
-		"Friends\\&Foes — Savannas \\& badlands."
-	]
+	quest.2A0000000000008B.quest_desc: ["Friends\\&Foes — Savannas \\& badlands."]
 	quest.2A0000000000008C.title: "Ribbit Villager"
-	quest.2A0000000000008C.quest_desc: [
-		"Ribbits — Swamp villages."
-	]
+	quest.2A0000000000008C.quest_desc: ["Ribbits — Swamp villages."]
 	quest.2A0000000000008D.title: "Crocodile"
-	quest.2A0000000000008D.quest_desc: [
-		"Primal — Swamps, rivers \\& mangroves (4 variants)."
-	]
+	quest.2A0000000000008D.quest_desc: ["Primal — Swamps, rivers \\& mangroves (4 variants)."]
 	quest.2A0000000000008E.title: "Alligator"
-	quest.2A0000000000008E.quest_desc: [
-		"Naturalist — Swamps."
-	]
+	quest.2A0000000000008E.quest_desc: ["Naturalist — Swamps."]
 	quest.2A0000000000008F.title: "Desert Scorpion"
-	quest.2A0000000000008F.quest_desc: [
-		"Naturalist — Deserts."
-	]
+	quest.2A0000000000008F.quest_desc: ["Naturalist — Deserts."]
 	quest.2A00000000000090.title: "Jungle Scorpion"
-	quest.2A00000000000090.quest_desc: [
-		"Naturalist — Jungles."
-	]
+	quest.2A00000000000090.quest_desc: ["Naturalist — Jungles."]
 	quest.2A00000000000091.title: "Firefly"
-	quest.2A00000000000091.quest_desc: [
-		"Naturalist — Forests \\& swamps at night."
-	]
+	quest.2A00000000000091.quest_desc: ["Naturalist — Forests \\& swamps at night."]
 	quest.2A00000000000092.title: "Snail"
-	quest.2A00000000000092.quest_desc: [
-		"Naturalist — Beaches \\& forests."
-	]
+	quest.2A00000000000092.quest_desc: ["Naturalist — Beaches \\& forests."]
 	quest.2A00000000000093.title: "Alligator Snapping Turtle"
-	quest.2A00000000000093.quest_desc: [
-		"Alex's Mobs — Swamps."
-	]
+	quest.2A00000000000093.quest_desc: ["Alex's Mobs — Swamps."]
 	quest.2A00000000000094.title: "Anaconda"
-	quest.2A00000000000094.quest_desc: [
-		"Alex's Mobs — Mangroves \\& jungles."
-	]
+	quest.2A00000000000094.quest_desc: ["Alex's Mobs — Mangroves \\& jungles."]
 	quest.2A00000000000095.title: "Banana Slug"
-	quest.2A00000000000095.quest_desc: [
-		"Alex's Mobs — Old growth taigas."
-	]
+	quest.2A00000000000095.quest_desc: ["Alex's Mobs — Old growth taigas."]
 	quest.2A00000000000096.title: "Cockroach"
-	quest.2A00000000000096.quest_desc: [
-		"Alex's Mobs — Underground caves."
-	]
+	quest.2A00000000000096.quest_desc: ["Alex's Mobs — Underground caves."]
 	quest.2A00000000000097.title: "Fly"
-	quest.2A00000000000097.quest_desc: [
-		"Alex's Mobs — Overworld."
-	]
+	quest.2A00000000000097.quest_desc: ["Alex's Mobs — Overworld."]
 	quest.2A00000000000098.title: "Leafcutter Ant"
-	quest.2A00000000000098.quest_desc: [
-		"Alex's Mobs — Jungles."
-	]
+	quest.2A00000000000098.quest_desc: ["Alex's Mobs — Jungles."]
 	quest.2A00000000000099.title: "Rain Frog"
-	quest.2A00000000000099.quest_desc: [
-		"Alex's Mobs — Deserts during rain."
-	]
+	quest.2A00000000000099.quest_desc: ["Alex's Mobs — Deserts during rain."]
 	quest.2A0000000000009A.title: "Rattlesnake"
-	quest.2A0000000000009A.quest_desc: [
-		"Alex's Mobs — Deserts \\& badlands."
-	]
+	quest.2A0000000000009A.quest_desc: ["Alex's Mobs — Deserts \\& badlands."]
 	quest.2A0000000000009B.title: "Terrapin"
-	quest.2A0000000000009B.quest_desc: [
-		"Alex's Mobs — Rivers \\& swamps."
-	]
+	quest.2A0000000000009B.quest_desc: ["Alex's Mobs — Rivers \\& swamps."]
 	quest.2A0000000000009C.title: "Termite"
-	quest.2A0000000000009C.quest_desc: [
-		"WilderNature — Savannas."
-	]
+	quest.2A0000000000009C.quest_desc: ["WilderNature — Savannas."]
 	quest.2A0000000000009D.title: "Leaf Insect"
-	quest.2A0000000000009D.quest_desc: [
-		"Critters \\& Companions — Forests."
-	]
+	quest.2A0000000000009D.quest_desc: ["Critters \\& Companions — Forests."]
 	quest.2A0000000000009E.title: "Butterfly"
-	quest.2A0000000000009E.quest_desc: [
-		"Clutter: Bestiary — 18 variants; drops Elytra Shards."
-	]
+	quest.2A0000000000009E.quest_desc: ["Clutter: Bestiary — 18 variants; drops Elytra Shards."]
 	quest.2A0000000000009F.title: "River Turtle"
-	quest.2A0000000000009F.quest_desc: [
-		"Clutter: Bestiary — Rivers."
-	]
+	quest.2A0000000000009F.quest_desc: ["Clutter: Bestiary — Rivers."]
 	quest.2A000000000000A0.title: "Cassowary"
-	quest.2A000000000000A0.quest_desc: [
-		"Primal — Jungles \\& savannas."
-	]
+	quest.2A000000000000A0.quest_desc: ["Primal — Jungles \\& savannas."]
 	quest.2A000000000000A1.title: "Duck"
-	quest.2A000000000000A1.quest_desc: [
-		"Naturalist — Rivers \\& swamps."
-	]
+	quest.2A000000000000A1.quest_desc: ["Naturalist — Rivers \\& swamps."]
 	quest.2A000000000000A2.title: "Turkey"
-	quest.2A000000000000A2.quest_desc: [
-		"Naturalist — Forests."
-	]
+	quest.2A000000000000A2.quest_desc: ["Naturalist — Forests."]
 	quest.2A000000000000A3.title: "Vulture"
-	quest.2A000000000000A3.quest_desc: [
-		"Naturalist — Deserts \\& badlands."
-	]
+	quest.2A000000000000A3.quest_desc: ["Naturalist — Deserts \\& badlands."]
 	quest.2A000000000000A4.title: "Cardinal"
-	quest.2A000000000000A4.quest_desc: [
-		"Fowl Play — Forests."
-	]
+	quest.2A000000000000A4.quest_desc: ["Fowl Play — Forests."]
 	quest.2A000000000000A5.title: "Chickadee"
-	quest.2A000000000000A5.quest_desc: [
-		"Fowl Play — Taigas \\& forests."
-	]
+	quest.2A000000000000A5.quest_desc: ["Fowl Play — Taigas \\& forests."]
 	quest.2A000000000000A6.title: "Goose"
-	quest.2A000000000000A6.quest_desc: [
-		"Fowl Play — Rivers \\& lakes."
-	]
+	quest.2A000000000000A6.quest_desc: ["Fowl Play — Rivers \\& lakes."]
 	quest.2A000000000000A7.title: "Hawk"
-	quest.2A000000000000A7.quest_desc: [
-		"Fowl Play — Plains \\& mountains."
-	]
+	quest.2A000000000000A7.quest_desc: ["Fowl Play — Plains \\& mountains."]
 	quest.2A000000000000A8.title: "Robin"
-	quest.2A000000000000A8.quest_desc: [
-		"Fowl Play — Forests \\& gardens."
-	]
+	quest.2A000000000000A8.quest_desc: ["Fowl Play — Forests \\& gardens."]
 	quest.2A000000000000A9.title: "Sparrow"
-	quest.2A000000000000A9.quest_desc: [
-		"Fowl Play — Plains \\& villages."
-	]
+	quest.2A000000000000A9.quest_desc: ["Fowl Play — Plains \\& villages."]
 	quest.2A000000000000AA.title: "Albatross"
-	quest.2A000000000000AA.quest_desc: [
-		"Hybrid Birds — Open oceans."
-	]
+	quest.2A000000000000AA.quest_desc: ["Hybrid Birds — Open oceans."]
 	quest.2A000000000000AB.title: "Guinea Fowl"
-	quest.2A000000000000AB.quest_desc: [
-		"Hybrid Birds — Savannas."
-	]
+	quest.2A000000000000AB.quest_desc: ["Hybrid Birds — Savannas."]
 	quest.2A000000000000AC.title: "Peacock"
-	quest.2A000000000000AC.quest_desc: [
-		"Hybrid Birds — Jungles \\& flower forests."
-	]
+	quest.2A000000000000AC.quest_desc: ["Hybrid Birds — Jungles \\& flower forests."]
 	quest.2A000000000000AD.title: "Pelican"
-	quest.2A000000000000AD.quest_desc: [
-		"Hybrid Birds — Beaches \\& coasts."
-	]
+	quest.2A000000000000AD.quest_desc: ["Hybrid Birds — Beaches \\& coasts."]
 	quest.2A000000000000AE.title: "Puffin"
-	quest.2A000000000000AE.quest_desc: [
-		"Hybrid Birds — Stony shores \\& cold oceans."
-	]
+	quest.2A000000000000AE.quest_desc: ["Hybrid Birds — Stony shores \\& cold oceans."]
 	quest.2A000000000000AF.title: "Rooster"
-	quest.2A000000000000AF.quest_desc: [
-		"Hybrid Birds — Plains \\& villages."
-	]
+	quest.2A000000000000AF.quest_desc: ["Hybrid Birds — Plains \\& villages."]
 	quest.2A000000000000B0.title: "Swan"
-	quest.2A000000000000B0.quest_desc: [
-		"Hybrid Birds — Rivers \\& lakes."
-	]
+	quest.2A000000000000B0.quest_desc: ["Hybrid Birds — Rivers \\& lakes."]
 	quest.2A000000000000B1.title: "Emu"
-	quest.2A000000000000B1.quest_desc: [
-		"Alex's Mobs — Savannas \\& badlands."
-	]
+	quest.2A000000000000B1.quest_desc: ["Alex's Mobs — Savannas \\& badlands."]
 	quest.2A000000000000B2.title: "Hummingbird"
-	quest.2A000000000000B2.quest_desc: [
-		"Alex's Mobs — Jungles \\& flower forests."
-	]
+	quest.2A000000000000B2.quest_desc: ["Alex's Mobs — Jungles \\& flower forests."]
 	quest.2A000000000000B3.title: "Potoo"
-	quest.2A000000000000B3.quest_desc: [
-		"Alex's Mobs — Jungles."
-	]
+	quest.2A000000000000B3.quest_desc: ["Alex's Mobs — Jungles."]
 	quest.2A000000000000B4.title: "Roadrunner"
-	quest.2A000000000000B4.quest_desc: [
-		"Alex's Mobs — Deserts \\& badlands."
-	]
+	quest.2A000000000000B4.quest_desc: ["Alex's Mobs — Deserts \\& badlands."]
 	quest.2A000000000000B5.title: "Seagull"
-	quest.2A000000000000B5.quest_desc: [
-		"Alex's Mobs — Beaches."
-	]
+	quest.2A000000000000B5.quest_desc: ["Alex's Mobs — Beaches."]
 	quest.2A000000000000B6.title: "Shoebill"
-	quest.2A000000000000B6.quest_desc: [
-		"Alex's Mobs — Swamps."
-	]
+	quest.2A000000000000B6.quest_desc: ["Alex's Mobs — Swamps."]
 	quest.2A000000000000B7.title: "Toucan"
-	quest.2A000000000000B7.quest_desc: [
-		"Alex's Mobs — Jungles."
-	]
+	quest.2A000000000000B7.quest_desc: ["Alex's Mobs — Jungles."]
 	quest.2A000000000000B8.title: "Kiwi"
-	quest.2A000000000000B8.quest_desc: [
-		"Clutter: Bestiary — Forests."
-	]
+	quest.2A000000000000B8.quest_desc: ["Clutter: Bestiary — Forests."]
 	quest.2A000000000000B9.title: "Woodpecker"
-	quest.2A000000000000B9.quest_desc: [
-		"Clutter: Bestiary — Forests."
-	]
+	quest.2A000000000000B9.quest_desc: ["Clutter: Bestiary — Forests."]
 	quest.2A000000000000BA.title: "Penguin"
-	quest.2A000000000000BA.quest_desc: [
-		"Friends\\&Foes — Snowy beaches \\& icebergs."
-	]
+	quest.2A000000000000BA.quest_desc: ["Friends\\&Foes — Snowy beaches \\& icebergs."]
 	quest.2A000000000000BB.title: "Aerwhale"
-	quest.2A000000000000BB.quest_desc: [
-		"The Aether — Gentle sky whale."
-	]
+	quest.2A000000000000BB.quest_desc: ["The Aether — Gentle sky whale."]
 	quest.2A000000000000BC.title: "Sheepuff"
-	quest.2A000000000000BC.quest_desc: [
-		"The Aether — Puffy Aether sheep."
-	]
+	quest.2A000000000000BC.quest_desc: ["The Aether — Puffy Aether sheep."]
 	quest.2A000000000000BD.title: "Ember Tortoise"
-	quest.2A000000000000BD.quest_desc: [
-		"Clutter: Bestiary — Nether."
-	]
+	quest.2A000000000000BD.quest_desc: ["Clutter: Bestiary — Nether."]
 	quest.2A000000000000BE.title: "Chorus Beetle"
-	quest.2A000000000000BE.quest_desc: [
-		"Clutter: Bestiary — The End."
-	]
+	quest.2A000000000000BE.quest_desc: ["Clutter: Bestiary — The End."]
 	quest.2A000000000000BF.title: "Echofin"
-	quest.2A000000000000BF.quest_desc: [
-		"Clutter: Bestiary — The End."
-	]
+	quest.2A000000000000BF.quest_desc: ["Clutter: Bestiary — The End."]
 	quest.2A000000000000C0.title: "Booplet"
-	quest.2A000000000000C0.quest_desc: [
-		"Clutter: Bestiary — Deep Dark / Lush."
-	]
+	quest.2A000000000000C0.quest_desc: ["Clutter: Bestiary — Deep Dark / Lush."]
 	quest.2A000000000000C1.title: "Potion Wasp"
-	quest.2A000000000000C1.quest_desc: [
-		"Clutter: Bestiary — Swamps / Magical."
-	]
+	quest.2A000000000000C1.quest_desc: ["Clutter: Bestiary — Swamps / Magical."]
 	quest.2A000000000000C2.title: "Bunfungus"
-	quest.2A000000000000C2.quest_desc: [
-		"Alex's Mobs — Mushroom Fields."
-	]
+	quest.2A000000000000C2.quest_desc: ["Alex's Mobs — Mushroom Fields."]
 	quest.2A000000000000C3.title: "Bone Serpent"
-	quest.2A000000000000C3.quest_desc: [
-		"Alex's Mobs — Nether lava oceans."
-	]
+	quest.2A000000000000C3.quest_desc: ["Alex's Mobs — Nether lava oceans."]
 	quest.2A000000000000C4.title: "Cave Centipede"
-	quest.2A000000000000C4.quest_desc: [
-		"Alex's Mobs — Deep caves."
-	]
+	quest.2A000000000000C4.quest_desc: ["Alex's Mobs — Deep caves."]
 	quest.2A000000000000C5.title: "Crimson Mosquito"
-	quest.2A000000000000C5.quest_desc: [
-		"Alex's Mobs — Crimson Forests."
-	]
+	quest.2A000000000000C5.quest_desc: ["Alex's Mobs — Crimson Forests."]
 	quest.2A000000000000C6.title: "Dropbear"
-	quest.2A000000000000C6.quest_desc: [
-		"Alex's Mobs — Crimson Forests."
-	]
+	quest.2A000000000000C6.quest_desc: ["Alex's Mobs — Crimson Forests."]
 	quest.2A000000000000C7.title: "Endergrade"
-	quest.2A000000000000C7.quest_desc: [
-		"Alex's Mobs — End islands."
-	]
+	quest.2A000000000000C7.quest_desc: ["Alex's Mobs — End islands."]
 	quest.2A000000000000C8.title: "Enderiophage"
-	quest.2A000000000000C8.quest_desc: [
-		"Alex's Mobs — End islands."
-	]
+	quest.2A000000000000C8.quest_desc: ["Alex's Mobs — End islands."]
 	quest.2A000000000000C9.title: "Farseer"
-	quest.2A000000000000C9.quest_desc: [
-		"Alex's Mobs — Shattered End / World border."
-	]
+	quest.2A000000000000C9.quest_desc: ["Alex's Mobs — Shattered End / World border."]
 	quest.2A000000000000CA.title: "Froststalker"
-	quest.2A000000000000CA.quest_desc: [
-		"Alex's Mobs — Ice spikes."
-	]
+	quest.2A000000000000CA.quest_desc: ["Alex's Mobs — Ice spikes."]
 	quest.2A000000000000CB.title: "Guster"
-	quest.2A000000000000CB.quest_desc: [
-		"Alex's Mobs — Deserts."
-	]
+	quest.2A000000000000CB.quest_desc: ["Alex's Mobs — Deserts."]
 	quest.2A000000000000CC.title: "Laviathan"
-	quest.2A000000000000CC.quest_desc: [
-		"Alex's Mobs — Nether lava oceans."
-	]
+	quest.2A000000000000CC.quest_desc: ["Alex's Mobs — Nether lava oceans."]
 	quest.2A000000000000CD.title: "Mimicube"
-	quest.2A000000000000CD.quest_desc: [
-		"Alex's Mobs — End Cities."
-	]
+	quest.2A000000000000CD.quest_desc: ["Alex's Mobs — End Cities."]
 	quest.2A000000000000CE.title: "Mungus"
-	quest.2A000000000000CE.quest_desc: [
-		"Alex's Mobs — Mushroom Fields."
-	]
+	quest.2A000000000000CE.quest_desc: ["Alex's Mobs — Mushroom Fields."]
 	quest.2A000000000000CF.title: "Murmur"
-	quest.2A000000000000CF.quest_desc: [
-		"Alex's Mobs — Deep caves."
-	]
+	quest.2A000000000000CF.quest_desc: ["Alex's Mobs — Deep caves."]
 	quest.2A000000000000D0.title: "Rocky Roller"
-	quest.2A000000000000D0.quest_desc: [
-		"Alex's Mobs — Dripstone caves."
-	]
+	quest.2A000000000000D0.quest_desc: ["Alex's Mobs — Dripstone caves."]
 	quest.2A000000000000D1.title: "Skreecher"
-	quest.2A000000000000D1.quest_desc: [
-		"Alex's Mobs — Deep Dark."
-	]
+	quest.2A000000000000D1.quest_desc: ["Alex's Mobs — Deep Dark."]
 	quest.2A000000000000D2.title: "Soul Vulture"
-	quest.2A000000000000D2.quest_desc: [
-		"Alex's Mobs — Soul Sand Valleys."
-	]
+	quest.2A000000000000D2.quest_desc: ["Alex's Mobs — Soul Sand Valleys."]
 	quest.2A000000000000D3.title: "Spectre"
-	quest.2A000000000000D3.quest_desc: [
-		"Alex's Mobs — High End skies."
-	]
+	quest.2A000000000000D3.quest_desc: ["Alex's Mobs — High End skies."]
 	quest.2A000000000000D4.title: "Straddler"
-	quest.2A000000000000D4.quest_desc: [
-		"Alex's Mobs — Basalt Deltas."
-	]
+	quest.2A000000000000D4.quest_desc: ["Alex's Mobs — Basalt Deltas."]
 	quest.2A000000000000D5.title: "Stradpole"
-	quest.2A000000000000D5.quest_desc: [
-		"Alex's Mobs — Nether lava."
-	]
+	quest.2A000000000000D5.quest_desc: ["Alex's Mobs — Nether lava."]
 	quest.2A000000000000D6.title: "Sunbird"
-	quest.2A000000000000D6.quest_desc: [
-		"Alex's Mobs — High mountain skies."
-	]
+	quest.2A000000000000D6.quest_desc: ["Alex's Mobs — High mountain skies."]
 	quest.2A000000000000D7.title: "Tusklin"
-	quest.2A000000000000D7.quest_desc: [
-		"Alex's Mobs — Snowy plains."
-	]
+	quest.2A000000000000D7.quest_desc: ["Alex's Mobs — Snowy plains."]
 	quest.2A000000000000D8.title: "Underminer"
-	quest.2A000000000000D8.quest_desc: [
-		"Alex's Mobs — Deep mineshafts."
-	]
+	quest.2A000000000000D8.quest_desc: ["Alex's Mobs — Deep mineshafts."]
 	quest.2A000000000000D9.title: "Void Worm"
-	quest.2A000000000000D9.quest_desc: [
-		"Alex's Mobs — The End void."
-	]
+	quest.2A000000000000D9.quest_desc: ["Alex's Mobs — The End void."]
 	quest.2A000000000000DA.title: "Warped Mosco"
-	quest.2A000000000000DA.quest_desc: [
-		"Alex's Mobs — Warped Forests."
-	]
+	quest.2A000000000000DA.quest_desc: ["Alex's Mobs — Warped Forests."]
+	chapter.1A00000000000003.title: "Ocean \\& Reef Encyclopedia"
+	chapter.1A00000000000003.chapter_subtitle: ["Spot every Canonical shark, whale, reef critter, and fish, and collect rare axolotls."]
 	quest.2A000000000000DB.title: "Craft a Creature Net"
-	quest.2A000000000000DB.quest_desc: [
-		"Craft a Hybrid API Creature Net to safely scoop up small aquatic, bird, and critter mobs."
-	]
+	quest.2A000000000000DB.quest_desc: ["Craft a Hybrid API Creature Net to safely scoop up small aquatic, bird, and critter mobs."]
 	quest.2A000000000000DC.title: "Basking Shark Plushie"
-	quest.2A000000000000DC.quest_desc: [
-		"Hybrid Aquatic — Collect a Basking Shark Plushie!"
-	]
+	quest.2A000000000000DC.quest_desc: ["Hybrid Aquatic — Collect a Basking Shark Plushie!"]
 	quest.2A000000000000DD.title: "Bull Shark Plushie"
-	quest.2A000000000000DD.quest_desc: [
-		"Hybrid Aquatic — Collect a Bull Shark Plushie!"
-	]
+	quest.2A000000000000DD.quest_desc: ["Hybrid Aquatic — Collect a Bull Shark Plushie!"]
 	quest.2A000000000000DE.title: "Frilled Shark Plushie"
-	quest.2A000000000000DE.quest_desc: [
-		"Hybrid Aquatic — Collect a Frilled Shark Plushie!"
-	]
+	quest.2A000000000000DE.quest_desc: ["Hybrid Aquatic — Collect a Frilled Shark Plushie!"]
 	quest.2A000000000000DF.title: "Great White Shark Plushie"
-	quest.2A000000000000DF.quest_desc: [
-		"Hybrid Aquatic — Collect a Great White Shark Plushie!"
-	]
+	quest.2A000000000000DF.quest_desc: ["Hybrid Aquatic — Collect a Great White Shark Plushie!"]
 	quest.2A000000000000E0.title: "Hammerhead Shark Plushie"
-	quest.2A000000000000E0.quest_desc: [
-		"Hybrid Aquatic — Collect a Hammerhead Shark Plushie!"
-	]
+	quest.2A000000000000E0.quest_desc: ["Hybrid Aquatic — Collect a Hammerhead Shark Plushie!"]
 	quest.2A000000000000E1.title: "Thresher Shark Plushie"
-	quest.2A000000000000E1.quest_desc: [
-		"Hybrid Aquatic — Collect a Thresher Shark Plushie!"
-	]
+	quest.2A000000000000E1.quest_desc: ["Hybrid Aquatic — Collect a Thresher Shark Plushie!"]
 	quest.2A000000000000E2.title: "Tiger Shark Plushie"
-	quest.2A000000000000E2.quest_desc: [
-		"Hybrid Aquatic — Collect a Tiger Shark Plushie!"
-	]
+	quest.2A000000000000E2.quest_desc: ["Hybrid Aquatic — Collect a Tiger Shark Plushie!"]
 	quest.2A000000000000E3.title: "Whale Shark Plushie"
-	quest.2A000000000000E3.quest_desc: [
-		"Hybrid Aquatic — Collect a Whale Shark Plushie!"
-	]
+	quest.2A000000000000E3.quest_desc: ["Hybrid Aquatic — Collect a Whale Shark Plushie!"]
 	quest.2A000000000000E4.title: "Lucy Axolotl Bucket"
-	quest.2A000000000000E4.quest_desc: [
-		"Vanilla — Pink Leucistic axolotl found in Lush Caves."
-	]
+	quest.2A000000000000E4.quest_desc: ["Vanilla — Pink Leucistic axolotl found in Lush Caves."]
 	quest.2A000000000000E5.title: "Wild Axolotl Bucket"
-	quest.2A000000000000E5.quest_desc: [
-		"Vanilla — Brown Wild axolotl found in Lush Caves."
-	]
+	quest.2A000000000000E5.quest_desc: ["Vanilla — Brown Wild axolotl found in Lush Caves."]
 	quest.2A000000000000E6.title: "Gold Axolotl Bucket"
-	quest.2A000000000000E6.quest_desc: [
-		"Vanilla — Golden axolotl found in Lush Caves."
-	]
+	quest.2A000000000000E6.quest_desc: ["Vanilla — Golden axolotl found in Lush Caves."]
 	quest.2A000000000000E7.title: "Cyan Axolotl Bucket"
-	quest.2A000000000000E7.quest_desc: [
-		"Vanilla — Cyan axolotl found in Lush Caves."
-	]
+	quest.2A000000000000E7.quest_desc: ["Vanilla — Cyan axolotl found in Lush Caves."]
 	quest.2A000000000000E8.title: "Blue Axolotl Bucket"
-	quest.2A000000000000E8.quest_desc: [
-		"Vanilla — Ultra-rare Blue axolotl (1/1200 breeding chance!)."
-	]
+	quest.2A000000000000E8.quest_desc: ["Vanilla — Ultra-rare Blue axolotl (1/1200 breeding chance!)."]
 	quest.2A000000000000E9.title: "Lucia Axolotl Bucket"
-	quest.2A000000000000E9.quest_desc: [
-		"More Axolotl Variants — Rare Lucia variant."
-	]
+	quest.2A000000000000E9.quest_desc: ["More Axolotl Variants — Rare Lucia variant."]
 	quest.2A000000000000EA.title: "Wilder Axolotl Bucket"
-	quest.2A000000000000EA.quest_desc: [
-		"More Axolotl Variants — Rare Wilder variant."
-	]
+	quest.2A000000000000EA.quest_desc: ["More Axolotl Variants — Rare Wilder variant."]
 	quest.2A000000000000EB.title: "Golden Axolotl Bucket"
-	quest.2A000000000000EB.quest_desc: [
-		"More Axolotl Variants — Rare Golden variant."
-	]
+	quest.2A000000000000EB.quest_desc: ["More Axolotl Variants — Rare Golden variant."]
 	quest.2A000000000000EC.title: "Green Axolotl Bucket"
-	quest.2A000000000000EC.quest_desc: [
-		"More Axolotl Variants — Rare Green variant."
-	]
+	quest.2A000000000000EC.quest_desc: ["More Axolotl Variants — Rare Green variant."]
 	quest.2A000000000000ED.title: "Black Axolotl Bucket"
-	quest.2A000000000000ED.quest_desc: [
-		"More Axolotl Variants — Rare Black variant."
-	]
+	quest.2A000000000000ED.quest_desc: ["More Axolotl Variants — Rare Black variant."]
 	quest.2A000000000000EE.title: "Red Axolotl Bucket"
-	quest.2A000000000000EE.quest_desc: [
-		"More Axolotl Variants — Rare Red variant."
-	]
+	quest.2A000000000000EE.quest_desc: ["More Axolotl Variants — Rare Red variant."]
 	quest.2A000000000000EF.title: "White Axolotl Bucket"
-	quest.2A000000000000EF.quest_desc: [
-		"More Axolotl Variants — Rare White variant."
-	]
+	quest.2A000000000000EF.quest_desc: ["More Axolotl Variants — Rare White variant."]
 	quest.2A000000000000F0.title: "Cyanide Axolotl Bucket"
-	quest.2A000000000000F0.quest_desc: [
-		"More Axolotl Variants — Rare Cyanide variant."
-	]
+	quest.2A000000000000F0.quest_desc: ["More Axolotl Variants — Rare Cyanide variant."]
 	quest.2A000000000000F1.title: "Glowxolotl Bucket"
-	quest.2A000000000000F1.quest_desc: [
-		"More Axolotl Variants — Rare bioluminescent Glowxolotl variant."
-	]
+	quest.2A000000000000F1.quest_desc: ["More Axolotl Variants — Rare bioluminescent Glowxolotl variant."]
 	quest.2A000000000000F2.title: "Sculk Axolotl Bucket"
-	quest.2A000000000000F2.quest_desc: [
-		"More Axolotl Variants — Rare Deep Dark Sculk axolotl variant."
-	]
+	quest.2A000000000000F2.quest_desc: ["More Axolotl Variants — Rare Deep Dark Sculk axolotl variant."]
 	quest.2A000000000000F3.title: "Squid"
-	quest.2A000000000000F3.quest_desc: [
-		"Vanilla — Oceans \\& rivers."
-	]
+	quest.2A000000000000F3.quest_desc: ["Vanilla — Oceans \\& rivers."]
 	quest.2A000000000000F4.title: "Glow Squid"
-	quest.2A000000000000F4.quest_desc: [
-		"Vanilla — Dark underwater caves."
-	]
+	quest.2A000000000000F4.quest_desc: ["Vanilla — Dark underwater caves."]
 	quest.2A000000000000F5.title: "Dolphin"
-	quest.2A000000000000F5.quest_desc: [
-		"Vanilla — Oceans."
-	]
+	quest.2A000000000000F5.quest_desc: ["Vanilla — Oceans."]
 	quest.2A000000000000F6.title: "Axolotl"
-	quest.2A000000000000F6.quest_desc: [
-		"Vanilla — Lush caves."
-	]
+	quest.2A000000000000F6.quest_desc: ["Vanilla — Lush caves."]
 	quest.2A000000000000F7.title: "Cod"
-	quest.2A000000000000F7.quest_desc: [
-		"Vanilla — Cold \\& temperate oceans."
-	]
+	quest.2A000000000000F7.quest_desc: ["Vanilla — Cold \\& temperate oceans."]
 	quest.2A000000000000F8.title: "Salmon"
-	quest.2A000000000000F8.quest_desc: [
-		"Vanilla — Rivers \\& cold oceans."
-	]
+	quest.2A000000000000F8.quest_desc: ["Vanilla — Rivers \\& cold oceans."]
 	quest.2A000000000000F9.title: "Pufferfish"
-	quest.2A000000000000F9.quest_desc: [
-		"Vanilla — Warm oceans."
-	]
+	quest.2A000000000000F9.quest_desc: ["Vanilla — Warm oceans."]
 	quest.2A000000000000FA.title: "Tropical Fish"
-	quest.2A000000000000FA.quest_desc: [
-		"Vanilla — Warm oceans \\& lush caves."
-	]
+	quest.2A000000000000FA.quest_desc: ["Vanilla — Warm oceans \\& lush caves."]
 	quest.2A000000000000FB.title: "Whale"
-	quest.2A000000000000FB.quest_desc: [
-		"Naturalist — Deep oceans."
-	]
+	quest.2A000000000000FB.quest_desc: ["Naturalist — Deep oceans."]
 	quest.2A000000000000FC.title: "Bass"
-	quest.2A000000000000FC.quest_desc: [
-		"Naturalist — Rivers \\& lakes."
-	]
+	quest.2A000000000000FC.quest_desc: ["Naturalist — Rivers \\& lakes."]
 	quest.2A000000000000FD.title: "Clam"
-	quest.2A000000000000FD.quest_desc: [
-		"Naturalist — Ocean \\& river beds."
-	]
+	quest.2A000000000000FD.quest_desc: ["Naturalist — Ocean \\& river beds."]
 	quest.2A000000000000FE.title: "Orca"
-	quest.2A000000000000FE.quest_desc: [
-		"Alex's Mobs — Cold oceans."
-	]
+	quest.2A000000000000FE.quest_desc: ["Alex's Mobs — Cold oceans."]
 	quest.2A000000000000FF.title: "Cachalot Whale"
-	quest.2A000000000000FF.quest_desc: [
-		"Alex's Mobs — Deep oceans."
-	]
+	quest.2A000000000000FF.quest_desc: ["Alex's Mobs — Deep oceans."]
 	quest.2A00000000000100.title: "Giant Squid"
-	quest.2A00000000000100.quest_desc: [
-		"Alex's Mobs — Deep oceans."
-	]
+	quest.2A00000000000100.quest_desc: ["Alex's Mobs — Deep oceans."]
 	quest.2A00000000000101.title: "Blobfish"
-	quest.2A00000000000101.quest_desc: [
-		"Alex's Mobs — Deep ocean trenches."
-	]
+	quest.2A00000000000101.quest_desc: ["Alex's Mobs — Deep ocean trenches."]
 	quest.2A00000000000102.title: "Catfish"
-	quest.2A00000000000102.quest_desc: [
-		"Alex's Mobs — Rivers \\& swamps."
-	]
+	quest.2A00000000000102.quest_desc: ["Alex's Mobs — Rivers \\& swamps."]
 	quest.2A00000000000103.title: "Comb Jelly (AM)"
-	quest.2A00000000000103.quest_desc: [
-		"Alex's Mobs — Frozen oceans."
-	]
+	quest.2A00000000000103.quest_desc: ["Alex's Mobs — Frozen oceans."]
 	quest.2A00000000000104.title: "Cosmic Cod"
-	quest.2A00000000000104.quest_desc: [
-		"Alex's Mobs — The End."
-	]
+	quest.2A00000000000104.quest_desc: ["Alex's Mobs — The End."]
 	quest.2A00000000000105.title: "Devil's Hole Pupfish"
-	quest.2A00000000000105.quest_desc: [
-		"Alex's Mobs — Desert springs."
-	]
+	quest.2A00000000000105.quest_desc: ["Alex's Mobs — Desert springs."]
 	quest.2A00000000000106.title: "Flying Fish"
-	quest.2A00000000000106.quest_desc: [
-		"Alex's Mobs — Warm oceans."
-	]
+	quest.2A00000000000106.quest_desc: ["Alex's Mobs — Warm oceans."]
 	quest.2A00000000000107.title: "Frilled Shark"
-	quest.2A00000000000107.quest_desc: [
-		"Alex's Mobs — Deep oceans."
-	]
+	quest.2A00000000000107.quest_desc: ["Alex's Mobs — Deep oceans."]
 	quest.2A00000000000108.title: "Hammerhead Shark"
-	quest.2A00000000000108.quest_desc: [
-		"Alex's Mobs — Warm oceans."
-	]
+	quest.2A00000000000108.quest_desc: ["Alex's Mobs — Warm oceans."]
 	quest.2A00000000000109.title: "Lobster"
-	quest.2A00000000000109.quest_desc: [
-		"Alex's Mobs — Beaches \\& coasts."
-	]
+	quest.2A00000000000109.quest_desc: ["Alex's Mobs — Beaches \\& coasts."]
 	quest.2A0000000000010A.title: "Skelewag"
-	quest.2A0000000000010A.quest_desc: [
-		"Alex's Mobs — Shipwrecks."
-	]
+	quest.2A0000000000010A.quest_desc: ["Alex's Mobs — Shipwrecks."]
 	quest.2A0000000000010B.title: "Triops"
-	quest.2A0000000000010B.quest_desc: [
-		"Alex's Mobs — Desert pools."
-	]
+	quest.2A0000000000010B.quest_desc: ["Alex's Mobs — Desert pools."]
 	quest.2A0000000000010C.title: "Dumbo Octopus"
-	quest.2A0000000000010C.quest_desc: [
-		"Critters \\& Companions — Deep oceans."
-	]
+	quest.2A0000000000010C.quest_desc: ["Critters \\& Companions — Deep oceans."]
 	quest.2A0000000000010D.title: "Koi Fish"
-	quest.2A0000000000010D.quest_desc: [
-		"Critters \\& Companions — Rivers \\& ponds."
-	]
+	quest.2A0000000000010D.quest_desc: ["Critters \\& Companions — Rivers \\& ponds."]
 	quest.2A0000000000010E.title: "Sea Bunny"
-	quest.2A0000000000010E.quest_desc: [
-		"Critters \\& Companions — Oceans."
-	]
+	quest.2A0000000000010E.quest_desc: ["Critters \\& Companions — Oceans."]
 	quest.2A0000000000010F.title: "Nautilus (UA)"
-	quest.2A0000000000010F.quest_desc: [
-		"Upgrade Aquatic — Deep oceans."
-	]
+	quest.2A0000000000010F.quest_desc: ["Upgrade Aquatic — Deep oceans."]
 	quest.2A00000000000110.title: "Perch"
-	quest.2A00000000000110.quest_desc: [
-		"Upgrade Aquatic — Rivers \\& swamps."
-	]
+	quest.2A00000000000110.quest_desc: ["Upgrade Aquatic — Rivers \\& swamps."]
 	quest.2A00000000000111.title: "Pike"
-	quest.2A00000000000111.quest_desc: [
-		"Upgrade Aquatic — Rivers \\& swamps."
-	]
+	quest.2A00000000000111.quest_desc: ["Upgrade Aquatic — Rivers \\& swamps."]
 	quest.2A00000000000112.title: "Thrasher"
-	quest.2A00000000000112.quest_desc: [
-		"Upgrade Aquatic — Cold deep oceans."
-	]
+	quest.2A00000000000112.quest_desc: ["Upgrade Aquatic — Cold deep oceans."]
 	quest.2A00000000000113.title: "Great Thrasher"
-	quest.2A00000000000113.quest_desc: [
-		"Upgrade Aquatic — Frozen deep oceans."
-	]
+	quest.2A00000000000113.quest_desc: ["Upgrade Aquatic — Frozen deep oceans."]
 	quest.2A00000000000114.title: "Crab"
-	quest.2A00000000000114.quest_desc: [
-		"Friends\\&Foes — Mangrove swamps \\& beaches."
-	]
+	quest.2A00000000000114.quest_desc: ["Friends\\&Foes — Mangrove swamps \\& beaches."]
 	quest.2A00000000000115.title: "Arrowfish"
-	quest.2A00000000000115.quest_desc: [
-		"Clutter: Bestiary — Oceans."
-	]
+	quest.2A00000000000115.quest_desc: ["Clutter: Bestiary — Oceans."]
 	quest.2A00000000000116.title: "Great White Shark"
-	quest.2A00000000000116.quest_desc: [
-		"Ben's Sharks — Open oceans."
-	]
+	quest.2A00000000000116.quest_desc: ["Ben's Sharks — Open oceans."]
 	quest.2A00000000000117.title: "Whale Shark"
-	quest.2A00000000000117.quest_desc: [
-		"Ben's Sharks — Warm/temperate oceans."
-	]
+	quest.2A00000000000117.quest_desc: ["Ben's Sharks — Warm/temperate oceans."]
 	quest.2A00000000000118.title: "Basking Shark"
-	quest.2A00000000000118.quest_desc: [
-		"Ben's Sharks — Cold oceans."
-	]
+	quest.2A00000000000118.quest_desc: ["Ben's Sharks — Cold oceans."]
 	quest.2A00000000000119.title: "Blacktip Reef Shark"
-	quest.2A00000000000119.quest_desc: [
-		"Ben's Sharks — Coral reefs."
-	]
+	quest.2A00000000000119.quest_desc: ["Ben's Sharks — Coral reefs."]
 	quest.2A0000000000011A.title: "Blue Shark"
-	quest.2A0000000000011A.quest_desc: [
-		"Ben's Sharks — Deep oceans."
-	]
+	quest.2A0000000000011A.quest_desc: ["Ben's Sharks — Deep oceans."]
 	quest.2A0000000000011B.title: "Bonnethead Shark"
-	quest.2A0000000000011B.quest_desc: [
-		"Ben's Sharks — Shallow coasts."
-	]
+	quest.2A0000000000011B.quest_desc: ["Ben's Sharks — Shallow coasts."]
 	quest.2A0000000000011C.title: "Bull Shark"
-	quest.2A0000000000011C.quest_desc: [
-		"Ben's Sharks — Coasts \\& rivers."
-	]
+	quest.2A0000000000011C.quest_desc: ["Ben's Sharks — Coasts \\& rivers."]
 	quest.2A0000000000011D.title: "Cookiecutter Shark"
-	quest.2A0000000000011D.quest_desc: [
-		"Ben's Sharks — Deep oceans."
-	]
+	quest.2A0000000000011D.quest_desc: ["Ben's Sharks — Deep oceans."]
 	quest.2A0000000000011E.title: "Greenland Shark"
-	quest.2A0000000000011E.quest_desc: [
-		"Ben's Sharks — Frozen oceans."
-	]
+	quest.2A0000000000011E.quest_desc: ["Ben's Sharks — Frozen oceans."]
 	quest.2A0000000000011F.title: "Lemon Shark"
-	quest.2A0000000000011F.quest_desc: [
-		"Ben's Sharks — Warm coasts."
-	]
+	quest.2A0000000000011F.quest_desc: ["Ben's Sharks — Warm coasts."]
 	quest.2A00000000000120.title: "Mako Shark"
-	quest.2A00000000000120.quest_desc: [
-		"Ben's Sharks — Open oceans."
-	]
+	quest.2A00000000000120.quest_desc: ["Ben's Sharks — Open oceans."]
 	quest.2A00000000000121.title: "Megalodon"
-	quest.2A00000000000121.quest_desc: [
-		"Ben's Sharks — Rare deep ocean titan."
-	]
+	quest.2A00000000000121.quest_desc: ["Ben's Sharks — Rare deep ocean titan."]
 	quest.2A00000000000122.title: "Tiger Shark"
-	quest.2A00000000000122.quest_desc: [
-		"Ben's Sharks — Warm oceans."
-	]
+	quest.2A00000000000122.quest_desc: ["Ben's Sharks — Warm oceans."]
 	quest.2A00000000000123.title: "Oceanic Whitetip Shark"
-	quest.2A00000000000123.quest_desc: [
-		"Ben's Sharks — Deep oceans."
-	]
+	quest.2A00000000000123.quest_desc: ["Ben's Sharks — Deep oceans."]
 	quest.2A00000000000124.title: "Barracuda"
-	quest.2A00000000000124.quest_desc: [
-		"Ben's Sharks — Warm oceans."
-	]
+	quest.2A00000000000124.quest_desc: ["Ben's Sharks — Warm oceans."]
 	quest.2A00000000000125.title: "Axodile"
-	quest.2A00000000000125.quest_desc: [
-		"Ben's Sharks — Lush/swamp waters."
-	]
+	quest.2A00000000000125.quest_desc: ["Ben's Sharks — Lush/swamp waters."]
 	quest.2A00000000000126.title: "Greater Axodile"
-	quest.2A00000000000126.quest_desc: [
-		"Ben's Sharks — Rare Axodile."
-	]
+	quest.2A00000000000126.quest_desc: ["Ben's Sharks — Rare Axodile."]
 	quest.2A00000000000127.title: "Pilot Fish"
-	quest.2A00000000000127.quest_desc: [
-		"Ben's Sharks — Swims near sharks."
-	]
+	quest.2A00000000000127.quest_desc: ["Ben's Sharks — Swims near sharks."]
 	quest.2A00000000000128.title: "Remora"
-	quest.2A00000000000128.quest_desc: [
-		"Ben's Sharks — Swims near sharks."
-	]
+	quest.2A00000000000128.quest_desc: ["Ben's Sharks — Swims near sharks."]
 	quest.2A00000000000129.title: "Krill"
-	quest.2A00000000000129.quest_desc: [
-		"Ben's Sharks — Cold ocean swarms."
-	]
+	quest.2A00000000000129.quest_desc: ["Ben's Sharks — Cold ocean swarms."]
 	quest.2A0000000000012A.title: "Thalassoger"
-	quest.2A0000000000012A.quest_desc: [
-		"Ben's Sharks — Deep sea."
-	]
+	quest.2A0000000000012A.quest_desc: ["Ben's Sharks — Deep sea."]
 	quest.2A0000000000012B.title: "Goblin Shark"
-	quest.2A0000000000012B.quest_desc: [
-		"Hybrid Aquatic — Deep trenches."
-	]
+	quest.2A0000000000012B.quest_desc: ["Hybrid Aquatic — Deep trenches."]
 	quest.2A0000000000012C.title: "Hound Shark"
-	quest.2A0000000000012C.quest_desc: [
-		"Hybrid Aquatic — Temperate coasts."
-	]
+	quest.2A0000000000012C.quest_desc: ["Hybrid Aquatic — Temperate coasts."]
 	quest.2A0000000000012D.title: "Lantern Shark"
-	quest.2A0000000000012D.quest_desc: [
-		"Hybrid Aquatic — Bioluminescent deep sea."
-	]
+	quest.2A0000000000012D.quest_desc: ["Hybrid Aquatic — Bioluminescent deep sea."]
 	quest.2A0000000000012E.title: "Sand Tiger Shark"
-	quest.2A0000000000012E.quest_desc: [
-		"Hybrid Aquatic — Coasts \\& reefs."
-	]
+	quest.2A0000000000012E.quest_desc: ["Hybrid Aquatic — Coasts \\& reefs."]
 	quest.2A0000000000012F.title: "Sixgill Shark"
-	quest.2A0000000000012F.quest_desc: [
-		"Hybrid Aquatic — Deep oceans."
-	]
+	quest.2A0000000000012F.quest_desc: ["Hybrid Aquatic — Deep oceans."]
 	quest.2A00000000000130.title: "Sleeper Shark"
-	quest.2A00000000000130.quest_desc: [
-		"Hybrid Aquatic — Cold deep oceans."
-	]
+	quest.2A00000000000130.quest_desc: ["Hybrid Aquatic — Cold deep oceans."]
 	quest.2A00000000000131.title: "Thresher Shark"
-	quest.2A00000000000131.quest_desc: [
-		"Hybrid Aquatic — Open oceans."
-	]
+	quest.2A00000000000131.quest_desc: ["Hybrid Aquatic — Open oceans."]
 	quest.2A00000000000132.title: "Arrow Squid"
-	quest.2A00000000000132.quest_desc: [
-		"Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."
-	]
+	quest.2A00000000000132.quest_desc: ["Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."]
 	quest.2A00000000000133.title: "Barrel Jellyfish"
-	quest.2A00000000000133.quest_desc: [
-		"Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."
-	]
+	quest.2A00000000000133.quest_desc: ["Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."]
 	quest.2A00000000000134.title: "Big Red Jellyfish"
-	quest.2A00000000000134.quest_desc: [
-		"Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."
-	]
+	quest.2A00000000000134.quest_desc: ["Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."]
 	quest.2A00000000000135.title: "Blue Jellyfish"
-	quest.2A00000000000135.quest_desc: [
-		"Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."
-	]
+	quest.2A00000000000135.quest_desc: ["Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."]
 	quest.2A00000000000136.title: "Box Jellyfish"
-	quest.2A00000000000136.quest_desc: [
-		"Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."
-	]
+	quest.2A00000000000136.quest_desc: ["Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."]
 	quest.2A00000000000137.title: "Cepheidae Jellyfish"
-	quest.2A00000000000137.quest_desc: [
-		"Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."
-	]
+	quest.2A00000000000137.quest_desc: ["Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."]
 	quest.2A00000000000138.title: "Colossal Squid"
-	quest.2A00000000000138.quest_desc: [
-		"Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."
-	]
+	quest.2A00000000000138.quest_desc: ["Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."]
 	quest.2A00000000000139.title: "Comb Jelly"
-	quest.2A00000000000139.quest_desc: [
-		"Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."
-	]
+	quest.2A00000000000139.quest_desc: ["Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."]
 	quest.2A0000000000013A.title: "Cosmic Jellyfish"
-	quest.2A0000000000013A.quest_desc: [
-		"Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."
-	]
+	quest.2A0000000000013A.quest_desc: ["Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."]
 	quest.2A0000000000013B.title: "Crown Jellyfish"
-	quest.2A0000000000013B.quest_desc: [
-		"Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."
-	]
+	quest.2A0000000000013B.quest_desc: ["Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."]
 	quest.2A0000000000013C.title: "Cuttlefish"
-	quest.2A0000000000013C.quest_desc: [
-		"Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."
-	]
+	quest.2A0000000000013C.quest_desc: ["Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."]
 	quest.2A0000000000013D.title: "Dugong"
-	quest.2A0000000000013D.quest_desc: [
-		"Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."
-	]
+	quest.2A0000000000013D.quest_desc: ["Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."]
 	quest.2A0000000000013E.title: "Firefly Squid"
-	quest.2A0000000000013E.quest_desc: [
-		"Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."
-	]
+	quest.2A0000000000013E.quest_desc: ["Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."]
 	quest.2A0000000000013F.title: "Firework Jellyfish"
-	quest.2A0000000000013F.quest_desc: [
-		"Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."
-	]
+	quest.2A0000000000013F.quest_desc: ["Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."]
 	quest.2A00000000000140.title: "Lion's Mane Jellyfish"
-	quest.2A00000000000140.quest_desc: [
-		"Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."
-	]
+	quest.2A00000000000140.quest_desc: ["Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."]
 	quest.2A00000000000141.title: "Manatee"
-	quest.2A00000000000141.quest_desc: [
-		"Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."
-	]
+	quest.2A00000000000141.quest_desc: ["Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."]
 	quest.2A00000000000142.title: "Manta Ray"
-	quest.2A00000000000142.quest_desc: [
-		"Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."
-	]
+	quest.2A00000000000142.quest_desc: ["Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."]
 	quest.2A00000000000143.title: "Mauve Stinger"
-	quest.2A00000000000143.quest_desc: [
-		"Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."
-	]
+	quest.2A00000000000143.quest_desc: ["Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."]
 	quest.2A00000000000144.title: "Moon Jellyfish"
-	quest.2A00000000000144.quest_desc: [
-		"Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."
-	]
+	quest.2A00000000000144.quest_desc: ["Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."]
 	quest.2A00000000000145.title: "Nomura Jellyfish"
-	quest.2A00000000000145.quest_desc: [
-		"Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."
-	]
+	quest.2A00000000000145.quest_desc: ["Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."]
 	quest.2A00000000000146.title: "Octopus"
-	quest.2A00000000000146.quest_desc: [
-		"Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."
-	]
+	quest.2A00000000000146.quest_desc: ["Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."]
 	quest.2A00000000000147.title: "Sea Nettle"
-	quest.2A00000000000147.quest_desc: [
-		"Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."
-	]
+	quest.2A00000000000147.quest_desc: ["Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."]
 	quest.2A00000000000148.title: "Stingray"
-	quest.2A00000000000148.quest_desc: [
-		"Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."
-	]
+	quest.2A00000000000148.quest_desc: ["Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."]
 	quest.2A00000000000149.title: "Umbrella Octopus"
-	quest.2A00000000000149.quest_desc: [
-		"Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."
-	]
+	quest.2A00000000000149.quest_desc: ["Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."]
 	quest.2A0000000000014A.title: "Vampire Squid"
-	quest.2A0000000000014A.quest_desc: [
-		"Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."
-	]
+	quest.2A0000000000014A.quest_desc: ["Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."]
 	quest.2A0000000000014B.title: "Argonaut"
-	quest.2A0000000000014B.quest_desc: [
-		"Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."
-	]
+	quest.2A0000000000014B.quest_desc: ["Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."]
 	quest.2A0000000000014C.title: "Beakling"
-	quest.2A0000000000014C.quest_desc: [
-		"Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."
-	]
+	quest.2A0000000000014C.quest_desc: ["Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."]
 	quest.2A0000000000014D.title: "Coconut Crab"
-	quest.2A0000000000014D.quest_desc: [
-		"Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."
-	]
+	quest.2A0000000000014D.quest_desc: ["Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."]
 	quest.2A0000000000014E.title: "Crayfish"
-	quest.2A0000000000014E.quest_desc: [
-		"Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."
-	]
+	quest.2A0000000000014E.quest_desc: ["Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."]
 	quest.2A0000000000014F.title: "Decorator Crab"
-	quest.2A0000000000014F.quest_desc: [
-		"Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."
-	]
+	quest.2A0000000000014F.quest_desc: ["Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."]
 	quest.2A00000000000150.title: "Dungeness Crab"
-	quest.2A00000000000150.quest_desc: [
-		"Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."
-	]
+	quest.2A00000000000150.quest_desc: ["Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."]
 	quest.2A00000000000151.title: "Fiddler Crab"
-	quest.2A00000000000151.quest_desc: [
-		"Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."
-	]
+	quest.2A00000000000151.quest_desc: ["Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."]
 	quest.2A00000000000152.title: "Flower Crab"
-	quest.2A00000000000152.quest_desc: [
-		"Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."
-	]
+	quest.2A00000000000152.quest_desc: ["Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."]
 	quest.2A00000000000153.title: "Ghost Crab"
-	quest.2A00000000000153.quest_desc: [
-		"Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."
-	]
+	quest.2A00000000000153.quest_desc: ["Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."]
 	quest.2A00000000000154.title: "Giant Isopod"
-	quest.2A00000000000154.quest_desc: [
-		"Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."
-	]
+	quest.2A00000000000154.quest_desc: ["Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."]
 	quest.2A00000000000155.title: "Hermit Crab"
-	quest.2A00000000000155.quest_desc: [
-		"Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."
-	]
+	quest.2A00000000000155.quest_desc: ["Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."]
 	quest.2A00000000000156.title: "Horseshoe Crab"
-	quest.2A00000000000156.quest_desc: [
-		"Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."
-	]
+	quest.2A00000000000156.quest_desc: ["Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."]
 	quest.2A00000000000157.title: "Karcinogen"
-	quest.2A00000000000157.quest_desc: [
-		"Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."
-	]
+	quest.2A00000000000157.quest_desc: ["Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."]
 	quest.2A00000000000158.title: "Karcinoma"
-	quest.2A00000000000158.quest_desc: [
-		"Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."
-	]
+	quest.2A00000000000158.quest_desc: ["Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."]
 	quest.2A00000000000159.title: "Karkinos"
-	quest.2A00000000000159.quest_desc: [
-		"Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."
-	]
+	quest.2A00000000000159.quest_desc: ["Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."]
 	quest.2A0000000000015A.title: "Lightfoot Crab"
-	quest.2A0000000000015A.quest_desc: [
-		"Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."
-	]
+	quest.2A0000000000015A.quest_desc: ["Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."]
 	quest.2A0000000000015B.title: "Nautilus"
-	quest.2A0000000000015B.quest_desc: [
-		"Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."
-	]
+	quest.2A0000000000015B.quest_desc: ["Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."]
 	quest.2A0000000000015C.title: "Scalyfoot Snail"
-	quest.2A0000000000015C.quest_desc: [
-		"Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."
-	]
+	quest.2A0000000000015C.quest_desc: ["Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."]
 	quest.2A0000000000015D.title: "Sea Angel"
-	quest.2A0000000000015D.quest_desc: [
-		"Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."
-	]
+	quest.2A0000000000015D.quest_desc: ["Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."]
 	quest.2A0000000000015E.title: "Sea Cucumber"
-	quest.2A0000000000015E.quest_desc: [
-		"Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."
-	]
+	quest.2A0000000000015E.quest_desc: ["Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."]
 	quest.2A0000000000015F.title: "Sea Slug"
-	quest.2A0000000000015F.quest_desc: [
-		"Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."
-	]
+	quest.2A0000000000015F.quest_desc: ["Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."]
 	quest.2A00000000000160.title: "Sea Urchin"
-	quest.2A00000000000160.quest_desc: [
-		"Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."
-	]
+	quest.2A00000000000160.quest_desc: ["Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."]
 	quest.2A00000000000161.title: "Seadragon"
-	quest.2A00000000000161.quest_desc: [
-		"Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."
-	]
+	quest.2A00000000000161.quest_desc: ["Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."]
 	quest.2A00000000000162.title: "Seahorse"
-	quest.2A00000000000162.quest_desc: [
-		"Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."
-	]
+	quest.2A00000000000162.quest_desc: ["Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."]
 	quest.2A00000000000163.title: "Shell Beast"
-	quest.2A00000000000163.quest_desc: [
-		"Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."
-	]
+	quest.2A00000000000163.quest_desc: ["Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."]
 	quest.2A00000000000164.title: "Shrimp"
-	quest.2A00000000000164.quest_desc: [
-		"Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."
-	]
+	quest.2A00000000000164.quest_desc: ["Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."]
 	quest.2A00000000000165.title: "Snailfish"
-	quest.2A00000000000165.quest_desc: [
-		"Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."
-	]
+	quest.2A00000000000165.quest_desc: ["Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."]
 	quest.2A00000000000166.title: "Spider Crab"
-	quest.2A00000000000166.quest_desc: [
-		"Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."
-	]
+	quest.2A00000000000166.quest_desc: ["Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."]
 	quest.2A00000000000167.title: "Starfish"
-	quest.2A00000000000167.quest_desc: [
-		"Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."
-	]
+	quest.2A00000000000167.quest_desc: ["Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."]
 	quest.2A00000000000168.title: "Vampire Crab"
-	quest.2A00000000000168.quest_desc: [
-		"Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."
-	]
+	quest.2A00000000000168.quest_desc: ["Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."]
 	quest.2A00000000000169.title: "Yeti Crab"
-	quest.2A00000000000169.quest_desc: [
-		"Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."
-	]
+	quest.2A00000000000169.quest_desc: ["Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."]
 	quest.2A0000000000016A.title: "African Butterflyfish"
-	quest.2A0000000000016A.quest_desc: [
-		"Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."
-	]
+	quest.2A0000000000016A.quest_desc: ["Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."]
 	quest.2A0000000000016B.title: "Anglerfish"
-	quest.2A0000000000016B.quest_desc: [
-		"Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."
-	]
+	quest.2A0000000000016B.quest_desc: ["Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."]
 	quest.2A0000000000016C.title: "Barreleye"
-	quest.2A0000000000016C.quest_desc: [
-		"Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."
-	]
+	quest.2A0000000000016C.quest_desc: ["Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."]
 	quest.2A0000000000016D.title: "Betta"
-	quest.2A0000000000016D.quest_desc: [
-		"Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."
-	]
+	quest.2A0000000000016D.quest_desc: ["Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."]
 	quest.2A0000000000016E.title: "Blowfish"
-	quest.2A0000000000016E.quest_desc: [
-		"Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."
-	]
+	quest.2A0000000000016E.quest_desc: ["Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."]
 	quest.2A0000000000016F.title: "Boxfish"
-	quest.2A0000000000016F.quest_desc: [
-		"Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."
-	]
+	quest.2A0000000000016F.quest_desc: ["Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."]
 	quest.2A00000000000170.title: "Carp"
-	quest.2A00000000000170.quest_desc: [
-		"Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."
-	]
+	quest.2A00000000000170.quest_desc: ["Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."]
 	quest.2A00000000000171.title: "Cichlid"
-	quest.2A00000000000171.quest_desc: [
-		"Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."
-	]
+	quest.2A00000000000171.quest_desc: ["Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."]
 	quest.2A00000000000172.title: "Clownfish"
-	quest.2A00000000000172.quest_desc: [
-		"Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."
-	]
+	quest.2A00000000000172.quest_desc: ["Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."]
 	quest.2A00000000000173.title: "Coelacanth"
-	quest.2A00000000000173.quest_desc: [
-		"Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."
-	]
+	quest.2A00000000000173.quest_desc: ["Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."]
 	quest.2A00000000000174.title: "Corydora"
-	quest.2A00000000000174.quest_desc: [
-		"Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."
-	]
+	quest.2A00000000000174.quest_desc: ["Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."]
 	quest.2A00000000000175.title: "Damselfish"
-	quest.2A00000000000175.quest_desc: [
-		"Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."
-	]
+	quest.2A00000000000175.quest_desc: ["Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."]
 	quest.2A00000000000176.title: "Danio"
-	quest.2A00000000000176.quest_desc: [
-		"Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."
-	]
+	quest.2A00000000000176.quest_desc: ["Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."]
 	quest.2A00000000000177.title: "Discus"
-	quest.2A00000000000177.quest_desc: [
-		"Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."
-	]
+	quest.2A00000000000177.quest_desc: ["Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."]
 	quest.2A00000000000178.title: "Dragonfish"
-	quest.2A00000000000178.quest_desc: [
-		"Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."
-	]
+	quest.2A00000000000178.quest_desc: ["Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."]
 	quest.2A00000000000179.title: "Fangtooth"
-	quest.2A00000000000179.quest_desc: [
-		"Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."
-	]
+	quest.2A00000000000179.quest_desc: ["Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."]
 	quest.2A0000000000017A.title: "Flashlight Fish"
-	quest.2A0000000000017A.quest_desc: [
-		"Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."
-	]
+	quest.2A0000000000017A.quest_desc: ["Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."]
 	quest.2A0000000000017B.title: "Garden Eel"
-	quest.2A0000000000017B.quest_desc: [
-		"Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."
-	]
+	quest.2A0000000000017B.quest_desc: ["Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."]
 	quest.2A0000000000017C.title: "Golden Dorado"
-	quest.2A0000000000017C.quest_desc: [
-		"Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."
-	]
+	quest.2A0000000000017C.quest_desc: ["Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."]
 	quest.2A0000000000017D.title: "Goldfish"
-	quest.2A0000000000017D.quest_desc: [
-		"Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."
-	]
+	quest.2A0000000000017D.quest_desc: ["Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."]
 	quest.2A0000000000017E.title: "Gourami"
-	quest.2A0000000000017E.quest_desc: [
-		"Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."
-	]
+	quest.2A0000000000017E.quest_desc: ["Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."]
 	quest.2A0000000000017F.title: "Hagfish"
-	quest.2A0000000000017F.quest_desc: [
-		"Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."
-	]
+	quest.2A0000000000017F.quest_desc: ["Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."]
 	quest.2A00000000000180.title: "Hatchetfish"
-	quest.2A00000000000180.quest_desc: [
-		"Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."
-	]
+	quest.2A00000000000180.quest_desc: ["Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."]
 	quest.2A00000000000181.title: "Herring"
-	quest.2A00000000000181.quest_desc: [
-		"Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."
-	]
+	quest.2A00000000000181.quest_desc: ["Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."]
 	quest.2A00000000000182.title: "John Dory"
-	quest.2A00000000000182.quest_desc: [
-		"Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."
-	]
+	quest.2A00000000000182.quest_desc: ["Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."]
 	quest.2A00000000000183.title: "Lionfish"
-	quest.2A00000000000183.quest_desc: [
-		"Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."
-	]
+	quest.2A00000000000183.quest_desc: ["Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."]
 	quest.2A00000000000184.title: "Mackerel"
-	quest.2A00000000000184.quest_desc: [
-		"Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."
-	]
+	quest.2A00000000000184.quest_desc: ["Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."]
 	quest.2A00000000000185.title: "Mahi"
-	quest.2A00000000000185.quest_desc: [
-		"Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."
-	]
+	quest.2A00000000000185.quest_desc: ["Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."]
 	quest.2A00000000000186.title: "Moray Eel"
-	quest.2A00000000000186.quest_desc: [
-		"Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."
-	]
+	quest.2A00000000000186.quest_desc: ["Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."]
 	quest.2A00000000000187.title: "Needlefish"
-	quest.2A00000000000187.quest_desc: [
-		"Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."
-	]
+	quest.2A00000000000187.quest_desc: ["Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."]
 	quest.2A00000000000188.title: "Oarfish"
-	quest.2A00000000000188.quest_desc: [
-		"Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."
-	]
+	quest.2A00000000000188.quest_desc: ["Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."]
 	quest.2A00000000000189.title: "Ocean Sunfish"
-	quest.2A00000000000189.quest_desc: [
-		"Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."
-	]
+	quest.2A00000000000189.quest_desc: ["Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."]
 	quest.2A0000000000018A.title: "Opah"
-	quest.2A0000000000018A.quest_desc: [
-		"Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."
-	]
+	quest.2A0000000000018A.quest_desc: ["Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."]
 	quest.2A0000000000018B.title: "Parrotfish"
-	quest.2A0000000000018B.quest_desc: [
-		"Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."
-	]
+	quest.2A0000000000018B.quest_desc: ["Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."]
 	quest.2A0000000000018C.title: "Pearlfish"
-	quest.2A0000000000018C.quest_desc: [
-		"Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."
-	]
+	quest.2A0000000000018C.quest_desc: ["Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."]
 	quest.2A0000000000018D.title: "Piranha"
-	quest.2A0000000000018D.quest_desc: [
-		"Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."
-	]
+	quest.2A0000000000018D.quest_desc: ["Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."]
 	quest.2A0000000000018E.title: "Pleco"
-	quest.2A0000000000018E.quest_desc: [
-		"Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."
-	]
+	quest.2A0000000000018E.quest_desc: ["Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."]
 	quest.2A0000000000018F.title: "Pupfish"
-	quest.2A0000000000018F.quest_desc: [
-		"Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."
-	]
+	quest.2A0000000000018F.quest_desc: ["Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."]
 	quest.2A00000000000190.title: "Ratfish"
-	quest.2A00000000000190.quest_desc: [
-		"Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."
-	]
+	quest.2A00000000000190.quest_desc: ["Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."]
 	quest.2A00000000000191.title: "Rockfish"
-	quest.2A00000000000191.quest_desc: [
-		"Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."
-	]
+	quest.2A00000000000191.quest_desc: ["Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."]
 	quest.2A00000000000192.title: "Sea Bass"
-	quest.2A00000000000192.quest_desc: [
-		"Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."
-	]
+	quest.2A00000000000192.quest_desc: ["Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."]
 	quest.2A00000000000193.title: "Shiner"
-	quest.2A00000000000193.quest_desc: [
-		"Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."
-	]
+	quest.2A00000000000193.quest_desc: ["Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."]
 	quest.2A00000000000194.title: "Slickhead"
-	quest.2A00000000000194.quest_desc: [
-		"Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."
-	]
+	quest.2A00000000000194.quest_desc: ["Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."]
 	quest.2A00000000000195.title: "Squirrelfish"
-	quest.2A00000000000195.quest_desc: [
-		"Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."
-	]
+	quest.2A00000000000195.quest_desc: ["Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."]
 	quest.2A00000000000196.title: "Stonefish"
-	quest.2A00000000000196.quest_desc: [
-		"Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."
-	]
+	quest.2A00000000000196.quest_desc: ["Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."]
 	quest.2A00000000000197.title: "Sunfish"
-	quest.2A00000000000197.quest_desc: [
-		"Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."
-	]
+	quest.2A00000000000197.quest_desc: ["Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."]
 	quest.2A00000000000198.title: "Surgeonfish"
-	quest.2A00000000000198.quest_desc: [
-		"Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."
-	]
+	quest.2A00000000000198.quest_desc: ["Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."]
 	quest.2A00000000000199.title: "Tetra"
-	quest.2A00000000000199.quest_desc: [
-		"Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."
-	]
+	quest.2A00000000000199.quest_desc: ["Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."]
 	quest.2A0000000000019A.title: "Tiger Barb"
-	quest.2A0000000000019A.quest_desc: [
-		"Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."
-	]
+	quest.2A0000000000019A.quest_desc: ["Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."]
 	quest.2A0000000000019B.title: "Trevally"
-	quest.2A0000000000019B.quest_desc: [
-		"Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."
-	]
+	quest.2A0000000000019B.quest_desc: ["Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."]
 	quest.2A0000000000019C.title: "Triggerfish"
-	quest.2A0000000000019C.quest_desc: [
-		"Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."
-	]
+	quest.2A0000000000019C.quest_desc: ["Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."]
 	quest.2A0000000000019D.title: "Tripod Fish"
-	quest.2A0000000000019D.quest_desc: [
-		"Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."
-	]
+	quest.2A0000000000019D.quest_desc: ["Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."]
 	quest.2A0000000000019E.title: "Trout"
-	quest.2A0000000000019E.quest_desc: [
-		"Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."
-	]
+	quest.2A0000000000019E.quest_desc: ["Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."]
 	quest.2A0000000000019F.title: "Tuna"
-	quest.2A0000000000019F.quest_desc: [
-		"Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."
-	]
+	quest.2A0000000000019F.quest_desc: ["Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."]
 	quest.2A000000000001A0.title: "Viperfish"
-	quest.2A000000000001A0.quest_desc: [
-		"Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."
-	]
+	quest.2A000000000001A0.quest_desc: ["Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."]
 	quest.2A000000000001A1.title: "Wrasse"
-	quest.2A000000000001A1.quest_desc: [
-		"Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."
-	]
+	quest.2A000000000001A1.quest_desc: ["Hybrid Aquatic — Spot in oceans, rivers, or deep trenches."]
+	chapter.1B00000000000001.title: "Mechanical Foundations"
+	chapter.1B00000000000001.chapter_subtitle: ["Master Create 6's Andesite, Copper/Steam, and Brass Ages plus workshop addons."]
+	quest.2B00000000000001.title: "Andesite Alloy"
+	quest.2B00000000000001.quest_desc: ["The backbone of early Create machinery. Craft from Andesite and Iron/Zinc Nuggets."]
+	quest.2B00000000000002.title: "Water Wheel"
+	quest.2B00000000000002.quest_desc: ["Steady, renewable rotational power from flowing water."]
+	quest.2B00000000000003.title: "Large Water Wheel"
+	quest.2B00000000000003.quest_desc: ["High-torque water wheel for heavier early factory setups."]
+	quest.2B00000000000004.title: "Mechanical Press"
+	quest.2B00000000000004.quest_desc: ["Unlocks all metal sheets! Diesel Generators' manual hand-hammer is disabled so the Press stays your milestone."]
+	quest.2B00000000000005.title: "Rolling Mill"
+	quest.2B00000000000005.quest_desc: ["Unlocks all metal rods \\& wires! Diesel Generators' wire cutters and Silent Gear's iron rod recipe are disabled."]
+	quest.2B00000000000006.title: "Mechanical Mixer"
+	quest.2B00000000000006.quest_desc: ["Required for mixing Andesite Alloy cheaply, Brass Ingots, food, and potions inside a Basin."]
+	quest.2B00000000000007.title: "Millstone"
+	quest.2B00000000000007.quest_desc: ["Grinds wheat into flour, cobble into gravel, and quartz into Refined Storage silicon."]
+	quest.2B00000000000008.title: "Mechanical Saw"
+	quest.2B00000000000008.quest_desc: ["Automatically fells trees and cuts logs, planks, and stripped wood."]
+	quest.2B00000000000009.title: "Belt Connector"
+	quest.2B00000000000009.quest_desc: ["Link shafts horizontally or diagonally to move items and transmit rotation."]
+	quest.2B0000000000000A.title: "Depot"
+	quest.2B0000000000000A.quest_desc: ["Holds a single stack under Presses, Spouts, Deployers, and Fans."]
+	quest.2B0000000000000B.title: "Windmill Bearing"
+	quest.2B0000000000000B.quest_desc: ["Attach sails or wool blocks for massive, scalable rotational stress capacity."]
+	quest.2B0000000000000C.title: "Engineer's Wrench"
+	quest.2B0000000000000C.quest_desc: ["Rotate, configure, and instantly pick up Create blocks."]
+	quest.2B0000000000000D.title: "Engineer's Goggles"
+	quest.2B0000000000000D.quest_desc: ["Inspect Stress Units, RPM, tank volumes, and machine contents on look."]
+	quest.2B0000000000000E.title: "Encased Fan"
+	quest.2B0000000000000E.quest_desc: ["Bulk washing, blasting, smoking, and haunting items with water, lava, fire, or soul fire."]
+	quest.2B0000000000000F.title: "Chute"
+	quest.2B0000000000000F.quest_desc: ["Simple vertical item hopper that pulls from inventories above."]
+	quest.2B00000000000010.title: "Mechanical Drill"
+	quest.2B00000000000010.quest_desc: ["Breaks blocks for cobble generators, tunnel bores, and quarry contraptions."]
+	quest.2B00000000000011.title: "Copper Casing"
+	quest.2B00000000000011.quest_desc: ["Apply a Copper Ingot to stripped wood to unlock fluid logistics."]
+	quest.2B00000000000012.title: "Fluid Pipe"
+	quest.2B00000000000012.quest_desc: ["Transports water, lava, milk, oil, biofuels, and experience."]
+	quest.2B00000000000013.title: "Mechanical Pump"
+	quest.2B00000000000013.quest_desc: ["Drives fluid direction and pressure along your pipe network."]
+	quest.2B00000000000014.title: "Fluid Tank"
+	quest.2B00000000000014.quest_desc: ["Stackable multiblock fluid storage and the body of every Steam Engine boiler."]
+	quest.2B00000000000015.title: "Steam Engine"
+	quest.2B00000000000015.quest_desc: ["Heat a Fluid Tank filled with water over campfires or Blaze Burners for huge SU!"]
+	quest.2B00000000000016.title: "Spout"
+	quest.2B00000000000016.quest_desc: ["Fills buckets, bottles, and Sequenced Assembly items with fluids."]
+	quest.2B00000000000017.title: "Hose Pulley"
+	quest.2B00000000000017.quest_desc: ["Drains or fills large fluid pools (10,000+ source blocks count as infinite!)."]
+	quest.2B00000000000018.title: "Copper Backtank"
+	quest.2B00000000000018.quest_desc: ["Store pressurized air for diving helmets, Extendo Grips, and your Jetpack upgrade."]
+	quest.2B00000000000019.title: "Item Drain"
+	quest.2B00000000000019.quest_desc: ["Empties fluid containers into pipes or tanks below."]
+	quest.2B0000000000001A.title: "Blaze Burner"
+	quest.2B0000000000001A.quest_desc: ["Right-click a Blaze or Blaze Spawner with an Empty Blaze Burner to heat Basins and boilers."]
+	quest.2B0000000000001B.title: "Brass Ingot"
+	quest.2B0000000000001B.quest_desc: ["Heated-mix Copper and Zinc to unlock Create's smartest machines."]
+	quest.2B0000000000001C.title: "Brass Casing"
+	quest.2B0000000000001C.quest_desc: ["Foundation of Precision Age machinery, Modular Routers, and Refined Storage 2 casings."]
+	quest.2B0000000000001D.title: "Polished Rose Quartz"
+	quest.2B0000000000001D.quest_desc: ["Polish Rose Quartz with shaped Sand Paper (2x2 SS/PP) for Electron Tubes."]
+	quest.2B0000000000001E.title: "Electron Tube"
+	quest.2B0000000000001E.quest_desc: ["Core circuit component across Create, RS2 processors, and Modular Routers."]
+	quest.2B0000000000001F.title: "Precision Mechanism"
+	quest.2B0000000000001F.quest_desc: ["Sequenced Assembly masterpiece — unlocks high-tier Create, aircraft, and RS2 recipes."]
+	quest.2B00000000000020.title: "Deployer"
+	quest.2B00000000000020.quest_desc: ["Automates right-click placement, crafting steps, and Sequenced Assembly lines."]
+	quest.2B00000000000021.title: "Mechanical Crafter"
+	quest.2B00000000000021.quest_desc: ["Connect into oversized crafting grids for Crushing Wheels, RS2 Controller, and airplanes."]
+	quest.2B00000000000022.title: "Crushing Wheel"
+	quest.2B00000000000022.quest_desc: ["High-efficiency ore doubling \\& byproduct extraction (including Silent Gear \\& Meadow ores!)."]
+	quest.2B00000000000023.title: "Brass Funnel"
+	quest.2B00000000000023.quest_desc: ["Filtered, exact-count item input/output for belts and inventories."]
+	quest.2B00000000000024.title: "Smart Chute"
+	quest.2B00000000000024.quest_desc: ["Filtered vertical item mover with stack-size control."]
+	quest.2B00000000000025.title: "Redstone Link"
+	quest.2B00000000000025.quest_desc: ["Wireless redstone signal transmission used in RS2 wireless tech and Modular Routers."]
+	quest.2B00000000000026.title: "Mechanical Arm"
+	quest.2B00000000000026.quest_desc: ["Multi-target robotic arm ideal for feeding Blaze Burners and complex assembly loops."]
+	quest.2B00000000000027.title: "Andesite Chunk Loader"
+	quest.2B00000000000027.quest_desc: ["Create: Power Loader — Keep your starter kinetic plant loaded while rotating."]
+	quest.2B00000000000028.title: "Brass Chunk Loader"
+	quest.2B00000000000028.quest_desc: ["Create: Power Loader — Brass Casing upgrade for configurable 3x3 or 5x5 chunk loading."]
+	quest.2B00000000000029.title: "Six-Way Gearbox"
+	quest.2B00000000000029.quest_desc: ["Create: Connected — Compact rotational splitting in all 6 directions."]
+	quest.2B0000000000002A.title: "Overstress Clutch"
+	quest.2B0000000000002A.quest_desc: ["Create: Connected — Auto-disconnects a branch if your network overstresses."]
+	quest.2B0000000000002B.title: "Item Silo"
+	quest.2B0000000000002B.quest_desc: ["Create: Connected — Vertical alternative to Item Vaults for compact bases."]
+	quest.2B0000000000002C.title: "Fluid Vessel"
+	quest.2B0000000000002C.quest_desc: ["Create: Connected — Horizontal pressurized fluid tank."]
+	quest.2B0000000000002D.title: "Configurable Gearbox"
+	quest.2B0000000000002D.quest_desc: ["Create Encased — Toggle individual gearbox faces on the fly with a Wrench."]
+	quest.2B0000000000002E.title: "Copycat Block"
+	quest.2B0000000000002E.quest_desc: ["Create: Copycats+ — Mimics any block texture for custom factory facades."]
+	quest.2B0000000000002F.title: "Andesite Catwalk"
+	quest.2B0000000000002F.quest_desc: ["Create: Deco — Industrial catwalks, sheet metal, doors, and decals."]
+	quest.2B00000000000030.title: "Nixie Board"
+	quest.2B00000000000030.quest_desc: ["Create: Bits 'n' Bobs — Retro display boards and industrial lamps."]
+	quest.2B00000000000031.title: "Comfort Chair"
+	quest.2B00000000000031.quest_desc: ["Create: Interiors — Cozy seats, chairs, and padded floor tiles for trains and workshops."]
+	quest.2B00000000000032.title: "Metal Escalator Steps"
+	quest.2B00000000000032.quest_desc: ["Create: Escalated — Working mechanical escalators and moving walkways."]
+	quest.2B00000000000033.title: "Organ Windchest"
+	quest.2B00000000000033.quest_desc: ["Create: Pipe Organs — Build playable steam-powered pipe organs!"]
+	quest.2B00000000000034.title: "Pattern Schematic"
+	quest.2B00000000000034.quest_desc: ["Create: Pattern Schematics — Tile repeatable bridge, wall, and tunnel blueprints."]
+	chapter.1B00000000000002.title: "Power, Oil \\& Nuclear Energy"
+	chapter.1B00000000000002.chapter_subtitle: ["Scale from kinetic alternators and biofuels to pumpjacks, diesel engines, and nuclear reactors."]
+	quest.2B00000000000035.title: "Copper Spool"
+	quest.2B00000000000035.quest_desc: ["Wires rolled on the Rolling Mill — links Connectors to move FE."]
+	quest.2B00000000000036.title: "Connector"
+	quest.2B00000000000036.quest_desc: ["Attach to power producers, batteries, and consumers to string overhead wires."]
+	quest.2B00000000000037.title: "Alternator"
+	quest.2B00000000000037.quest_desc: ["Converts rotational energy (SU) directly into Forge Energy (FE)."]
+	quest.2B00000000000038.title: "Modular Accumulator"
+	quest.2B00000000000038.quest_desc: ["Expandable multiblock battery bank — buffer power before running Dimensional RS2!"]
+	quest.2B00000000000039.title: "Electric Motor"
+	quest.2B00000000000039.quest_desc: ["Converts FE back into crisp, speed-controlled rotational SU anywhere."]
+	quest.2B0000000000003A.title: "Tesla Coil"
+	quest.2B0000000000003A.quest_desc: ["Wirelessly charges FE tools, armor, and items placed on a Depot below."]
+	quest.2B0000000000003B.title: "Gold Spool"
+	quest.2B0000000000003B.quest_desc: ["Higher-throughput wiring for mid-tier power grids."]
+	quest.2B0000000000003C.title: "Electrum Spool"
+	quest.2B0000000000003C.quest_desc: ["High-voltage power line wire with generous transfer capacity."]
+	quest.2B0000000000003D.title: "Large Connector"
+	quest.2B0000000000003D.quest_desc: ["High-capacity connector for Alternators, Accumulators, and Diesel plants."]
+	quest.2B0000000000003E.title: "Magnetite Block"
+	quest.2B0000000000003E.quest_desc: ["Create: New Age — Surround a Generator Coil with magnets to generate FE."]
+	quest.2B0000000000003F.title: "Carbon Brushes"
+	quest.2B0000000000003F.quest_desc: ["Pulls generated FE off a spinning Generator Coil."]
+	quest.2B00000000000040.title: "Generator Coil"
+	quest.2B00000000000040.quest_desc: ["Spin inside a ring of Magnets to scale kinetic FE generation far beyond Alternators."]
+	quest.2B00000000000041.title: "Basin Lid"
+	quest.2B00000000000041.quest_desc: ["Seals a Basin to ferment crops into Bioethanol or press seeds into Plant Oil."]
+	quest.2B00000000000042.title: "Plant Oil Bucket"
+	quest.2B00000000000042.quest_desc: ["Combine with Bioethanol to synthesize Biodiesel right on your farm."]
+	quest.2B00000000000043.title: "Bioethanol Bucket"
+	quest.2B00000000000043.quest_desc: ["Ferment pack-unified #createdieselgenerators:fermentable crops for renewable fuel."]
+	quest.2B00000000000044.title: "Bulk Fermenter"
+	quest.2B00000000000044.quest_desc: ["Industrial-scale multiblock fermenter for high-volume biofuel production."]
+	quest.2B00000000000045.title: "Oil Scanner"
+	quest.2B00000000000045.quest_desc: ["Right-click to survey the current chunk for underground Crude Oil deposits."]
+	quest.2B00000000000046.title: "Pumpjack Bearing"
+	quest.2B00000000000046.quest_desc: ["Core rotating hinge of a Crude Oil Pumpjack rig."]
+	quest.2B00000000000047.title: "Pumpjack Head"
+	quest.2B00000000000047.quest_desc: ["Connects down into the oil well via vertical Fluid Pipes."]
+	quest.2B00000000000048.title: "Pumpjack Crank"
+	quest.2B00000000000048.quest_desc: ["Drives the rocking motion of the Pumpjack."]
+	quest.2B00000000000049.title: "Crude Oil Bucket"
+	quest.2B00000000000049.quest_desc: ["Raw oil pumped from the earth — ready for fractional distillation."]
+	quest.2B0000000000004A.title: "Distillation Controller"
+	quest.2B0000000000004A.quest_desc: ["Convert a heated Fluid Tank stack into a Distillation Tower yielding Diesel \\& Gasoline."]
+	quest.2B0000000000004B.title: "Diesel Bucket"
+	quest.2B0000000000004B.quest_desc: ["High-efficiency fuel for Diesel Engines and Immersive Aircraft."]
+	quest.2B0000000000004C.title: "Diesel Engine"
+	quest.2B0000000000004C.quest_desc: ["Compact liquid-fueled rotational engine with massive SU output."]
+	quest.2B0000000000004D.title: "Modular Diesel Engine"
+	quest.2B0000000000004D.quest_desc: ["Stack multiple modules together for scalable power generation."]
+	quest.2B0000000000004E.title: "Huge Diesel Engine"
+	quest.2B0000000000004E.quest_desc: ["Colossal piston engine — pair with an Alternator or New Age Generator Coil for endgame FE!"]
+	quest.2B0000000000004F.title: "Oil Canister"
+	quest.2B0000000000004F.quest_desc: ["Portable fuel drum for refueling Aircraft and storing liquids."]
+	quest.2B00000000000050.title: "Gasoline Bucket"
+	quest.2B00000000000050.quest_desc: ["High-RPM volatile fuel for maximum burst power."]
+	quest.2B00000000000051.title: "Oil Burner"
+	quest.2B00000000000051.quest_desc: ["Burn liquid fuels under Steam Engines or Distillation Towers."]
+	quest.2B00000000000052.title: "Basic Energiser"
+	quest.2B00000000000052.quest_desc: ["Overcharges gold, iron, and diamond with FE to craft New Age magnetic alloys."]
+	quest.2B00000000000053.title: "Redstone Magnet"
+	quest.2B00000000000053.quest_desc: ["First magnetic upgrade over raw Magnetite for stronger Generator Coils."]
+	quest.2B00000000000054.title: "Layered Magnet"
+	quest.2B00000000000054.quest_desc: ["Mid-tier magnet crafted with overcharged Gold and Iron."]
+	quest.2B00000000000055.title: "Fluxuated Magnetite"
+	quest.2B00000000000055.quest_desc: ["High-flux magnet using overcharged Diamonds."]
+	quest.2B00000000000056.title: "Netherite Magnet"
+	quest.2B00000000000056.quest_desc: ["Peak magnetic efficiency for mega Generator Coil power plants."]
+	quest.2B00000000000057.title: "Solar Heating Plate"
+	quest.2B00000000000057.quest_desc: ["Passive daytime heat source to drive Steam Engines via Heat Pipes."]
+	quest.2B00000000000058.title: "Advanced Solar Plate"
+	quest.2B00000000000058.quest_desc: ["Stronger thermal collection for clean daylight boilers."]
+	quest.2B00000000000059.title: "Advanced Energiser"
+	quest.2B00000000000059.quest_desc: ["Faster energising for larger factory setups."]
+	quest.2B0000000000005A.title: "Reinforced Energiser"
+	quest.2B0000000000005A.quest_desc: ["Top-tier high-speed energising station."]
+	quest.2B0000000000005B.title: "Basic Electric Motor"
+	quest.2B0000000000005B.quest_desc: ["Create: New Age — FE-to-SU motor; pair with extensions for higher stress capacity."]
+	quest.2B0000000000005C.title: "Advanced Motor"
+	quest.2B0000000000005C.quest_desc: ["Higher-torque FE motor for heavy Brass Age assembly lines."]
+	quest.2B0000000000005D.title: "Reinforced Motor"
+	quest.2B0000000000005D.quest_desc: ["Endgame FE-driven rotational powerhouse."]
+	quest.2B0000000000005E.title: "Thorium"
+	quest.2B0000000000005E.quest_desc: ["Mine underground Thorium Ore or multiply it with Crushing Wheels to fuel reactors."]
+	quest.2B0000000000005F.title: "Nuclear Fuel"
+	quest.2B0000000000005F.quest_desc: ["Fissile rod fuel — handle safely and keep your reactor properly vented!"]
+	quest.2B00000000000060.title: "Reactor Casing"
+	quest.2B00000000000060.quest_desc: ["Radiation-shielded shell surrounding every reactor structure."]
+	quest.2B00000000000061.title: "Reactor Glass"
+	quest.2B00000000000061.quest_desc: ["Watch your reactor core glow safely from outside."]
+	quest.2B00000000000062.title: "Reactor Rod"
+	quest.2B00000000000062.quest_desc: ["Houses Nuclear Fuel and outputs intense thermal energy."]
+	quest.2B00000000000063.title: "Fuel Acceptor"
+	quest.2B00000000000063.quest_desc: ["Feeds fresh Nuclear Fuel into connected Reactor Rods automatically."]
+	quest.2B00000000000064.title: "Reactor Heat Vent"
+	quest.2B00000000000064.quest_desc: ["Extracts reactor heat safely into Heat Pipes."]
+	quest.2B00000000000065.title: "Heat Pipe"
+	quest.2B00000000000065.quest_desc: ["Conducts thermal energy from reactors or Solar Heating Plates to boilers."]
+	quest.2B00000000000066.title: "Heat Pump"
+	quest.2B00000000000066.quest_desc: ["Actively pushes heat further along long pipe runs."]
+	quest.2B00000000000067.title: "Boiler Heater"
+	quest.2B00000000000067.quest_desc: ["Places directly under Fluid Tanks to boil Steam Engines cleanly off nuclear or solar heat!"]
+	chapter.1B00000000000003.title: "Storage \\& Digital Networks"
+	chapter.1B00000000000003.chapter_subtitle: ["Progress from Sophisticated Storage to Create-gated Refined Storage 2, autocrafting, and dimensional wireless."]
+	quest.2B00000000000068.title: "Barrel"
+	quest.2B00000000000068.quest_desc: ["Sophisticated Barrel — upgradeable, lockable bulk storage. Use Tier Upgrades to promote placed barrels in-world!"]
+	quest.2B00000000000069.title: "Copper Barrel"
+	quest.2B00000000000069.quest_desc: ["Copper-tier barrel with more slots and upgrade capacity."]
+	quest.2B0000000000006A.title: "Iron Barrel"
+	quest.2B0000000000006A.quest_desc: ["Iron-tier barrel with more slots and upgrade capacity."]
+	quest.2B0000000000006B.title: "Gold Barrel"
+	quest.2B0000000000006B.quest_desc: ["Gold-tier barrel with more slots and upgrade capacity."]
+	quest.2B0000000000006C.title: "Diamond Barrel"
+	quest.2B0000000000006C.quest_desc: ["Diamond-tier barrel with more slots and upgrade capacity."]
+	quest.2B0000000000006D.title: "Netherite Barrel"
+	quest.2B0000000000006D.quest_desc: ["Netherite-tier barrel with more slots and upgrade capacity."]
+	quest.2B0000000000006E.title: "Limited Barrel"
+	quest.2B0000000000006E.quest_desc: ["Drawer-style single-item barrel with a big front display (1–4 compartments)."]
+	quest.2B0000000000006F.title: "Packing Tape"
+	quest.2B0000000000006F.quest_desc: ["Tape up a full chest or barrel to move it without spilling its contents."]
+	quest.2B00000000000070.title: "Chest"
+	quest.2B00000000000070.quest_desc: ["Sophisticated Chest — double-able tiered chests that accept the same upgrades as barrels."]
+	quest.2B00000000000071.title: "Copper Chest"
+	quest.2B00000000000071.quest_desc: ["Copper-tier chest with more slots and upgrade capacity."]
+	quest.2B00000000000072.title: "Iron Chest"
+	quest.2B00000000000072.quest_desc: ["Iron-tier chest with more slots and upgrade capacity."]
+	quest.2B00000000000073.title: "Gold Chest"
+	quest.2B00000000000073.quest_desc: ["Gold-tier chest with more slots and upgrade capacity."]
+	quest.2B00000000000074.title: "Diamond Chest"
+	quest.2B00000000000074.quest_desc: ["Diamond-tier chest with more slots and upgrade capacity."]
+	quest.2B00000000000075.title: "Netherite Chest"
+	quest.2B00000000000075.quest_desc: ["Netherite-tier chest with more slots and upgrade capacity."]
+	quest.2B00000000000076.title: "Storage Tool"
+	quest.2B00000000000076.quest_desc: ["Configure Storage Link/Controller connections and lock slot memory."]
+	quest.2B00000000000077.title: "Paintbrush"
+	quest.2B00000000000077.quest_desc: ["Recolor and retexture storage blocks to match your build."]
+	quest.2B00000000000078.title: "Shulker Box"
+	quest.2B00000000000078.quest_desc: ["Sophisticated Shulker Box — portable tiered storage that keeps its contents and upgrades when broken."]
+	quest.2B00000000000079.title: "Copper Shulker Box"
+	quest.2B00000000000079.quest_desc: ["Copper-tier shulker box with more slots and upgrade capacity."]
+	quest.2B0000000000007A.title: "Iron Shulker Box"
+	quest.2B0000000000007A.quest_desc: ["Iron-tier shulker box with more slots and upgrade capacity."]
+	quest.2B0000000000007B.title: "Gold Shulker Box"
+	quest.2B0000000000007B.quest_desc: ["Gold-tier shulker box with more slots and upgrade capacity."]
+	quest.2B0000000000007C.title: "Diamond Shulker Box"
+	quest.2B0000000000007C.quest_desc: ["Diamond-tier shulker box with more slots and upgrade capacity."]
+	quest.2B0000000000007D.title: "Netherite Shulker Box"
+	quest.2B0000000000007D.quest_desc: ["Netherite-tier shulker box with more slots and upgrade capacity."]
+	quest.2B0000000000007E.title: "Tank"
+	quest.2B0000000000007E.quest_desc: ["Sophisticated Tank — upgradeable fluid storage that slots right into Storage Controller networks."]
+	quest.2B0000000000007F.title: "Copper Tank"
+	quest.2B0000000000007F.quest_desc: ["Copper-tier tank with more slots and upgrade capacity."]
+	quest.2B00000000000080.title: "Iron Tank"
+	quest.2B00000000000080.quest_desc: ["Iron-tier tank with more slots and upgrade capacity."]
+	quest.2B00000000000081.title: "Gold Tank"
+	quest.2B00000000000081.quest_desc: ["Gold-tier tank with more slots and upgrade capacity."]
+	quest.2B00000000000082.title: "Diamond Tank"
+	quest.2B00000000000082.quest_desc: ["Diamond-tier tank with more slots and upgrade capacity."]
+	quest.2B00000000000083.title: "Netherite Tank"
+	quest.2B00000000000083.quest_desc: ["Netherite-tier tank with more slots and upgrade capacity."]
+	quest.2B00000000000084.title: "Storage Upgrade Base"
+	quest.2B00000000000084.quest_desc: ["Create-integrated base using Iron Plates for all Sophisticated Storage upgrades."]
+	quest.2B00000000000085.title: "Storage Controller"
+	quest.2B00000000000085.quest_desc: ["Create-gated hub (Brass Casing + Stock Link) uniting every adjacent barrel \\& chest!"]
+	quest.2B00000000000086.title: "Storage Link"
+	quest.2B00000000000086.quest_desc: ["Wireless link connecting remote barrels back to your Storage Controller."]
+	quest.2B00000000000087.title: "Storage I/O"
+	quest.2B00000000000087.quest_desc: ["Expose the entire Storage Controller network to pipes, funnels, and RS2 External Storage."]
+	quest.2B00000000000088.title: "Storage Input"
+	quest.2B00000000000088.quest_desc: ["Insert-only network port (Brass Funnel + Electron Tube)."]
+	quest.2B00000000000089.title: "Storage Output"
+	quest.2B00000000000089.quest_desc: ["Extract-only network port (Brass Funnel + Gold Plate)."]
+	quest.2B0000000000008A.title: "Storage Connector"
+	quest.2B0000000000008A.quest_desc: ["Bridges gaps between storages so they all join one Controller network."]
+	quest.2B0000000000008B.title: "Stack Upgrade T1"
+	quest.2B0000000000008B.quest_desc: ["Multiplies stack size per slot — up to 32x at Tier 5 for industrial bulk storage!"]
+	quest.2B0000000000008C.title: "Stack Upgrade T2"
+	quest.2B0000000000008C.quest_desc: ["Tier 2 stack multiplier."]
+	quest.2B0000000000008D.title: "Stack Upgrade T3"
+	quest.2B0000000000008D.quest_desc: ["Tier 3 stack multiplier."]
+	quest.2B0000000000008E.title: "Stack Upgrade T4"
+	quest.2B0000000000008E.quest_desc: ["Tier 4 stack multiplier."]
+	quest.2B0000000000008F.title: "Stack Upgrade T5"
+	quest.2B0000000000008F.quest_desc: ["Tier 5 stack multiplier."]
+	quest.2B00000000000090.title: "Pickup Upgrade"
+	quest.2B00000000000090.quest_desc: ["Auto-collects matching items dropped nearby."]
+	quest.2B00000000000091.title: "Adv. Pickup Upgrade"
+	quest.2B00000000000091.quest_desc: ["Filtered auto-pickup (Create Brass + Electron Tube)."]
+	quest.2B00000000000092.title: "Magnet Upgrade"
+	quest.2B00000000000092.quest_desc: ["Pulls nearby items and XP into storage."]
+	quest.2B00000000000093.title: "Adv. Magnet Upgrade"
+	quest.2B00000000000093.quest_desc: ["Filtered magnet that pulls loot directly into your storage or backpack."]
+	quest.2B00000000000094.title: "Compacting Upgrade"
+	quest.2B00000000000094.quest_desc: ["Auto-compresses nuggets, ingots, and crops into storage blocks."]
+	quest.2B00000000000095.title: "Adv. Compacting Upgrade"
+	quest.2B00000000000095.quest_desc: ["Handles 3x3 recipes and filters."]
+	quest.2B00000000000096.title: "Void Upgrade"
+	quest.2B00000000000096.quest_desc: ["Deletes overflow junk like cobblestone and dirt."]
+	quest.2B00000000000097.title: "Hopper Upgrade"
+	quest.2B00000000000097.quest_desc: ["Pulls from and pushes into adjacent inventories."]
+	quest.2B00000000000098.title: "Adv. Hopper Upgrade"
+	quest.2B00000000000098.quest_desc: ["Filtered, faster hopper transfers."]
+	quest.2B00000000000099.title: "Crafting Upgrade"
+	quest.2B00000000000099.quest_desc: ["Adds a crafting grid right inside the storage GUI."]
+	quest.2B0000000000009A.title: "Smelting Upgrade"
+	quest.2B0000000000009A.quest_desc: ["Turns a barrel into a furnace."]
+	quest.2B0000000000009B.title: "Auto-Smelting Upgrade"
+	quest.2B0000000000009B.quest_desc: ["Automatically smelts incoming items."]
+	quest.2B0000000000009C.title: "Pump Upgrade"
+	quest.2B0000000000009C.quest_desc: ["Moves fluids in and out of Sophisticated Tanks."]
+	quest.2B0000000000009D.title: "Backpack"
+	quest.2B0000000000009D.quest_desc: ["Wearable, dyeable mobile storage — opens right from your Curios/Accessories slot!"]
+	quest.2B0000000000009E.title: "Copper Backpack"
+	quest.2B0000000000009E.quest_desc: ["Copper-tier backpack with more slots and upgrade capacity."]
+	quest.2B0000000000009F.title: "Iron Backpack"
+	quest.2B0000000000009F.quest_desc: ["Iron-tier backpack with more slots and upgrade capacity."]
+	quest.2B000000000000A0.title: "Gold Backpack"
+	quest.2B000000000000A0.quest_desc: ["Gold-tier backpack with more slots and upgrade capacity."]
+	quest.2B000000000000A1.title: "Diamond Backpack"
+	quest.2B000000000000A1.quest_desc: ["Diamond-tier backpack with more slots and upgrade capacity."]
+	quest.2B000000000000A2.title: "Netherite Backpack"
+	quest.2B000000000000A2.quest_desc: ["Netherite-tier backpack with more slots and upgrade capacity."]
+	quest.2B000000000000A3.title: "Silicon"
+	quest.2B000000000000A3.quest_desc: ["Milled from Nether Quartz in a Create Millstone or Crushing Wheel (with 25% bonus!)."]
+	quest.2B000000000000A4.title: "Quartz Enriched Iron"
+	quest.2B000000000000A4.quest_desc: ["Heated-mixed in a Create Basin — structural alloy of Refined Storage 2."]
+	quest.2B000000000000A5.title: "Processor Binding"
+	quest.2B000000000000A5.quest_desc: ["Compacted in a Basin as the base of every RS2 processor."]
+	quest.2B000000000000A6.title: "Basic Processor"
+	quest.2B000000000000A6.quest_desc: ["Sequenced Assembly on Processor Binding (Redstone -> Polished Rose Quartz -> Electron Tube -> Press)."]
+	quest.2B000000000000A7.title: "Improved Processor"
+	quest.2B000000000000A7.quest_desc: ["Gold-tier Sequenced Assembly processor for Grids, Drives, and Upgrades."]
+	quest.2B000000000000A8.title: "Advanced Processor"
+	quest.2B000000000000A8.quest_desc: ["Diamond-tier Sequenced Assembly processor for Controllers, Autocrafters \\& Mega Disks."]
+	quest.2B000000000000A9.title: "RS Machine Casing"
+	quest.2B000000000000A9.quest_desc: ["2-loop Sequenced Assembly on a Brass Casing with Quartz Enriched Iron."]
+	quest.2B000000000000AA.title: "RS2 Controller"
+	quest.2B000000000000AA.quest_desc: ["Mechanical Crafted heart of your digital network — feed it steady FE power!"]
+	quest.2B000000000000AB.title: "Disk Drive"
+	quest.2B000000000000AB.quest_desc: ["Create-integrated using an Item Vault — holds up to 8 item, fluid, energy, or Source disks."]
+	quest.2B000000000000AC.title: "Construction Core"
+	quest.2B000000000000AC.quest_desc: ["Deployed processor core used for placement, exporting, and building machines."]
+	quest.2B000000000000AD.title: "Destruction Core"
+	quest.2B000000000000AD.quest_desc: ["Deployed processor core used for importing and breaking blocks."]
+	quest.2B000000000000AE.title: "RS Upgrade Base"
+	quest.2B000000000000AE.quest_desc: ["Create-gated using 2x Brass Plates."]
+	quest.2B000000000000AF.title: "Speed Upgrade"
+	quest.2B000000000000AF.quest_desc: ["Dramatically accelerates Importers, Exporters, and Destructors."]
+	quest.2B000000000000B0.title: "Crafting Grid"
+	quest.2B000000000000B0.quest_desc: ["Access and craft across every item in your entire network from one screen."]
+	quest.2B000000000000B1.title: "Importer"
+	quest.2B000000000000B1.quest_desc: ["Pulls items or fluids from chests and machines into your network."]
+	quest.2B000000000000B2.title: "Exporter"
+	quest.2B000000000000B2.quest_desc: ["Pushes requested items or fluids out into machines automatically."]
+	quest.2B000000000000B3.title: "External Storage"
+	quest.2B000000000000B3.quest_desc: ["Attach directly to your Sophisticated Storage Controller so barrels appear inside RS2!"]
+	quest.2B000000000000B4.title: "1k Storage Disk"
+	quest.2B000000000000B4.quest_desc: ["Your very first digital storage disk."]
+	quest.2B000000000000B5.title: "64k Storage Disk"
+	quest.2B000000000000B5.quest_desc: ["Core base-mod maximum item disk — plenty for mid-game before ExtraStorage!"]
+	quest.2B000000000000B6.title: "64B Fluid Disk"
+	quest.2B000000000000B6.quest_desc: ["Store water, diesel, biofuels, and liquid experience digitally."]
+	quest.2B000000000000B7.title: "Pattern Grid"
+	quest.2B000000000000B7.quest_desc: ["Encode crafting and processing patterns for automated production."]
+	quest.2B000000000000B8.title: "Autocrafter"
+	quest.2B000000000000B8.quest_desc: ["Craft items on demand or attach to Create Mixers, Presses, and Mechanical Crafters."]
+	quest.2B000000000000B9.title: "Autocrafter Manager"
+	quest.2B000000000000B9.quest_desc: ["Organize and edit every Autocrafter pattern across your entire base from one terminal."]
+	quest.2B000000000000BA.title: "RS Requester"
+	quest.2B000000000000BA.quest_desc: ["RSRequestify — Create Brass \\& Redstone Link auto-stocker for target item levels!"]
+	quest.2B000000000000BB.title: "Crafting Emitter"
+	quest.2B000000000000BB.quest_desc: ["RSRequestify — Outputs redstone whenever a specific autocraft is active."]
+	quest.2B000000000000BC.title: "Neural Processor"
+	quest.2B000000000000BC.quest_desc: ["ExtraStorage — Sequenced Assembly on a Precision Mechanism!"]
+	quest.2B000000000000BD.title: "256k Storage Disk"
+	quest.2B000000000000BD.quest_desc: ["First ExtraStorage mega-capacity tier."]
+	quest.2B000000000000BE.title: "1024k Storage Disk"
+	quest.2B000000000000BE.quest_desc: ["Million-item digital disk."]
+	quest.2B000000000000BF.title: "4096k Storage Disk"
+	quest.2B000000000000BF.quest_desc: ["Massive multi-million item storage."]
+	quest.2B000000000000C0.title: "16384k Storage Disk"
+	quest.2B000000000000C0.quest_desc: ["Endgame hoarders' dream — 16 million items in a single slot."]
+	quest.2B000000000000C1.title: "Elite Importer"
+	quest.2B000000000000C1.quest_desc: ["Cable Tiers — Brass \\& Electron Tube multi-slot high-speed importer."]
+	quest.2B000000000000C2.title: "Ultra Importer"
+	quest.2B000000000000C2.quest_desc: ["Cable Tiers — Precision Mechanism stack-per-tick throughput."]
+	quest.2B000000000000C3.title: "Mega Importer"
+	quest.2B000000000000C3.quest_desc: ["Cable Tiers — Sturdy Sheet \\& Neural Processor extreme import speed."]
+	quest.2B000000000000C4.title: "Elite Autocrafter"
+	quest.2B000000000000C4.quest_desc: ["Cable Tiers — Upgraded multi-speed autocrafter."]
+	quest.2B000000000000C5.title: "Mega Autocrafter"
+	quest.2B000000000000C5.quest_desc: ["Cable Tiers — Endgame parallel crafting monster."]
+	quest.2B000000000000C6.title: "Diamond Crafter"
+	quest.2B000000000000C6.quest_desc: ["High-speed, high-slot autocrafter upgrade."]
+	quest.2B000000000000C7.title: "Netherite Crafter"
+	quest.2B000000000000C7.quest_desc: ["Blazing-fast endgame autocrafter with massive pattern capacity."]
+	quest.2B000000000000C8.title: "Wireless Transmitter"
+	quest.2B000000000000C8.quest_desc: ["Broadcasts your RS2 network locally using Create Redstone Links."]
+	quest.2B000000000000C9.title: "Wireless Grid"
+	quest.2B000000000000C9.quest_desc: ["Pocket access to your entire storage network."]
+	quest.2B000000000000CA.title: "Wireless Crafting Grid"
+	quest.2B000000000000CA.quest_desc: ["Quartz Arsenal — Full 3x3 crafting anywhere inside wireless range."]
+	quest.2B000000000000CB.title: "Wireless Universal Grid"
+	quest.2B000000000000CB.quest_desc: ["Universal Grid — Switches between Grid, Crafting, Pattern \\& Autocrafting Monitor in one device!"]
+	quest.2B000000000000CC.title: "Infinity Range Booster"
+	quest.2B000000000000CC.quest_desc: ["Mechanical Crafted unlimited same-dimension range (power-gated at 512 FE/t!)."]
+	quest.2B000000000000CD.title: "Dimension Card"
+	quest.2B000000000000CD.quest_desc: ["Mechanical Crafted cross-dimensional RS2 access (power-gated at 2,048 FE/t!)."]
+	quest.2B000000000000CE.title: "Wireless Cooking Pot"
+	quest.2B000000000000CE.quest_desc: ["Refined Delight — Light Culinary bridge: cook Farmer's Delight meals straight from RS2!"]
+	quest.2B000000000000CF.title: "64k Energy Disk"
+	quest.2B000000000000CF.quest_desc: ["Refined Types — Store Forge Energy directly inside your RS2 Disk Drive!"]
+	quest.2B000000000000D0.title: "1024k Energy Disk"
+	quest.2B000000000000D0.quest_desc: ["Refined Types — Massive digital FE battery bank."]
+	quest.2B000000000000D1.title: "64B Source Disk"
+	quest.2B000000000000D1.quest_desc: ["Refined Types — Light bridge to Ars Nouveau: store Source inside your RS2 network!"]
+	quest.2B000000000000D2.title: "1024B Source Disk"
+	quest.2B000000000000D2.quest_desc: ["Refined Types — Endgame Ars Nouveau Source archive on a single disk."]
+	chapter.1B00000000000004.title: "Logistics, Rails \\& Smart Automation"
+	chapter.1B00000000000004.chapter_subtitle: ["Build package networks, Robo-Bees, trains, hypertubes, Modular Routers, and cross-mod automation."]
+	quest.2B000000000000D3.title: "Packager"
+	quest.2B000000000000D3.quest_desc: ["Boxes items from chests/vaults into addressed cardboard packages."]
+	quest.2B000000000000D4.title: "Package Frogport"
+	quest.2B000000000000D4.quest_desc: ["Sends and grabs packages gliding overhead along Chain Conveyors."]
+	quest.2B000000000000D5.title: "Chain Conveyor"
+	quest.2B000000000000D5.quest_desc: ["Overhead factory zipline for packages — players can ride them with a Wrench too!"]
+	quest.2B000000000000D6.title: "Stock Link"
+	quest.2B000000000000D6.quest_desc: ["Exposes any attached vault, chest, or barrel to Create 6's wireless Stock Network."]
+	quest.2B000000000000D7.title: "Stock Ticker"
+	quest.2B000000000000D7.quest_desc: ["Staff it with a Blaze Burner or Mob to order packages from anywhere in your factory!"]
+	quest.2B000000000000D8.title: "Factory Gauge"
+	quest.2B000000000000D8.quest_desc: ["Set target stock levels and auto-request production across your entire factory."]
+	quest.2B000000000000D9.title: "Fluid Mechanism"
+	quest.2B000000000000D9.quest_desc: ["Create: Factory Logistics — Unlocks packaged fluid transport."]
+	quest.2B000000000000DA.title: "Jar Packager"
+	quest.2B000000000000DA.quest_desc: ["Boxes fluids into jars for Frogport \\& Chain Conveyor routing."]
+	quest.2B000000000000DB.title: "Factory Fluid Gauge"
+	quest.2B000000000000DB.quest_desc: ["Automatically maintains fluid stock levels across your network."]
+	quest.2B000000000000DC.title: "Robo-Bee"
+	quest.2B000000000000DC.quest_desc: ["Create: Mobile Packages — Autonomous delivery bee (range capped at 256 blocks)."]
+	quest.2B000000000000DD.title: "Robo-Bee Port"
+	quest.2B000000000000DD.quest_desc: ["Launches and receives Robo-Bees carrying packages directly to you or remote chests."]
+	quest.2B000000000000DE.title: "Mobile Packager"
+	quest.2B000000000000DE.quest_desc: ["Dispatch items from your inventory back into your storage network via Robo-Bee."]
+	quest.2B000000000000DF.title: "Portable Stock Ticker"
+	quest.2B000000000000DF.quest_desc: ["Order packages from your factory while exploring out in the field!"]
+	quest.2B000000000000E0.title: "Train Casing"
+	quest.2B000000000000E0.quest_desc: ["Crafted from Brass Casing and Sturdy Sheet — unlocks automated Create Trains."]
+	quest.2B000000000000E1.title: "Train Track"
+	quest.2B000000000000E1.quest_desc: ["Curves smoothly over long distances and bridges across terrain."]
+	quest.2B000000000000E2.title: "Train Station"
+	quest.2B000000000000E2.quest_desc: ["Assemble train contraptions and define scheduled stops."]
+	quest.2B000000000000E3.title: "Train Controls"
+	quest.2B000000000000E3.quest_desc: ["Drive manually or hand the seat to a Blaze Burner or Conductor."]
+	quest.2B000000000000E4.title: "Train Schedule"
+	quest.2B000000000000E4.quest_desc: ["Program autonomous round-trip freight \\& passenger routes."]
+	quest.2B000000000000E5.title: "Track Coupler"
+	quest.2B000000000000E5.quest_desc: ["Steam 'n' Rails — Dynamically couple and decouple rolling stock."]
+	quest.2B000000000000E6.title: "Conductor's Cap"
+	quest.2B000000000000E6.quest_desc: ["Steam 'n' Rails — Put on a Conductor to drive trains or trigger remote redstone!"]
+	quest.2B000000000000E7.title: "Semaphore"
+	quest.2B000000000000E7.quest_desc: ["Steam 'n' Rails — Classic mechanical railway signal arms."]
+	quest.2B000000000000E8.title: "Monorail Track"
+	quest.2B000000000000E8.quest_desc: ["Steam 'n' Rails — Sleek elevated transit rails."]
+	quest.2B000000000000E9.title: "Brass Pilot"
+	quest.2B000000000000E9.quest_desc: ["Bells \\& Whistles — Decorative cowcatchers \\& train headlights."]
+	quest.2B000000000000EA.title: "Hypertube"
+	quest.2B000000000000EA.quest_desc: ["Create: Hypertube — High-speed pneumatic player transport tubes!"]
+	quest.2B000000000000EB.title: "Hypertube Entrance"
+	quest.2B000000000000EB.quest_desc: ["Step in to get launched through your tube network."]
+	quest.2B000000000000EC.title: "Hypertube Accelerator"
+	quest.2B000000000000EC.quest_desc: ["Boosts travel speed across long-distance base links."]
+	quest.2B000000000000ED.title: "Hypertube Junction"
+	quest.2B000000000000ED.quest_desc: ["Split and route pneumatic transit lines between buildings."]
+	quest.2B000000000000EE.title: "Blank Module"
+	quest.2B000000000000EE.quest_desc: ["Sequenced Assembly base for every Modular Router module."]
+	quest.2B000000000000EF.title: "Augment Core"
+	quest.2B000000000000EF.quest_desc: ["Deployed core for advanced router augments."]
+	quest.2B000000000000F0.title: "Modular Router"
+	quest.2B000000000000F0.quest_desc: ["Brass-Age Sequenced Assembly powerhouse for compact automation."]
+	quest.2B000000000000F1.title: "Puller Module Mk2"
+	quest.2B000000000000F1.quest_desc: ["Ranged item pulling from any linked container."]
+	quest.2B000000000000F2.title: "Sender Module Mk2"
+	quest.2B000000000000F2.quest_desc: ["Wirelessly sends items up to 24 blocks away."]
+	quest.2B000000000000F3.title: "Sender Module Mk3"
+	quest.2B000000000000F3.quest_desc: ["Cross-dimensional wireless sender using a Create Redstone Link."]
+	quest.2B000000000000F4.title: "Blank Upgrade"
+	quest.2B000000000000F4.quest_desc: ["Sequenced Assembly base for speed, stack, and range upgrades."]
+	quest.2B000000000000F5.title: "MR Speed Upgrade"
+	quest.2B000000000000F5.quest_desc: ["Makes routers tick up to every 2 ticks."]
+	quest.2B000000000000F6.title: "Distributor Module"
+	quest.2B000000000000F6.quest_desc: ["Round-robin distribution across multiple linked inventories."]
+	quest.2B000000000000F7.title: "Vacuum Module"
+	quest.2B000000000000F7.quest_desc: ["Collects dropped items around your farms silently."]
+	quest.2B000000000000F8.title: "Mechanical Grindstone"
+	quest.2B000000000000F8.quest_desc: ["Create: Enchantment Industry — Strips enchantments into liquid Experience."]
+	quest.2B000000000000F9.title: "Experience Hatch"
+	quest.2B000000000000F9.quest_desc: ["Stand next to it to deposit or withdraw liquid XP from tanks."]
+	quest.2B000000000000FA.title: "Printer"
+	quest.2B000000000000FA.quest_desc: ["Duplicate enchanted books, patterns, and nametags using liquid Experience."]
+	quest.2B000000000000FB.title: "Blaze Enchanter"
+	quest.2B000000000000FB.quest_desc: ["Upgrades enchanted gear past vanilla limits with Super Experience!"]
+	quest.2B000000000000FC.title: "Blaze Forger"
+	quest.2B000000000000FC.quest_desc: ["Combines high-level books and equipment using liquid Experience."]
+	quest.2B000000000000FD.title: "Super Experience Block"
+	quest.2B000000000000FD.quest_desc: ["Dense solidified Hyper/Super Experience — fuel for Apothic-tier enchanting!"]
+	quest.2B000000000000FE.title: "Slicer"
+	quest.2B000000000000FE.quest_desc: ["Slice \\& Dice — Automated Farmer's Delight cutting board for food \\& biofuel prep."]
+	quest.2B000000000000FF.title: "Sprinkler"
+	quest.2B000000000000FF.quest_desc: ["Slice \\& Dice — Fertilizes and waters surrounding farm plots automatically."]
+	quest.2B00000000000100.title: "Trading Depot"
+	quest.2B00000000000100.quest_desc: ["Create: Trading Floor — Automate villager trades via belts, funnels, and depots."]
+	quest.2B00000000000101.title: "Crimson Iron Ingot"
+	quest.2B00000000000101.quest_desc: ["Crush Nether Crimson Iron Ore in Create Crushing Wheels for extra yield."]
+	quest.2B00000000000102.title: "Blaze Gold Ingot"
+	quest.2B00000000000102.quest_desc: ["Heated-mixed in a Create Basin (create_silent_gear/ compatibility)."]
+	quest.2B00000000000103.title: "Crimson Steel Ingot"
+	quest.2B00000000000103.quest_desc: ["Superheated-mixed endgame Silent Gear Nether alloy."]
+	quest.2B00000000000104.title: "Azure Silver Ingot"
+	quest.2B00000000000104.quest_desc: ["Crush End Azure Silver Ore in Create Crushing Wheels for extra yield."]
+	quest.2B00000000000105.title: "Azure Electrum Ingot"
+	quest.2B00000000000105.quest_desc: ["Superheated-mixed high-speed End alloy."]
+	quest.2B00000000000106.title: "Tyrian Steel Ingot"
+	quest.2B00000000000106.quest_desc: ["Apex Silent Gear alloy forged via Create Superheated Mixing!"]
+	quest.2B00000000000107.title: "Fluid Hatch"
+	quest.2B00000000000107.quest_desc: ["Create: Dragons Plus — Quick bucket/player fluid interface for any tank."]
+	chapter.1B00000000000005.title: "Skies, Seas \\& Master Engineering"
+	chapter.1B00000000000005.chapter_subtitle: ["Conquer air and ocean with jetpacks, ships, and aircraft, then claim the 6 Master Engineer capstones."]
+	quest.2B00000000000108.title: "Create Jetpack"
+	quest.2B00000000000108.quest_desc: ["Hover and fly smoothly using pressurized air from a Backtank!"]
+	quest.2B00000000000109.title: "Netherite Jetpack"
+	quest.2B00000000000109.quest_desc: ["Fireproof, armored endgame flight pack."]
+	quest.2B0000000000010A.title: "Ornithopter Glider"
+	quest.2B0000000000010A.quest_desc: ["Mechanical flapping glider — stylish alternative to Elytra across dimensions!"]
+	quest.2B0000000000010B.title: "Nature's Compass"
+	quest.2B0000000000010B.quest_desc: ["Create-gated (Brass + Polished Rose Quartz) biome locator."]
+	quest.2B0000000000010C.title: "Explorer's Compass"
+	quest.2B0000000000010C.quest_desc: ["Mechanical Crafted (Precision Mechanism + Ender Eye) structure locator."]
+	quest.2B0000000000010D.title: "Ship Cotton Sail"
+	quest.2B0000000000010D.quest_desc: ["Create-integrated using White Sails and rope."]
+	quest.2B0000000000010E.title: "Oak Cog"
+	quest.2B0000000000010E.quest_desc: ["Reliable starter merchant vessel with cargo holds."]
+	quest.2B0000000000010F.title: "Oak Galley"
+	quest.2B0000000000010F.quest_desc: ["Oar-powered coastal cruiser that stays fast even against the wind."]
+	quest.2B00000000000110.title: "Oak Brigg"
+	quest.2B00000000000110.quest_desc: ["Flagship broadside warship with massive cargo and cannon mounts!"]
+	quest.2B00000000000111.title: "Oak Drakkar"
+	quest.2B00000000000111.quest_desc: ["Sleek Viking longship built for fast coastal exploration."]
+	quest.2B00000000000112.title: "Ship Cannon"
+	quest.2B00000000000112.quest_desc: ["Mount onto any Small Ship for naval artillery."]
+	quest.2B00000000000113.title: "Cannon Ball"
+	quest.2B00000000000113.quest_desc: ["Compacted in a Create Basin — stock up before sailing into ocean danger!"]
+	quest.2B00000000000114.title: "Aircraft Hull"
+	quest.2B00000000000114.quest_desc: ["Create-integrated reinforced fuselage frame."]
+	quest.2B00000000000115.title: "Aircraft Sail"
+	quest.2B00000000000115.quest_desc: ["Lightweight canvas fabric for gliders and airships."]
+	quest.2B00000000000116.title: "Gyrodyne"
+	quest.2B00000000000116.quest_desc: ["Human-powered pedal helicopter — no fuel needed!"]
+	quest.2B00000000000117.title: "Airship"
+	quest.2B00000000000117.quest_desc: ["Relaxed exploration balloon fueled by biofuels or diesel."]
+	quest.2B00000000000118.title: "Cargo Airship"
+	quest.2B00000000000118.quest_desc: ["Mobile sky freighter with huge onboard storage."]
+	quest.2B00000000000119.title: "Warship"
+	quest.2B00000000000119.quest_desc: ["Colossal armored sky-fortress capable of carrying friends and cannons!"]
+	quest.2B0000000000011A.title: "Propeller"
+	quest.2B0000000000011A.quest_desc: ["Balanced iron/brass blades required for powered flight."]
+	quest.2B0000000000011B.title: "Aircraft Engine"
+	quest.2B0000000000011B.quest_desc: ["Create-powered liquid/coal propulsion core."]
+	quest.2B0000000000011C.title: "Biplane"
+	quest.2B0000000000011C.quest_desc: ["Fast, nimble fixed-wing aircraft."]
+	quest.2B0000000000011D.title: "Quadrocopter"
+	quest.2B0000000000011D.quest_desc: ["Agile four-rotor builder's drone for vertical construction."]
+	quest.2B0000000000011E.title: "Bamboo Hopper"
+	quest.2B0000000000011E.quest_desc: ["Amphibious floatplane that lands cleanly on oceans and rivers."]
+	quest.2B0000000000011F.title: "Scarlet Biplane"
+	quest.2B0000000000011F.quest_desc: ["Man of Many Planes — Mechanical Crafted classic crimson ace fighter!"]
+	quest.2B00000000000120.title: "Eco Engine"
+	quest.2B00000000000120.quest_desc: ["High-efficiency upgrade burning less Create biofuel per flight."]
+	quest.2B00000000000121.title: "Nether Engine"
+	quest.2B00000000000121.quest_desc: ["High-speed heavy thrust upgrade for big airframes."]
+	quest.2B00000000000122.title: "Gyroscope Dials"
+	quest.2B00000000000122.quest_desc: ["Precision Mechanism-stabilized flight instruments."]
+	quest.2B00000000000123.title: "Gyroscope HUD"
+	quest.2B00000000000123.quest_desc: ["Full cockpit artificial horizon \\& pitch indicator."]
+	quest.2B00000000000124.title: "Rotary Cannon"
+	quest.2B00000000000124.quest_desc: ["Non-destructive aerial defense turret (block damage disabled in pack config)."]
+	quest.2B00000000000125.title: "Bomb Bay"
+	quest.2B00000000000125.quest_desc: ["Aerial payload bay for clearing mobs from above."]
+	quest.2B00000000000126.title: "Omnipresent Storage"
+	quest.2B00000000000126.quest_desc: ["Hold a Dimension Card, Wireless Universal Grid, 16384k Disk \\& Mega Autocrafter."]
+	quest.2B00000000000127.title: "Atomic \\& Diesel Grid"
+	quest.2B00000000000127.quest_desc: ["Build a Huge Diesel Engine, 4x Reactor Rods, 4x Netherite Magnets \\& 4x Accumulators."]
+	quest.2B00000000000128.title: "Factory Tycoon"
+	quest.2B00000000000128.quest_desc: ["Assemble a full 21x Mechanical Crafter wall, Crushing Wheels, 4x Factory Gauges, Brass Chunk Loader \\& Bee Port."]
+	quest.2B00000000000129.title: "Master of Sky \\& Sea"
+	quest.2B00000000000129.quest_desc: ["Command a Netherite Jetpack, Ornithopter Glider, Warship, Scarlet Biplane \\& Oak Brigg."]
+	quest.2B0000000000012A.title: "Arcane Machinist"
+	quest.2B0000000000012A.quest_desc: ["Unite magic \\& metal: Blaze Enchanter, Blaze Forger, Super Experience Block, 4x Tyrian Steel \\& 1024B Source Disk."]
+	quest.2B0000000000012B.title: "Grand Engineer"
+	quest.2B0000000000012B.quest_desc: ["The ultimate Industry \\& Engineering capstone! Complete all 5 Master goals and hold the core late-game components."]
 }

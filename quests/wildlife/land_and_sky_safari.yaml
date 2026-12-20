@@ -1,0 +1,1020 @@
+id: 1A00000000000002
+filename: land_and_sky_safari
+title: Land & Sky Wildlife Safari
+subtitle: Look directly at every Canonical land, sky, and dimension creature to log it in your Pokedex.
+icon: minecraft:spyglass
+default_quest_shape: circle
+default_hide_dependency_lines: false
+sections:
+- id: ch2_safari_gear
+  banner:
+    id: ch2_safari_gear
+    theme: forest
+    title: Safari Field Gear
+    subtitle: Field Observation, Photography & Bounties
+    icon: minecraft:spyglass
+    y: 0.0
+    hover: Equip yourself with field tools for spotting wildlife, snapping photos, and tracking bounties.
+  quests:
+  - id: 2A00000000000053
+    title: Spyglass
+    desc: Vanilla — Zoom in to spot distant birds, whales, and shy wildlife.
+    pos: [0.0, 1.25]
+    icon: minecraft:spyglass
+    task_id: 3A00000000000053
+    item: minecraft:spyglass
+  - id: 2A00000000000054
+    title: Camera
+    desc: Exposure — Snap real photographs of the rare animals you discover.
+    pos: [1.15, 1.25]
+    icon: exposure:camera
+    task_id: 3A00000000000054
+    item: exposure:camera
+  - id: 2A00000000000055
+    title: Bounty Board
+    desc: WilderNature — Craft a Bounty Board to take on wildlife guild commissions.
+    pos: [2.3, 1.25]
+    icon: wildernature:bounty_board
+    task_id: 3A00000000000055
+    item: wildernature:bounty_board
+  - id: 2A00000000000056
+    title: Butterfly Elytra Template
+    desc: 'Clutter: Bestiary — Craft or find the template to apply Butterfly Wing trims to your Elytra.'
+    pos: [3.45, 1.25]
+    icon: clutterbestiary:butterfly_elytra_smithing_template
+    task_id: 3A00000000000056
+    item: clutterbestiary:butterfly_elytra_smithing_template
+- id: ch2_vanilla_land
+  banner:
+    id: ch2_vanilla_land
+    theme: forest
+    title: Vanilla Overworld & Nether Animals
+    subtitle: Spot Every Vanilla Land & Sky Mob
+    icon: minecraft:wheat
+    y: 3.0
+    hover: Look directly at each Vanilla animal in the wild to log it.
+  quests:
+  - id: 2A00000000000057
+    title: Cow
+    desc: Vanilla — Plains & pastures.
+    pos: [0.0, 4.25]
+    icon: minecraft:cow_spawn_egg
+    task_id: 3A00000000000057
+    observe: minecraft:cow
+  - id: 2A00000000000058
+    title: Mooshroom
+    desc: Vanilla — Mushroom Fields.
+    pos: [1.15, 4.25]
+    icon: minecraft:mooshroom_spawn_egg
+    task_id: 3A00000000000058
+    observe: minecraft:mooshroom
+  - id: 2A00000000000059
+    title: Pig
+    desc: Vanilla — Plains & forests.
+    pos: [2.3, 4.25]
+    icon: minecraft:pig_spawn_egg
+    task_id: 3A00000000000059
+    observe: minecraft:pig
+  - id: 2A0000000000005A
+    title: Sheep
+    desc: Vanilla — Plains & meadows.
+    pos: [3.45, 4.25]
+    icon: minecraft:sheep_spawn_egg
+    task_id: 3A0000000000005A
+    observe: minecraft:sheep
+  - id: 2A0000000000005B
+    title: Chicken
+    desc: Vanilla — Overworld grasslands.
+    pos: [4.6, 4.25]
+    icon: minecraft:chicken_spawn_egg
+    task_id: 3A0000000000005B
+    observe: minecraft:chicken
+  - id: 2A0000000000005C
+    title: Rabbit
+    desc: Vanilla — Deserts, snowy plains & flower forests.
+    pos: [5.75, 4.25]
+    icon: minecraft:rabbit_spawn_egg
+    task_id: 3A0000000000005C
+    observe: minecraft:rabbit
+  - id: 2A0000000000005D
+    title: Fox
+    desc: Vanilla — Taiga & snowy taiga.
+    pos: [6.9, 4.25]
+    icon: minecraft:fox_spawn_egg
+    task_id: 3A0000000000005D
+    observe: minecraft:fox
+  - id: 2A0000000000005E
+    title: Ocelot
+    desc: Vanilla — Jungles.
+    pos: [8.05, 4.25]
+    icon: minecraft:ocelot_spawn_egg
+    task_id: 3A0000000000005E
+    observe: minecraft:ocelot
+  - id: 2A0000000000005F
+    title: Panda
+    desc: Vanilla — Bamboo jungles.
+    pos: [9.2, 4.25]
+    icon: minecraft:panda_spawn_egg
+    task_id: 3A0000000000005F
+    observe: minecraft:panda
+  - id: 2A00000000000060
+    title: Polar Bear
+    desc: Vanilla — Frozen oceans & snowy plains.
+    pos: [10.35, 4.25]
+    icon: minecraft:polar_bear_spawn_egg
+    task_id: 3A00000000000060
+    observe: minecraft:polar_bear
+  - id: 2A00000000000061
+    title: Goat
+    desc: Vanilla — Jagged & frozen mountain peaks.
+    pos: [0.0, 5.5]
+    icon: minecraft:goat_spawn_egg
+    task_id: 3A00000000000061
+    observe: minecraft:goat
+  - id: 2A00000000000062
+    title: Bee
+    desc: Vanilla — Flower forests & meadows.
+    pos: [1.15, 5.5]
+    icon: minecraft:bee_spawn_egg
+    task_id: 3A00000000000062
+    observe: minecraft:bee
+  - id: 2A00000000000063
+    title: Bat
+    desc: Vanilla — Underground caves.
+    pos: [2.3, 5.5]
+    icon: minecraft:bat_spawn_egg
+    task_id: 3A00000000000063
+    observe: minecraft:bat
+  - id: 2A00000000000064
+    title: Armadillo
+    desc: Vanilla — Savannas & badlands.
+    pos: [3.45, 5.5]
+    icon: minecraft:armadillo_spawn_egg
+    task_id: 3A00000000000064
+    observe: minecraft:armadillo
+  - id: 2A00000000000065
+    title: Sniffer
+    desc: Vanilla — Hatch a Sniffer Egg from Warm Ocean Ruins.
+    pos: [4.6, 5.5]
+    icon: minecraft:sniffer_spawn_egg
+    task_id: 3A00000000000065
+    observe: minecraft:sniffer
+  - id: 2A00000000000066
+    title: Frog
+    desc: Vanilla — Swamps & mangrove swamps.
+    pos: [5.75, 5.5]
+    icon: minecraft:frog_spawn_egg
+    task_id: 3A00000000000066
+    observe: minecraft:frog
+  - id: 2A00000000000067
+    title: Tadpole
+    desc: Vanilla — Bred from Frogs in water.
+    pos: [6.9, 5.5]
+    icon: minecraft:tadpole_spawn_egg
+    task_id: 3A00000000000067
+    observe: minecraft:tadpole
+  - id: 2A00000000000068
+    title: Turtle
+    desc: Vanilla — Warm sandy beaches.
+    pos: [8.05, 5.5]
+    icon: minecraft:turtle_spawn_egg
+    task_id: 3A00000000000068
+    observe: minecraft:turtle
+  - id: 2A00000000000069
+    title: Allay
+    desc: Vanilla — Woodland Mansions & Pillager Outposts.
+    pos: [9.2, 5.5]
+    icon: minecraft:allay_spawn_egg
+    task_id: 3A00000000000069
+    observe: minecraft:allay
+  - id: 2A0000000000006A
+    title: Strider
+    desc: Vanilla — Nether lava oceans.
+    pos: [10.35, 5.5]
+    icon: minecraft:strider_spawn_egg
+    task_id: 3A0000000000006A
+    observe: minecraft:strider
+- id: ch2_mod_mammals
+  banner:
+    id: ch2_mod_mammals
+    theme: forest
+    title: Modded Land Mammals & Livestock
+    subtitle: Canonical Pack Mammals & Villagers
+    icon: naturalist:antler
+    y: 7.25
+    hover: Spot every Canonical modded land mammal, livestock breed, and Ribbit villager.
+  quests:
+  - id: 2A0000000000006B
+    title: Deer
+    desc: Primal — Forests, taigas & snowy biomes (4 species).
+    pos: [0.0, 8.5]
+    icon: primal:deer_spawn_egg
+    task_id: 3A0000000000006B
+    observe: primal:deer
+  - id: 2A0000000000006C
+    title: Black Bear
+    desc: Naturalist — Temperate forests.
+    pos: [1.15, 8.5]
+    icon: naturalist:black_bear_spawn_egg
+    task_id: 3A0000000000006C
+    observe: naturalist:black_bear
+  - id: 2A0000000000006D
+    title: Boar
+    desc: Naturalist — Savannas & forests.
+    pos: [2.3, 8.5]
+    icon: naturalist:boar_spawn_egg
+    task_id: 3A0000000000006D
+    observe: naturalist:boar
+  - id: 2A0000000000006E
+    title: Hippo
+    desc: Naturalist — Savanna rivers.
+    pos: [3.45, 8.5]
+    icon: naturalist:hippo_spawn_egg
+    task_id: 3A0000000000006E
+    observe: naturalist:hippo
+  - id: 2A0000000000006F
+    title: Mammoth
+    desc: Naturalist — Rare snowy biomes.
+    pos: [4.6, 8.5]
+    icon: naturalist:mammoth_spawn_egg
+    task_id: 3A0000000000006F
+    observe: naturalist:mammoth
+  - id: 2A00000000000070
+    title: Mole
+    desc: Naturalist — Underground / dirt.
+    pos: [5.75, 8.5]
+    icon: naturalist:mole_spawn_egg
+    task_id: 3A00000000000070
+    observe: naturalist:mole
+  - id: 2A00000000000071
+    title: Ant
+    desc: Naturalist — Savannas & anthills.
+    pos: [6.9, 8.5]
+    icon: naturalist:ant_spawn_egg
+    task_id: 3A00000000000071
+    observe: naturalist:ant
+  - id: 2A00000000000072
+    title: Anteater
+    desc: Alex's Mobs — Savannas.
+    pos: [8.05, 8.5]
+    icon: alexsmobs:spawn_egg_anteater
+    task_id: 3A00000000000072
+    observe: alexsmobs:anteater
+  - id: 2A00000000000073
+    title: Bison
+    desc: Alex's Mobs — Plains.
+    pos: [9.2, 8.5]
+    icon: alexsmobs:spawn_egg_bison
+    task_id: 3A00000000000073
+    observe: alexsmobs:bison
+  - id: 2A00000000000074
+    title: Gazelle
+    desc: Alex's Mobs — Savannas.
+    pos: [10.35, 8.5]
+    icon: alexsmobs:spawn_egg_gazelle
+    task_id: 3A00000000000074
+    observe: alexsmobs:gazelle
+  - id: 2A00000000000075
+    title: Gelada Monkey
+    desc: Alex's Mobs — Mountain plateaus.
+    pos: [0.0, 9.75]
+    icon: alexsmobs:spawn_egg_gelada_monkey
+    task_id: 3A00000000000075
+    observe: alexsmobs:gelada_monkey
+  - id: 2A00000000000076
+    title: Jerboa
+    desc: Alex's Mobs — Deserts at night.
+    pos: [1.15, 9.75]
+    icon: alexsmobs:spawn_egg_jerboa
+    task_id: 3A00000000000076
+    observe: alexsmobs:jerboa
+  - id: 2A00000000000077
+    title: Maned Wolf
+    desc: Alex's Mobs — Savannas.
+    pos: [2.3, 9.75]
+    icon: alexsmobs:spawn_egg_maned_wolf
+    task_id: 3A00000000000077
+    observe: alexsmobs:maned_wolf
+  - id: 2A00000000000078
+    title: Moose
+    desc: Alex's Mobs — Snowy taigas.
+    pos: [3.45, 9.75]
+    icon: alexsmobs:spawn_egg_moose
+    task_id: 3A00000000000078
+    observe: alexsmobs:moose
+  - id: 2A00000000000079
+    title: Platypus
+    desc: Alex's Mobs — Rivers.
+    pos: [4.6, 9.75]
+    icon: alexsmobs:spawn_egg_platypus
+    task_id: 3A00000000000079
+    observe: alexsmobs:platypus
+  - id: 2A0000000000007A
+    title: Rhinoceros
+    desc: Alex's Mobs — Savannas.
+    pos: [5.75, 9.75]
+    icon: alexsmobs:spawn_egg_rhinoceros
+    task_id: 3A0000000000007A
+    observe: alexsmobs:rhinoceros
+  - id: 2A0000000000007B
+    title: Seal
+    desc: Alex's Mobs — Frozen beaches.
+    pos: [6.9, 9.75]
+    icon: alexsmobs:spawn_egg_seal
+    task_id: 3A0000000000007B
+    observe: alexsmobs:seal
+  - id: 2A0000000000007C
+    title: Skunk
+    desc: Alex's Mobs — Forests.
+    pos: [8.05, 9.75]
+    icon: alexsmobs:spawn_egg_skunk
+    task_id: 3A0000000000007C
+    observe: alexsmobs:skunk
+  - id: 2A0000000000007D
+    title: Snow Leopard
+    desc: Alex's Mobs — Snowy mountains.
+    pos: [9.2, 9.75]
+    icon: alexsmobs:spawn_egg_snow_leopard
+    task_id: 3A0000000000007D
+    observe: alexsmobs:snow_leopard
+  - id: 2A0000000000007E
+    title: Tasmanian Devil
+    desc: Alex's Mobs — Forests.
+    pos: [10.35, 9.75]
+    icon: alexsmobs:spawn_egg_tasmanian_devil
+    task_id: 3A0000000000007E
+    observe: alexsmobs:tasmanian_devil
+  - id: 2A0000000000007F
+    title: Tiger
+    desc: Alex's Mobs — Jungles & bamboo forests.
+    pos: [0.0, 11.0]
+    icon: alexsmobs:spawn_egg_tiger
+    task_id: 3A0000000000007F
+    observe: alexsmobs:tiger
+  - id: 2A00000000000080
+    title: Beaver
+    desc: WilderNature — Rivers & dams.
+    pos: [1.15, 11.0]
+    icon: wildernature:beaver_spawn_egg
+    task_id: 3A00000000000080
+    observe: wildernature:beaver
+  - id: 2A00000000000081
+    title: Minisheep
+    desc: WilderNature — Plains & meadows.
+    pos: [2.3, 11.0]
+    icon: wildernature:minisheep_spawn_egg
+    task_id: 3A00000000000081
+    observe: wildernature:minisheep
+  - id: 2A00000000000082
+    title: Squirrel
+    desc: WilderNature — Forests.
+    pos: [3.45, 11.0]
+    icon: wildernature:squirrel_spawn_egg
+    task_id: 3A00000000000082
+    observe: wildernature:squirrel
+  - id: 2A00000000000083
+    title: Swift Fox
+    desc: WilderNature — Plains & savannas.
+    pos: [4.6, 11.0]
+    icon: wildernature:swift_fox_spawn_egg
+    task_id: 3A00000000000083
+    observe: wildernature:swift_fox
+  - id: 2A00000000000084
+    title: Otter
+    desc: Critters & Companions — Rivers.
+    pos: [5.75, 11.0]
+    icon: crittersandcompanions:otter_spawn_egg
+    task_id: 3A00000000000084
+    observe: crittersandcompanions:otter
+  - id: 2A00000000000085
+    title: Highland Cattle
+    desc: '[Let''s Do] Meadow — Alpine meadows.'
+    pos: [6.9, 11.0]
+    icon: meadow:highland_wooly_cow_spawn_egg
+    task_id: 3A00000000000085
+    observe: meadow:wooly_cow
+  - id: 2A00000000000086
+    title: Umbra Cattle
+    desc: '[Let''s Do] Meadow — Alpine meadows.'
+    pos: [8.05, 11.0]
+    icon: meadow:umbra_wooly_cow_spawn_egg
+    task_id: 3A00000000000086
+    observe: meadow:umbra_cow
+  - id: 2A00000000000087
+    title: Warped Cow
+    desc: '[Let''s Do] Meadow — Warped Forests.'
+    pos: [9.2, 11.0]
+    icon: meadow:warped_wooly_cow_spawn_egg
+    task_id: 3A00000000000087
+    observe: meadow:warped_cow
+  - id: 2A00000000000088
+    title: Water Buffalo
+    desc: '[Let''s Do] Meadow — Rivers & wetlands.'
+    pos: [10.35, 11.0]
+    icon: meadow:water_buffalo_spawn_egg
+    task_id: 3A00000000000088
+    observe: meadow:water_buffalo
+  - id: 2A00000000000089
+    title: Glare
+    desc: Friends&Foes — Lush caves.
+    pos: [0.0, 12.25]
+    icon: friendsandfoes:glare_spawn_egg
+    task_id: 3A00000000000089
+    observe: friendsandfoes:glare
+  - id: 2A0000000000008A
+    title: Moobloom
+    desc: Friends&Foes — Flower forests.
+    pos: [1.15, 12.25]
+    icon: friendsandfoes:moobloom_spawn_egg
+    task_id: 3A0000000000008A
+    observe: friendsandfoes:moobloom
+  - id: 2A0000000000008B
+    title: Mauler
+    desc: Friends&Foes — Savannas & badlands.
+    pos: [2.3, 12.25]
+    icon: friendsandfoes:mauler_spawn_egg
+    task_id: 3A0000000000008B
+    observe: friendsandfoes:mauler
+  - id: 2A0000000000008C
+    title: Ribbit Villager
+    desc: Ribbits — Swamp villages.
+    pos: [3.45, 12.25]
+    icon: ribbits:ribbit_fisherman_spawn_egg
+    task_id: 3A0000000000008C
+    observe: ribbits:ribbit
+- id: ch2_reptiles_bugs
+  banner:
+    id: ch2_reptiles_bugs
+    theme: forest
+    title: Reptiles, Amphibians & Wild Bugs
+    subtitle: Crocs, Snakes, Scorpions & Insects
+    icon: primal:crocodile_scute
+    y: 14.0
+    hover: Spot every Canonical wild reptile, amphibian, and bug.
+  quests:
+  - id: 2A0000000000008D
+    title: Crocodile
+    desc: Primal — Swamps, rivers & mangroves (4 variants).
+    pos: [0.0, 15.25]
+    icon: primal:crocodile_spawn_egg
+    task_id: 3A0000000000008D
+    observe: primal:crocodile
+  - id: 2A0000000000008E
+    title: Alligator
+    desc: Naturalist — Swamps.
+    pos: [1.15, 15.25]
+    icon: naturalist:alligator_spawn_egg
+    task_id: 3A0000000000008E
+    observe: naturalist:alligator
+  - id: 2A0000000000008F
+    title: Desert Scorpion
+    desc: Naturalist — Deserts.
+    pos: [2.3, 15.25]
+    icon: naturalist:desert_scorpion_spawn_egg
+    task_id: 3A0000000000008F
+    observe: naturalist:desert_scorpion
+  - id: 2A00000000000090
+    title: Jungle Scorpion
+    desc: Naturalist — Jungles.
+    pos: [3.45, 15.25]
+    icon: naturalist:jungle_scorpion_spawn_egg
+    task_id: 3A00000000000090
+    observe: naturalist:jungle_scorpion
+  - id: 2A00000000000091
+    title: Firefly
+    desc: Naturalist — Forests & swamps at night.
+    pos: [4.6, 15.25]
+    icon: naturalist:firefly_spawn_egg
+    task_id: 3A00000000000091
+    observe: naturalist:firefly
+  - id: 2A00000000000092
+    title: Snail
+    desc: Naturalist — Beaches & forests.
+    pos: [5.75, 15.25]
+    icon: naturalist:snail_spawn_egg
+    task_id: 3A00000000000092
+    observe: naturalist:snail
+  - id: 2A00000000000093
+    title: Alligator Snapping Turtle
+    desc: Alex's Mobs — Swamps.
+    pos: [6.9, 15.25]
+    icon: alexsmobs:spawn_egg_alligator_snapping_turtle
+    task_id: 3A00000000000093
+    observe: alexsmobs:alligator_snapping_turtle
+  - id: 2A00000000000094
+    title: Anaconda
+    desc: Alex's Mobs — Mangroves & jungles.
+    pos: [8.05, 15.25]
+    icon: alexsmobs:spawn_egg_anaconda
+    task_id: 3A00000000000094
+    observe: alexsmobs:anaconda
+  - id: 2A00000000000095
+    title: Banana Slug
+    desc: Alex's Mobs — Old growth taigas.
+    pos: [9.2, 15.25]
+    icon: alexsmobs:spawn_egg_banana_slug
+    task_id: 3A00000000000095
+    observe: alexsmobs:banana_slug
+  - id: 2A00000000000096
+    title: Cockroach
+    desc: Alex's Mobs — Underground caves.
+    pos: [10.35, 15.25]
+    icon: alexsmobs:spawn_egg_cockroach
+    task_id: 3A00000000000096
+    observe: alexsmobs:cockroach
+  - id: 2A00000000000097
+    title: Fly
+    desc: Alex's Mobs — Overworld.
+    pos: [0.0, 16.5]
+    icon: alexsmobs:spawn_egg_fly
+    task_id: 3A00000000000097
+    observe: alexsmobs:fly
+  - id: 2A00000000000098
+    title: Leafcutter Ant
+    desc: Alex's Mobs — Jungles.
+    pos: [1.15, 16.5]
+    icon: alexsmobs:spawn_egg_leafcutter_ant
+    task_id: 3A00000000000098
+    observe: alexsmobs:leafcutter_ant
+  - id: 2A00000000000099
+    title: Rain Frog
+    desc: Alex's Mobs — Deserts during rain.
+    pos: [2.3, 16.5]
+    icon: alexsmobs:spawn_egg_rain_frog
+    task_id: 3A00000000000099
+    observe: alexsmobs:rain_frog
+  - id: 2A0000000000009A
+    title: Rattlesnake
+    desc: Alex's Mobs — Deserts & badlands.
+    pos: [3.45, 16.5]
+    icon: alexsmobs:spawn_egg_rattlesnake
+    task_id: 3A0000000000009A
+    observe: alexsmobs:rattlesnake
+  - id: 2A0000000000009B
+    title: Terrapin
+    desc: Alex's Mobs — Rivers & swamps.
+    pos: [4.6, 16.5]
+    icon: alexsmobs:spawn_egg_terrapin
+    task_id: 3A0000000000009B
+    observe: alexsmobs:terrapin
+  - id: 2A0000000000009C
+    title: Termite
+    desc: WilderNature — Savannas.
+    pos: [5.75, 16.5]
+    icon: wildernature:termite_spawn_egg
+    task_id: 3A0000000000009C
+    observe: wildernature:termite
+  - id: 2A0000000000009D
+    title: Leaf Insect
+    desc: Critters & Companions — Forests.
+    pos: [6.9, 16.5]
+    icon: crittersandcompanions:leaf_insect_spawn_egg
+    task_id: 3A0000000000009D
+    observe: crittersandcompanions:leaf_insect
+  - id: 2A0000000000009E
+    title: Butterfly
+    desc: 'Clutter: Bestiary — 18 variants; drops Elytra Shards.'
+    pos: [8.05, 16.5]
+    icon: clutterbestiary:butterfly_spawn_egg
+    task_id: 3A0000000000009E
+    observe: clutterbestiary:butterfly
+  - id: 2A0000000000009F
+    title: River Turtle
+    desc: 'Clutter: Bestiary — Rivers.'
+    pos: [9.2, 16.5]
+    icon: clutterbestiary:river_turtle_spawn_egg
+    task_id: 3A0000000000009F
+    observe: clutterbestiary:river_turtle
+- id: ch2_wild_birds
+  banner:
+    id: ch2_wild_birds
+    theme: forest
+    title: Wild Birds
+    subtitle: Songbirds, Waterfowl & Raptors
+    icon: minecraft:feather
+    y: 18.25
+    hover: Spot every Canonical wild bird across Fowl Play, Hybrid Birds, Alex's Mobs, Primal, Naturalist, Clutter, and Friends&Foes.
+  quests:
+  - id: 2A000000000000A0
+    title: Cassowary
+    desc: Primal — Jungles & savannas.
+    pos: [0.0, 19.5]
+    icon: primal:cassowary_spawn_egg
+    task_id: 3A000000000000A0
+    observe: primal:cassowary
+  - id: 2A000000000000A1
+    title: Duck
+    desc: Naturalist — Rivers & swamps.
+    pos: [1.15, 19.5]
+    icon: naturalist:duck_spawn_egg
+    task_id: 3A000000000000A1
+    observe: naturalist:duck
+  - id: 2A000000000000A2
+    title: Turkey
+    desc: Naturalist — Forests.
+    pos: [2.3, 19.5]
+    icon: naturalist:turkey_spawn_egg
+    task_id: 3A000000000000A2
+    observe: naturalist:turkey
+  - id: 2A000000000000A3
+    title: Vulture
+    desc: Naturalist — Deserts & badlands.
+    pos: [3.45, 19.5]
+    icon: naturalist:vulture_spawn_egg
+    task_id: 3A000000000000A3
+    observe: naturalist:vulture
+  - id: 2A000000000000A4
+    title: Cardinal
+    desc: Fowl Play — Forests.
+    pos: [4.6, 19.5]
+    icon: fowlplay:cardinal_spawn_egg
+    task_id: 3A000000000000A4
+    observe: fowlplay:cardinal
+  - id: 2A000000000000A5
+    title: Chickadee
+    desc: Fowl Play — Taigas & forests.
+    pos: [5.75, 19.5]
+    icon: fowlplay:chickadee_spawn_egg
+    task_id: 3A000000000000A5
+    observe: fowlplay:chickadee
+  - id: 2A000000000000A6
+    title: Goose
+    desc: Fowl Play — Rivers & lakes.
+    pos: [6.9, 19.5]
+    icon: fowlplay:goose_spawn_egg
+    task_id: 3A000000000000A6
+    observe: fowlplay:goose
+  - id: 2A000000000000A7
+    title: Hawk
+    desc: Fowl Play — Plains & mountains.
+    pos: [8.05, 19.5]
+    icon: fowlplay:hawk_spawn_egg
+    task_id: 3A000000000000A7
+    observe: fowlplay:hawk
+  - id: 2A000000000000A8
+    title: Robin
+    desc: Fowl Play — Forests & gardens.
+    pos: [9.2, 19.5]
+    icon: fowlplay:robin_spawn_egg
+    task_id: 3A000000000000A8
+    observe: fowlplay:robin
+  - id: 2A000000000000A9
+    title: Sparrow
+    desc: Fowl Play — Plains & villages.
+    pos: [10.35, 19.5]
+    icon: fowlplay:sparrow_spawn_egg
+    task_id: 3A000000000000A9
+    observe: fowlplay:sparrow
+  - id: 2A000000000000AA
+    title: Albatross
+    desc: Hybrid Birds — Open oceans.
+    pos: [0.0, 20.75]
+    icon: hybrid_birds:albatross_spawn_egg
+    task_id: 3A000000000000AA
+    observe: hybrid_birds:albatross
+  - id: 2A000000000000AB
+    title: Guinea Fowl
+    desc: Hybrid Birds — Savannas.
+    pos: [1.15, 20.75]
+    icon: hybrid_birds:guinea_fowl_spawn_egg
+    task_id: 3A000000000000AB
+    observe: hybrid_birds:guinea_fowl
+  - id: 2A000000000000AC
+    title: Peacock
+    desc: Hybrid Birds — Jungles & flower forests.
+    pos: [2.3, 20.75]
+    icon: hybrid_birds:peacock_spawn_egg
+    task_id: 3A000000000000AC
+    observe: hybrid_birds:peacock
+  - id: 2A000000000000AD
+    title: Pelican
+    desc: Hybrid Birds — Beaches & coasts.
+    pos: [3.45, 20.75]
+    icon: hybrid_birds:pelican_spawn_egg
+    task_id: 3A000000000000AD
+    observe: hybrid_birds:pelican
+  - id: 2A000000000000AE
+    title: Puffin
+    desc: Hybrid Birds — Stony shores & cold oceans.
+    pos: [4.6, 20.75]
+    icon: hybrid_birds:puffin_spawn_egg
+    task_id: 3A000000000000AE
+    observe: hybrid_birds:puffin
+  - id: 2A000000000000AF
+    title: Rooster
+    desc: Hybrid Birds — Plains & villages.
+    pos: [5.75, 20.75]
+    icon: hybrid_birds:rooster_spawn_egg
+    task_id: 3A000000000000AF
+    observe: hybrid_birds:rooster
+  - id: 2A000000000000B0
+    title: Swan
+    desc: Hybrid Birds — Rivers & lakes.
+    pos: [6.9, 20.75]
+    icon: hybrid_birds:swan_spawn_egg
+    task_id: 3A000000000000B0
+    observe: hybrid_birds:swan
+  - id: 2A000000000000B1
+    title: Emu
+    desc: Alex's Mobs — Savannas & badlands.
+    pos: [8.05, 20.75]
+    icon: alexsmobs:spawn_egg_emu
+    task_id: 3A000000000000B1
+    observe: alexsmobs:emu
+  - id: 2A000000000000B2
+    title: Hummingbird
+    desc: Alex's Mobs — Jungles & flower forests.
+    pos: [9.2, 20.75]
+    icon: alexsmobs:spawn_egg_hummingbird
+    task_id: 3A000000000000B2
+    observe: alexsmobs:hummingbird
+  - id: 2A000000000000B3
+    title: Potoo
+    desc: Alex's Mobs — Jungles.
+    pos: [10.35, 20.75]
+    icon: alexsmobs:spawn_egg_potoo
+    task_id: 3A000000000000B3
+    observe: alexsmobs:potoo
+  - id: 2A000000000000B4
+    title: Roadrunner
+    desc: Alex's Mobs — Deserts & badlands.
+    pos: [0.0, 22.0]
+    icon: alexsmobs:spawn_egg_roadrunner
+    task_id: 3A000000000000B4
+    observe: alexsmobs:roadrunner
+  - id: 2A000000000000B5
+    title: Seagull
+    desc: Alex's Mobs — Beaches.
+    pos: [1.15, 22.0]
+    icon: alexsmobs:spawn_egg_seagull
+    task_id: 3A000000000000B5
+    observe: alexsmobs:seagull
+  - id: 2A000000000000B6
+    title: Shoebill
+    desc: Alex's Mobs — Swamps.
+    pos: [2.3, 22.0]
+    icon: alexsmobs:spawn_egg_shoebill
+    task_id: 3A000000000000B6
+    observe: alexsmobs:shoebill
+  - id: 2A000000000000B7
+    title: Toucan
+    desc: Alex's Mobs — Jungles.
+    pos: [3.45, 22.0]
+    icon: alexsmobs:spawn_egg_toucan
+    task_id: 3A000000000000B7
+    observe: alexsmobs:toucan
+  - id: 2A000000000000B8
+    title: Kiwi
+    desc: 'Clutter: Bestiary — Forests.'
+    pos: [4.6, 22.0]
+    icon: clutterbestiary:kiwi_bird_spawn_egg
+    task_id: 3A000000000000B8
+    observe: clutterbestiary:kiwi_bird
+  - id: 2A000000000000B9
+    title: Woodpecker
+    desc: 'Clutter: Bestiary — Forests.'
+    pos: [5.75, 22.0]
+    icon: clutterbestiary:woodpecker_spawn_egg
+    task_id: 3A000000000000B9
+    observe: clutterbestiary:woodpecker
+  - id: 2A000000000000BA
+    title: Penguin
+    desc: Friends&Foes — Snowy beaches & icebergs.
+    pos: [6.9, 22.0]
+    icon: friendsandfoes:penguin_spawn_egg
+    task_id: 3A000000000000BA
+    observe: friendsandfoes:penguin
+- id: ch2_exotic_dim
+  banner:
+    id: ch2_exotic_dim
+    theme: forest
+    title: Underground, Nether, End & Aether
+    subtitle: Cave, Mushroom, Nether, End & Aether Creatures
+    icon: minecraft:ender_pearl
+    y: 23.75
+    hover: Spot every remaining exotic and cross-dimensional creature.
+  quests:
+  - id: 2A000000000000BB
+    title: Aerwhale
+    desc: The Aether — Gentle sky whale.
+    pos: [0.0, 25.0]
+    icon: aether:aerwhale_spawn_egg
+    task_id: 3A000000000000BB
+    observe: aether:aerwhale
+  - id: 2A000000000000BC
+    title: Sheepuff
+    desc: The Aether — Puffy Aether sheep.
+    pos: [1.15, 25.0]
+    icon: aether:sheepuff_spawn_egg
+    task_id: 3A000000000000BC
+    observe: aether:sheepuff
+  - id: 2A000000000000BD
+    title: Ember Tortoise
+    desc: 'Clutter: Bestiary — Nether.'
+    pos: [2.3, 25.0]
+    icon: clutterbestiary:ember_tortoise_spawn_egg
+    task_id: 3A000000000000BD
+    observe: clutterbestiary:ember_tortoise
+  - id: 2A000000000000BE
+    title: Chorus Beetle
+    desc: 'Clutter: Bestiary — The End.'
+    pos: [3.45, 25.0]
+    icon: clutterbestiary:chorus_beetle_spawn_egg
+    task_id: 3A000000000000BE
+    observe: clutterbestiary:chorus_beetle
+  - id: 2A000000000000BF
+    title: Echofin
+    desc: 'Clutter: Bestiary — The End.'
+    pos: [4.6, 25.0]
+    icon: clutterbestiary:echofin_spawn_egg
+    task_id: 3A000000000000BF
+    observe: clutterbestiary:echofin
+  - id: 2A000000000000C0
+    title: Booplet
+    desc: 'Clutter: Bestiary — Deep Dark / Lush.'
+    pos: [5.75, 25.0]
+    icon: clutterbestiary:booplet_spawn_egg
+    task_id: 3A000000000000C0
+    observe: clutterbestiary:booplet
+  - id: 2A000000000000C1
+    title: Potion Wasp
+    desc: 'Clutter: Bestiary — Swamps / Magical.'
+    pos: [6.9, 25.0]
+    icon: clutterbestiary:potion_wasp_spawn_egg
+    task_id: 3A000000000000C1
+    observe: clutterbestiary:potion_wasp
+  - id: 2A000000000000C2
+    title: Bunfungus
+    desc: Alex's Mobs — Mushroom Fields.
+    pos: [8.05, 25.0]
+    icon: alexsmobs:spawn_egg_bunfungus
+    task_id: 3A000000000000C2
+    observe: alexsmobs:bunfungus
+  - id: 2A000000000000C3
+    title: Bone Serpent
+    desc: Alex's Mobs — Nether lava oceans.
+    pos: [9.2, 25.0]
+    icon: alexsmobs:spawn_egg_bone_serpent
+    task_id: 3A000000000000C3
+    observe: alexsmobs:bone_serpent
+  - id: 2A000000000000C4
+    title: Cave Centipede
+    desc: Alex's Mobs — Deep caves.
+    pos: [10.35, 25.0]
+    icon: alexsmobs:spawn_egg_centipede
+    task_id: 3A000000000000C4
+    observe: alexsmobs:centipede_head
+  - id: 2A000000000000C5
+    title: Crimson Mosquito
+    desc: Alex's Mobs — Crimson Forests.
+    pos: [0.0, 26.25]
+    icon: alexsmobs:spawn_egg_crimson_mosquito
+    task_id: 3A000000000000C5
+    observe: alexsmobs:crimson_mosquito
+  - id: 2A000000000000C6
+    title: Dropbear
+    desc: Alex's Mobs — Crimson Forests.
+    pos: [1.15, 26.25]
+    icon: alexsmobs:spawn_egg_dropbear
+    task_id: 3A000000000000C6
+    observe: alexsmobs:dropbear
+  - id: 2A000000000000C7
+    title: Endergrade
+    desc: Alex's Mobs — End islands.
+    pos: [2.3, 26.25]
+    icon: alexsmobs:spawn_egg_endergrade
+    task_id: 3A000000000000C7
+    observe: alexsmobs:endergrade
+  - id: 2A000000000000C8
+    title: Enderiophage
+    desc: Alex's Mobs — End islands.
+    pos: [3.45, 26.25]
+    icon: alexsmobs:spawn_egg_enderiophage
+    task_id: 3A000000000000C8
+    observe: alexsmobs:enderiophage
+  - id: 2A000000000000C9
+    title: Farseer
+    desc: Alex's Mobs — Shattered End / World border.
+    pos: [4.6, 26.25]
+    icon: alexsmobs:spawn_egg_farseer
+    task_id: 3A000000000000C9
+    observe: alexsmobs:farseer
+  - id: 2A000000000000CA
+    title: Froststalker
+    desc: Alex's Mobs — Ice spikes.
+    pos: [5.75, 26.25]
+    icon: alexsmobs:spawn_egg_froststalker
+    task_id: 3A000000000000CA
+    observe: alexsmobs:froststalker
+  - id: 2A000000000000CB
+    title: Guster
+    desc: Alex's Mobs — Deserts.
+    pos: [6.9, 26.25]
+    icon: alexsmobs:spawn_egg_guster
+    task_id: 3A000000000000CB
+    observe: alexsmobs:guster
+  - id: 2A000000000000CC
+    title: Laviathan
+    desc: Alex's Mobs — Nether lava oceans.
+    pos: [8.05, 26.25]
+    icon: alexsmobs:spawn_egg_laviathan
+    task_id: 3A000000000000CC
+    observe: alexsmobs:laviathan
+  - id: 2A000000000000CD
+    title: Mimicube
+    desc: Alex's Mobs — End Cities.
+    pos: [9.2, 26.25]
+    icon: alexsmobs:spawn_egg_mimicube
+    task_id: 3A000000000000CD
+    observe: alexsmobs:mimicube
+  - id: 2A000000000000CE
+    title: Mungus
+    desc: Alex's Mobs — Mushroom Fields.
+    pos: [10.35, 26.25]
+    icon: alexsmobs:spawn_egg_mungus
+    task_id: 3A000000000000CE
+    observe: alexsmobs:mungus
+  - id: 2A000000000000CF
+    title: Murmur
+    desc: Alex's Mobs — Deep caves.
+    pos: [0.0, 27.5]
+    icon: alexsmobs:spawn_egg_murmur
+    task_id: 3A000000000000CF
+    observe: alexsmobs:murmur
+  - id: 2A000000000000D0
+    title: Rocky Roller
+    desc: Alex's Mobs — Dripstone caves.
+    pos: [1.15, 27.5]
+    icon: alexsmobs:spawn_egg_rocky_roller
+    task_id: 3A000000000000D0
+    observe: alexsmobs:rocky_roller
+  - id: 2A000000000000D1
+    title: Skreecher
+    desc: Alex's Mobs — Deep Dark.
+    pos: [2.3, 27.5]
+    icon: alexsmobs:spawn_egg_skreecher
+    task_id: 3A000000000000D1
+    observe: alexsmobs:skreecher
+  - id: 2A000000000000D2
+    title: Soul Vulture
+    desc: Alex's Mobs — Soul Sand Valleys.
+    pos: [3.45, 27.5]
+    icon: alexsmobs:spawn_egg_soul_vulture
+    task_id: 3A000000000000D2
+    observe: alexsmobs:soul_vulture
+  - id: 2A000000000000D3
+    title: Spectre
+    desc: Alex's Mobs — High End skies.
+    pos: [4.6, 27.5]
+    icon: alexsmobs:spawn_egg_spectre
+    task_id: 3A000000000000D3
+    observe: alexsmobs:spectre
+  - id: 2A000000000000D4
+    title: Straddler
+    desc: Alex's Mobs — Basalt Deltas.
+    pos: [5.75, 27.5]
+    icon: alexsmobs:spawn_egg_straddler
+    task_id: 3A000000000000D4
+    observe: alexsmobs:straddler
+  - id: 2A000000000000D5
+    title: Stradpole
+    desc: Alex's Mobs — Nether lava.
+    pos: [6.9, 27.5]
+    icon: alexsmobs:spawn_egg_stradpole
+    task_id: 3A000000000000D5
+    observe: alexsmobs:stradpole
+  - id: 2A000000000000D6
+    title: Sunbird
+    desc: Alex's Mobs — High mountain skies.
+    pos: [8.05, 27.5]
+    icon: alexsmobs:spawn_egg_sunbird
+    task_id: 3A000000000000D6
+    observe: alexsmobs:sunbird
+  - id: 2A000000000000D7
+    title: Tusklin
+    desc: Alex's Mobs — Snowy plains.
+    pos: [9.2, 27.5]
+    icon: alexsmobs:spawn_egg_tusklin
+    task_id: 3A000000000000D7
+    observe: alexsmobs:tusklin
+  - id: 2A000000000000D8
+    title: Underminer
+    desc: Alex's Mobs — Deep mineshafts.
+    pos: [10.35, 27.5]
+    icon: alexsmobs:spawn_egg_underminer
+    task_id: 3A000000000000D8
+    observe: alexsmobs:underminer
+  - id: 2A000000000000D9
+    title: Void Worm
+    desc: Alex's Mobs — The End void.
+    pos: [0.0, 28.75]
+    icon: alexsmobs:spawn_egg_void_worm
+    task_id: 3A000000000000D9
+    observe: alexsmobs:void_worm
+  - id: 2A000000000000DA
+    title: Warped Mosco
+    desc: Alex's Mobs — Warped Forests.
+    pos: [1.15, 28.75]
+    icon: alexsmobs:spawn_egg_warped_mosco
+    task_id: 3A000000000000DA
+    observe: alexsmobs:warped_mosco

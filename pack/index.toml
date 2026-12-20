@@ -110,35 +110,35 @@ hash = "eb6ad510e906fd3e9de5300df946485a2741f16c2f04758139383283b8be51a7"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/land_and_sky_safari.snbt"
-hash = "3450a4a540a6c173d7003c6ab903cee4cbfb07f77f87a190721138c4390efd4e"
+hash = "683b811a37e7ab26567ed4411009eac5b2dcaea1c87968683f7a361520a65662"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/logistics_rails_and_automation.snbt"
-hash = "4c78f9f3138407da97778c9b50db312d114e66a3654f1511261991612e5fa870"
+hash = "3ca1aac2cbbd68792dc5dfc8735c3e8858845d8dcb7388aff2fa86200850406b"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mechanical_foundations.snbt"
-hash = "3561a90e69f75cee3fbb86eee363f7dfc5fdb0b3006a32e43f09e18544df0e7f"
+hash = "fafacca664bccb56f24746d57bde0d90817c97dbf11b05404f36f2e0ec1b0671"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/menagerie_and_wildlife.snbt"
-hash = "802215ee3fdf5c4cf854bd456df47a28621491c7466fa9ed6fa7f29c0baec4cd"
+hash = "5804d3617c7ddabe86426964ce83a1f0488bbc29ffe8a6fcf8428b9e8ff052fe"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ocean_and_reef_encyclopedia.snbt"
-hash = "c3533d988870fabc5a5e56e14569644d49add7a5d2e766a4aa4ced3aec8a259a"
+hash = "f5f2071582a4762e4fcd4c8286b7205a95ae4e72df46152a5356b8ee0125ccbf"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/power_oil_and_nuclear.snbt"
-hash = "e01fbd9ee3a1ddfa73142741fd71d1466ea3106ff6ea4b405d264c3120b4d6c0"
+hash = "9852f8438a983743882ea29a3cd3a70f5c0852c49f14d11cc10d84d465113f72"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/skies_seas_and_master_engineering.snbt"
-hash = "4a656df56d3f3c51051a2121b0d0a0057fd73acac9395e0a439db0d8a7665207"
+hash = "7a7cfa8f25e053f6e1260670417a07623dec1d6e0d363f44bfa9ee76f00e1ca9"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/storage_and_digital_networks.snbt"
-hash = "64fed8d92b95a4b9ae870c83546f786a4d7053fb412e31f008582f09528e11b2"
+hash = "60d4f41976938e4990fbaf38050946fef37f227655ebfdf76d0f8c728b07eb74"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -146,7 +146,7 @@ hash = "79c8dddc440c060e18657374b41a132b3ed4b5431051f4781b0b26549e6476c2"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "d2ebddce289782ef50c1f20a1f1f761e36d876ce7278e129b20834cc76c9fef7"
+hash = "90abea6e34ca044f169cce20f540ee33c1b8950cc534cc33414943f0926a8636"
 
 [[files]]
 file = "config/geo_mod/geo_mod.json"
@@ -4059,271 +4059,271 @@ hash = "c503d5a691702139bd2046b267da33a19f6925aa74ff1bd7700452c8063ce306"
 
 [[files]]
 file = "moonlight-global-datapacks/quest_triggers/data/quest_triggers/advancement/tame/aerbunny.json"
-hash = "30dea78af592f7e7e187c4208e1754b7b9ca08ea581cf9024e78205b8d45f1e9"
+hash = "beb581bb4e94b593132a5f0dd4d149fcba4748b2799d8f25d5d14161a413631c"
 
 [[files]]
 file = "moonlight-global-datapacks/quest_triggers/data/quest_triggers/advancement/tame/bald_eagle.json"
-hash = "0ed68a5c97c631a345c0085db28dfc2034fbbe475f5a2d74829074c25624e1fc"
+hash = "6e14c0532083f649f61849382c237c7ab4ada356f92a941e6627af64d86f7ddd"
 
 [[files]]
 file = "moonlight-global-datapacks/quest_triggers/data/quest_triggers/advancement/tame/blue_jay.json"
-hash = "69d705c4eb4fe757617989b14d6edb9750c3bc74062d2d391f75ba57f752c653"
+hash = "96b2d02efa801a2dc7671bc08b6f024fe1bbd7b6c5c773dd07fae9573f6e1a0d"
 
 [[files]]
 file = "moonlight-global-datapacks/quest_triggers/data/quest_triggers/advancement/tame/caiman.json"
-hash = "6f3685a23304ac0736b95754f7ce76ef18898ca7b6d05b33abdc41f756dbb67d"
+hash = "e0cac704b15dcbe751a428c031fa96333f725d58cc6294be259170077bb74fbd"
 
 [[files]]
 file = "moonlight-global-datapacks/quest_triggers/data/quest_triggers/advancement/tame/camel.json"
-hash = "5ff03c213ee1d090fd9b73f3c813e8236d34aa52884d6495690ec1701f48170d"
+hash = "f25c521f54af50a38f0d3e82e164884777ce82aff089efd42c0ce60bfddff62e"
 
 [[files]]
 file = "moonlight-global-datapacks/quest_triggers/data/quest_triggers/advancement/tame/capuchin_monkey.json"
-hash = "e1850a4f10d400327be4cffc737c369293828384345267421430cf0d1314c4f4"
+hash = "2cb7e9fd40d9aa1b9a31863fd790a7aea1f769c45332a0bdb14ba004f9ac172b"
 
 [[files]]
 file = "moonlight-global-datapacks/quest_triggers/data/quest_triggers/advancement/tame/capybara.json"
-hash = "597d426399fa86352474c1e34ea8de205316accbf754b7c77f02852d39d5547c"
+hash = "af6748e108f8429f87614ab821e6bd776ead6f2ff541e02ffc9abb25e8fbb2df"
 
 [[files]]
 file = "moonlight-global-datapacks/quest_triggers/data/quest_triggers/advancement/tame/cat.json"
-hash = "713dc3599d8556866c2f96472ff7dbf924d223884ca78021405a921f589a6a29"
+hash = "fa632208eeb5ca00f84cffb9eaf7d7102ff108745e3fe5806b7217ae34aed532"
 
 [[files]]
 file = "moonlight-global-datapacks/quest_triggers/data/quest_triggers/advancement/tame/chameleon.json"
-hash = "a6c88c33cbd5754612cc2adeda3d0e5db185d0120a9a352a417c9839e63d04b9"
+hash = "57ebb154ea2cca4d0d86a081b7f29790ac0ef0f78756072f027543e7678a8877"
 
 [[files]]
 file = "moonlight-global-datapacks/quest_triggers/data/quest_triggers/advancement/tame/coati.json"
-hash = "d36d00698936ffa5889f449049d3a2b11eb47c6562c3576fff1272aedea83834"
+hash = "7b62ad93b5a3ce12c5dc4f45bc7bafa1f017ff83bc15d3949b8fb20fa0558b02"
 
 [[files]]
 file = "moonlight-global-datapacks/quest_triggers/data/quest_triggers/advancement/tame/cosmaw.json"
-hash = "00391b8d88d0146443fc8ae777e22a07a44445142f04b03314fb4922834f4db9"
+hash = "796d4866d815d61bfd56d5de70412e64da810aefca34311d437d5cb394cb1856"
 
 [[files]]
 file = "moonlight-global-datapacks/quest_triggers/data/quest_triggers/advancement/tame/crimson_newt.json"
-hash = "ba90ca1c73a0a2165eae961da298ec09ede037cbb466fa707d5d0d46b64e8af2"
+hash = "5e37cbbc4d215f6ce3727fc3d326e443491dfd4eab7bcc1c89ecb8e979467baa"
 
 [[files]]
 file = "moonlight-global-datapacks/quest_triggers/data/quest_triggers/advancement/tame/crow.json"
-hash = "81e468e3c9a0b34b9b66605c84cd0daec596d58a3693a70b4dcefba39d69f07c"
+hash = "584273a3a3f528d91cd2417b8d089e0900ea832a69bf2e9ba930e5c6cdb8ecff"
 
 [[files]]
 file = "moonlight-global-datapacks/quest_triggers/data/quest_triggers/advancement/tame/donkey_or_mule.json"
-hash = "6b1096ad2981860a34146d0b1798d6c78842d11d551b05aa6c6667d039bac945"
+hash = "a0e2e7823f7ff63df31ee273789d9f1a5af2b9787e7722bfc61723d536f3ab48"
 
 [[files]]
 file = "moonlight-global-datapacks/quest_triggers/data/quest_triggers/advancement/tame/dragonfly.json"
-hash = "cb24d3f2f0ac8e74b36ce5620720a990b936275b94ff093f2e247772fce71958"
+hash = "2eb9c43848c43b41dce88a0bb10298406c47c385bd239e6328f144ec178cf923"
 
 [[files]]
 file = "moonlight-global-datapacks/quest_triggers/data/quest_triggers/advancement/tame/elephant.json"
-hash = "bdbdb66b0ef658cd8037bb13d133333e4ec2ae897c39909b5914ab442cf43cc8"
+hash = "a21ec291cc856058340937d48e53a6d3059856c272c941d8fe80c8d7165d2a51"
 
 [[files]]
 file = "moonlight-global-datapacks/quest_triggers/data/quest_triggers/advancement/tame/ferret.json"
-hash = "bdb8fbd5806a249b9a57c4623228c016212e66f883b8544b3780289f6b14e49f"
+hash = "a52d1155e8dbb795d805c416079fa4d9d46657297932745eb80223415aa36026"
 
 [[files]]
 file = "moonlight-global-datapacks/quest_triggers/data/quest_triggers/advancement/tame/flutter.json"
-hash = "bef578247a638fb9e74e87c2e5cf6cbbec2336dbc7460fc6e2934f784c893ab4"
+hash = "f949bf5360b05d0af22a6c7b596d32cbde8baf25af1189219b66e50d742a0f18"
 
 [[files]]
 file = "moonlight-global-datapacks/quest_triggers/data/quest_triggers/advancement/tame/flying_cow.json"
-hash = "8b7e7f2df074310395c4f7142c952c818bb8d14c4d774b4b8ff00985673f7760"
+hash = "1280a8b2a82522013db3ac2b09f4c4aa7663aeb1b5d26de3c5b19b9cb5ad6bcd"
 
 [[files]]
 file = "moonlight-global-datapacks/quest_triggers/data/quest_triggers/advancement/tame/giraffe.json"
-hash = "5d3c14712688da63b920a2f9617a0592b317ad1ec0bbe99db998d8e9eec82e8e"
+hash = "42ca1cbdf88c0ab5e9a3eb7b2bc074ae61d9aa0fe87afe27677284de0f71a910"
 
 [[files]]
 file = "moonlight-global-datapacks/quest_triggers/data/quest_triggers/advancement/tame/gorilla.json"
-hash = "a5d6b2544c6927c6441fdd392b8cddbd943fd75904ca3e347c9eb04219015fba"
+hash = "c1f6e63b13873cf6e83642946e39a9f3defa114c6d16ff4ebdb5dbfba7554e01"
 
 [[files]]
 file = "moonlight-global-datapacks/quest_triggers/data/quest_triggers/advancement/tame/hamster.json"
-hash = "a5a0d2e6dd017043c80585c157a606126a941019142ad986368e65c1a10039f2"
+hash = "207cfe6279f72d7030604884e5e3b6475b9afb44fae51a9ba83193453d1eecf0"
 
 [[files]]
 file = "moonlight-global-datapacks/quest_triggers/data/quest_triggers/advancement/tame/hedgehog.json"
-hash = "8db10372ce0b582db93a8aba6a3ca443da99c5fea02f613c2a7e54e6630de504"
+hash = "bb6f14f2ac0430d416f040638a5940437e4fcc11ef2c0cdadb0b923e57130d62"
 
 [[files]]
 file = "moonlight-global-datapacks/quest_triggers/data/quest_triggers/advancement/tame/horse.json"
-hash = "2339646da605bdcb78bb8947631faa7ed538c8d6d5450c5c4004b4a952bb7539"
+hash = "78662b1f29af7d6d0ca169e0717fc654bd800da27b81a7bf71ecab3ac60b7bf7"
 
 [[files]]
 file = "moonlight-global-datapacks/quest_triggers/data/quest_triggers/advancement/tame/jumping_spider.json"
-hash = "d0a3b8647dfc51b15b4aeae5ddb1a4ce7744f66d9dec0d8d4eafb1451b01bc64"
+hash = "0dffd04b8e13f1c1bd574c4bd271b3d800ef87ab7e2a1e41413c91c17787b41b"
 
 [[files]]
 file = "moonlight-global-datapacks/quest_triggers/data/quest_triggers/advancement/tame/kangaroo.json"
-hash = "1123ab88235687e6753385dec3c55a1be599b1385c9ab2e3f4db0827c648e15d"
+hash = "438ae1cc545b0c1caddf36ffb902a68c9c675b1a8516905701ef25b3604a5353"
 
 [[files]]
 file = "moonlight-global-datapacks/quest_triggers/data/quest_triggers/advancement/tame/komodo_dragon.json"
-hash = "f0aa4cb1231b75d44a7c7ade63c99aad92df0ae48c3fdcbbb7ffe9084ebc9194"
+hash = "0fadaadceada643345a6bb0fcd8b8b51c217fb731313ba573c68db645d6cb90b"
 
 [[files]]
 file = "moonlight-global-datapacks/quest_triggers/data/quest_triggers/advancement/tame/ladybug.json"
-hash = "d827248070b311c0c4d11589559e6d0388ca6e9571278dd9f67e5a75e68822d4"
+hash = "355bbd8d7a85ba2ad868569c041a4bd078864ae3af3b3fb7cc25aa0e04fea064"
 
 [[files]]
 file = "moonlight-global-datapacks/quest_triggers/data/quest_triggers/advancement/tame/land_shark.json"
-hash = "2a9c7c6a6a0f6c4ca849f028f79dbf74461121d7dd4767ae5c94b9a64e761035"
+hash = "f1670cf6fd3b7fe47d44425474a7570feb10be16a6e080bd135f3b39f906e3ee"
 
 [[files]]
 file = "moonlight-global-datapacks/quest_triggers/data/quest_triggers/advancement/tame/lizard.json"
-hash = "d387d8368c53a732e55b59e0b4e940931fb4a4981e03f0416921f86db20faa1e"
+hash = "6794bb10506af275f00aa13fe5ec74a3d9f4d61d3b3cab13fd2852193400920f"
 
 [[files]]
 file = "moonlight-global-datapacks/quest_triggers/data/quest_triggers/advancement/tame/llama.json"
-hash = "0c80e599d1da825477401174639c6ef67f1c5104ca67fb58f86ec940edfc8205"
+hash = "32181aab60a3ef89d92a299b6fd787afd7a285ef1f59a9a6af9576151d5a12b1"
 
 [[files]]
 file = "moonlight-global-datapacks/quest_triggers/data/quest_triggers/advancement/tame/mantis_shrimp.json"
-hash = "f92a54e460253a6cf7c12dc23a1709c2c0f9867f60fb31ea2c5e1cc034b69346"
+hash = "04239837fbc6bb8666ba3645ab95d94d3c740723ff24264a17df3446739e17b6"
 
 [[files]]
 file = "moonlight-global-datapacks/quest_triggers/data/quest_triggers/advancement/tame/mimic_octopus.json"
-hash = "cdca5c02d41da58c7cef9aae3d624704d53699555da08d9f7c6cd5ae38513411"
+hash = "ad4a797d62f44034b7bfe53ee1c1dc0cd4e66726f21ad68193a66066d2d7d4ef"
 
 [[files]]
 file = "moonlight-global-datapacks/quest_triggers/data/quest_triggers/advancement/tame/moa.json"
-hash = "c3bdcb9b4895cd5f8443d8555ee4666dc7253d795fef2a68d898da578cb789bf"
+hash = "fb11cf6e3c56106fb90d713748be855f79bf445b7991b97dce11adf5ff47ad7c"
 
 [[files]]
 file = "moonlight-global-datapacks/quest_triggers/data/quest_triggers/advancement/tame/modern_remnant.json"
-hash = "2ae58f9ae8d2ace1b3225158881fac5df3f126e38b2a82a0398946f23af10fc6"
+hash = "5c47b6f53cf377c639f04d668f6c070dfd2b3edc92e10b9f9cb766972a124d9e"
 
 [[files]]
 file = "moonlight-global-datapacks/quest_triggers/data/quest_triggers/advancement/tame/mossbloom.json"
-hash = "89cec403e322b286cbca8eeadb0303e0700e5454cab9f2fbd7d62d5b8bc4635b"
+hash = "b5711ca2a0fce64dbdb59c88de505383a612a03249b0268441aa3233d1bc1206"
 
 [[files]]
 file = "moonlight-global-datapacks/quest_triggers/data/quest_triggers/advancement/tame/mudskipper.json"
-hash = "84be340a57306eabb7f5dca31711505502c70d742785fa0cdcc767c84ddcc72c"
+hash = "87757bcd23cff2e4c4bb9176c10aaa9f56a2c3b1fd484e9b4cfa3221b38caad9"
 
 [[files]]
 file = "moonlight-global-datapacks/quest_triggers/data/quest_triggers/advancement/tame/netherite_ministrosity.json"
-hash = "1bb799501790dedadef0b34e8df37fd5468ae3dccb1b64144c96bdffdbc5b6f9"
+hash = "ebddb033816d62f7fc86a09e0c51bc3cc1ae84a3c5f7cdbfbbf0f2fd27a5f7d0"
 
 [[files]]
 file = "moonlight-global-datapacks/quest_triggers/data/quest_triggers/advancement/tame/nurse_shark.json"
-hash = "09ba318cfb3f2bc76dda6b83802a50b7beba0f891b7f35e74efbb95b0eb64157"
+hash = "029990dc77f4ac57edad9378a118b5597103d42fa15f734d8732d3bd1e988830"
 
 [[files]]
 file = "moonlight-global-datapacks/quest_triggers/data/quest_triggers/advancement/tame/ostrich.json"
-hash = "557e46b7420d8b75331dd605bafd7d6ce78fb132096a299262fa36d8a6b3d1ad"
+hash = "7b3c0bda861f8c32303dc8679f3cc34c048710d958b344d6ef55de7b0255e891"
 
 [[files]]
 file = "moonlight-global-datapacks/quest_triggers/data/quest_triggers/advancement/tame/parrot.json"
-hash = "49296c29f48791b6cb55a55d8ad046fd0947d78c1755afed71ac0384ff96b2d8"
+hash = "699468173986685b36613b3494467826128debc090dd6b5c1e5fb71faa18c54f"
 
 [[files]]
 file = "moonlight-global-datapacks/quest_triggers/data/quest_triggers/advancement/tame/phyg.json"
-hash = "3a47c4665145993800bd8df1a69a1c716b1c5ebded53d242bee764dc6b4068c4"
+hash = "2acbae356c65f9e059528c7cd2a1d2d37eddb56b2193bd1ff00660d55103827f"
 
 [[files]]
 file = "moonlight-global-datapacks/quest_triggers/data/quest_triggers/advancement/tame/pigeon.json"
-hash = "2b6d06da82bbb09276c43ca42b6675d3546ecade58cff16aa6530ad5d6cf0485"
+hash = "54571e2d39f3e8f696ee57881f24c6b288e3429d7c0d42c922853489cd903805"
 
 [[files]]
 file = "moonlight-global-datapacks/quest_triggers/data/quest_triggers/advancement/tame/primal_bear.json"
-hash = "29e8d076e931f5db002326cd711572cd55dcabcfc35aa0601ea597e19633b40c"
+hash = "33c754a39739087bfdee3e5fc6525c892734e836e0b6fe8f3d8cb4e9bdfb12cf"
 
 [[files]]
 file = "moonlight-global-datapacks/quest_triggers/data/quest_triggers/advancement/tame/primal_eagle.json"
-hash = "144b92f9178efdfacc5d456c102105753977ba729b6d52064e1fb473ded2fc73"
+hash = "a63bad60373ba125f1b6e0a5e650790ec0dd0af564fc7a45ec47d166d6a0d562"
 
 [[files]]
 file = "moonlight-global-datapacks/quest_triggers/data/quest_triggers/advancement/tame/primal_lion.json"
-hash = "c14bc47a35075bcb5287bc946a9a6d51cae28b33d0e43a6f6f610c5a4a070c4d"
+hash = "8330c2bda569686aa7a57fd9cbcc49ba19f8b13eaaa3b98f40ac887ea4bc4e7a"
 
 [[files]]
 file = "moonlight-global-datapacks/quest_triggers/data/quest_triggers/advancement/tame/primal_snake.json"
-hash = "690b866745c8cb1a2d67221642ea71caec70046687e739577730e4832c1a9292"
+hash = "65c50e16f3318f118a6d3095ad94d16379703c058685f11e99f3935cd3c799c0"
 
 [[files]]
 file = "moonlight-global-datapacks/quest_triggers/data/quest_triggers/advancement/tame/primal_walrus.json"
-hash = "82e476189dfe3e5fad8304b46212ceba4f6fea0331bb57b023925554024822b3"
+hash = "c47f31231312a022051b201aae2c555e0472481762b0378471eb557ddaf4e1df"
 
 [[files]]
 file = "moonlight-global-datapacks/quest_triggers/data/quest_triggers/advancement/tame/raccoon.json"
-hash = "6185203032abbae257ef57bd193e8fe63efc6f057d48fb108af84d6b30241c05"
+hash = "710bdd34901a2f04d35d0c44e8b39ff872316e1813903a182182982cfd484ae3"
 
 [[files]]
 file = "moonlight-global-datapacks/quest_triggers/data/quest_triggers/advancement/tame/rat.json"
-hash = "c72b7035642710a2b22a09f3796eb89c1e2d84951c6f328fd4c16e871efa12e0"
+hash = "9d0c407adc72efc93c66919deeecc9760beda73335e8d10ff9bdf4949184f3e2"
 
 [[files]]
 file = "moonlight-global-datapacks/quest_triggers/data/quest_triggers/advancement/tame/raven.json"
-hash = "a7a17945bc323d12adbd04b777235326d9d80f9e350168f243e7062285609797"
+hash = "79cca91315c8d98a215885e6bccd51067eff1d3485918db2c55ef8887f18eeb8"
 
 [[files]]
 file = "moonlight-global-datapacks/quest_triggers/data/quest_triggers/advancement/tame/red_panda.json"
-hash = "a0f74a419961e322098086ff5e5a0878554d7d59104090c1b14d44ccc81ca065"
+hash = "f1c0386e53e36d9539166a4cf69e0fe2f812ca641f8ba97025734eeb3906f880"
 
 [[files]]
 file = "moonlight-global-datapacks/quest_triggers/data/quest_triggers/advancement/tame/roly_poly.json"
-hash = "a7f13f6396a4fa83fb4bd811d45238d15b9fd87329142a6d33c4c0b0ca83db16"
+hash = "a0c0687e3bc11f21badd2aa1febc20fde9b750f4fffc9fd7896796f41d02ae58"
 
 [[files]]
 file = "moonlight-global-datapacks/quest_triggers/data/quest_triggers/advancement/tame/shima_enaga.json"
-hash = "859ea62805656779932e4bfc9ee933b39c78f3d6691f03158cd5ff8566dce76e"
+hash = "00c093df6eefe2cb48794b4626ada14e6bb0d4e3f214853b97ca20aff6457d34"
 
 [[files]]
 file = "moonlight-global-datapacks/quest_triggers/data/quest_triggers/advancement/tame/stag_beetle.json"
-hash = "9222b1033c0404cfeeae69e8209662ed85a7c65c9649de49a76067e38893cc4d"
+hash = "88c951c7fb38e3e0f9b8f42aec6a502ae36dfdb7e9cc2d0bc9073ecf8692f94e"
 
 [[files]]
 file = "moonlight-global-datapacks/quest_triggers/data/quest_triggers/advancement/tame/stick_bug.json"
-hash = "35598455e833cfde6a8ef27b54a624d195d27b4021d8553f4c20cd39c64df9c3"
+hash = "ca80f100d2197426f69d10c1045dfb2aec905dc7231f8ec5cb2797ac78a42edb"
 
 [[files]]
 file = "moonlight-global-datapacks/quest_triggers/data/quest_triggers/advancement/tame/stoat.json"
-hash = "5530c4adcf5cddcb319ff0ddb394992796f4ee7a81392ef823c5c8b0f1c9bbca"
+hash = "57e4d6515848cadf3128f3d65f4aaeb8db2d390297491372791e2f55fb1849fd"
 
 [[files]]
 file = "moonlight-global-datapacks/quest_triggers/data/quest_triggers/advancement/tame/sugar_glider.json"
-hash = "184a89c9e54709cbb1e0f11105f0a65d24ebfe2dd8cbae5a2f403e87abb0a184"
+hash = "74bc1aaf5100370a18c50c3310a64afb6990772212510f0ce1413c39cfc0ab67"
 
 [[files]]
 file = "moonlight-global-datapacks/quest_triggers/data/quest_triggers/advancement/tame/tarantula_hawk.json"
-hash = "96e621a6336b7abbe7a6a1dcd9b076e9ebcc8a05a40e7084740a3953fde969fd"
+hash = "14e40e5e698957dea8c8bc2207bdd050025ce0f0c1dc1f60a352e962816ee336"
 
 [[files]]
 file = "moonlight-global-datapacks/quest_triggers/data/quest_triggers/advancement/tame/the_baby_leviathan.json"
-hash = "efd2a3cd8e02946f7c91d1ebc221146e783494e851edbdfc1e37a22f378303a7"
+hash = "5a75bbe92209deaafa504c019547b249bd8ae7df365fc0df5ff5f91d7946b2c8"
 
 [[files]]
 file = "moonlight-global-datapacks/quest_triggers/data/quest_triggers/advancement/tame/tortoise.json"
-hash = "0dcff51048c297d2bbe836926c1c4b45fd6f672280af9f564316797c8f9a6f8a"
+hash = "40423a5cfefcd389efd9d1abd54da546c92faf391528602e522b1acd93795804"
 
 [[files]]
 file = "moonlight-global-datapacks/quest_triggers/data/quest_triggers/advancement/tame/warped_newt.json"
-hash = "e84b5b7b1c5ca861bbaf1133de8ee75e90b749351de4ca1ab7931dd0221d99a8"
+hash = "027fc8dc772f1c6d948b9cbdff625477b0925116b4fbae71295756c16f1ebe70"
 
 [[files]]
 file = "moonlight-global-datapacks/quest_triggers/data/quest_triggers/advancement/tame/warped_toad.json"
-hash = "48fdc8157d3f796ba076a654c23bdc942c1c4df5999dc5077899917b620343a7"
+hash = "97899acc6c3a3d2ee2ec7e00844eb237945e74206038ebb93c89812fce05e007"
 
 [[files]]
 file = "moonlight-global-datapacks/quest_triggers/data/quest_triggers/advancement/tame/weevil.json"
-hash = "078f274526704237ac451dbb87af7609bf4880789eadd5976dfe39f7c459630a"
+hash = "2fad457447e41ed8a25172c6ff2a0f394429d7e640a8378b6b9cf0b31dd00957"
 
 [[files]]
 file = "moonlight-global-datapacks/quest_triggers/data/quest_triggers/advancement/tame/wildernature_dog.json"
-hash = "0efb6da98e922b667c72f815a2e5c20b4f9625dec68b5125d16b373a2038e1a5"
+hash = "d97437a3bd2d60ad1af9317505675a17565e277453a4242aec960e84e7e346d9"
 
 [[files]]
 file = "moonlight-global-datapacks/quest_triggers/data/quest_triggers/advancement/tame/wolf.json"
-hash = "6039588cd0c0f942714f482c97958be13f366e194a235db5f6f87d176fcb038d"
+hash = "c86eca9c45abe5d153a32f53c7c4cabe21c799bd6b203bc593074bccb4e49ecd"
 
 [[files]]
 file = "moonlight-global-datapacks/quest_triggers/data/quest_triggers/advancement/tame/zebra.json"
-hash = "e457546f9226c62e2d1be9e9e10c6606272c841c91a6c028f796cb420ae9ce69"
+hash = "6fe03d8b7bae5adf7891e03513e0413f1ae6a19636ebb366724b02e139c59487"
 
 [[files]]
 file = "moonlight-global-datapacks/quest_triggers/pack.mcmeta"

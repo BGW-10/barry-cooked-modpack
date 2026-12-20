@@ -1,0 +1,2691 @@
+id: 1A00000000000001
+filename: menagerie_and_wildlife
+title: 'Menagerie: Tame Every Animal'
+subtitle: Tame every Canonical pet, mount, bug, bird, and mythical companion in the pack.
+icon: minecraft:lead
+default_quest_shape: circle
+default_hide_dependency_lines: false
+sections:
+- id: ch1_land_pets
+  banner:
+    id: ch1_land_pets
+    theme: oak
+    title: Land Pets & Companions
+    subtitle: Tame One of Every Animal
+    icon: minecraft:bone
+    y: 0.0
+    hover: Co-op checklist covering Canonical pack species only (skipping all Retired duplicates). Taming quests auto-complete
+      when you tame a pet — for already-tamed pets, right-click or mount them for retroactive credit!
+  quests:
+  - id: 2A00000000000001
+    title: Wolf
+    desc: Vanilla — Tame with Bones.
+    pos: [0.0, 1.25]
+    icon: minecraft:wolf_spawn_egg
+    task_id: 3A00000000000001
+    advancement: quest_triggers:tame/wolf
+    trigger:
+      path: tame/wolf
+      criteria:
+        tamed:
+          trigger: minecraft:tame_animal
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: minecraft:wolf
+        sit_pet:
+          trigger: minecraft:player_interacted_with_entity
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: minecraft:wolf
+                nbt: '{Sitting:1b}'
+        interact_dtn_dog:
+          trigger: minecraft:player_interacted_with_entity
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: doggytalents:dog
+      requirements:
+      - - tamed
+        - sit_pet
+        - interact_dtn_dog
+      sends_telemetry_event: false
+  - id: 2A00000000000002
+    title: Cat
+    desc: Vanilla — Tame with Raw Cod or Salmon in villages.
+    pos: [1.15, 1.25]
+    icon: minecraft:cat_spawn_egg
+    task_id: 3A00000000000002
+    advancement: quest_triggers:tame/cat
+    trigger:
+      path: tame/cat
+      criteria:
+        tamed:
+          trigger: minecraft:tame_animal
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: minecraft:cat
+        sit_pet:
+          trigger: minecraft:player_interacted_with_entity
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: minecraft:cat
+                nbt: '{Sitting:1b}'
+      requirements:
+      - - tamed
+        - sit_pet
+      sends_telemetry_event: false
+  - id: 2A00000000000003
+    title: Hamster
+    desc: Adorable Hamster Pets — Tame with Sliced Cucumber or Sunflower Seeds; rides on your shoulder!
+    pos: [2.3, 1.25]
+    icon: adorablehamsterpets:hamster_spawn_egg
+    task_id: 3A00000000000003
+    advancement: quest_triggers:tame/hamster
+    trigger:
+      path: tame/hamster
+      criteria:
+        tamed:
+          trigger: minecraft:tame_animal
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: adorablehamsterpets:hamster
+        sit_pet:
+          trigger: minecraft:player_interacted_with_entity
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: adorablehamsterpets:hamster
+                nbt: '{Sitting:1b}'
+      requirements:
+      - - tamed
+        - sit_pet
+      sends_telemetry_event: false
+  - id: 2A00000000000004
+    title: Ferret
+    desc: Critters & Companions — Tame with Raw Rabbit or Raw Chicken in plains/forests.
+    pos: [3.45, 1.25]
+    icon: crittersandcompanions:ferret_spawn_egg
+    task_id: 3A00000000000004
+    advancement: quest_triggers:tame/ferret
+    trigger:
+      path: tame/ferret
+      criteria:
+        tamed:
+          trigger: minecraft:tame_animal
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: crittersandcompanions:ferret
+        sit_pet:
+          trigger: minecraft:player_interacted_with_entity
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: crittersandcompanions:ferret
+                nbt: '{Sitting:1b}'
+      requirements:
+      - - tamed
+        - sit_pet
+      sends_telemetry_event: false
+  - id: 2A00000000000005
+    title: Red Panda
+    desc: Critters & Companions — Tame with Bamboo in bamboo jungles; scares Creepers!
+    pos: [4.6, 1.25]
+    icon: crittersandcompanions:red_panda_spawn_egg
+    task_id: 3A00000000000005
+    advancement: quest_triggers:tame/red_panda
+    trigger:
+      path: tame/red_panda
+      criteria:
+        tamed:
+          trigger: minecraft:tame_animal
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: crittersandcompanions:red_panda
+        sit_pet:
+          trigger: minecraft:player_interacted_with_entity
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: crittersandcompanions:red_panda
+                nbt: '{Sitting:1b}'
+      requirements:
+      - - tamed
+        - sit_pet
+      sends_telemetry_event: false
+  - id: 2A00000000000006
+    title: Capybara
+    desc: Naturalist — Tameable with Apples or Melons near swamps and rivers.
+    pos: [5.75, 1.25]
+    icon: naturalist:capybara_spawn_egg
+    task_id: 3A00000000000006
+    advancement: quest_triggers:tame/capybara
+    trigger:
+      path: tame/capybara
+      criteria:
+        tamed:
+          trigger: minecraft:tame_animal
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: naturalist:capybara
+        sit_pet:
+          trigger: minecraft:player_interacted_with_entity
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: naturalist:capybara
+                nbt: '{Sitting:1b}'
+      requirements:
+      - - tamed
+        - sit_pet
+      sends_telemetry_event: false
+  - id: 2A00000000000007
+    title: Hedgehog
+    desc: Naturalist — Tame with Sweet Berries or Apples in forests; 19 variants!
+    pos: [6.9, 1.25]
+    icon: naturalist:hedgehog_spawn_egg
+    task_id: 3A00000000000007
+    advancement: quest_triggers:tame/hedgehog
+    trigger:
+      path: tame/hedgehog
+      criteria:
+        tamed:
+          trigger: minecraft:tame_animal
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: naturalist:hedgehog
+        sit_pet:
+          trigger: minecraft:player_interacted_with_entity
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: naturalist:hedgehog
+                nbt: '{Sitting:1b}'
+      requirements:
+      - - tamed
+        - sit_pet
+      sends_telemetry_event: false
+  - id: 2A00000000000008
+    title: WilderNature Dog
+    desc: WilderNature — Canonical WilderNature Dog; tame with Bones or Meat.
+    pos: [8.05, 1.25]
+    icon: wildernature:dog_spawn_egg
+    task_id: 3A00000000000008
+    advancement: quest_triggers:tame/wildernature_dog
+    trigger:
+      path: tame/wildernature_dog
+      criteria:
+        tamed:
+          trigger: minecraft:tame_animal
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: wildernature:dog
+        sit_pet:
+          trigger: minecraft:player_interacted_with_entity
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: wildernature:dog
+                nbt: '{Sitting:1b}'
+      requirements:
+      - - tamed
+        - sit_pet
+      sends_telemetry_event: false
+  - id: 2A00000000000009
+    title: Coati
+    desc: 'Clutter: Bestiary — Tame in jungles/forests; can carry a chest!'
+    pos: [9.2, 1.25]
+    icon: clutterbestiary:coati_spawn_egg
+    task_id: 3A00000000000009
+    advancement: quest_triggers:tame/coati
+    trigger:
+      path: tame/coati
+      criteria:
+        tamed:
+          trigger: minecraft:tame_animal
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: clutterbestiary:coati
+        sit_pet:
+          trigger: minecraft:player_interacted_with_entity
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: clutterbestiary:coati
+                nbt: '{Sitting:1b}'
+      requirements:
+      - - tamed
+        - sit_pet
+      sends_telemetry_event: false
+  - id: 2A0000000000000A
+    title: Stoat
+    desc: 'Clutter: Bestiary — Tame with Raw Rabbit or Chicken; changes coat by biome!'
+    pos: [0.0, 2.5]
+    icon: clutterbestiary:stoat_spawn_egg
+    task_id: 3A0000000000000A
+    advancement: quest_triggers:tame/stoat
+    trigger:
+      path: tame/stoat
+      criteria:
+        tamed:
+          trigger: minecraft:tame_animal
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: clutterbestiary:stoat
+        sit_pet:
+          trigger: minecraft:player_interacted_with_entity
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: clutterbestiary:stoat
+                nbt: '{Sitting:1b}'
+        sit_pet_alt:
+          trigger: minecraft:player_interacted_with_entity
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: clutterbestiary:stoat
+                nbt: '{IsSitting:1b}'
+      requirements:
+      - - tamed
+        - sit_pet
+        - sit_pet_alt
+      sends_telemetry_event: false
+  - id: 2A0000000000000B
+    title: Raccoon
+    desc: Alex's Mobs — Wash food near water and tame with Eggs.
+    pos: [1.15, 2.5]
+    icon: alexsmobs:spawn_egg_raccoon
+    task_id: 3A0000000000000B
+    advancement: quest_triggers:tame/raccoon
+    trigger:
+      path: tame/raccoon
+      criteria:
+        tamed:
+          trigger: minecraft:tame_animal
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: alexsmobs:raccoon
+        sit_pet:
+          trigger: minecraft:player_interacted_with_entity
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: alexsmobs:raccoon
+                nbt: '{Sitting:1b}'
+        cmd_stay:
+          trigger: minecraft:player_interacted_with_entity
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: alexsmobs:raccoon
+                nbt: '{Command:1}'
+        cmd_follow:
+          trigger: minecraft:player_interacted_with_entity
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: alexsmobs:raccoon
+                nbt: '{Command:2}'
+      requirements:
+      - - tamed
+        - sit_pet
+        - cmd_stay
+        - cmd_follow
+      sends_telemetry_event: false
+  - id: 2A0000000000000C
+    title: Capuchin Monkey
+    desc: Alex's Mobs — Tame with Bananas in jungles.
+    pos: [2.3, 2.5]
+    icon: alexsmobs:spawn_egg_capuchin_monkey
+    task_id: 3A0000000000000C
+    advancement: quest_triggers:tame/capuchin_monkey
+    trigger:
+      path: tame/capuchin_monkey
+      criteria:
+        tamed:
+          trigger: minecraft:tame_animal
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: alexsmobs:capuchin_monkey
+        sit_pet:
+          trigger: minecraft:player_interacted_with_entity
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: alexsmobs:capuchin_monkey
+                nbt: '{Sitting:1b}'
+        cmd_stay:
+          trigger: minecraft:player_interacted_with_entity
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: alexsmobs:capuchin_monkey
+                nbt: '{Command:1}'
+        cmd_follow:
+          trigger: minecraft:player_interacted_with_entity
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: alexsmobs:capuchin_monkey
+                nbt: '{Command:2}'
+      requirements:
+      - - tamed
+        - sit_pet
+        - cmd_stay
+        - cmd_follow
+      sends_telemetry_event: false
+  - id: 2A0000000000000D
+    title: Sugar Glider
+    desc: Alex's Mobs — Tame with Honeycombs in forests; glides on your shoulder.
+    pos: [3.45, 2.5]
+    icon: alexsmobs:spawn_egg_sugar_glider
+    task_id: 3A0000000000000D
+    advancement: quest_triggers:tame/sugar_glider
+    trigger:
+      path: tame/sugar_glider
+      criteria:
+        tamed:
+          trigger: minecraft:tame_animal
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: alexsmobs:sugar_glider
+        sit_pet:
+          trigger: minecraft:player_interacted_with_entity
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: alexsmobs:sugar_glider
+                nbt: '{Sitting:1b}'
+        cmd_stay:
+          trigger: minecraft:player_interacted_with_entity
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: alexsmobs:sugar_glider
+                nbt: '{Command:1}'
+        cmd_follow:
+          trigger: minecraft:player_interacted_with_entity
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: alexsmobs:sugar_glider
+                nbt: '{Command:2}'
+      requirements:
+      - - tamed
+        - sit_pet
+        - cmd_stay
+        - cmd_follow
+      sends_telemetry_event: false
+  - id: 2A0000000000000E
+    title: Flutter
+    desc: Alex's Mobs — Tame in Lush Caves by feeding 4-6 different kinds of flowers (no repeats; right-click with a Flower
+      Pot to pot it).
+    pos: [4.6, 2.5]
+    icon: alexsmobs:spawn_egg_flutter
+    task_id: 3A0000000000000E
+    advancement: quest_triggers:tame/flutter
+    trigger:
+      path: tame/flutter
+      criteria:
+        tamed:
+          trigger: minecraft:tame_animal
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: alexsmobs:flutter
+        sit_pet:
+          trigger: minecraft:player_interacted_with_entity
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: alexsmobs:flutter
+                nbt: '{Sitting:1b}'
+        cmd_stay:
+          trigger: minecraft:player_interacted_with_entity
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: alexsmobs:flutter
+                nbt: '{Command:1}'
+        cmd_follow:
+          trigger: minecraft:player_interacted_with_entity
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: alexsmobs:flutter
+                nbt: '{Command:2}'
+      requirements:
+      - - tamed
+        - sit_pet
+        - cmd_stay
+        - cmd_follow
+      sends_telemetry_event: false
+  - id: 2A0000000000000F
+    title: Rat
+    desc: Naturalist — Tame in caves/villages; climbs walls.
+    pos: [5.75, 2.5]
+    icon: naturalist:rat_spawn_egg
+    task_id: 3A0000000000000F
+    advancement: quest_triggers:tame/rat
+    trigger:
+      path: tame/rat
+      criteria:
+        tamed:
+          trigger: minecraft:tame_animal
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: naturalist:rat
+        sit_pet:
+          trigger: minecraft:player_interacted_with_entity
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: naturalist:rat
+                nbt: '{Sitting:1b}'
+      requirements:
+      - - tamed
+        - sit_pet
+      sends_telemetry_event: false
+  - id: 2A00000000000010
+    title: Lizard
+    desc: Naturalist — Tame in deserts/badlands.
+    pos: [6.9, 2.5]
+    icon: naturalist:lizard_spawn_egg
+    task_id: 3A00000000000010
+    advancement: quest_triggers:tame/lizard
+    trigger:
+      path: tame/lizard
+      criteria:
+        tamed:
+          trigger: minecraft:tame_animal
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: naturalist:lizard
+        sit_pet:
+          trigger: minecraft:player_interacted_with_entity
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: naturalist:lizard
+                nbt: '{Sitting:1b}'
+      requirements:
+      - - tamed
+        - sit_pet
+      sends_telemetry_event: false
+  - id: 2A00000000000011
+    title: Chameleon
+    desc: 'Clutter: Bestiary — Tame in jungles; shifts colors!'
+    pos: [8.05, 2.5]
+    icon: clutterbestiary:chameleon_spawn_egg
+    task_id: 3A00000000000011
+    advancement: quest_triggers:tame/chameleon
+    trigger:
+      path: tame/chameleon
+      criteria:
+        tamed:
+          trigger: minecraft:tame_animal
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: clutterbestiary:chameleon
+        sit_pet:
+          trigger: minecraft:player_interacted_with_entity
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: clutterbestiary:chameleon
+                nbt: '{Sitting:1b}'
+      requirements:
+      - - tamed
+        - sit_pet
+      sends_telemetry_event: false
+  - id: 2A00000000000012
+    title: Tortoise
+    desc: Naturalist — Tame near beaches/swamps; hides in its shell.
+    pos: [9.2, 2.5]
+    icon: naturalist:tortoise_spawn_egg
+    task_id: 3A00000000000012
+    advancement: quest_triggers:tame/tortoise
+    trigger:
+      path: tame/tortoise
+      criteria:
+        tamed:
+          trigger: minecraft:tame_animal
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: naturalist:tortoise
+        sit_pet:
+          trigger: minecraft:player_interacted_with_entity
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: naturalist:tortoise
+                nbt: '{Sitting:1b}'
+      requirements:
+      - - tamed
+        - sit_pet
+      sends_telemetry_event: false
+  - id: 2A00000000000013
+    title: Primal Bear
+    desc: Primal — Raise or tame cubs with Honeycombs / Sweet Berries.
+    pos: [0.0, 3.75]
+    icon: primal:bear_spawn_egg
+    task_id: 3A00000000000013
+    advancement: quest_triggers:tame/primal_bear
+    trigger:
+      path: tame/primal_bear
+      criteria:
+        tamed:
+          trigger: minecraft:tame_animal
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: primal:bear
+        sit_pet:
+          trigger: minecraft:player_interacted_with_entity
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: primal:bear
+                nbt: '{Sitting:1b}'
+      requirements:
+      - - tamed
+        - sit_pet
+      sends_telemetry_event: false
+  - id: 2A00000000000014
+    title: Primal Lion
+    desc: Primal — Raise or tame cubs with Raw Meat in savannas.
+    pos: [1.15, 3.75]
+    icon: primal:lion_spawn_egg
+    task_id: 3A00000000000014
+    advancement: quest_triggers:tame/primal_lion
+    trigger:
+      path: tame/primal_lion
+      criteria:
+        tamed:
+          trigger: minecraft:tame_animal
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: primal:lion
+        sit_pet:
+          trigger: minecraft:player_interacted_with_entity
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: primal:lion
+                nbt: '{Sitting:1b}'
+      requirements:
+      - - tamed
+        - sit_pet
+      sends_telemetry_event: false
+  - id: 2A00000000000015
+    title: Primal Snake
+    desc: Primal — Tame from hollow logs; rides around your neck!
+    pos: [2.3, 3.75]
+    icon: primal:snake_spawn_egg
+    task_id: 3A00000000000015
+    advancement: quest_triggers:tame/primal_snake
+    trigger:
+      path: tame/primal_snake
+      criteria:
+        tamed:
+          trigger: minecraft:tame_animal
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: primal:snake
+        sit_pet:
+          trigger: minecraft:player_interacted_with_entity
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: primal:snake
+                nbt: '{Sitting:1b}'
+      requirements:
+      - - tamed
+        - sit_pet
+      sends_telemetry_event: false
+  - id: 2A00000000000016
+    title: Komodo Dragon
+    desc: Alex's Mobs — Tame with Rotten Flesh in badlands/swamps; rideable!
+    pos: [3.45, 3.75]
+    icon: alexsmobs:spawn_egg_komodo_dragon
+    task_id: 3A00000000000016
+    advancement: quest_triggers:tame/komodo_dragon
+    trigger:
+      path: tame/komodo_dragon
+      criteria:
+        tamed:
+          trigger: minecraft:tame_animal
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: alexsmobs:komodo_dragon
+        sit_pet:
+          trigger: minecraft:player_interacted_with_entity
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: alexsmobs:komodo_dragon
+                nbt: '{Sitting:1b}'
+        cmd_stay:
+          trigger: minecraft:player_interacted_with_entity
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: alexsmobs:komodo_dragon
+                nbt: '{Command:1}'
+        cmd_follow:
+          trigger: minecraft:player_interacted_with_entity
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: alexsmobs:komodo_dragon
+                nbt: '{Command:2}'
+        ride:
+          trigger: minecraft:started_riding
+          conditions:
+            player:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                vehicle:
+                  type: alexsmobs:komodo_dragon
+                  nbt: '{Saddle:1b}'
+      requirements:
+      - - tamed
+        - sit_pet
+        - cmd_stay
+        - cmd_follow
+        - ride
+      sends_telemetry_event: false
+  - id: 2A00000000000017
+    title: Kangaroo
+    desc: Alex's Mobs — Tame with Carrots or Grass in savannas/deserts; carries a chest.
+    pos: [4.6, 3.75]
+    icon: alexsmobs:spawn_egg_kangaroo
+    task_id: 3A00000000000017
+    advancement: quest_triggers:tame/kangaroo
+    trigger:
+      path: tame/kangaroo
+      criteria:
+        tamed:
+          trigger: minecraft:tame_animal
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: alexsmobs:kangaroo
+        sit_pet:
+          trigger: minecraft:player_interacted_with_entity
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: alexsmobs:kangaroo
+                nbt: '{Sitting:1b}'
+        cmd_stay:
+          trigger: minecraft:player_interacted_with_entity
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: alexsmobs:kangaroo
+                nbt: '{Command:1}'
+        cmd_follow:
+          trigger: minecraft:player_interacted_with_entity
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: alexsmobs:kangaroo
+                nbt: '{Command:2}'
+      requirements:
+      - - tamed
+        - sit_pet
+        - cmd_stay
+        - cmd_follow
+      sends_telemetry_event: false
+  - id: 2A00000000000018
+    title: Gorilla
+    desc: Alex's Mobs — Tame with Bananas in jungles.
+    pos: [5.75, 3.75]
+    icon: alexsmobs:spawn_egg_gorilla
+    task_id: 3A00000000000018
+    advancement: quest_triggers:tame/gorilla
+    trigger:
+      path: tame/gorilla
+      criteria:
+        tamed:
+          trigger: minecraft:tame_animal
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: alexsmobs:gorilla
+        sit_pet:
+          trigger: minecraft:player_interacted_with_entity
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: alexsmobs:gorilla
+                nbt: '{Sitting:1b}'
+        cmd_stay:
+          trigger: minecraft:player_interacted_with_entity
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: alexsmobs:gorilla
+                nbt: '{Command:1}'
+        cmd_follow:
+          trigger: minecraft:player_interacted_with_entity
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: alexsmobs:gorilla
+                nbt: '{Command:2}'
+      requirements:
+      - - tamed
+        - sit_pet
+        - cmd_stay
+        - cmd_follow
+      sends_telemetry_event: false
+  - id: 2A00000000000019
+    title: Caiman
+    desc: Alex's Mobs — Hatch and tame a Caiman egg near swamps.
+    pos: [6.9, 3.75]
+    icon: alexsmobs:spawn_egg_caiman
+    task_id: 3A00000000000019
+    advancement: quest_triggers:tame/caiman
+    trigger:
+      path: tame/caiman
+      criteria:
+        tamed:
+          trigger: minecraft:tame_animal
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: alexsmobs:caiman
+        sit_pet:
+          trigger: minecraft:player_interacted_with_entity
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: alexsmobs:caiman
+                nbt: '{Sitting:1b}'
+        caiman_sit:
+          trigger: minecraft:player_interacted_with_entity
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: alexsmobs:caiman
+                nbt: '{CaimanSitting:1b}'
+        caiman_cmd1:
+          trigger: minecraft:player_interacted_with_entity
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: alexsmobs:caiman
+                nbt: '{CaimanCommand:1}'
+        caiman_cmd2:
+          trigger: minecraft:player_interacted_with_entity
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: alexsmobs:caiman
+                nbt: '{CaimanCommand:2}'
+      requirements:
+      - - tamed
+        - sit_pet
+        - caiman_sit
+        - caiman_cmd1
+        - caiman_cmd2
+      sends_telemetry_event: false
+  - id: 2A0000000000001A
+    title: Mudskipper
+    desc: Alex's Mobs — Bucketable mangrove pet; tame with Lobster Tail / Fish.
+    pos: [8.05, 3.75]
+    icon: alexsmobs:spawn_egg_mudskipper
+    task_id: 3A0000000000001A
+    advancement: quest_triggers:tame/mudskipper
+    trigger:
+      path: tame/mudskipper
+      criteria:
+        tamed:
+          trigger: minecraft:tame_animal
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: alexsmobs:mudskipper
+        sit_pet:
+          trigger: minecraft:player_interacted_with_entity
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: alexsmobs:mudskipper
+                nbt: '{Sitting:1b}'
+        cmd_stay:
+          trigger: minecraft:player_interacted_with_entity
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: alexsmobs:mudskipper
+                nbt: '{Command:1}'
+        cmd_follow:
+          trigger: minecraft:player_interacted_with_entity
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: alexsmobs:mudskipper
+                nbt: '{Command:2}'
+      requirements:
+      - - tamed
+        - sit_pet
+        - cmd_stay
+        - cmd_follow
+      sends_telemetry_event: false
+- id: ch1_doggy_talents
+  banner:
+    id: ch1_doggy_talents
+    theme: oak
+    title: Doggy Talents Next
+    subtitle: Train & Equip Your Pack
+    icon: doggytalents:training_treat
+    y: 5.5
+    hover: Upgrade your tamed Wolves with Doggy Talents Next gear, beds, and talents.
+  quests:
+  - id: 2A0000000000001B
+    title: Training Treat
+    desc: Craft a Training Treat to level up your tamed dog.
+    pos: [0.0, 6.75]
+    icon: doggytalents:training_treat
+    shape: rsquare
+    task_id: 3A0000000000001B
+    item: doggytalents:training_treat
+  - id: 2A0000000000001C
+    title: Cozy Dog Bed
+    desc: Craft any Dog Bed so your dog has a safe respawn point.
+    pos: [1.25, 6.75]
+    icon: doggytalents:dog_bed
+    shape: rsquare
+    deps:
+    - 2A0000000000001B
+    task_id: 3A0000000000001C
+    item: doggytalents:dog_bed
+  - id: 2A0000000000001D
+    title: Dog Whistle
+    desc: Craft a Whistle to command and call your pack.
+    pos: [2.5, 6.75]
+    icon: doggytalents:whistle
+    shape: rsquare
+    deps:
+    - 2A0000000000001C
+    task_id: 3A0000000000001D
+    item: doggytalents:whistle
+  - id: 2A0000000000001E
+    title: Treat Bag
+    desc: Craft a Treat Bag to store dog treats cleanly in your inventory.
+    pos: [3.75, 6.75]
+    icon: doggytalents:treat_bag
+    shape: rsquare
+    deps:
+    - 2A0000000000001D
+    task_id: 3A0000000000001E
+    item: doggytalents:treat_bag
+  - id: 2A0000000000001F
+    title: Radio Collar
+    desc: Craft a Radio Collar so you can track your dog with a Radar.
+    pos: [5.0, 6.75]
+    icon: doggytalents:radio_collar
+    shape: rsquare
+    deps:
+    - 2A0000000000001E
+    task_id: 3A0000000000001F
+    item: doggytalents:radio_collar
+  - id: 2A00000000000020
+    title: Unlock Your First Talent
+    desc: Right-click your trained dog with a Stick to open its Talent GUI and spend your first point!
+    pos: [6.25, 6.75]
+    icon: doggytalents:super_treat
+    shape: rsquare
+    deps:
+    - 2A0000000000001F
+    task_id: 3A00000000000020
+    checkmark: true
+- id: ch1_pet_gear
+  banner:
+    id: ch1_pet_gear
+    theme: oak
+    title: Pet Care, Gear & Transport
+    subtitle: Feeding, Lassos, Armor & Toys
+    icon: moblassos:golden_lasso
+    y: 8.5
+    hover: Craft useful pet care tools, transport lassos, and companion armor across mods.
+  quests:
+  - id: 2A00000000000021
+    title: Feeding Trough
+    desc: Animal Feeding Trough — Automatically feeds nearby livestock for effortless breeding.
+    pos: [0.0, 9.75]
+    icon: animal_feeding_trough:feeding_trough
+    task_id: 3A00000000000021
+    item: animal_feeding_trough:feeding_trough
+  - id: 2A00000000000022
+    title: Golden Lasso
+    desc: Mob Lassos — Safely pick up and transport passive animals.
+    pos: [1.15, 9.75]
+    icon: moblassos:golden_lasso
+    task_id: 3A00000000000022
+    item: moblassos:golden_lasso
+  - id: 2A00000000000023
+    title: Aqua Lasso
+    desc: Mob Lassos — Safely pick up and transport aquatic creatures.
+    pos: [2.3, 9.75]
+    icon: moblassos:aqua_lasso
+    task_id: 3A00000000000023
+    item: moblassos:aqua_lasso
+  - id: 2A00000000000024
+    title: Diamond Lasso
+    desc: Mob Lassos — Transport tougher mobs and companions.
+    pos: [3.45, 9.75]
+    icon: moblassos:diamond_lasso
+    task_id: 3A00000000000024
+    item: moblassos:diamond_lasso
+  - id: 2A00000000000025
+    title: Hamster Food Mix
+    desc: Adorable Hamster Pets — Craft nutritious hamster food mix for your shoulder buddies.
+    pos: [4.6, 9.75]
+    icon: adorablehamsterpets:hamster_food_mix
+    task_id: 3A00000000000025
+    item: adorablehamsterpets:hamster_food_mix
+  - id: 2A00000000000026
+    title: Acorn Hamster Armor
+    desc: Adorable Hamster Pets — Protect your tiny hamster with Acorn Hamster Armor.
+    pos: [5.75, 9.75]
+    icon: adorablehamsterpets:hamster_armor_acorn
+    task_id: 3A00000000000026
+    item: adorablehamsterpets:hamster_armor_acorn
+  - id: 2A00000000000027
+    title: Iron Dragonfly Armor
+    desc: Critters & Companions — Equip your tamed Dragonfly with Iron Dragonfly Armor.
+    pos: [6.9, 9.75]
+    icon: crittersandcompanions:iron_dragonfly_armor
+    task_id: 3A00000000000027
+    item: crittersandcompanions:iron_dragonfly_armor
+  - id: 2A00000000000028
+    title: Falconry Glove
+    desc: Alex's Mobs — Pair with a tamed Bald Eagle to launch and recall it from your arm.
+    pos: [8.05, 9.75]
+    icon: alexsmobs:falconry_glove
+    task_id: 3A00000000000028
+    item: alexsmobs:falconry_glove
+  - id: 2A00000000000029
+    title: Dog Plushie Toy
+    desc: Doggy Talents Next — Craft a squeaky plushie toy for your dogs to play with.
+    pos: [9.2, 9.75]
+    icon: doggytalents:dog_plushie_toy_item
+    task_id: 3A00000000000029
+    item: doggytalents:dog_plushie_toy_item
+- id: ch1_bugs_critters
+  banner:
+    id: ch1_bugs_critters
+    theme: oak
+    title: Bugs & Tiny Critters
+    subtitle: Spiders, Beetles & Pocket Bugs
+    icon: crittersandcompanions:dragonfly_wing
+    y: 11.5
+    hover: Tame tiny bugs and critters from Critters & Companions and Alex's Mobs.
+  quests:
+  - id: 2A0000000000002A
+    title: Jumping Spider
+    desc: Critters & Companions — Tameable tiny spider found in forests/plains.
+    pos: [0.0, 12.75]
+    icon: crittersandcompanions:jumping_spider_spawn_egg
+    task_id: 3A0000000000002A
+    advancement: quest_triggers:tame/jumping_spider
+    trigger:
+      path: tame/jumping_spider
+      criteria:
+        tamed:
+          trigger: minecraft:tame_animal
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: crittersandcompanions:jumping_spider
+        sit_pet:
+          trigger: minecraft:player_interacted_with_entity
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: crittersandcompanions:jumping_spider
+                nbt: '{Sitting:1b}'
+      requirements:
+      - - tamed
+        - sit_pet
+      sends_telemetry_event: false
+  - id: 2A0000000000002B
+    title: Dragonfly
+    desc: Critters & Companions — Tame with Spider Eyes near rivers and swamps.
+    pos: [1.15, 12.75]
+    icon: crittersandcompanions:dragonfly_spawn_egg
+    task_id: 3A0000000000002B
+    advancement: quest_triggers:tame/dragonfly
+    trigger:
+      path: tame/dragonfly
+      criteria:
+        tamed:
+          trigger: minecraft:tame_animal
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: crittersandcompanions:dragonfly
+        sit_pet:
+          trigger: minecraft:player_interacted_with_entity
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: crittersandcompanions:dragonfly
+                nbt: '{Sitting:1b}'
+      requirements:
+      - - tamed
+        - sit_pet
+      sends_telemetry_event: false
+  - id: 2A0000000000002C
+    title: Ladybug
+    desc: Critters & Companions — Tameable garden bug with a gentle healing aura!
+    pos: [2.3, 12.75]
+    icon: crittersandcompanions:ladybug_spawn_egg
+    task_id: 3A0000000000002C
+    advancement: quest_triggers:tame/ladybug
+    trigger:
+      path: tame/ladybug
+      criteria:
+        tamed:
+          trigger: minecraft:tame_animal
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: crittersandcompanions:ladybug
+        sit_pet:
+          trigger: minecraft:player_interacted_with_entity
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: crittersandcompanions:ladybug
+                nbt: '{Sitting:1b}'
+      requirements:
+      - - tamed
+        - sit_pet
+      sends_telemetry_event: false
+  - id: 2A0000000000002D
+    title: Roly Poly
+    desc: Critters & Companions — Tameable pill bug; curls into a ball.
+    pos: [3.45, 12.75]
+    icon: crittersandcompanions:roly_poly_spawn_egg
+    task_id: 3A0000000000002D
+    advancement: quest_triggers:tame/roly_poly
+    trigger:
+      path: tame/roly_poly
+      criteria:
+        tamed:
+          trigger: minecraft:tame_animal
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: crittersandcompanions:roly_poly
+        sit_pet:
+          trigger: minecraft:player_interacted_with_entity
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: crittersandcompanions:roly_poly
+                nbt: '{Sitting:1b}'
+      requirements:
+      - - tamed
+        - sit_pet
+      sends_telemetry_event: false
+  - id: 2A0000000000002E
+    title: Stag Beetle
+    desc: Critters & Companions — Tameable forest beetle.
+    pos: [4.6, 12.75]
+    icon: crittersandcompanions:stag_beetle_spawn_egg
+    task_id: 3A0000000000002E
+    advancement: quest_triggers:tame/stag_beetle
+    trigger:
+      path: tame/stag_beetle
+      criteria:
+        tamed:
+          trigger: minecraft:tame_animal
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: crittersandcompanions:stag_beetle
+        sit_pet:
+          trigger: minecraft:player_interacted_with_entity
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: crittersandcompanions:stag_beetle
+                nbt: '{Sitting:1b}'
+      requirements:
+      - - tamed
+        - sit_pet
+      sends_telemetry_event: false
+  - id: 2A0000000000002F
+    title: Stick Bug
+    desc: Critters & Companions — Tameable camouflaged forest bug.
+    pos: [5.75, 12.75]
+    icon: crittersandcompanions:stick_bug_spawn_egg
+    task_id: 3A0000000000002F
+    advancement: quest_triggers:tame/stick_bug
+    trigger:
+      path: tame/stick_bug
+      criteria:
+        tamed:
+          trigger: minecraft:tame_animal
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: crittersandcompanions:stick_bug
+        sit_pet:
+          trigger: minecraft:player_interacted_with_entity
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: crittersandcompanions:stick_bug
+                nbt: '{Sitting:1b}'
+      requirements:
+      - - tamed
+        - sit_pet
+      sends_telemetry_event: false
+  - id: 2A00000000000030
+    title: Weevil
+    desc: Critters & Companions — Tameable tiny beetle.
+    pos: [6.9, 12.75]
+    icon: crittersandcompanions:weevil_spawn_egg
+    task_id: 3A00000000000030
+    advancement: quest_triggers:tame/weevil
+    trigger:
+      path: tame/weevil
+      criteria:
+        tamed:
+          trigger: minecraft:tame_animal
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: crittersandcompanions:weevil
+        sit_pet:
+          trigger: minecraft:player_interacted_with_entity
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: crittersandcompanions:weevil
+                nbt: '{Sitting:1b}'
+      requirements:
+      - - tamed
+        - sit_pet
+      sends_telemetry_event: false
+  - id: 2A00000000000031
+    title: Tarantula Hawk
+    desc: Alex's Mobs — Tame with Fermented Spider Eyes in deserts.
+    pos: [8.05, 12.75]
+    icon: alexsmobs:spawn_egg_tarantula_hawk
+    task_id: 3A00000000000031
+    advancement: quest_triggers:tame/tarantula_hawk
+    trigger:
+      path: tame/tarantula_hawk
+      criteria:
+        tamed:
+          trigger: minecraft:tame_animal
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: alexsmobs:tarantula_hawk
+        sit_pet:
+          trigger: minecraft:player_interacted_with_entity
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: alexsmobs:tarantula_hawk
+                nbt: '{Sitting:1b}'
+        cmd_stay:
+          trigger: minecraft:player_interacted_with_entity
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: alexsmobs:tarantula_hawk
+                nbt: '{Command:1}'
+        cmd_follow:
+          trigger: minecraft:player_interacted_with_entity
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: alexsmobs:tarantula_hawk
+                nbt: '{Command:2}'
+      requirements:
+      - - tamed
+        - sit_pet
+        - cmd_stay
+        - cmd_follow
+      sends_telemetry_event: false
+- id: ch1_birds_mounts
+  banner:
+    id: ch1_birds_mounts
+    theme: oak
+    title: Birds & Mounts
+    subtitle: Feathered Friends & Overworld Rides
+    icon: minecraft:saddle
+    y: 14.5
+    hover: Tame Canonical birds and rideable mounts across biomes.
+  quests:
+  - id: 2A00000000000032
+    title: Parrot
+    desc: Vanilla — Tame with Seeds in jungles.
+    pos: [0.0, 15.75]
+    icon: minecraft:parrot_spawn_egg
+    task_id: 3A00000000000032
+    advancement: quest_triggers:tame/parrot
+    trigger:
+      path: tame/parrot
+      criteria:
+        tamed:
+          trigger: minecraft:tame_animal
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: minecraft:parrot
+        sit_pet:
+          trigger: minecraft:player_interacted_with_entity
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: minecraft:parrot
+                nbt: '{Sitting:1b}'
+      requirements:
+      - - tamed
+        - sit_pet
+      sends_telemetry_event: false
+  - id: 2A00000000000033
+    title: Shima Enaga
+    desc: Critters & Companions — Tameable snowy snow-tit bird.
+    pos: [1.15, 15.75]
+    icon: crittersandcompanions:shima_enaga_spawn_egg
+    task_id: 3A00000000000033
+    advancement: quest_triggers:tame/shima_enaga
+    trigger:
+      path: tame/shima_enaga
+      criteria:
+        tamed:
+          trigger: minecraft:tame_animal
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: crittersandcompanions:shima_enaga
+        sit_pet:
+          trigger: minecraft:player_interacted_with_entity
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: crittersandcompanions:shima_enaga
+                nbt: '{Sitting:1b}'
+      requirements:
+      - - tamed
+        - sit_pet
+      sends_telemetry_event: false
+  - id: 2A00000000000034
+    title: Bald Eagle
+    desc: Alex's Mobs — Tame with Fish in mountains; pair with a Falconry Glove!
+    pos: [2.3, 15.75]
+    icon: alexsmobs:spawn_egg_bald_eagle
+    task_id: 3A00000000000034
+    advancement: quest_triggers:tame/bald_eagle
+    trigger:
+      path: tame/bald_eagle
+      criteria:
+        tamed:
+          trigger: minecraft:tame_animal
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: alexsmobs:bald_eagle
+        sit_pet:
+          trigger: minecraft:player_interacted_with_entity
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: alexsmobs:bald_eagle
+                nbt: '{Sitting:1b}'
+        cmd_stay:
+          trigger: minecraft:player_interacted_with_entity
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: alexsmobs:bald_eagle
+                nbt: '{Command:1}'
+        cmd_follow:
+          trigger: minecraft:player_interacted_with_entity
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: alexsmobs:bald_eagle
+                nbt: '{Command:2}'
+      requirements:
+      - - tamed
+        - sit_pet
+        - cmd_stay
+        - cmd_follow
+      sends_telemetry_event: false
+  - id: 2A00000000000035
+    title: Primal Eagle
+    desc: Primal — Golden, Harpy & Philippine Eagles; tame chicks from mountain/jungle nests.
+    pos: [3.45, 15.75]
+    icon: primal:eagle_spawn_egg
+    task_id: 3A00000000000035
+    advancement: quest_triggers:tame/primal_eagle
+    trigger:
+      path: tame/primal_eagle
+      criteria:
+        tamed:
+          trigger: minecraft:tame_animal
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: primal:eagle
+        sit_pet:
+          trigger: minecraft:player_interacted_with_entity
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: primal:eagle
+                nbt: '{Sitting:1b}'
+      requirements:
+      - - tamed
+        - sit_pet
+      sends_telemetry_event: false
+  - id: 2A00000000000036
+    title: Blue Jay
+    desc: Alex's Mobs — Feed Glow Berries to gain trust and track this quest.
+    pos: [4.6, 15.75]
+    icon: alexsmobs:spawn_egg_blue_jay
+    task_id: 3A00000000000036
+    advancement: quest_triggers:tame/blue_jay
+    trigger:
+      path: tame/blue_jay
+      criteria:
+        feed_glow_berries:
+          trigger: minecraft:player_interacted_with_entity
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: alexsmobs:blue_jay
+            item:
+              items:
+              - minecraft:glow_berries
+      requirements:
+      - - feed_glow_berries
+      sends_telemetry_event: false
+  - id: 2A00000000000037
+    title: Crow
+    desc: Alex's Mobs — Tame with Pumpkin Seeds; gathers dropped items.
+    pos: [5.75, 15.75]
+    icon: alexsmobs:spawn_egg_crow
+    task_id: 3A00000000000037
+    advancement: quest_triggers:tame/crow
+    trigger:
+      path: tame/crow
+      criteria:
+        tamed:
+          trigger: minecraft:tame_animal
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: alexsmobs:crow
+        sit_pet:
+          trigger: minecraft:player_interacted_with_entity
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: alexsmobs:crow
+                nbt: '{Sitting:1b}'
+        cmd_stay:
+          trigger: minecraft:player_interacted_with_entity
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: alexsmobs:crow
+                nbt: '{Command:1}'
+        cmd_follow:
+          trigger: minecraft:player_interacted_with_entity
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: alexsmobs:crow
+                nbt: '{Command:2}'
+      requirements:
+      - - tamed
+        - sit_pet
+        - cmd_stay
+        - cmd_follow
+      sends_telemetry_event: false
+  - id: 2A00000000000038
+    title: Pigeon
+    desc: Fowl Play — Tame with Seeds in villages/plains.
+    pos: [6.9, 15.75]
+    icon: fowlplay:pigeon_spawn_egg
+    task_id: 3A00000000000038
+    advancement: quest_triggers:tame/pigeon
+    trigger:
+      path: tame/pigeon
+      criteria:
+        tamed:
+          trigger: minecraft:tame_animal
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: fowlplay:pigeon
+        sit_pet:
+          trigger: minecraft:player_interacted_with_entity
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: fowlplay:pigeon
+                nbt: '{Sitting:1b}'
+      requirements:
+      - - tamed
+        - sit_pet
+      sends_telemetry_event: false
+  - id: 2A00000000000039
+    title: Raven
+    desc: Fowl Play — Gains trust (like Foxes/Ocelots) when fed in forests & mountains.
+    pos: [8.05, 15.75]
+    icon: fowlplay:raven_spawn_egg
+    task_id: 3A00000000000039
+    advancement: quest_triggers:tame/raven
+    trigger:
+      path: tame/raven
+      criteria:
+        interact_raven:
+          trigger: minecraft:player_interacted_with_entity
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: fowlplay:raven
+      requirements:
+      - - interact_raven
+      sends_telemetry_event: false
+  - id: 2A0000000000003A
+    title: Horse
+    desc: Vanilla — Ride until hearts appear, then equip a Saddle.
+    pos: [0.0, 17.0]
+    icon: minecraft:horse_spawn_egg
+    task_id: 3A0000000000003A
+    advancement: quest_triggers:tame/horse
+    trigger:
+      path: tame/horse
+      criteria:
+        tamed:
+          trigger: minecraft:tame_animal
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: minecraft:horse
+        ride_tamed:
+          trigger: minecraft:started_riding
+          conditions:
+            player:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                vehicle:
+                  type: minecraft:horse
+                  nbt: '{Tame:1b}'
+      requirements:
+      - - tamed
+        - ride_tamed
+      sends_telemetry_event: false
+  - id: 2A0000000000003B
+    title: Donkey or Mule
+    desc: Vanilla — Tame and equip a Chest for mobile storage.
+    pos: [1.15, 17.0]
+    icon: minecraft:donkey_spawn_egg
+    task_id: 3A0000000000003B
+    advancement: quest_triggers:tame/donkey_or_mule
+    trigger:
+      path: tame/donkey_or_mule
+      criteria:
+        tamed_donkey:
+          trigger: minecraft:tame_animal
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: minecraft:donkey
+        tamed_mule:
+          trigger: minecraft:tame_animal
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: minecraft:mule
+        ride_donkey:
+          trigger: minecraft:started_riding
+          conditions:
+            player:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                vehicle:
+                  type: minecraft:donkey
+                  nbt: '{Tame:1b}'
+        ride_mule:
+          trigger: minecraft:started_riding
+          conditions:
+            player:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                vehicle:
+                  type: minecraft:mule
+                  nbt: '{Tame:1b}'
+      requirements:
+      - - tamed_donkey
+        - tamed_mule
+        - ride_donkey
+        - ride_mule
+      sends_telemetry_event: false
+  - id: 2A0000000000003C
+    title: Llama
+    desc: Vanilla — Tame and equip a Carpet for a caravan.
+    pos: [2.3, 17.0]
+    icon: minecraft:llama_spawn_egg
+    task_id: 3A0000000000003C
+    advancement: quest_triggers:tame/llama
+    trigger:
+      path: tame/llama
+      criteria:
+        tamed:
+          trigger: minecraft:tame_animal
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: minecraft:llama
+        ride_tamed:
+          trigger: minecraft:started_riding
+          conditions:
+            player:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                vehicle:
+                  type: minecraft:llama
+                  nbt: '{Tame:1b}'
+      requirements:
+      - - tamed
+        - ride_tamed
+      sends_telemetry_event: false
+  - id: 2A0000000000003D
+    title: Camel
+    desc: Vanilla — Two-seater desert mount; mount up to track!
+    pos: [3.45, 17.0]
+    icon: minecraft:camel_spawn_egg
+    task_id: 3A0000000000003D
+    advancement: quest_triggers:tame/camel
+    trigger:
+      path: tame/camel
+      criteria:
+        ride:
+          trigger: minecraft:started_riding
+          conditions:
+            player:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                vehicle:
+                  type: minecraft:camel
+      requirements:
+      - - ride
+      sends_telemetry_event: false
+  - id: 2A0000000000003E
+    title: Zebra
+    desc: Naturalist — Tameable chested savanna mount.
+    pos: [4.6, 17.0]
+    icon: naturalist:zebra_spawn_egg
+    task_id: 3A0000000000003E
+    advancement: quest_triggers:tame/zebra
+    trigger:
+      path: tame/zebra
+      criteria:
+        tamed:
+          trigger: minecraft:tame_animal
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: naturalist:zebra
+        ride_tamed:
+          trigger: minecraft:started_riding
+          conditions:
+            player:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                vehicle:
+                  type: naturalist:zebra
+                  nbt: '{Tame:1b}'
+      requirements:
+      - - tamed
+        - ride_tamed
+      sends_telemetry_event: false
+  - id: 2A0000000000003F
+    title: Elephant
+    desc: Alex's Mobs — Tame with Acacia Blossoms in savannas; two-seater + chested!
+    pos: [5.75, 17.0]
+    icon: alexsmobs:spawn_egg_elephant
+    task_id: 3A0000000000003F
+    advancement: quest_triggers:tame/elephant
+    trigger:
+      path: tame/elephant
+      criteria:
+        tamed:
+          trigger: minecraft:tame_animal
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: alexsmobs:elephant
+        sit_pet:
+          trigger: minecraft:player_interacted_with_entity
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: alexsmobs:elephant
+                nbt: '{Sitting:1b}'
+        interact_tamed:
+          trigger: minecraft:player_interacted_with_entity
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: alexsmobs:elephant
+                nbt: '{Tamed:1b}'
+        ride_tamed:
+          trigger: minecraft:started_riding
+          conditions:
+            player:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                vehicle:
+                  type: alexsmobs:elephant
+                  nbt: '{Tamed:1b}'
+      requirements:
+      - - tamed
+        - sit_pet
+        - interact_tamed
+        - ride_tamed
+      sends_telemetry_event: false
+  - id: 2A00000000000040
+    title: Giraffe
+    desc: Naturalist — Rideable savanna giant; feed Hay or Leaves.
+    pos: [6.9, 17.0]
+    icon: naturalist:giraffe_spawn_egg
+    task_id: 3A00000000000040
+    advancement: quest_triggers:tame/giraffe
+    trigger:
+      path: tame/giraffe
+      criteria:
+        tamed:
+          trigger: minecraft:tame_animal
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: naturalist:giraffe
+        ride_tamed:
+          trigger: minecraft:started_riding
+          conditions:
+            player:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                vehicle:
+                  type: naturalist:giraffe
+                  nbt: '{Tame:1b}'
+      requirements:
+      - - tamed
+        - ride_tamed
+      sends_telemetry_event: false
+  - id: 2A00000000000041
+    title: Ostrich
+    desc: Naturalist — Fast savanna mount; saddle up after taming.
+    pos: [8.05, 17.0]
+    icon: naturalist:ostrich_spawn_egg
+    task_id: 3A00000000000041
+    advancement: quest_triggers:tame/ostrich
+    trigger:
+      path: tame/ostrich
+      criteria:
+        tamed:
+          trigger: minecraft:tame_animal
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: naturalist:ostrich
+        sit_pet:
+          trigger: minecraft:player_interacted_with_entity
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: naturalist:ostrich
+                nbt: '{Sitting:1b}'
+        ride_saddled:
+          trigger: minecraft:started_riding
+          conditions:
+            player:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                vehicle:
+                  type: naturalist:ostrich
+                  nbt: '{Saddled:1b}'
+      requirements:
+      - - tamed
+        - sit_pet
+        - ride_saddled
+      sends_telemetry_event: false
+  - id: 2A00000000000042
+    title: Primal Walrus
+    desc: Primal — Tameable & rideable icy-ocean mount.
+    pos: [9.2, 17.0]
+    icon: primal:walrus_spawn_egg
+    task_id: 3A00000000000042
+    advancement: quest_triggers:tame/primal_walrus
+    trigger:
+      path: tame/primal_walrus
+      criteria:
+        tamed:
+          trigger: minecraft:tame_animal
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: primal:walrus
+        ride_tamed:
+          trigger: minecraft:started_riding
+          conditions:
+            player:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                vehicle:
+                  type: primal:walrus
+                  nbt: '{Tame:1b}'
+      requirements:
+      - - tamed
+        - ride_tamed
+      sends_telemetry_event: false
+  - id: 2A00000000000043
+    title: Mossbloom
+    desc: 'Clutter: Bestiary — Tameable, rideable forest deer-mount.'
+    pos: [10.35, 17.0]
+    icon: clutterbestiary:mossbloom_spawn_egg
+    task_id: 3A00000000000043
+    advancement: quest_triggers:tame/mossbloom
+    trigger:
+      path: tame/mossbloom
+      criteria:
+        tamed:
+          trigger: minecraft:tame_animal
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: clutterbestiary:mossbloom
+        ride_saddled:
+          trigger: minecraft:started_riding
+          conditions:
+            player:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                vehicle:
+                  type: clutterbestiary:mossbloom
+                  nbt: '{IsSaddled:1b}'
+      requirements:
+      - - tamed
+        - ride_saddled
+      sends_telemetry_event: false
+- id: ch1_mythical_pets
+  banner:
+    id: ch1_mythical_pets
+    theme: oak
+    title: Aquatic, Dimension & Mythical Pets
+    subtitle: Ocean Companions, Aether Mounts & Boss Trophies
+    icon: aether:golden_feather
+    y: 18.75
+    hover: Tame aquatic friends, Nether/End/Aether creatures, and rare Cataclysm boss trophy pets.
+  quests:
+  - id: 2A00000000000044
+    title: Mantis Shrimp
+    desc: Alex's Mobs — Tame with Tropical Fish in warm oceans.
+    pos: [0.0, 20.0]
+    icon: alexsmobs:spawn_egg_mantis_shrimp
+    task_id: 3A00000000000044
+    advancement: quest_triggers:tame/mantis_shrimp
+    trigger:
+      path: tame/mantis_shrimp
+      criteria:
+        tamed:
+          trigger: minecraft:tame_animal
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: alexsmobs:mantis_shrimp
+        sit_pet:
+          trigger: minecraft:player_interacted_with_entity
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: alexsmobs:mantis_shrimp
+                nbt: '{Sitting:1b}'
+        cmd_stay:
+          trigger: minecraft:player_interacted_with_entity
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: alexsmobs:mantis_shrimp
+                nbt: '{Command:1}'
+        cmd_follow:
+          trigger: minecraft:player_interacted_with_entity
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: alexsmobs:mantis_shrimp
+                nbt: '{Command:2}'
+      requirements:
+      - - tamed
+        - sit_pet
+        - cmd_stay
+        - cmd_follow
+      sends_telemetry_event: false
+  - id: 2A00000000000045
+    title: Mimic Octopus
+    desc: Alex's Mobs — Tame with Tropical Fish or Lobster Tail in oceans.
+    pos: [1.15, 20.0]
+    icon: alexsmobs:spawn_egg_mimic_octopus
+    task_id: 3A00000000000045
+    advancement: quest_triggers:tame/mimic_octopus
+    trigger:
+      path: tame/mimic_octopus
+      criteria:
+        tamed:
+          trigger: minecraft:tame_animal
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: alexsmobs:mimic_octopus
+        sit_pet:
+          trigger: minecraft:player_interacted_with_entity
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: alexsmobs:mimic_octopus
+                nbt: '{Sitting:1b}'
+        cmd_stay:
+          trigger: minecraft:player_interacted_with_entity
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: alexsmobs:mimic_octopus
+                nbt: '{Command:1}'
+        cmd_follow:
+          trigger: minecraft:player_interacted_with_entity
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: alexsmobs:mimic_octopus
+                nbt: '{Command:2}'
+      requirements:
+      - - tamed
+        - sit_pet
+        - cmd_stay
+        - cmd_follow
+      sends_telemetry_event: false
+  - id: 2A00000000000046
+    title: Land Shark
+    desc: Ben's Sharks — Tameable amphibious shark pup!
+    pos: [2.3, 20.0]
+    icon: benssharks:land_shark_spawn_egg
+    task_id: 3A00000000000046
+    advancement: quest_triggers:tame/land_shark
+    trigger:
+      path: tame/land_shark
+      criteria:
+        tamed:
+          trigger: minecraft:tame_animal
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: benssharks:land_shark
+        sit_pet:
+          trigger: minecraft:player_interacted_with_entity
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: benssharks:land_shark
+                nbt: '{Sitting:1b}'
+      requirements:
+      - - tamed
+        - sit_pet
+      sends_telemetry_event: false
+  - id: 2A00000000000047
+    title: Nurse Shark
+    desc: Ben's Sharks — Gentle, tameable ocean shark.
+    pos: [3.45, 20.0]
+    icon: benssharks:nurse_shark_spawn_egg
+    task_id: 3A00000000000047
+    advancement: quest_triggers:tame/nurse_shark
+    trigger:
+      path: tame/nurse_shark
+      criteria:
+        tamed:
+          trigger: minecraft:tame_animal
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: benssharks:nurse_shark
+        sit_pet:
+          trigger: minecraft:player_interacted_with_entity
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: benssharks:nurse_shark
+                nbt: '{Sitting:1b}'
+      requirements:
+      - - tamed
+        - sit_pet
+      sends_telemetry_event: false
+  - id: 2A00000000000048
+    title: Warped Toad
+    desc: Alex's Mobs — Tame with Crimson Mosquito Larva in Warped Forests.
+    pos: [4.6, 20.0]
+    icon: alexsmobs:spawn_egg_warped_toad
+    task_id: 3A00000000000048
+    advancement: quest_triggers:tame/warped_toad
+    trigger:
+      path: tame/warped_toad
+      criteria:
+        tamed:
+          trigger: minecraft:tame_animal
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: alexsmobs:warped_toad
+        sit_pet:
+          trigger: minecraft:player_interacted_with_entity
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: alexsmobs:warped_toad
+                nbt: '{Sitting:1b}'
+        cmd_stay:
+          trigger: minecraft:player_interacted_with_entity
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: alexsmobs:warped_toad
+                nbt: '{Command:1}'
+        cmd_follow:
+          trigger: minecraft:player_interacted_with_entity
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: alexsmobs:warped_toad
+                nbt: '{Command:2}'
+      requirements:
+      - - tamed
+        - sit_pet
+        - cmd_stay
+        - cmd_follow
+      sends_telemetry_event: false
+  - id: 2A00000000000049
+    title: Crimson Newt
+    desc: 'Clutter: Bestiary — Tameable Nether pet in Crimson Forests.'
+    pos: [5.75, 20.0]
+    icon: clutterbestiary:crimson_newt_spawn_egg
+    task_id: 3A00000000000049
+    advancement: quest_triggers:tame/crimson_newt
+    trigger:
+      path: tame/crimson_newt
+      criteria:
+        tamed:
+          trigger: minecraft:tame_animal
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: clutterbestiary:crimson_newt
+        sit_pet:
+          trigger: minecraft:player_interacted_with_entity
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: clutterbestiary:crimson_newt
+                nbt: '{Sitting:1b}'
+      requirements:
+      - - tamed
+        - sit_pet
+      sends_telemetry_event: false
+  - id: 2A0000000000004A
+    title: Warped Newt
+    desc: 'Clutter: Bestiary — Tameable Nether pet in Warped Forests.'
+    pos: [6.9, 20.0]
+    icon: clutterbestiary:warped_newt_spawn_egg
+    task_id: 3A0000000000004A
+    advancement: quest_triggers:tame/warped_newt
+    trigger:
+      path: tame/warped_newt
+      criteria:
+        tamed:
+          trigger: minecraft:tame_animal
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: clutterbestiary:warped_newt
+        sit_pet:
+          trigger: minecraft:player_interacted_with_entity
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: clutterbestiary:warped_newt
+                nbt: '{Sitting:1b}'
+      requirements:
+      - - tamed
+        - sit_pet
+      sends_telemetry_event: false
+  - id: 2A0000000000004B
+    title: Aerbunny
+    desc: The Aether — Right-click to scoop onto your head and slow your fall!
+    pos: [0.0, 21.25]
+    icon: aether:aerbunny_spawn_egg
+    task_id: 3A0000000000004B
+    advancement: quest_triggers:tame/aerbunny
+    trigger:
+      path: tame/aerbunny
+      criteria:
+        interact:
+          trigger: minecraft:player_interacted_with_entity
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: aether:aerbunny
+      requirements:
+      - - interact
+      sends_telemetry_event: false
+  - id: 2A0000000000004C
+    title: Moa
+    desc: The Aether — Hatch a Moa Egg and raise a multi-jump flying mount.
+    pos: [1.15, 21.25]
+    icon: aether:moa_spawn_egg
+    task_id: 3A0000000000004C
+    advancement: quest_triggers:tame/moa
+    trigger:
+      path: tame/moa
+      criteria:
+        incubate:
+          trigger: aether:incubation_trigger
+          conditions:
+            item:
+              items: '#aether:moa_eggs'
+        ride_grown:
+          trigger: minecraft:started_riding
+          conditions:
+            player:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                vehicle:
+                  type: aether:moa
+                  nbt: '{PlayerGrown:1b}'
+      requirements:
+      - - incubate
+        - ride_grown
+      sends_telemetry_event: false
+  - id: 2A0000000000004D
+    title: Phyg
+    desc: The Aether — Winged Aether pig mount; equip a Saddle and ride.
+    pos: [2.3, 21.25]
+    icon: aether:phyg_spawn_egg
+    task_id: 3A0000000000004D
+    advancement: quest_triggers:tame/phyg
+    trigger:
+      path: tame/phyg
+      criteria:
+        ride:
+          trigger: minecraft:started_riding
+          conditions:
+            player:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                vehicle:
+                  type: aether:phyg
+      requirements:
+      - - ride
+      sends_telemetry_event: false
+  - id: 2A0000000000004E
+    title: Flying Cow
+    desc: The Aether — Winged Aether cow mount; equip a Saddle and ride.
+    pos: [3.45, 21.25]
+    icon: aether:flying_cow_spawn_egg
+    task_id: 3A0000000000004E
+    advancement: quest_triggers:tame/flying_cow
+    trigger:
+      path: tame/flying_cow
+      criteria:
+        ride:
+          trigger: minecraft:started_riding
+          conditions:
+            player:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                vehicle:
+                  type: aether:flying_cow
+      requirements:
+      - - ride
+      sends_telemetry_event: false
+  - id: 2A0000000000004F
+    title: Cosmaw
+    desc: Alex's Mobs — End-dimension flyer; tame with Cosmic Cod.
+    pos: [4.6, 21.25]
+    icon: alexsmobs:spawn_egg_cosmaw
+    task_id: 3A0000000000004F
+    advancement: quest_triggers:tame/cosmaw
+    trigger:
+      path: tame/cosmaw
+      criteria:
+        tamed:
+          trigger: minecraft:tame_animal
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: alexsmobs:cosmaw
+        sit_pet:
+          trigger: minecraft:player_interacted_with_entity
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: alexsmobs:cosmaw
+                nbt: '{Sitting:1b}'
+        cmd_stay:
+          trigger: minecraft:player_interacted_with_entity
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: alexsmobs:cosmaw
+                nbt: '{Command:1}'
+        cmd_follow:
+          trigger: minecraft:player_interacted_with_entity
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: alexsmobs:cosmaw
+                nbt: '{Command:2}'
+      requirements:
+      - - tamed
+        - sit_pet
+        - cmd_stay
+        - cmd_follow
+      sends_telemetry_event: false
+  - id: 2A00000000000050
+    title: Modern Remnant
+    desc: L_Ender's Cataclysm — Hatch & tame from the Ancient Remnant boss!
+    pos: [5.75, 21.25]
+    icon: cataclysm:modern_remnant_spawn_egg
+    task_id: 3A00000000000050
+    advancement: quest_triggers:tame/modern_remnant
+    trigger:
+      path: tame/modern_remnant
+      criteria:
+        tamed:
+          trigger: minecraft:tame_animal
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: cataclysm:modern_remnant
+        sit_pet:
+          trigger: minecraft:player_interacted_with_entity
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: cataclysm:modern_remnant
+                nbt: '{Sitting:1b}'
+        cmd_stay:
+          trigger: minecraft:player_interacted_with_entity
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: cataclysm:modern_remnant
+                nbt: '{Command:1}'
+        cmd_follow:
+          trigger: minecraft:player_interacted_with_entity
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: cataclysm:modern_remnant
+                nbt: '{Command:2}'
+      requirements:
+      - - tamed
+        - sit_pet
+        - cmd_stay
+        - cmd_follow
+      sends_telemetry_event: false
+  - id: 2A00000000000051
+    title: The Baby Leviathan
+    desc: L_Ender's Cataclysm — Aquatic pet unlocked after defeating The Leviathan.
+    pos: [6.9, 21.25]
+    icon: cataclysm:the_baby_leviathan_spawn_egg
+    task_id: 3A00000000000051
+    advancement: quest_triggers:tame/the_baby_leviathan
+    trigger:
+      path: tame/the_baby_leviathan
+      criteria:
+        tamed:
+          trigger: minecraft:tame_animal
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: cataclysm:the_baby_leviathan
+        sit_pet:
+          trigger: minecraft:player_interacted_with_entity
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: cataclysm:the_baby_leviathan
+                nbt: '{Sitting:1b}'
+        cmd_stay:
+          trigger: minecraft:player_interacted_with_entity
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: cataclysm:the_baby_leviathan
+                nbt: '{Command:1}'
+        cmd_follow:
+          trigger: minecraft:player_interacted_with_entity
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: cataclysm:the_baby_leviathan
+                nbt: '{Command:2}'
+      requirements:
+      - - tamed
+        - sit_pet
+        - cmd_stay
+        - cmd_follow
+      sends_telemetry_event: false
+  - id: 2A00000000000052
+    title: Netherite Ministrosity
+    desc: L_Ender's Cataclysm — Tiny chested pet unlocked from the Netherite Monstrosity.
+    pos: [8.05, 21.25]
+    icon: cataclysm:netherite_ministrosity_spawn_egg
+    task_id: 3A00000000000052
+    advancement: quest_triggers:tame/netherite_ministrosity
+    trigger:
+      path: tame/netherite_ministrosity
+      criteria:
+        tamed:
+          trigger: minecraft:tame_animal
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: cataclysm:netherite_ministrosity
+        sit_pet:
+          trigger: minecraft:player_interacted_with_entity
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: cataclysm:netherite_ministrosity
+                nbt: '{Sitting:1b}'
+        cmd_stay:
+          trigger: minecraft:player_interacted_with_entity
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: cataclysm:netherite_ministrosity
+                nbt: '{Command:1}'
+        cmd_follow:
+          trigger: minecraft:player_interacted_with_entity
+          conditions:
+            entity:
+            - condition: minecraft:entity_properties
+              entity: this
+              predicate:
+                type: cataclysm:netherite_ministrosity
+                nbt: '{Command:2}'
+      requirements:
+      - - tamed
+        - sit_pet
+        - cmd_stay
+        - cmd_follow
+      sends_telemetry_event: false

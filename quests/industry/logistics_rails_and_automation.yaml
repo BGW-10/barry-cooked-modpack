@@ -1,0 +1,572 @@
+id: 1B00000000000004
+filename: logistics_rails_and_automation
+title: Logistics, Rails & Smart Automation
+subtitle: Build package networks, Robo-Bees, trains, hypertubes, Modular Routers, and cross-mod automation.
+icon: create:factory_gauge
+default_quest_shape: circle
+default_hide_dependency_lines: false
+orthogonal_layout: true
+sections:
+- id: ind_ch4_packages
+  banner:
+    id: ind_ch4_packages
+    theme: steel
+    title: Factory Logistics & Robo-Bees
+    subtitle: Packagers, Frogports, Fluid Gauges & Mobile Delivery
+    icon: create_mobile_packages:robo_bee
+    y: 0.0
+    hover: Automate physical item & fluid routing with Create 6 Packagers, Frogports, Factory Gauges, and Robo-Bees.
+  quests:
+  - id: 2B000000000000D3
+    title: Packager
+    desc: Boxes items from chests/vaults into addressed cardboard packages.
+    pos: [0.0, 1.25]
+    icon: create:packager
+    shape: rsquare
+    deps:
+    - 2B0000000000001C
+    hide_dependency_lines: true
+    task_id: 3B000000000000D3
+    item: create:packager
+  - id: 2B000000000000D4
+    title: Package Frogport
+    desc: Sends and grabs packages gliding overhead along Chain Conveyors.
+    pos: [1.45, 1.25]
+    icon: create:package_frogport
+    shape: rsquare
+    deps:
+    - 2B000000000000D3
+    task_id: 3B000000000000D4
+    item: create:package_frogport
+  - id: 2B000000000000D5
+    title: Chain Conveyor
+    desc: Overhead factory zipline for packages — players can ride them with a Wrench too!
+    pos: [2.9, 1.25]
+    icon: create:chain_conveyor
+    shape: rsquare
+    deps:
+    - 2B000000000000D4
+    task_id: 3B000000000000D5
+    item: create:chain_conveyor
+  - id: 2B000000000000D6
+    title: Stock Link
+    desc: Exposes any attached vault, chest, or barrel to Create 6's wireless Stock Network.
+    pos: [4.35, 1.25]
+    icon: create:stock_link
+    shape: rsquare
+    deps:
+    - 2B000000000000D5
+    task_id: 3B000000000000D6
+    item: create:stock_link
+  - id: 2B000000000000D7
+    title: Stock Ticker
+    desc: Staff it with a Blaze Burner or Mob to order packages from anywhere in your factory!
+    pos: [5.8, 1.25]
+    icon: create:stock_ticker
+    shape: rsquare
+    deps:
+    - 2B000000000000D6
+    task_id: 3B000000000000D7
+    item: create:stock_ticker
+  - id: 2B000000000000D8
+    title: Factory Gauge
+    desc: Set target stock levels and auto-request production across your entire factory.
+    pos: [7.25, 1.25]
+    icon: create:factory_gauge
+    shape: rsquare
+    deps:
+    - 2B000000000000D7
+    task_id: 3B000000000000D8
+    item: create:factory_gauge
+  - id: 2B000000000000D9
+    title: Fluid Mechanism
+    desc: 'Create: Factory Logistics — Unlocks packaged fluid transport.'
+    pos: [8.7, 1.25]
+    icon: create_factory_logistics:fluid_mechanism
+    deps:
+    - 2B0000000000001F
+    hide_dependency_lines: true
+    task_id: 3B000000000000D9
+    item: create_factory_logistics:fluid_mechanism
+  - id: 2B000000000000DA
+    title: Jar Packager
+    desc: Boxes fluids into jars for Frogport & Chain Conveyor routing.
+    pos: [10.15, 1.25]
+    icon: create_factory_logistics:jar_packager
+    deps:
+    - 2B000000000000D9
+    task_id: 3B000000000000DA
+    item: create_factory_logistics:jar_packager
+  - id: 2B000000000000DB
+    title: Factory Fluid Gauge
+    desc: Automatically maintains fluid stock levels across your network.
+    pos: [11.6, 1.25]
+    icon: create_factory_logistics:factory_fluid_gauge
+    deps:
+    - 2B000000000000DA
+    task_id: 3B000000000000DB
+    item: create_factory_logistics:factory_fluid_gauge
+  - id: 2B000000000000DC
+    title: Robo-Bee
+    desc: 'Create: Mobile Packages — Autonomous delivery bee (range capped at 256 blocks).'
+    pos: [0.0, 2.55]
+    icon: create_mobile_packages:robo_bee
+    shape: rsquare
+    deps:
+    - 2B000000000000D3
+    task_id: 3B000000000000DC
+    item: create_mobile_packages:robo_bee
+  - id: 2B000000000000DD
+    title: Robo-Bee Port
+    desc: Launches and receives Robo-Bees carrying packages directly to you or remote chests.
+    pos: [1.45, 2.55]
+    icon: create_mobile_packages:bee_port
+    shape: rsquare
+    deps:
+    - 2B000000000000DC
+    task_id: 3B000000000000DD
+    item: create_mobile_packages:bee_port
+  - id: 2B000000000000DE
+    title: Mobile Packager
+    desc: Dispatch items from your inventory back into your storage network via Robo-Bee.
+    pos: [2.9, 2.55]
+    icon: create_mobile_packages:mobile_packager
+    deps:
+    - 2B000000000000DD
+    task_id: 3B000000000000DE
+    item: create_mobile_packages:mobile_packager
+  - id: 2B000000000000DF
+    title: Portable Stock Ticker
+    desc: Order packages from your factory while exploring out in the field!
+    pos: [4.35, 2.55]
+    icon: create_mobile_packages:portable_stock_ticker
+    deps:
+    - 2B000000000000DE
+    task_id: 3B000000000000DF
+    item: create_mobile_packages:portable_stock_ticker
+- id: ind_ch4_rails
+  banner:
+    id: ind_ch4_rails
+    theme: steel
+    title: Trains, Steam 'n' Rails & Hypertubes
+    subtitle: Stations, Schedules, Couplers & Rapid Transit
+    icon: create:schedule
+    y: 4.25
+    hover: Lay automated freight trains with Steam 'n' Rails signals and zip across bases via Hypertubes.
+  quests:
+  - id: 2B000000000000E0
+    title: Train Casing
+    desc: Crafted from Brass Casing and Sturdy Sheet — unlocks automated Create Trains.
+    pos: [0.0, 5.5]
+    icon: create:railway_casing
+    shape: rsquare
+    deps:
+    - 2B0000000000001C
+    hide_dependency_lines: true
+    task_id: 3B000000000000E0
+    item: create:railway_casing
+  - id: 2B000000000000E1
+    title: Train Track
+    desc: Curves smoothly over long distances and bridges across terrain.
+    pos: [1.45, 5.5]
+    icon: create:track
+    shape: rsquare
+    deps:
+    - 2B000000000000E0
+    task_id: 3B000000000000E1
+    item: create:track
+  - id: 2B000000000000E2
+    title: Train Station
+    desc: Assemble train contraptions and define scheduled stops.
+    pos: [2.9, 5.5]
+    icon: create:track_station
+    shape: rsquare
+    deps:
+    - 2B000000000000E1
+    task_id: 3B000000000000E2
+    item: create:track_station
+  - id: 2B000000000000E3
+    title: Train Controls
+    desc: Drive manually or hand the seat to a Blaze Burner or Conductor.
+    pos: [4.35, 5.5]
+    icon: create:controls
+    shape: rsquare
+    deps:
+    - 2B000000000000E2
+    task_id: 3B000000000000E3
+    item: create:controls
+  - id: 2B000000000000E4
+    title: Train Schedule
+    desc: Program autonomous round-trip freight & passenger routes.
+    pos: [5.8, 5.5]
+    icon: create:schedule
+    shape: rsquare
+    deps:
+    - 2B000000000000E3
+    task_id: 3B000000000000E4
+    item: create:schedule
+  - id: 2B000000000000E5
+    title: Track Coupler
+    desc: Steam 'n' Rails — Dynamically couple and decouple rolling stock.
+    pos: [1.45, 6.8]
+    icon: railways:track_coupler
+    deps:
+    - 2B000000000000E1
+    task_id: 3B000000000000E5
+    item: railways:track_coupler
+  - id: 2B000000000000E6
+    title: Conductor's Cap
+    desc: Steam 'n' Rails — Put on a Conductor to drive trains or trigger remote redstone!
+    pos: [2.9, 6.8]
+    icon: railways:white_conductor_cap
+    deps:
+    - 2B000000000000E2
+    task_id: 3B000000000000E6
+    item: railways:white_conductor_cap
+  - id: 2B000000000000E7
+    title: Semaphore
+    desc: Steam 'n' Rails — Classic mechanical railway signal arms.
+    pos: [4.35, 6.8]
+    icon: railways:semaphore
+    deps:
+    - 2B000000000000E2
+    hide_dependency_lines: true
+    task_id: 3B000000000000E7
+    item: railways:semaphore
+  - id: 2B000000000000E8
+    title: Monorail Track
+    desc: Steam 'n' Rails — Sleek elevated transit rails.
+    pos: [5.8, 6.8]
+    icon: railways:track_monorail
+    deps:
+    - 2B000000000000E1
+    hide_dependency_lines: true
+    task_id: 3B000000000000E8
+    item: railways:track_monorail
+  - id: 2B000000000000E9
+    title: Brass Pilot
+    desc: Bells & Whistles — Decorative cowcatchers & train headlights.
+    pos: [7.25, 6.8]
+    icon: bellsandwhistles:brass_pilot
+    deps:
+    - 2B000000000000E2
+    hide_dependency_lines: true
+    task_id: 3B000000000000E9
+    item: bellsandwhistles:brass_pilot
+  - id: 2B000000000000EA
+    title: Hypertube
+    desc: 'Create: Hypertube — High-speed pneumatic player transport tubes!'
+    pos: [0.0, 8.1]
+    icon: create_hypertube:hypertube
+    shape: rsquare
+    deps:
+    - 2B0000000000001C
+    hide_dependency_lines: true
+    task_id: 3B000000000000EA
+    item: create_hypertube:hypertube
+  - id: 2B000000000000EB
+    title: Hypertube Entrance
+    desc: Step in to get launched through your tube network.
+    pos: [1.45, 8.1]
+    icon: create_hypertube:hypertube_entrance
+    shape: rsquare
+    deps:
+    - 2B000000000000EA
+    task_id: 3B000000000000EB
+    item: create_hypertube:hypertube_entrance
+  - id: 2B000000000000EC
+    title: Hypertube Accelerator
+    desc: Boosts travel speed across long-distance base links.
+    pos: [2.9, 8.1]
+    icon: create_hypertube:hypertube_accelerator
+    deps:
+    - 2B000000000000EB
+    task_id: 3B000000000000EC
+    item: create_hypertube:hypertube_accelerator
+  - id: 2B000000000000ED
+    title: Hypertube Junction
+    desc: Split and route pneumatic transit lines between buildings.
+    pos: [4.35, 8.1]
+    icon: create_hypertube:hypertube_junction
+    deps:
+    - 2B000000000000EC
+    task_id: 3B000000000000ED
+    item: create_hypertube:hypertube_junction
+- id: ind_ch4_routers
+  banner:
+    id: ind_ch4_routers
+    theme: steel
+    title: Modular Routers (Brass Age)
+    subtitle: Sequenced Routers, Deployed Cores & Smart Modules
+    icon: modularrouters:augment_core
+    y: 9.8
+    hover: Compact, Brass-Age wireless item manipulation via our create_modular_routers/ Sequenced Assembly recipes.
+  quests:
+  - id: 2B000000000000EE
+    title: Blank Module
+    desc: Sequenced Assembly base for every Modular Router module.
+    pos: [0.0, 11.05]
+    icon: modularrouters:blank_module
+    shape: rsquare
+    deps:
+    - 2B0000000000001D
+    hide_dependency_lines: true
+    task_id: 3B000000000000EE
+    item: modularrouters:blank_module
+  - id: 2B000000000000EF
+    title: Augment Core
+    desc: Deployed core for advanced router augments.
+    pos: [1.45, 11.05]
+    icon: modularrouters:augment_core
+    shape: rsquare
+    deps:
+    - 2B000000000000EE
+    task_id: 3B000000000000EF
+    item: modularrouters:augment_core
+  - id: 2B000000000000F0
+    title: Modular Router
+    desc: Brass-Age Sequenced Assembly powerhouse for compact automation.
+    pos: [2.9, 11.05]
+    icon: modularrouters:modular_router
+    shape: rsquare
+    deps:
+    - 2B000000000000EF
+    task_id: 3B000000000000F0
+    item: modularrouters:modular_router
+  - id: 2B000000000000F1
+    title: Puller Module Mk2
+    desc: Ranged item pulling from any linked container.
+    pos: [4.35, 11.05]
+    icon: modularrouters:puller_module_2
+    deps:
+    - 2B000000000000F0
+    task_id: 3B000000000000F1
+    item: modularrouters:puller_module_2
+  - id: 2B000000000000F2
+    title: Sender Module Mk2
+    desc: Wirelessly sends items up to 24 blocks away.
+    pos: [5.8, 11.05]
+    icon: modularrouters:sender_module_2
+    deps:
+    - 2B000000000000F1
+    task_id: 3B000000000000F2
+    item: modularrouters:sender_module_2
+  - id: 2B000000000000F3
+    title: Sender Module Mk3
+    desc: Cross-dimensional wireless sender using a Create Redstone Link.
+    pos: [7.25, 11.05]
+    icon: modularrouters:sender_module_3
+    deps:
+    - 2B000000000000F2
+    task_id: 3B000000000000F3
+    item: modularrouters:sender_module_3
+  - id: 2B000000000000F4
+    title: Blank Upgrade
+    desc: Sequenced Assembly base for speed, stack, and range upgrades.
+    pos: [0.0, 12.35]
+    icon: modularrouters:blank_upgrade
+    shape: rsquare
+    deps:
+    - 2B0000000000001C
+    hide_dependency_lines: true
+    task_id: 3B000000000000F4
+    item: modularrouters:blank_upgrade
+  - id: 2B000000000000F5
+    title: MR Speed Upgrade
+    desc: Makes routers tick up to every 2 ticks.
+    pos: [1.45, 12.35]
+    icon: modularrouters:speed_upgrade
+    deps:
+    - 2B000000000000F4
+    task_id: 3B000000000000F5
+    item: modularrouters:speed_upgrade
+  - id: 2B000000000000F6
+    title: Distributor Module
+    desc: Round-robin distribution across multiple linked inventories.
+    pos: [2.9, 12.35]
+    icon: modularrouters:distributor_module
+    deps:
+    - 2B000000000000F0
+    task_id: 3B000000000000F6
+    item: modularrouters:distributor_module
+  - id: 2B000000000000F7
+    title: Vacuum Module
+    desc: Collects dropped items around your farms silently.
+    pos: [4.35, 12.35]
+    icon: modularrouters:vacuum_module
+    deps:
+    - 2B000000000000F6
+    task_id: 3B000000000000F7
+    item: modularrouters:vacuum_module
+- id: ind_ch4_crossmod
+  banner:
+    id: ind_ch4_crossmod
+    theme: steel
+    title: Trade, Kitchen, Enchanting & Alloys
+    subtitle: Trading Depots, Slicers, Blaze Enchanters & Tyrian Steel
+    icon: silentgear:tyrian_steel_ingot
+    y: 14.05
+    hover: 'Light cross-mod bridges: automated villager trading, Slice & Dice farming, Enchantment Industry, and Silent Gear
+      alloys.'
+  quests:
+  - id: 2B000000000000F8
+    title: Mechanical Grindstone
+    desc: 'Create: Enchantment Industry — Strips enchantments into liquid Experience.'
+    pos: [0.0, 15.3]
+    icon: create_enchantment_industry:mechanical_grindstone
+    shape: rsquare
+    deps:
+    - 2B00000000000011
+    hide_dependency_lines: true
+    task_id: 3B000000000000F8
+    item: create_enchantment_industry:mechanical_grindstone
+  - id: 2B000000000000F9
+    title: Experience Hatch
+    desc: Stand next to it to deposit or withdraw liquid XP from tanks.
+    pos: [1.45, 15.3]
+    icon: create_enchantment_industry:experience_hatch
+    shape: rsquare
+    deps:
+    - 2B000000000000F8
+    task_id: 3B000000000000F9
+    item: create_enchantment_industry:experience_hatch
+  - id: 2B000000000000FA
+    title: Printer
+    desc: Duplicate enchanted books, patterns, and nametags using liquid Experience.
+    pos: [2.9, 15.3]
+    icon: create_enchantment_industry:printer
+    shape: rsquare
+    deps:
+    - 2B000000000000F9
+    task_id: 3B000000000000FA
+    item: create_enchantment_industry:printer
+  - id: 2B000000000000FB
+    title: Blaze Enchanter
+    desc: Upgrades enchanted gear past vanilla limits with Super Experience!
+    pos: [4.35, 15.3]
+    icon: create_enchantment_industry:blaze_enchanter
+    shape: rsquare
+    deps:
+    - 2B000000000000FA
+    task_id: 3B000000000000FB
+    item: create_enchantment_industry:blaze_enchanter
+  - id: 2B000000000000FC
+    title: Blaze Forger
+    desc: Combines high-level books and equipment using liquid Experience.
+    pos: [5.8, 15.3]
+    icon: create_enchantment_industry:blaze_forger
+    shape: rsquare
+    deps:
+    - 2B000000000000FB
+    task_id: 3B000000000000FC
+    item: create_enchantment_industry:blaze_forger
+  - id: 2B000000000000FD
+    title: Super Experience Block
+    desc: Dense solidified Hyper/Super Experience — fuel for Apothic-tier enchanting!
+    pos: [7.25, 15.3]
+    icon: create_enchantment_industry:super_experience_block
+    shape: rsquare
+    deps:
+    - 2B000000000000FC
+    task_id: 3B000000000000FD
+    item: create_enchantment_industry:super_experience_block
+  - id: 2B000000000000FE
+    title: Slicer
+    desc: Slice & Dice — Automated Farmer's Delight cutting board for food & biofuel prep.
+    pos: [10.15, 15.3]
+    icon: sliceanddice:slicer
+    deps:
+    - 2B00000000000008
+    hide_dependency_lines: true
+    task_id: 3B000000000000FE
+    item: sliceanddice:slicer
+  - id: 2B000000000000FF
+    title: Sprinkler
+    desc: Slice & Dice — Fertilizes and waters surrounding farm plots automatically.
+    pos: [11.6, 15.3]
+    icon: sliceanddice:sprinkler
+    deps:
+    - 2B000000000000FE
+    task_id: 3B000000000000FF
+    item: sliceanddice:sprinkler
+  - id: 2B00000000000100
+    title: Trading Depot
+    desc: 'Create: Trading Floor — Automate villager trades via belts, funnels, and depots.'
+    pos: [13.05, 15.3]
+    icon: trading_floor:trading_depot
+    deps:
+    - 2B0000000000001C
+    hide_dependency_lines: true
+    task_id: 3B00000000000100
+    item: trading_floor:trading_depot
+  - id: 2B00000000000101
+    title: Crimson Iron Ingot
+    desc: Crush Nether Crimson Iron Ore in Create Crushing Wheels for extra yield.
+    pos: [0.0, 16.6]
+    icon: silentgear:crimson_iron_ingot
+    shape: rsquare
+    deps:
+    - 2B00000000000022
+    hide_dependency_lines: true
+    task_id: 3B00000000000101
+    item: silentgear:crimson_iron_ingot
+  - id: 2B00000000000102
+    title: Blaze Gold Ingot
+    desc: Heated-mixed in a Create Basin (create_silent_gear/ compatibility).
+    pos: [1.45, 16.6]
+    icon: silentgear:blaze_gold_ingot
+    shape: rsquare
+    deps:
+    - 2B00000000000101
+    task_id: 3B00000000000102
+    item: silentgear:blaze_gold_ingot
+  - id: 2B00000000000103
+    title: Crimson Steel Ingot
+    desc: Superheated-mixed endgame Silent Gear Nether alloy.
+    pos: [2.9, 16.6]
+    icon: silentgear:crimson_steel_ingot
+    shape: rsquare
+    deps:
+    - 2B00000000000102
+    task_id: 3B00000000000103
+    item: silentgear:crimson_steel_ingot
+  - id: 2B00000000000104
+    title: Azure Silver Ingot
+    desc: Crush End Azure Silver Ore in Create Crushing Wheels for extra yield.
+    pos: [4.35, 16.6]
+    icon: silentgear:azure_silver_ingot
+    shape: rsquare
+    deps:
+    - 2B00000000000103
+    task_id: 3B00000000000104
+    item: silentgear:azure_silver_ingot
+  - id: 2B00000000000105
+    title: Azure Electrum Ingot
+    desc: Superheated-mixed high-speed End alloy.
+    pos: [5.8, 16.6]
+    icon: silentgear:azure_electrum_ingot
+    shape: rsquare
+    deps:
+    - 2B00000000000104
+    task_id: 3B00000000000105
+    item: silentgear:azure_electrum_ingot
+  - id: 2B00000000000106
+    title: Tyrian Steel Ingot
+    desc: Apex Silent Gear alloy forged via Create Superheated Mixing!
+    pos: [7.25, 16.6]
+    icon: silentgear:tyrian_steel_ingot
+    shape: rsquare
+    deps:
+    - 2B00000000000105
+    task_id: 3B00000000000106
+    item: silentgear:tyrian_steel_ingot
+  - id: 2B00000000000107
+    title: Fluid Hatch
+    desc: 'Create: Dragons Plus — Quick bucket/player fluid interface for any tank.'
+    pos: [10.15, 16.6]
+    icon: create_dragons_plus:fluid_hatch
+    deps:
+    - 2B00000000000011
+    hide_dependency_lines: true
+    task_id: 3B00000000000107
+    item: create_dragons_plus:fluid_hatch

@@ -74,16 +74,14 @@
 			}
 			id: "2B00000000000068"
 			shape: "rsquare"
-			tasks: [
-				{
-					id: "3B00000000000068"
-					item: {
-						count: 1
-						id: "sophisticatedstorage:barrel"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B00000000000068"
+				item: {
+					count: 1
+					id: "sophisticatedstorage:barrel"
 				}
-			]
+				type: "item"
+			}]
 			x: 0.0d
 			y: 1.25d
 		}
@@ -96,16 +94,14 @@
 			}
 			id: "2B00000000000069"
 			shape: "rsquare"
-			tasks: [
-				{
-					id: "3B00000000000069"
-					item: {
-						count: 1
-						id: "sophisticatedstorage:copper_barrel"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B00000000000069"
+				item: {
+					count: 1
+					id: "sophisticatedstorage:copper_barrel"
 				}
-			]
+				type: "item"
+			}]
 			x: 1.45d
 			y: 1.25d
 		}
@@ -118,16 +114,14 @@
 			}
 			id: "2B0000000000006A"
 			shape: "rsquare"
-			tasks: [
-				{
-					id: "3B0000000000006A"
-					item: {
-						count: 1
-						id: "sophisticatedstorage:iron_barrel"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B0000000000006A"
+				item: {
+					count: 1
+					id: "sophisticatedstorage:iron_barrel"
 				}
-			]
+				type: "item"
+			}]
 			x: 2.9d
 			y: 1.25d
 		}
@@ -140,16 +134,14 @@
 			}
 			id: "2B0000000000006B"
 			shape: "rsquare"
-			tasks: [
-				{
-					id: "3B0000000000006B"
-					item: {
-						count: 1
-						id: "sophisticatedstorage:gold_barrel"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B0000000000006B"
+				item: {
+					count: 1
+					id: "sophisticatedstorage:gold_barrel"
 				}
-			]
+				type: "item"
+			}]
 			x: 4.35d
 			y: 1.25d
 		}
@@ -162,16 +154,14 @@
 			}
 			id: "2B0000000000006C"
 			shape: "rsquare"
-			tasks: [
-				{
-					id: "3B0000000000006C"
-					item: {
-						count: 1
-						id: "sophisticatedstorage:diamond_barrel"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B0000000000006C"
+				item: {
+					count: 1
+					id: "sophisticatedstorage:diamond_barrel"
 				}
-			]
+				type: "item"
+			}]
 			x: 5.8d
 			y: 1.25d
 		}
@@ -184,16 +174,14 @@
 			}
 			id: "2B0000000000006D"
 			shape: "rsquare"
-			tasks: [
-				{
-					id: "3B0000000000006D"
-					item: {
-						count: 1
-						id: "sophisticatedstorage:netherite_barrel"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B0000000000006D"
+				item: {
+					count: 1
+					id: "sophisticatedstorage:netherite_barrel"
 				}
-			]
+				type: "item"
+			}]
 			x: 7.25d
 			y: 1.25d
 		}
@@ -202,16 +190,14 @@
 				id: "sophisticatedstorage:limited_barrel_1"
 			}
 			id: "2B0000000000006E"
-			tasks: [
-				{
-					id: "3B0000000000006E"
-					item: {
-						count: 1
-						id: "sophisticatedstorage:limited_barrel_1"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B0000000000006E"
+				item: {
+					count: 1
+					id: "sophisticatedstorage:limited_barrel_1"
 				}
-			]
+				type: "item"
+			}]
 			x: 8.7d
 			y: 1.25d
 		}
@@ -220,16 +206,14 @@
 				id: "sophisticatedstorage:packing_tape"
 			}
 			id: "2B0000000000006F"
-			tasks: [
-				{
-					id: "3B0000000000006F"
-					item: {
-						count: 1
-						id: "sophisticatedstorage:packing_tape"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B0000000000006F"
+				item: {
+					count: 1
+					id: "sophisticatedstorage:packing_tape"
 				}
-			]
+				type: "item"
+			}]
 			x: 10.15d
 			y: 1.25d
 		}
@@ -239,16 +223,14 @@
 			}
 			id: "2B00000000000070"
 			shape: "rsquare"
-			tasks: [
-				{
-					id: "3B00000000000070"
-					item: {
-						count: 1
-						id: "sophisticatedstorage:chest"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B00000000000070"
+				item: {
+					count: 1
+					id: "sophisticatedstorage:chest"
 				}
-			]
+				type: "item"
+			}]
 			x: 0.0d
 			y: 2.55d
 		}
@@ -261,16 +243,14 @@
 			}
 			id: "2B00000000000071"
 			shape: "rsquare"
-			tasks: [
-				{
-					id: "3B00000000000071"
-					item: {
-						count: 1
-						id: "sophisticatedstorage:copper_chest"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B00000000000071"
+				item: {
+					count: 1
+					id: "sophisticatedstorage:copper_chest"
 				}
-			]
+				type: "item"
+			}]
 			x: 1.45d
 			y: 2.55d
 		}
@@ -283,16 +263,14 @@
 			}
 			id: "2B00000000000072"
 			shape: "rsquare"
-			tasks: [
-				{
-					id: "3B00000000000072"
-					item: {
-						count: 1
-						id: "sophisticatedstorage:iron_chest"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B00000000000072"
+				item: {
+					count: 1
+					id: "sophisticatedstorage:iron_chest"
 				}
-			]
+				type: "item"
+			}]
 			x: 2.9d
 			y: 2.55d
 		}
@@ -305,16 +283,14 @@
 			}
 			id: "2B00000000000073"
 			shape: "rsquare"
-			tasks: [
-				{
-					id: "3B00000000000073"
-					item: {
-						count: 1
-						id: "sophisticatedstorage:gold_chest"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B00000000000073"
+				item: {
+					count: 1
+					id: "sophisticatedstorage:gold_chest"
 				}
-			]
+				type: "item"
+			}]
 			x: 4.35d
 			y: 2.55d
 		}
@@ -327,16 +303,14 @@
 			}
 			id: "2B00000000000074"
 			shape: "rsquare"
-			tasks: [
-				{
-					id: "3B00000000000074"
-					item: {
-						count: 1
-						id: "sophisticatedstorage:diamond_chest"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B00000000000074"
+				item: {
+					count: 1
+					id: "sophisticatedstorage:diamond_chest"
 				}
-			]
+				type: "item"
+			}]
 			x: 5.8d
 			y: 2.55d
 		}
@@ -349,16 +323,14 @@
 			}
 			id: "2B00000000000075"
 			shape: "rsquare"
-			tasks: [
-				{
-					id: "3B00000000000075"
-					item: {
-						count: 1
-						id: "sophisticatedstorage:netherite_chest"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B00000000000075"
+				item: {
+					count: 1
+					id: "sophisticatedstorage:netherite_chest"
 				}
-			]
+				type: "item"
+			}]
 			x: 7.25d
 			y: 2.55d
 		}
@@ -367,16 +339,14 @@
 				id: "sophisticatedstorage:storage_tool"
 			}
 			id: "2B00000000000076"
-			tasks: [
-				{
-					id: "3B00000000000076"
-					item: {
-						count: 1
-						id: "sophisticatedstorage:storage_tool"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B00000000000076"
+				item: {
+					count: 1
+					id: "sophisticatedstorage:storage_tool"
 				}
-			]
+				type: "item"
+			}]
 			x: 8.7d
 			y: 2.55d
 		}
@@ -385,16 +355,14 @@
 				id: "sophisticatedstorage:paintbrush"
 			}
 			id: "2B00000000000077"
-			tasks: [
-				{
-					id: "3B00000000000077"
-					item: {
-						count: 1
-						id: "sophisticatedstorage:paintbrush"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B00000000000077"
+				item: {
+					count: 1
+					id: "sophisticatedstorage:paintbrush"
 				}
-			]
+				type: "item"
+			}]
 			x: 10.15d
 			y: 2.55d
 		}
@@ -404,16 +372,14 @@
 			}
 			id: "2B00000000000078"
 			shape: "rsquare"
-			tasks: [
-				{
-					id: "3B00000000000078"
-					item: {
-						count: 1
-						id: "sophisticatedstorage:shulker_box"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B00000000000078"
+				item: {
+					count: 1
+					id: "sophisticatedstorage:shulker_box"
 				}
-			]
+				type: "item"
+			}]
 			x: 0.0d
 			y: 3.85d
 		}
@@ -426,16 +392,14 @@
 			}
 			id: "2B00000000000079"
 			shape: "rsquare"
-			tasks: [
-				{
-					id: "3B00000000000079"
-					item: {
-						count: 1
-						id: "sophisticatedstorage:copper_shulker_box"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B00000000000079"
+				item: {
+					count: 1
+					id: "sophisticatedstorage:copper_shulker_box"
 				}
-			]
+				type: "item"
+			}]
 			x: 1.45d
 			y: 3.85d
 		}
@@ -448,16 +412,14 @@
 			}
 			id: "2B0000000000007A"
 			shape: "rsquare"
-			tasks: [
-				{
-					id: "3B0000000000007A"
-					item: {
-						count: 1
-						id: "sophisticatedstorage:iron_shulker_box"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B0000000000007A"
+				item: {
+					count: 1
+					id: "sophisticatedstorage:iron_shulker_box"
 				}
-			]
+				type: "item"
+			}]
 			x: 2.9d
 			y: 3.85d
 		}
@@ -470,16 +432,14 @@
 			}
 			id: "2B0000000000007B"
 			shape: "rsquare"
-			tasks: [
-				{
-					id: "3B0000000000007B"
-					item: {
-						count: 1
-						id: "sophisticatedstorage:gold_shulker_box"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B0000000000007B"
+				item: {
+					count: 1
+					id: "sophisticatedstorage:gold_shulker_box"
 				}
-			]
+				type: "item"
+			}]
 			x: 4.35d
 			y: 3.85d
 		}
@@ -492,16 +452,14 @@
 			}
 			id: "2B0000000000007C"
 			shape: "rsquare"
-			tasks: [
-				{
-					id: "3B0000000000007C"
-					item: {
-						count: 1
-						id: "sophisticatedstorage:diamond_shulker_box"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B0000000000007C"
+				item: {
+					count: 1
+					id: "sophisticatedstorage:diamond_shulker_box"
 				}
-			]
+				type: "item"
+			}]
 			x: 5.8d
 			y: 3.85d
 		}
@@ -514,16 +472,14 @@
 			}
 			id: "2B0000000000007D"
 			shape: "rsquare"
-			tasks: [
-				{
-					id: "3B0000000000007D"
-					item: {
-						count: 1
-						id: "sophisticatedstorage:netherite_shulker_box"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B0000000000007D"
+				item: {
+					count: 1
+					id: "sophisticatedstorage:netherite_shulker_box"
 				}
-			]
+				type: "item"
+			}]
 			x: 7.25d
 			y: 3.85d
 		}
@@ -533,16 +489,14 @@
 			}
 			id: "2B0000000000007E"
 			shape: "rsquare"
-			tasks: [
-				{
-					id: "3B0000000000007E"
-					item: {
-						count: 1
-						id: "sophisticatedstorage:tank"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B0000000000007E"
+				item: {
+					count: 1
+					id: "sophisticatedstorage:tank"
 				}
-			]
+				type: "item"
+			}]
 			x: 0.0d
 			y: 5.15d
 		}
@@ -555,16 +509,14 @@
 			}
 			id: "2B0000000000007F"
 			shape: "rsquare"
-			tasks: [
-				{
-					id: "3B0000000000007F"
-					item: {
-						count: 1
-						id: "sophisticatedstorage:copper_tank"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B0000000000007F"
+				item: {
+					count: 1
+					id: "sophisticatedstorage:copper_tank"
 				}
-			]
+				type: "item"
+			}]
 			x: 1.45d
 			y: 5.15d
 		}
@@ -577,16 +529,14 @@
 			}
 			id: "2B00000000000080"
 			shape: "rsquare"
-			tasks: [
-				{
-					id: "3B00000000000080"
-					item: {
-						count: 1
-						id: "sophisticatedstorage:iron_tank"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B00000000000080"
+				item: {
+					count: 1
+					id: "sophisticatedstorage:iron_tank"
 				}
-			]
+				type: "item"
+			}]
 			x: 2.9d
 			y: 5.15d
 		}
@@ -599,16 +549,14 @@
 			}
 			id: "2B00000000000081"
 			shape: "rsquare"
-			tasks: [
-				{
-					id: "3B00000000000081"
-					item: {
-						count: 1
-						id: "sophisticatedstorage:gold_tank"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B00000000000081"
+				item: {
+					count: 1
+					id: "sophisticatedstorage:gold_tank"
 				}
-			]
+				type: "item"
+			}]
 			x: 4.35d
 			y: 5.15d
 		}
@@ -621,16 +569,14 @@
 			}
 			id: "2B00000000000082"
 			shape: "rsquare"
-			tasks: [
-				{
-					id: "3B00000000000082"
-					item: {
-						count: 1
-						id: "sophisticatedstorage:diamond_tank"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B00000000000082"
+				item: {
+					count: 1
+					id: "sophisticatedstorage:diamond_tank"
 				}
-			]
+				type: "item"
+			}]
 			x: 5.8d
 			y: 5.15d
 		}
@@ -643,16 +589,14 @@
 			}
 			id: "2B00000000000083"
 			shape: "rsquare"
-			tasks: [
-				{
-					id: "3B00000000000083"
-					item: {
-						count: 1
-						id: "sophisticatedstorage:netherite_tank"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B00000000000083"
+				item: {
+					count: 1
+					id: "sophisticatedstorage:netherite_tank"
 				}
-			]
+				type: "item"
+			}]
 			x: 7.25d
 			y: 5.15d
 		}
@@ -666,16 +610,14 @@
 			}
 			id: "2B00000000000084"
 			shape: "rsquare"
-			tasks: [
-				{
-					id: "3B00000000000084"
-					item: {
-						count: 1
-						id: "sophisticatedstorage:upgrade_base"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B00000000000084"
+				item: {
+					count: 1
+					id: "sophisticatedstorage:upgrade_base"
 				}
-			]
+				type: "item"
+			}]
 			x: 0.0d
 			y: 6.45d
 		}
@@ -688,16 +630,14 @@
 			}
 			id: "2B00000000000085"
 			shape: "rsquare"
-			tasks: [
-				{
-					id: "3B00000000000085"
-					item: {
-						count: 1
-						id: "sophisticatedstorage:controller"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B00000000000085"
+				item: {
+					count: 1
+					id: "sophisticatedstorage:controller"
 				}
-			]
+				type: "item"
+			}]
 			x: 1.45d
 			y: 6.45d
 		}
@@ -709,16 +649,14 @@
 				id: "sophisticatedstorage:storage_link"
 			}
 			id: "2B00000000000086"
-			tasks: [
-				{
-					id: "3B00000000000086"
-					item: {
-						count: 1
-						id: "sophisticatedstorage:storage_link"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B00000000000086"
+				item: {
+					count: 1
+					id: "sophisticatedstorage:storage_link"
 				}
-			]
+				type: "item"
+			}]
 			x: 2.9d
 			y: 6.45d
 		}
@@ -730,16 +668,14 @@
 				id: "sophisticatedstorage:storage_io"
 			}
 			id: "2B00000000000087"
-			tasks: [
-				{
-					id: "3B00000000000087"
-					item: {
-						count: 1
-						id: "sophisticatedstorage:storage_io"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B00000000000087"
+				item: {
+					count: 1
+					id: "sophisticatedstorage:storage_io"
 				}
-			]
+				type: "item"
+			}]
 			x: 4.35d
 			y: 6.45d
 		}
@@ -751,16 +687,14 @@
 				id: "sophisticatedstorage:storage_input"
 			}
 			id: "2B00000000000088"
-			tasks: [
-				{
-					id: "3B00000000000088"
-					item: {
-						count: 1
-						id: "sophisticatedstorage:storage_input"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B00000000000088"
+				item: {
+					count: 1
+					id: "sophisticatedstorage:storage_input"
 				}
-			]
+				type: "item"
+			}]
 			x: 5.8d
 			y: 6.45d
 		}
@@ -772,16 +706,14 @@
 				id: "sophisticatedstorage:storage_output"
 			}
 			id: "2B00000000000089"
-			tasks: [
-				{
-					id: "3B00000000000089"
-					item: {
-						count: 1
-						id: "sophisticatedstorage:storage_output"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B00000000000089"
+				item: {
+					count: 1
+					id: "sophisticatedstorage:storage_output"
 				}
-			]
+				type: "item"
+			}]
 			x: 7.25d
 			y: 6.45d
 		}
@@ -794,16 +726,14 @@
 				id: "sophisticatedstorage:oak_storage_connector"
 			}
 			id: "2B0000000000008A"
-			tasks: [
-				{
-					id: "3B0000000000008A"
-					item: {
-						count: 1
-						id: "sophisticatedstorage:oak_storage_connector"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B0000000000008A"
+				item: {
+					count: 1
+					id: "sophisticatedstorage:oak_storage_connector"
 				}
-			]
+				type: "item"
+			}]
 			x: 8.7d
 			y: 6.45d
 		}
@@ -815,16 +745,14 @@
 				id: "sophisticatedstorage:stack_upgrade_tier_1"
 			}
 			id: "2B0000000000008B"
-			tasks: [
-				{
-					id: "3B0000000000008B"
-					item: {
-						count: 1
-						id: "sophisticatedstorage:stack_upgrade_tier_1"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B0000000000008B"
+				item: {
+					count: 1
+					id: "sophisticatedstorage:stack_upgrade_tier_1"
 				}
-			]
+				type: "item"
+			}]
 			x: 0.0d
 			y: 7.75d
 		}
@@ -836,16 +764,14 @@
 				id: "sophisticatedstorage:stack_upgrade_tier_2"
 			}
 			id: "2B0000000000008C"
-			tasks: [
-				{
-					id: "3B0000000000008C"
-					item: {
-						count: 1
-						id: "sophisticatedstorage:stack_upgrade_tier_2"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B0000000000008C"
+				item: {
+					count: 1
+					id: "sophisticatedstorage:stack_upgrade_tier_2"
 				}
-			]
+				type: "item"
+			}]
 			x: 1.45d
 			y: 7.75d
 		}
@@ -857,16 +783,14 @@
 				id: "sophisticatedstorage:stack_upgrade_tier_3"
 			}
 			id: "2B0000000000008D"
-			tasks: [
-				{
-					id: "3B0000000000008D"
-					item: {
-						count: 1
-						id: "sophisticatedstorage:stack_upgrade_tier_3"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B0000000000008D"
+				item: {
+					count: 1
+					id: "sophisticatedstorage:stack_upgrade_tier_3"
 				}
-			]
+				type: "item"
+			}]
 			x: 2.9d
 			y: 7.75d
 		}
@@ -878,16 +802,14 @@
 				id: "sophisticatedstorage:stack_upgrade_tier_4"
 			}
 			id: "2B0000000000008E"
-			tasks: [
-				{
-					id: "3B0000000000008E"
-					item: {
-						count: 1
-						id: "sophisticatedstorage:stack_upgrade_tier_4"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B0000000000008E"
+				item: {
+					count: 1
+					id: "sophisticatedstorage:stack_upgrade_tier_4"
 				}
-			]
+				type: "item"
+			}]
 			x: 4.35d
 			y: 7.75d
 		}
@@ -899,16 +821,14 @@
 				id: "sophisticatedstorage:stack_upgrade_tier_5"
 			}
 			id: "2B0000000000008F"
-			tasks: [
-				{
-					id: "3B0000000000008F"
-					item: {
-						count: 1
-						id: "sophisticatedstorage:stack_upgrade_tier_5"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B0000000000008F"
+				item: {
+					count: 1
+					id: "sophisticatedstorage:stack_upgrade_tier_5"
 				}
-			]
+				type: "item"
+			}]
 			x: 5.8d
 			y: 7.75d
 		}
@@ -921,16 +841,14 @@
 				id: "sophisticatedstorage:pickup_upgrade"
 			}
 			id: "2B00000000000090"
-			tasks: [
-				{
-					id: "3B00000000000090"
-					item: {
-						count: 1
-						id: "sophisticatedstorage:pickup_upgrade"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B00000000000090"
+				item: {
+					count: 1
+					id: "sophisticatedstorage:pickup_upgrade"
 				}
-			]
+				type: "item"
+			}]
 			x: 7.25d
 			y: 7.75d
 		}
@@ -942,16 +860,14 @@
 				id: "sophisticatedstorage:advanced_pickup_upgrade"
 			}
 			id: "2B00000000000091"
-			tasks: [
-				{
-					id: "3B00000000000091"
-					item: {
-						count: 1
-						id: "sophisticatedstorage:advanced_pickup_upgrade"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B00000000000091"
+				item: {
+					count: 1
+					id: "sophisticatedstorage:advanced_pickup_upgrade"
 				}
-			]
+				type: "item"
+			}]
 			x: 8.7d
 			y: 7.75d
 		}
@@ -964,16 +880,14 @@
 				id: "sophisticatedstorage:magnet_upgrade"
 			}
 			id: "2B00000000000092"
-			tasks: [
-				{
-					id: "3B00000000000092"
-					item: {
-						count: 1
-						id: "sophisticatedstorage:magnet_upgrade"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B00000000000092"
+				item: {
+					count: 1
+					id: "sophisticatedstorage:magnet_upgrade"
 				}
-			]
+				type: "item"
+			}]
 			x: 10.15d
 			y: 7.75d
 		}
@@ -985,16 +899,14 @@
 				id: "sophisticatedstorage:advanced_magnet_upgrade"
 			}
 			id: "2B00000000000093"
-			tasks: [
-				{
-					id: "3B00000000000093"
-					item: {
-						count: 1
-						id: "sophisticatedstorage:advanced_magnet_upgrade"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B00000000000093"
+				item: {
+					count: 1
+					id: "sophisticatedstorage:advanced_magnet_upgrade"
 				}
-			]
+				type: "item"
+			}]
 			x: 11.6d
 			y: 7.75d
 		}
@@ -1007,16 +919,14 @@
 				id: "sophisticatedstorage:compacting_upgrade"
 			}
 			id: "2B00000000000094"
-			tasks: [
-				{
-					id: "3B00000000000094"
-					item: {
-						count: 1
-						id: "sophisticatedstorage:compacting_upgrade"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B00000000000094"
+				item: {
+					count: 1
+					id: "sophisticatedstorage:compacting_upgrade"
 				}
-			]
+				type: "item"
+			}]
 			x: 0.0d
 			y: 9.05d
 		}
@@ -1028,16 +938,14 @@
 				id: "sophisticatedstorage:advanced_compacting_upgrade"
 			}
 			id: "2B00000000000095"
-			tasks: [
-				{
-					id: "3B00000000000095"
-					item: {
-						count: 1
-						id: "sophisticatedstorage:advanced_compacting_upgrade"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B00000000000095"
+				item: {
+					count: 1
+					id: "sophisticatedstorage:advanced_compacting_upgrade"
 				}
-			]
+				type: "item"
+			}]
 			x: 1.45d
 			y: 9.05d
 		}
@@ -1050,16 +958,14 @@
 				id: "sophisticatedstorage:void_upgrade"
 			}
 			id: "2B00000000000096"
-			tasks: [
-				{
-					id: "3B00000000000096"
-					item: {
-						count: 1
-						id: "sophisticatedstorage:void_upgrade"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B00000000000096"
+				item: {
+					count: 1
+					id: "sophisticatedstorage:void_upgrade"
 				}
-			]
+				type: "item"
+			}]
 			x: 2.9d
 			y: 9.05d
 		}
@@ -1072,16 +978,14 @@
 				id: "sophisticatedstorage:hopper_upgrade"
 			}
 			id: "2B00000000000097"
-			tasks: [
-				{
-					id: "3B00000000000097"
-					item: {
-						count: 1
-						id: "sophisticatedstorage:hopper_upgrade"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B00000000000097"
+				item: {
+					count: 1
+					id: "sophisticatedstorage:hopper_upgrade"
 				}
-			]
+				type: "item"
+			}]
 			x: 4.35d
 			y: 9.05d
 		}
@@ -1093,16 +997,14 @@
 				id: "sophisticatedstorage:advanced_hopper_upgrade"
 			}
 			id: "2B00000000000098"
-			tasks: [
-				{
-					id: "3B00000000000098"
-					item: {
-						count: 1
-						id: "sophisticatedstorage:advanced_hopper_upgrade"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B00000000000098"
+				item: {
+					count: 1
+					id: "sophisticatedstorage:advanced_hopper_upgrade"
 				}
-			]
+				type: "item"
+			}]
 			x: 5.8d
 			y: 9.05d
 		}
@@ -1115,16 +1017,14 @@
 				id: "sophisticatedstorage:crafting_upgrade"
 			}
 			id: "2B00000000000099"
-			tasks: [
-				{
-					id: "3B00000000000099"
-					item: {
-						count: 1
-						id: "sophisticatedstorage:crafting_upgrade"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B00000000000099"
+				item: {
+					count: 1
+					id: "sophisticatedstorage:crafting_upgrade"
 				}
-			]
+				type: "item"
+			}]
 			x: 7.25d
 			y: 9.05d
 		}
@@ -1137,16 +1037,14 @@
 				id: "sophisticatedstorage:smelting_upgrade"
 			}
 			id: "2B0000000000009A"
-			tasks: [
-				{
-					id: "3B0000000000009A"
-					item: {
-						count: 1
-						id: "sophisticatedstorage:smelting_upgrade"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B0000000000009A"
+				item: {
+					count: 1
+					id: "sophisticatedstorage:smelting_upgrade"
 				}
-			]
+				type: "item"
+			}]
 			x: 8.7d
 			y: 9.05d
 		}
@@ -1158,16 +1056,14 @@
 				id: "sophisticatedstorage:auto_smelting_upgrade"
 			}
 			id: "2B0000000000009B"
-			tasks: [
-				{
-					id: "3B0000000000009B"
-					item: {
-						count: 1
-						id: "sophisticatedstorage:auto_smelting_upgrade"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B0000000000009B"
+				item: {
+					count: 1
+					id: "sophisticatedstorage:auto_smelting_upgrade"
 				}
-			]
+				type: "item"
+			}]
 			x: 10.15d
 			y: 9.05d
 		}
@@ -1180,16 +1076,14 @@
 				id: "sophisticatedstorage:pump_upgrade"
 			}
 			id: "2B0000000000009C"
-			tasks: [
-				{
-					id: "3B0000000000009C"
-					item: {
-						count: 1
-						id: "sophisticatedstorage:pump_upgrade"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B0000000000009C"
+				item: {
+					count: 1
+					id: "sophisticatedstorage:pump_upgrade"
 				}
-			]
+				type: "item"
+			}]
 			x: 11.6d
 			y: 9.05d
 		}
@@ -1199,16 +1093,14 @@
 			}
 			id: "2B0000000000009D"
 			shape: "rsquare"
-			tasks: [
-				{
-					id: "3B0000000000009D"
-					item: {
-						count: 1
-						id: "sophisticatedbackpacks:backpack"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B0000000000009D"
+				item: {
+					count: 1
+					id: "sophisticatedbackpacks:backpack"
 				}
-			]
+				type: "item"
+			}]
 			x: 0.0d
 			y: 10.35d
 		}
@@ -1221,16 +1113,14 @@
 			}
 			id: "2B0000000000009E"
 			shape: "rsquare"
-			tasks: [
-				{
-					id: "3B0000000000009E"
-					item: {
-						count: 1
-						id: "sophisticatedbackpacks:copper_backpack"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B0000000000009E"
+				item: {
+					count: 1
+					id: "sophisticatedbackpacks:copper_backpack"
 				}
-			]
+				type: "item"
+			}]
 			x: 1.45d
 			y: 10.35d
 		}
@@ -1243,16 +1133,14 @@
 			}
 			id: "2B0000000000009F"
 			shape: "rsquare"
-			tasks: [
-				{
-					id: "3B0000000000009F"
-					item: {
-						count: 1
-						id: "sophisticatedbackpacks:iron_backpack"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B0000000000009F"
+				item: {
+					count: 1
+					id: "sophisticatedbackpacks:iron_backpack"
 				}
-			]
+				type: "item"
+			}]
 			x: 2.9d
 			y: 10.35d
 		}
@@ -1265,16 +1153,14 @@
 			}
 			id: "2B000000000000A0"
 			shape: "rsquare"
-			tasks: [
-				{
-					id: "3B000000000000A0"
-					item: {
-						count: 1
-						id: "sophisticatedbackpacks:gold_backpack"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B000000000000A0"
+				item: {
+					count: 1
+					id: "sophisticatedbackpacks:gold_backpack"
 				}
-			]
+				type: "item"
+			}]
 			x: 4.35d
 			y: 10.35d
 		}
@@ -1287,16 +1173,14 @@
 			}
 			id: "2B000000000000A1"
 			shape: "rsquare"
-			tasks: [
-				{
-					id: "3B000000000000A1"
-					item: {
-						count: 1
-						id: "sophisticatedbackpacks:diamond_backpack"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B000000000000A1"
+				item: {
+					count: 1
+					id: "sophisticatedbackpacks:diamond_backpack"
 				}
-			]
+				type: "item"
+			}]
 			x: 5.8d
 			y: 10.35d
 		}
@@ -1309,16 +1193,14 @@
 			}
 			id: "2B000000000000A2"
 			shape: "rsquare"
-			tasks: [
-				{
-					id: "3B000000000000A2"
-					item: {
-						count: 1
-						id: "sophisticatedbackpacks:netherite_backpack"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B000000000000A2"
+				item: {
+					count: 1
+					id: "sophisticatedbackpacks:netherite_backpack"
 				}
-			]
+				type: "item"
+			}]
 			x: 7.25d
 			y: 10.35d
 		}
@@ -1332,16 +1214,14 @@
 			}
 			id: "2B000000000000A3"
 			shape: "rsquare"
-			tasks: [
-				{
-					id: "3B000000000000A3"
-					item: {
-						count: 1
-						id: "refinedstorage:silicon"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B000000000000A3"
+				item: {
+					count: 1
+					id: "refinedstorage:silicon"
 				}
-			]
+				type: "item"
+			}]
 			x: 0.0d
 			y: 13.3d
 		}
@@ -1354,16 +1234,14 @@
 			}
 			id: "2B000000000000A4"
 			shape: "rsquare"
-			tasks: [
-				{
-					id: "3B000000000000A4"
-					item: {
-						count: 1
-						id: "refinedstorage:quartz_enriched_iron"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B000000000000A4"
+				item: {
+					count: 1
+					id: "refinedstorage:quartz_enriched_iron"
 				}
-			]
+				type: "item"
+			}]
 			x: 1.45d
 			y: 13.3d
 		}
@@ -1376,16 +1254,14 @@
 			}
 			id: "2B000000000000A5"
 			shape: "rsquare"
-			tasks: [
-				{
-					id: "3B000000000000A5"
-					item: {
-						count: 1
-						id: "refinedstorage:processor_binding"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B000000000000A5"
+				item: {
+					count: 1
+					id: "refinedstorage:processor_binding"
 				}
-			]
+				type: "item"
+			}]
 			x: 2.9d
 			y: 13.3d
 		}
@@ -1398,16 +1274,14 @@
 			}
 			id: "2B000000000000A6"
 			shape: "rsquare"
-			tasks: [
-				{
-					id: "3B000000000000A6"
-					item: {
-						count: 1
-						id: "refinedstorage:basic_processor"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B000000000000A6"
+				item: {
+					count: 1
+					id: "refinedstorage:basic_processor"
 				}
-			]
+				type: "item"
+			}]
 			x: 4.35d
 			y: 13.3d
 		}
@@ -1420,16 +1294,14 @@
 			}
 			id: "2B000000000000A7"
 			shape: "rsquare"
-			tasks: [
-				{
-					id: "3B000000000000A7"
-					item: {
-						count: 1
-						id: "refinedstorage:improved_processor"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B000000000000A7"
+				item: {
+					count: 1
+					id: "refinedstorage:improved_processor"
 				}
-			]
+				type: "item"
+			}]
 			x: 5.8d
 			y: 13.3d
 		}
@@ -1442,16 +1314,14 @@
 			}
 			id: "2B000000000000A8"
 			shape: "rsquare"
-			tasks: [
-				{
-					id: "3B000000000000A8"
-					item: {
-						count: 1
-						id: "refinedstorage:advanced_processor"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B000000000000A8"
+				item: {
+					count: 1
+					id: "refinedstorage:advanced_processor"
 				}
-			]
+				type: "item"
+			}]
 			x: 7.25d
 			y: 13.3d
 		}
@@ -1464,16 +1334,14 @@
 			}
 			id: "2B000000000000A9"
 			shape: "rsquare"
-			tasks: [
-				{
-					id: "3B000000000000A9"
-					item: {
-						count: 1
-						id: "refinedstorage:machine_casing"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B000000000000A9"
+				item: {
+					count: 1
+					id: "refinedstorage:machine_casing"
 				}
-			]
+				type: "item"
+			}]
 			x: 8.7d
 			y: 13.3d
 		}
@@ -1486,16 +1354,14 @@
 			}
 			id: "2B000000000000AA"
 			shape: "rsquare"
-			tasks: [
-				{
-					id: "3B000000000000AA"
-					item: {
-						count: 1
-						id: "refinedstorage:controller"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B000000000000AA"
+				item: {
+					count: 1
+					id: "refinedstorage:controller"
 				}
-			]
+				type: "item"
+			}]
 			x: 10.15d
 			y: 13.3d
 		}
@@ -1508,16 +1374,14 @@
 			}
 			id: "2B000000000000AB"
 			shape: "rsquare"
-			tasks: [
-				{
-					id: "3B000000000000AB"
-					item: {
-						count: 1
-						id: "refinedstorage:disk_drive"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B000000000000AB"
+				item: {
+					count: 1
+					id: "refinedstorage:disk_drive"
 				}
-			]
+				type: "item"
+			}]
 			x: 11.6d
 			y: 13.3d
 		}
@@ -1529,16 +1393,14 @@
 				id: "refinedstorage:construction_core"
 			}
 			id: "2B000000000000AC"
-			tasks: [
-				{
-					id: "3B000000000000AC"
-					item: {
-						count: 1
-						id: "refinedstorage:construction_core"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B000000000000AC"
+				item: {
+					count: 1
+					id: "refinedstorage:construction_core"
 				}
-			]
+				type: "item"
+			}]
 			x: 4.35d
 			y: 14.6d
 		}
@@ -1550,16 +1412,14 @@
 				id: "refinedstorage:destruction_core"
 			}
 			id: "2B000000000000AD"
-			tasks: [
-				{
-					id: "3B000000000000AD"
-					item: {
-						count: 1
-						id: "refinedstorage:destruction_core"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B000000000000AD"
+				item: {
+					count: 1
+					id: "refinedstorage:destruction_core"
 				}
-			]
+				type: "item"
+			}]
 			x: 4.35d
 			y: 15.9d
 		}
@@ -1571,16 +1431,14 @@
 				id: "refinedstorage:upgrade"
 			}
 			id: "2B000000000000AE"
-			tasks: [
-				{
-					id: "3B000000000000AE"
-					item: {
-						count: 1
-						id: "refinedstorage:upgrade"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B000000000000AE"
+				item: {
+					count: 1
+					id: "refinedstorage:upgrade"
 				}
-			]
+				type: "item"
+			}]
 			x: 5.8d
 			y: 14.6d
 		}
@@ -1592,16 +1450,14 @@
 				id: "refinedstorage:speed_upgrade"
 			}
 			id: "2B000000000000AF"
-			tasks: [
-				{
-					id: "3B000000000000AF"
-					item: {
-						count: 1
-						id: "refinedstorage:speed_upgrade"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B000000000000AF"
+				item: {
+					count: 1
+					id: "refinedstorage:speed_upgrade"
 				}
-			]
+				type: "item"
+			}]
 			x: 7.25d
 			y: 14.6d
 		}
@@ -1613,16 +1469,14 @@
 				id: "refinedstorage:crafting_grid"
 			}
 			id: "2B000000000000B0"
-			tasks: [
-				{
-					id: "3B000000000000B0"
-					item: {
-						count: 1
-						id: "refinedstorage:crafting_grid"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B000000000000B0"
+				item: {
+					count: 1
+					id: "refinedstorage:crafting_grid"
 				}
-			]
+				type: "item"
+			}]
 			x: 10.15d
 			y: 14.6d
 		}
@@ -1635,16 +1489,14 @@
 				id: "refinedstorage:importer"
 			}
 			id: "2B000000000000B1"
-			tasks: [
-				{
-					id: "3B000000000000B1"
-					item: {
-						count: 1
-						id: "refinedstorage:importer"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B000000000000B1"
+				item: {
+					count: 1
+					id: "refinedstorage:importer"
 				}
-			]
+				type: "item"
+			}]
 			x: 8.7d
 			y: 15.9d
 		}
@@ -1656,16 +1508,14 @@
 				id: "refinedstorage:exporter"
 			}
 			id: "2B000000000000B2"
-			tasks: [
-				{
-					id: "3B000000000000B2"
-					item: {
-						count: 1
-						id: "refinedstorage:exporter"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B000000000000B2"
+				item: {
+					count: 1
+					id: "refinedstorage:exporter"
 				}
-			]
+				type: "item"
+			}]
 			x: 10.15d
 			y: 15.9d
 		}
@@ -1677,16 +1527,14 @@
 				id: "refinedstorage:external_storage"
 			}
 			id: "2B000000000000B3"
-			tasks: [
-				{
-					id: "3B000000000000B3"
-					item: {
-						count: 1
-						id: "refinedstorage:external_storage"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B000000000000B3"
+				item: {
+					count: 1
+					id: "refinedstorage:external_storage"
 				}
-			]
+				type: "item"
+			}]
 			x: 11.6d
 			y: 15.9d
 		}
@@ -1699,16 +1547,14 @@
 			}
 			id: "2B000000000000B4"
 			shape: "rsquare"
-			tasks: [
-				{
-					id: "3B000000000000B4"
-					item: {
-						count: 1
-						id: "refinedstorage:1k_storage_disk"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B000000000000B4"
+				item: {
+					count: 1
+					id: "refinedstorage:1k_storage_disk"
 				}
-			]
+				type: "item"
+			}]
 			x: 11.6d
 			y: 14.6d
 		}
@@ -1721,16 +1567,14 @@
 			}
 			id: "2B000000000000B5"
 			shape: "rsquare"
-			tasks: [
-				{
-					id: "3B000000000000B5"
-					item: {
-						count: 1
-						id: "refinedstorage:64k_storage_disk"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B000000000000B5"
+				item: {
+					count: 1
+					id: "refinedstorage:64k_storage_disk"
 				}
-			]
+				type: "item"
+			}]
 			x: 13.05d
 			y: 14.6d
 		}
@@ -1742,16 +1586,14 @@
 				id: "refinedstorage:64b_fluid_storage_disk"
 			}
 			id: "2B000000000000B6"
-			tasks: [
-				{
-					id: "3B000000000000B6"
-					item: {
-						count: 1
-						id: "refinedstorage:64b_fluid_storage_disk"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B000000000000B6"
+				item: {
+					count: 1
+					id: "refinedstorage:64b_fluid_storage_disk"
 				}
-			]
+				type: "item"
+			}]
 			x: 13.05d
 			y: 15.9d
 		}
@@ -1765,16 +1607,14 @@
 			}
 			id: "2B000000000000B7"
 			shape: "rsquare"
-			tasks: [
-				{
-					id: "3B000000000000B7"
-					item: {
-						count: 1
-						id: "refinedstorage:pattern_grid"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B000000000000B7"
+				item: {
+					count: 1
+					id: "refinedstorage:pattern_grid"
 				}
-			]
+				type: "item"
+			}]
 			x: 0.0d
 			y: 18.85d
 		}
@@ -1787,16 +1627,14 @@
 			}
 			id: "2B000000000000B8"
 			shape: "rsquare"
-			tasks: [
-				{
-					id: "3B000000000000B8"
-					item: {
-						count: 1
-						id: "refinedstorage:autocrafter"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B000000000000B8"
+				item: {
+					count: 1
+					id: "refinedstorage:autocrafter"
 				}
-			]
+				type: "item"
+			}]
 			x: 1.45d
 			y: 18.85d
 		}
@@ -1809,16 +1647,14 @@
 			}
 			id: "2B000000000000B9"
 			shape: "rsquare"
-			tasks: [
-				{
-					id: "3B000000000000B9"
-					item: {
-						count: 1
-						id: "refinedstorage:autocrafter_manager"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B000000000000B9"
+				item: {
+					count: 1
+					id: "refinedstorage:autocrafter_manager"
 				}
-			]
+				type: "item"
+			}]
 			x: 2.9d
 			y: 18.85d
 		}
@@ -1831,16 +1667,14 @@
 			}
 			id: "2B000000000000BA"
 			shape: "rsquare"
-			tasks: [
-				{
-					id: "3B000000000000BA"
-					item: {
-						count: 1
-						id: "rsrequestify:requester"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B000000000000BA"
+				item: {
+					count: 1
+					id: "rsrequestify:requester"
 				}
-			]
+				type: "item"
+			}]
 			x: 4.35d
 			y: 18.85d
 		}
@@ -1852,16 +1686,14 @@
 				id: "rsrequestify:crafting_emitter"
 			}
 			id: "2B000000000000BB"
-			tasks: [
-				{
-					id: "3B000000000000BB"
-					item: {
-						count: 1
-						id: "rsrequestify:crafting_emitter"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B000000000000BB"
+				item: {
+					count: 1
+					id: "rsrequestify:crafting_emitter"
 				}
-			]
+				type: "item"
+			}]
 			x: 5.8d
 			y: 18.85d
 		}
@@ -1876,16 +1708,14 @@
 			}
 			id: "2B000000000000BC"
 			shape: "rsquare"
-			tasks: [
-				{
-					id: "3B000000000000BC"
-					item: {
-						count: 1
-						id: "extrastorage:neural_processor"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B000000000000BC"
+				item: {
+					count: 1
+					id: "extrastorage:neural_processor"
 				}
-			]
+				type: "item"
+			}]
 			x: 7.25d
 			y: 18.85d
 		}
@@ -1898,16 +1728,14 @@
 			}
 			id: "2B000000000000BD"
 			shape: "rsquare"
-			tasks: [
-				{
-					id: "3B000000000000BD"
-					item: {
-						count: 1
-						id: "extrastorage:disk_256k"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B000000000000BD"
+				item: {
+					count: 1
+					id: "extrastorage:disk_256k"
 				}
-			]
+				type: "item"
+			}]
 			x: 8.7d
 			y: 18.85d
 		}
@@ -1920,16 +1748,14 @@
 			}
 			id: "2B000000000000BE"
 			shape: "rsquare"
-			tasks: [
-				{
-					id: "3B000000000000BE"
-					item: {
-						count: 1
-						id: "extrastorage:disk_1024k"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B000000000000BE"
+				item: {
+					count: 1
+					id: "extrastorage:disk_1024k"
 				}
-			]
+				type: "item"
+			}]
 			x: 10.15d
 			y: 18.85d
 		}
@@ -1942,16 +1768,14 @@
 			}
 			id: "2B000000000000BF"
 			shape: "rsquare"
-			tasks: [
-				{
-					id: "3B000000000000BF"
-					item: {
-						count: 1
-						id: "extrastorage:disk_4096k"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B000000000000BF"
+				item: {
+					count: 1
+					id: "extrastorage:disk_4096k"
 				}
-			]
+				type: "item"
+			}]
 			x: 11.6d
 			y: 18.85d
 		}
@@ -1964,16 +1788,14 @@
 			}
 			id: "2B000000000000C0"
 			shape: "rsquare"
-			tasks: [
-				{
-					id: "3B000000000000C0"
-					item: {
-						count: 1
-						id: "extrastorage:disk_16384k"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B000000000000C0"
+				item: {
+					count: 1
+					id: "extrastorage:disk_16384k"
 				}
-			]
+				type: "item"
+			}]
 			x: 13.05d
 			y: 18.85d
 		}
@@ -1986,16 +1808,14 @@
 				id: "cabletiers:elite_importer"
 			}
 			id: "2B000000000000C1"
-			tasks: [
-				{
-					id: "3B000000000000C1"
-					item: {
-						count: 1
-						id: "cabletiers:elite_importer"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B000000000000C1"
+				item: {
+					count: 1
+					id: "cabletiers:elite_importer"
 				}
-			]
+				type: "item"
+			}]
 			x: 0.0d
 			y: 20.15d
 		}
@@ -2007,16 +1827,14 @@
 				id: "cabletiers:ultra_importer"
 			}
 			id: "2B000000000000C2"
-			tasks: [
-				{
-					id: "3B000000000000C2"
-					item: {
-						count: 1
-						id: "cabletiers:ultra_importer"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B000000000000C2"
+				item: {
+					count: 1
+					id: "cabletiers:ultra_importer"
 				}
-			]
+				type: "item"
+			}]
 			x: 1.45d
 			y: 20.15d
 		}
@@ -2028,16 +1846,14 @@
 				id: "cabletiers:mega_importer"
 			}
 			id: "2B000000000000C3"
-			tasks: [
-				{
-					id: "3B000000000000C3"
-					item: {
-						count: 1
-						id: "cabletiers:mega_importer"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B000000000000C3"
+				item: {
+					count: 1
+					id: "cabletiers:mega_importer"
 				}
-			]
+				type: "item"
+			}]
 			x: 2.9d
 			y: 20.15d
 		}
@@ -2050,16 +1866,14 @@
 				id: "cabletiers:elite_autocrafter"
 			}
 			id: "2B000000000000C4"
-			tasks: [
-				{
-					id: "3B000000000000C4"
-					item: {
-						count: 1
-						id: "cabletiers:elite_autocrafter"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B000000000000C4"
+				item: {
+					count: 1
+					id: "cabletiers:elite_autocrafter"
 				}
-			]
+				type: "item"
+			}]
 			x: 4.35d
 			y: 20.15d
 		}
@@ -2072,16 +1886,14 @@
 			}
 			id: "2B000000000000C5"
 			shape: "rsquare"
-			tasks: [
-				{
-					id: "3B000000000000C5"
-					item: {
-						count: 1
-						id: "cabletiers:mega_autocrafter"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B000000000000C5"
+				item: {
+					count: 1
+					id: "cabletiers:mega_autocrafter"
 				}
-			]
+				type: "item"
+			}]
 			x: 5.8d
 			y: 20.15d
 		}
@@ -2093,16 +1905,14 @@
 				id: "extrastorage:diamond_crafter"
 			}
 			id: "2B000000000000C6"
-			tasks: [
-				{
-					id: "3B000000000000C6"
-					item: {
-						count: 1
-						id: "extrastorage:diamond_crafter"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B000000000000C6"
+				item: {
+					count: 1
+					id: "extrastorage:diamond_crafter"
 				}
-			]
+				type: "item"
+			}]
 			x: 7.25d
 			y: 20.15d
 		}
@@ -2114,16 +1924,14 @@
 				id: "extrastorage:netherite_crafter"
 			}
 			id: "2B000000000000C7"
-			tasks: [
-				{
-					id: "3B000000000000C7"
-					item: {
-						count: 1
-						id: "extrastorage:netherite_crafter"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B000000000000C7"
+				item: {
+					count: 1
+					id: "extrastorage:netherite_crafter"
 				}
-			]
+				type: "item"
+			}]
 			x: 8.7d
 			y: 20.15d
 		}
@@ -2137,16 +1945,14 @@
 			}
 			id: "2B000000000000C8"
 			shape: "rsquare"
-			tasks: [
-				{
-					id: "3B000000000000C8"
-					item: {
-						count: 1
-						id: "refinedstorage:wireless_transmitter"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B000000000000C8"
+				item: {
+					count: 1
+					id: "refinedstorage:wireless_transmitter"
 				}
-			]
+				type: "item"
+			}]
 			x: 0.0d
 			y: 23.1d
 		}
@@ -2159,16 +1965,14 @@
 			}
 			id: "2B000000000000C9"
 			shape: "rsquare"
-			tasks: [
-				{
-					id: "3B000000000000C9"
-					item: {
-						count: 1
-						id: "refinedstorage:wireless_grid"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B000000000000C9"
+				item: {
+					count: 1
+					id: "refinedstorage:wireless_grid"
 				}
-			]
+				type: "item"
+			}]
 			x: 1.45d
 			y: 23.1d
 		}
@@ -2181,16 +1985,14 @@
 			}
 			id: "2B000000000000CA"
 			shape: "rsquare"
-			tasks: [
-				{
-					id: "3B000000000000CA"
-					item: {
-						count: 1
-						id: "refinedstorage_quartz_arsenal:wireless_crafting_grid"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B000000000000CA"
+				item: {
+					count: 1
+					id: "refinedstorage_quartz_arsenal:wireless_crafting_grid"
 				}
-			]
+				type: "item"
+			}]
 			x: 2.9d
 			y: 23.1d
 		}
@@ -2203,16 +2005,14 @@
 			}
 			id: "2B000000000000CB"
 			shape: "rsquare"
-			tasks: [
-				{
-					id: "3B000000000000CB"
-					item: {
-						count: 1
-						id: "universalgrid:wireless_universal_grid"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B000000000000CB"
+				item: {
+					count: 1
+					id: "universalgrid:wireless_universal_grid"
 				}
-			]
+				type: "item"
+			}]
 			x: 4.35d
 			y: 23.1d
 		}
@@ -2225,16 +2025,14 @@
 			}
 			id: "2B000000000000CC"
 			shape: "rsquare"
-			tasks: [
-				{
-					id: "3B000000000000CC"
-					item: {
-						count: 1
-						id: "rsinfinitybooster:infinity_card"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B000000000000CC"
+				item: {
+					count: 1
+					id: "rsinfinitybooster:infinity_card"
 				}
-			]
+				type: "item"
+			}]
 			x: 5.8d
 			y: 23.1d
 		}
@@ -2247,16 +2045,14 @@
 			}
 			id: "2B000000000000CD"
 			shape: "rsquare"
-			tasks: [
-				{
-					id: "3B000000000000CD"
-					item: {
-						count: 1
-						id: "rsinfinitybooster:dimension_card"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B000000000000CD"
+				item: {
+					count: 1
+					id: "rsinfinitybooster:dimension_card"
 				}
-			]
+				type: "item"
+			}]
 			x: 7.25d
 			y: 23.1d
 		}
@@ -2268,16 +2064,14 @@
 				id: "refineddelight:wireless_cooking_pot"
 			}
 			id: "2B000000000000CE"
-			tasks: [
-				{
-					id: "3B000000000000CE"
-					item: {
-						count: 1
-						id: "refineddelight:wireless_cooking_pot"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B000000000000CE"
+				item: {
+					count: 1
+					id: "refineddelight:wireless_cooking_pot"
 				}
-			]
+				type: "item"
+			}]
 			x: 0.0d
 			y: 24.4d
 		}
@@ -2290,16 +2084,14 @@
 				id: "refinedtypes:64k_energy_storage_disk"
 			}
 			id: "2B000000000000CF"
-			tasks: [
-				{
-					id: "3B000000000000CF"
-					item: {
-						count: 1
-						id: "refinedtypes:64k_energy_storage_disk"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B000000000000CF"
+				item: {
+					count: 1
+					id: "refinedtypes:64k_energy_storage_disk"
 				}
-			]
+				type: "item"
+			}]
 			x: 2.9d
 			y: 24.4d
 		}
@@ -2311,16 +2103,14 @@
 				id: "refinedtypes:1024k_energy_storage_disk"
 			}
 			id: "2B000000000000D0"
-			tasks: [
-				{
-					id: "3B000000000000D0"
-					item: {
-						count: 1
-						id: "refinedtypes:1024k_energy_storage_disk"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B000000000000D0"
+				item: {
+					count: 1
+					id: "refinedtypes:1024k_energy_storage_disk"
 				}
-			]
+				type: "item"
+			}]
 			x: 4.35d
 			y: 24.4d
 		}
@@ -2333,16 +2123,14 @@
 				id: "refinedtypes:64b_source_storage_disk"
 			}
 			id: "2B000000000000D1"
-			tasks: [
-				{
-					id: "3B000000000000D1"
-					item: {
-						count: 1
-						id: "refinedtypes:64b_source_storage_disk"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B000000000000D1"
+				item: {
+					count: 1
+					id: "refinedtypes:64b_source_storage_disk"
 				}
-			]
+				type: "item"
+			}]
 			x: 5.8d
 			y: 24.4d
 		}
@@ -2354,16 +2142,14 @@
 				id: "refinedtypes:1024b_source_storage_disk"
 			}
 			id: "2B000000000000D2"
-			tasks: [
-				{
-					id: "3B000000000000D2"
-					item: {
-						count: 1
-						id: "refinedtypes:1024b_source_storage_disk"
-					}
-					type: "item"
+			tasks: [{
+				id: "3B000000000000D2"
+				item: {
+					count: 1
+					id: "refinedtypes:1024b_source_storage_disk"
 				}
-			]
+				type: "item"
+			}]
 			x: 7.25d
 			y: 24.4d
 		}
